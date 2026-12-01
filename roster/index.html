@@ -359,7 +359,7 @@ document.addEventListener("change",function(e){
   if(t.id==="sc"&&t.value){if(!selNames().length){msg("학생을 먼저 선택해 주세요",true);return}var sv=t.value;if(sv==="__new"){sv=(prompt("학교 이름")||"").trim();if(!sv){render();return}}mutate(function(x){x.school=sv},"학교 변경 → "+sv);return}
   if(t.id==="fs"&&t.value){var v=t.value;mutate(function(x){x.fri=v==="fri";x.sat=v==="sat"},"출석 그룹 → "+(v==="fri"?"금요일":v==="sat"?"토요일":"없음"));return}
 });
-var COMP=false;function onQ(e){if(e.target.id!=="q")return;S.q=e.target.value;var p=e.target.selectionStart;render();var q=document.getElementById("q");q.focus();try{q.setSelectionRange(p,p)}catch(x){}}document.addEventListener("compositionstart",function(e){if(e.target.id==="q")COMP=true});document.addEventListener("compositionend",function(e){if(e.target.id==="q"){COMP=false;onQ(e)}});document.addEventListener("input",function(e){if(COMP||e.isComposing)return;onQ(e)});
+var COMP=false,QT=null;function runQ(){QT=null;if(COMP)return;var q0=document.getElementById("q");if(!q0)return;S.q=q0.value;var p=q0.selectionStart;render();var q=document.getElementById("q");q.focus();try{q.setSelectionRange(p,p)}catch(x){}}function schedQ(){if(QT)clearTimeout(QT);QT=setTimeout(runQ,450)}document.addEventListener("compositionstart",function(e){if(e.target.id==="q"){COMP=true;if(QT){clearTimeout(QT);QT=null}}});document.addEventListener("compositionend",function(e){if(e.target.id==="q"){COMP=false;schedQ()}});document.addEventListener("input",function(e){if(e.target.id==="q")schedQ()});
 
 onAuthStateChanged(auth,function(u){
   S.user=u;
