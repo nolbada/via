@@ -1,32 +1,24 @@
-<!doctype html>
-<html lang="ko" translate="no"><head><meta charset="utf-8">
+<!doctype html><html lang="ko" translate="no"><head><meta charset="utf-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#070a22">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap">
 <title>보카링크 VOCA LINK</title>
-<link rel="stylesheet" href="app.css?v=20"></head>
-<body><div id="app"></div>
-<script src="data/day1.js?v=10"></script><script src="data/day2.js?v=10"></script><script src="data/day3.js?v=10"></script><script src="data/day4.js?v=10"></script><script src="data/day5.js?v=10"></script><script src="data/day6.js?v=10"></script><script src="data/day7.js?v=10"></script>
-<script src="data/day8.js?v=10"></script>
-<script src="data/day9.js?v=10"></script>
-<script src="data/day10.js?v=10"></script>
-<script src="data/day11.js?v=10"></script>
-<script src="data/day12.js?v=10"></script>
-<script src="data/day13.js?v=10"></script>
-<script src="data/day14.js?v=10"></script>
-<script src="data/day15.js?v=10"></script>
-<script src="data/day16.js?v=10"></script>
-<script src="data/day17.js?v=10"></script>
-<script src="data/day18.js?v=10"></script>
-<script src="data/day19.js?v=10"></script>
-<script src="data/day20.js?v=10"></script>
-<script src="data/day21.js?v=10"></script>
-<script src="data/day22.js?v=10"></script><script src="data/day23.js?v=10"></script><script src="data/day24.js?v=10"></script><script src="data/day25.js?v=10"></script><script src="data/day26.js?v=10"></script><script src="data/day27.js?v=10"></script>
-<script src="data/day28.js?v=10"></script>
-<script src="data/day29.js?v=10"></script>
-<script src="data/day30.js?v=10"></script>
-<script src="test.js?v=7"></script>
-<script src="keydata.js?v=1"></script>
-<script src="key.js?v=2"></script>
-<script src="app.js?v=22"></script><script src="https://nolbada.github.io/board/link.js" data-app="vl"></script></body></html>
+<style>html,body{margin:0;background:#fff}</style></head><body><div id="gmsg" style="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7">불러오는 중</div><script type="module">
+(async function(){
+var BOOK="vl",N=2;
+function msg(t){var d=document.getElementById("gmsg");if(d)d.textContent=t}
+try{
+var F=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
+var A=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
+var S=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js");
+var APP;try{APP=F.getApp()}catch(e){APP=F.initializeApp({apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.github.io",projectId:"h-roadmap",appId:"1:575520405083:web:b9f40b64cb0ae3d1a9317e"})}
+var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}catch(e){}
+await au.authStateReady();
+if(!au.currentUser){msg("로그인이 필요합니다. 보드에서 로그인한 뒤 다시 열어 주세요.");return}
+var db=S.getFirestore(APP);
+var a=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",BOOK+"__p_"+i))}));
+var html=a.map(function(s){if(!s.exists())throw 0;return s.data().j}).join("");
+document.open();document.write(html);document.close();
+}catch(e){msg("자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요.")}
+})();
+</script></body></html>
