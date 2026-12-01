@@ -21,7 +21,7 @@ body{word-break:keep-all;font-family:"Noto Sans KR","Malgun Gothic","Apple SD Go
 .num{min-width:46px;border:1.5px solid #ddd6c8;background:#fff;color:#6a655c;font-weight:700;font-size:17px;font-family:inherit;padding:6px 6px;border-radius:9px;cursor:pointer}
 .num.on{color:#fff;border-color:transparent}
 #main{flex:1;position:relative;min-height:0}
-#stage{--fit:1;--fs:calc(clamp(26px,3.5vw,60px)*var(--fit));position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:0 3vw}
+#stage{--fit:1;--fs:calc(clamp(22px,min(3.5vw,5.6vh),60px)*var(--fit));position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:0 3vw}
 #stagein{position:relative;width:100%;margin-top:2vh;font-size:calc(var(--fs)*var(--sc,1));transition:font-size .4s}
 #stagein.compact{font-size:calc(var(--fs)*.55);margin-top:2.5vh}
 #row{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;column-gap:.18em;row-gap:1.7em;padding-top:1.5em}
@@ -420,7 +420,7 @@ function apply(animate){
   $('stagein').classList.toggle('compact',steps[sn]&&/^sub\d/.test(steps[sn]));
   $('stagein').classList.toggle('posOn',posOn);
   $('ask').innerHTML=askHTML(steps[sn],it);
-  $('stagein').classList.toggle('showk',reached('gloss'));
+  $('stagein').classList.toggle('showk',reached('gloss')||reached(steps.indexOf('slot')>=0?'slot':(steps.indexOf('modsq')>=0?'modsq':'gloss')));
   const prevOn=els.map(e=>e.classList.contains('on'));
   const subStep=steps[sn]&&/^sub\d/.test(steps[sn])?parseInt(steps[sn].slice(3)):-1;
   els.forEach((e,i)=>{
@@ -502,7 +502,7 @@ function apply(animate){
     f.appendChild(pc);f.appendChild(kc);below.appendChild(f);
   }
   [...$('dots').children].forEach((d,i)=>{d.className='d'+(i===sn?' cur':i<sn?' past':'')});
-  fit();clearTimeout(window.__ft);window.__ft=setTimeout(fit,700);
+  fitSoon();
 }
 function bottomY(){
   let b=0;const st=$('stage');
@@ -517,6 +517,10 @@ function fit(){
   for(let i=0;i<40&&bottomY()>lim&&f>.25;i++){f=Math.max(.25,f-Math.max(.02,(1-lim/bottomY())*f));st.style.setProperty('--fit',f.toFixed(3))}
   void si_.offsetWidth;setTimeout(()=>{si_.style.transition=''},60);
 }
+function fitSoon(){[0,250,700,1400,2600].forEach((ms,k)=>{clearTimeout(window['__fs'+k]);window['__fs'+k]=setTimeout(fit,ms)})}
+window.addEventListener('resize',fitSoon);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitSoon);
+try{new MutationObserver(()=>{clearTimeout(window.__mo);window.__mo=setTimeout(fit,160)}).observe($('stage'),{childList:true,subtree:true})}catch(e){}
 function go(dir){
   const n=sn+dir;
   if(n<0){if(ni>0){ni--;load();sn=steps.length-1;apply(false)}return}
