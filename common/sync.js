@@ -253,3 +253,255 @@
   /* 이름이 나중에 입력되는 경우를 위해 잠시 확인 */
   var tries=0,iv=setInterval(function(){if(started||++tries>200){clearInterval(iv);return}start()},1500);
 }catch(e){}})();
+
+/* 261203 H로드맵 서버 요청 처리를 Firebase 로 옮김(구글 서버를 거치지 않는다).
+   바꾸는 요청: add · list · review · pace · del · hwget · hw (학생 이름+PIN 으로 오는 것). 선생님용(t_*)은 건드리지 않는다.
+   켜짐 여부: Firestore wnprof/_sw 문서(j = {"on":1,"names":["이름",...] 또는 "all"}). 꺼져 있거나 읽기 실패·명단에 없는 이름(wnprof/이름 없음)이면 원래대로 구글 서버로 보낸다.
+   쓰기를 보낸 뒤 실패하면 구글로 다시 보내지 않는다(두 번 적용 방지). 규칙은 서버 route_/add_/apply_ 와 같다. */
+;(function(){try{
+  var W=window,P=(W.location&&W.location.pathname)||'';
+  if(W.__wnFs||!W.fetch||!W.Response)return;W.__wnFs=1;
+  if(/\/wn-t\//.test(P))return;
+  var prev=W.fetch,SRV='AKfycbzc2ei1hfWwFPviIFZndCLPchR7NRlrUtY9IqZ6mL2sruJxshFJMpGaKp3LeHHUEl6Apg';
+  var DB='https://firestore.googleapis.com/v1/projects/h-roadmap/databases/(default)/documents/',KEY='AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA';
+  var ACTS={add:1,list:1,review:1,pace:1,del:1,hwget:1,hw:1},INT=[1,3,7,15],WD=['일','월','화','수','목','금','토'];
+  function enc(s){return encodeURIComponent(s)}
+  function nowK(){return new Date(Date.now()+9*3600000)}
+  function iso(d){return d.toISOString().slice(0,10)}
+  function today(){return iso(nowK())}
+  function addD(d,n){var p=d.split('-');return iso(new Date(Date.UTC(+p[0],+p[1]-1,+p[2]+n)))}
+  function wdOf(d){var p=d.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay()}
+  function stamp(){return nowK().toISOString().slice(0,19).replace('T',' ')}
+  function norm(s){return String(s==null?'':s).replace(/\s+/g,'')}
+  function clone(o){return JSON.parse(JSON.stringify(o))}
+  function okResp(r){return new W.Response(JSON.stringify(r),{status:200,headers:{'Content-Type':'application/json'}})}
+  function req(method,path,body,q){
+    var ac=W.AbortController?new AbortController():null,tm=ac?setTimeout(function(){ac.abort()},8000):0;
+    return prev.call(W,DB+path+'?'+(q?q+'&':'')+'key='+KEY,{method:method,headers:{'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined,signal:ac?ac.signal:undefined})
+      .then(function(r){clearTimeout(tm);return r.text().then(function(t){return{code:r.status,text:t}})},function(e){clearTimeout(tm);throw e});
+  }
+  function getDoc(col,id){
+    return req('GET',col+'/'+enc(id)).then(function(r){
+      if(r.code===404)return{ut:null,d:null};
+      if(r.code!==200)throw new Error('g'+r.code);
+      var o=JSON.parse(r.text),f=o.fields||{},j=f.j&&f.j.stringValue;
+      return{ut:o.updateTime,d:j?JSON.parse(j):null};
+    });
+  }
+  function put(col,id,val,ut,isArr){
+    var s=JSON.stringify(val);if(s.length>280000)return Promise.reject(new Error('big'));
+    var f={j:{stringValue:s},t:{integerValue:String(Date.now())}};if(isArr)f.n={integerValue:String(val.length)};
+    var pre=ut===undefined?'':(ut?'currentDocument.updateTime='+enc(ut):'currentDocument.exists=false');
+    return req('PATCH',col+'/'+enc(id),{fields:f},pre).then(function(r){return r.code});
+  }
+  /* 한 문서를 읽고 → fn 으로 고치고 → 읽은 시각을 조건으로 쓴다. 어긋나면 다시 읽고 4번까지 */
+  function mutate(col,id,fn,ctx){
+    var tries=0;
+    function go(){
+      return getDoc(col,id).then(function(g){
+        var rows=Array.isArray(g.d)?g.d:[],out=fn(rows);
+        if(!out||out.noWrite)return out;
+        ctx.sent=1;
+        return put(col,id,out.rows,g.ut,true).then(function(code){
+          if(code===200)return out;
+          if((code===409||code===400)&&++tries<5){ctx.sent=0;return go()}
+          throw new Error('w'+code);
+        });
+      });
+    }
+    return go();
+  }
+  /* ---- 규칙(서버와 같음) ---- */
+  function inHold(h,d){
+    if(!h)return false;
+    if(h.hold&&h.hs&&d>=h.hs&&d<=h.hold)return true;
+    var a=h.holds||[],i;for(i=0;i<a.length;i++)if(d>=a[i].a&&d<=a[i].b)return true;
+    return false;
+  }
+  function shiftNx(rows,h){
+    if(!h)return rows;
+    rows.forEach(function(r){
+      if(!r.nx||!r.last||r.nx<=r.last)return;
+      var p1=r.last.split('-'),p2=r.nx.split('-');
+      var remain=Math.round((Date.UTC(+p2[0],+p2[1]-1,+p2[2])-Date.UTC(+p1[0],+p1[1]-1,+p1[2]))/86400000);
+      var cur=r.last,g=0;
+      if(remain>15){cur=addD(r.nx,-1);remain=1}
+      while(remain>0&&g++<400){cur=addD(cur,1);if(!inHold(h,cur))remain--}
+      r.nx=cur;
+    });
+    return rows;
+  }
+  function pub(r){return{w:r.w,m:r.m,src:r.src,ask:r.ask,c:r.c,st:r.st,nx:r.nx,first:r.first,q:r.qid}}
+  function listOut(rows,pr){
+    var all=shiftNx(rows.filter(function(r){return !r.grad}).map(clone),pr.hold);
+    return{ok:true,cap:pr.cap,max:pr.max,items:all.map(pub)};
+  }
+  function find(rows,w){var k=String(w).toLowerCase().trim(),i;for(i=0;i<rows.length;i++)if(String(rows[i].w).toLowerCase().trim()===k)return rows[i];return null}
+  function body(rows){return rows.map(function(r){return{w:r.w,m:r.m,src:r.src,how:r.how,ask:!!r.ask,first:r.first,c:r.c,st:r.st,nx:r.nx,grad:!!r.grad,last:r.last,qid:r.qid||''}})}
+  function addFn(items){
+    return function(rows){
+      var t=today(),tm=addD(t,1),n=0;
+      (items||[]).forEach(function(it){
+        var w=String(it.w||'').trim();if(!w)return;
+        var src=String(it.src||''),how=String(it.how||''),ask=!!it.ask,m=String(it.m||'');
+        var qn=String(it.q||'').trim().slice(0,20),ex=find(rows,w),bump=(how==='시험'||how==='문제 오답');
+        if(ex){
+          if(ex.grad){ex.grad=false;ex.st=0;ex.nx=tm;ex.c+=1}
+          else if(bump){ex.c+=1}
+          if(!ex.m&&m)ex.m=m;
+          if(src&&ex.src.split(',').indexOf(src)<0)ex.src=ex.src?ex.src+','+src:src;
+          if(how&&ex.how.split(',').indexOf(how)<0)ex.how=ex.how?ex.how+','+how:how;
+          if(ask)ex.ask=true;
+          if(qn){var ql=ex.qid?ex.qid.split(',').filter(function(x){return x&&x!==qn}):[];ql.push(qn);ex.qid=ql.slice(-3).join(',')}
+        }else{
+          rows.push({w:w,m:m,src:src,how:how,ask:ask,first:t,c:1,st:0,nx:tm,grad:false,last:'',qid:qn});
+        }
+        n++;
+      });
+      return{rows:body(rows),res:{ok:true,n:n},all:rows};
+    };
+  }
+  function reviewFn(w,ok,kind,logs){
+    return function(rows){
+      var ex=find(rows,w);if(!ex)return{noWrite:1,res:{ok:false,err:'none'}};
+      var t=today(),before=ex.st;
+      if(ok&&kind==='선생님질문'&&ex.nx&&ex.nx>t){ex.last=t;logs.push([ex.w,kind,ok,before,ex.st]);return{rows:body(rows),res:{ok:true,st:ex.st,nx:ex.nx,grad:ex.grad,early:true},all:rows}}
+      if(ok){ex.st=ex.st+1;if(ex.st>=INT.length){ex.grad=true;ex.nx=''}else ex.nx=addD(t,INT[ex.st])}
+      else{ex.st=Math.max(0,ex.st-1);ex.grad=false;ex.nx=addD(t,INT[ex.st]);ex.c+=1}
+      ex.last=t;logs.push([ex.w,kind,ok,before,ex.grad?'졸업':ex.st]);
+      return{rows:body(rows),res:{ok:true,st:ex.st,nx:ex.nx,grad:ex.grad},all:rows};
+    };
+  }
+  function delFn(q,logs){
+    return function(rows){
+      var dw=String(q.w||'').trim(),dsrc=String(q.src||''),dex=find(rows,dw),i;
+      if(q.all&&dex){rows.splice(rows.indexOf(dex),1);logs.push([dex.w,'학생삭제',true,dex.src,'']);return{rows:body(rows),res:{ok:true,removed:true,all:true},all:rows}}
+      if(!dex||!dsrc)return{noWrite:1,res:{ok:true,removed:false,reason:'none'}};
+      var dp=dex.src.split(',').filter(function(x){return x});
+      if(dp.indexOf(dsrc)<0)return{noWrite:1,res:{ok:true,removed:false,reason:'none'}};
+      if(dp.length>1){dex.src=dp.filter(function(x){return x!==dsrc}).join(',');return{rows:body(rows),res:{ok:true,removed:true},all:rows}}
+      if(dex.grad||dex.st!==0||dex.last||dex.first!==today()||dex.c>1)return{noWrite:1,res:{ok:true,removed:false,reason:'late'}};
+      rows.splice(rows.indexOf(dex),1);logs.push([dex.w,'학생취소',true,'','']);
+      return{rows:body(rows),res:{ok:true,removed:true},all:rows};
+    };
+  }
+  function hwFn(name,q){
+    return function(rows){
+      var t=today(),wd=WD[wdOf(t)],j,row=-1;
+      for(j=0;j<rows.length;j++)if(norm(rows[j][1])===name&&String(rows[j][2])===String(q.level)&&Number(rows[j][3])===Number(q.day)){row=j;break}
+      if(row>=0&&String(q.score)==='진행중'&&String(rows[row][4])!=='진행중')return{noWrite:1,res:{ok:true,kept:true}};
+      var rec=[stamp(),name,q.level,q.day,q.score,t,wd];
+      if(row<0)rows.push(rec.concat([Date.now()*100]));
+      else{for(j=0;j<7;j++)rows[row][j]=rec[j]}
+      return{rows:rows,res:{ok:true},all:rows};
+    };
+  }
+  /* ---- 속도(pace): 날짜 목록으로 날마다 새로 센다 ---- */
+  function datesOf(hwRows){
+    var o={},day=0;
+    hwRows.forEach(function(r){
+      var sc=String(r[4]==null?'':r[4]);if(sc==='진행중'||sc==='')return;
+      var d=String(r[5]||'');if(!d)return;
+      if(/^[HBM]$/.test(String(r[2]))){var n=Number(r[3])||0;if(n>day)day=n}
+      o[d]=1;
+    });
+    return{day:day,dates:o};
+  }
+  function stat(o,tt){
+    var mon=addD(tt,-((wdOf(tt)+6)%7)),wk=0,st2=0,cur=tt,g2=0;
+    Object.keys(o.dates).forEach(function(d){if(d>=mon&&d<=tt)wk++});
+    while(g2++<120){
+      if(wdOf(cur)===5){cur=addD(cur,-1);continue}
+      if(o.dates[cur]){st2++;cur=addD(cur,-1);continue}
+      if(cur===tt){cur=addD(cur,-1);continue}
+      break;
+    }
+    return{day:o.day,week:wk,streak:st2};
+  }
+  function paceFn(name,hwRows,others){
+    var tt=today(),by={};
+    Object.keys(others).forEach(function(n){by[n]=others[n]});
+    var me=datesOf(hwRows);
+    if(Object.keys(me.dates).length)by[name]=me;else delete by[name];
+    var list=Object.keys(by).map(function(n){return stat(by[n],tt)});
+    var mine=by[name]?stat(by[name],tt):{day:0,week:0,streak:0};
+    function agg(f){var m=0,s=0;list.forEach(function(x){if(x[f]>m)m=x[f];s+=x[f]});return{top:m,avg:list.length?Math.round(s/list.length*10)/10:0}}
+    return{ok:true,n:list.length,me:mine,day:agg('day'),week:agg('week'),streak:agg('streak')};
+  }
+  function paceDocs(){
+    return req('GET','wnpace','', 'pageSize=300').then(function(r){
+      if(r.code!==200)throw new Error('p'+r.code);
+      var o=JSON.parse(r.text),out={};
+      (o.documents||[]).forEach(function(d){
+        var n=decodeURIComponent(d.name.split('/').pop()),f=d.fields||{},ds=f.dates&&f.dates.stringValue||'',m={};
+        if(/^신유정/.test(n)||/^샘플/.test(n))return;
+        ds.split(',').forEach(function(x){if(x)m[x]=1});
+        if(Object.keys(m).length)out[n]={day:Number(f.day&&f.day.integerValue)||0,dates:m};
+      });
+      return out;
+    });
+  }
+  function paceWrite(name,hwRows){
+    var o=datesOf(hwRows),lim=addD(today(),-130),ds=Object.keys(o.dates).filter(function(d){return d>=lim}).sort().join(',');
+    return req('PATCH','wnpace/'+enc(name),{fields:{day:{integerValue:String(o.day)},dates:{stringValue:ds},t:{integerValue:String(Date.now())}}}).catch(function(){});
+  }
+  /* ---- 진입 ---- */
+  var SW=null;
+  function gate(name){
+    if(SW&&Date.now()-SW.t<60000)return Promise.resolve(chk(SW.v,name));
+    return getDoc('wnprof','_sw').then(function(g){SW={t:Date.now(),v:g.d};return chk(g.d,name)});
+  }
+  function chk(v,name){
+    if(!v||!v.on)return false;
+    if(v.names==='all')return true;
+    return Array.isArray(v.names)&&v.names.indexOf(name)>=0;
+  }
+  function mirror(name,rows,pr){
+    try{return put('wnlist',name+'_6900',listOut(rows,pr)).catch(function(){})}catch(e){return Promise.resolve()}
+  }
+  function logAppend(name,logs,ctx){
+    if(!logs.length)return Promise.resolve();
+    var id=name+'__'+nowK().toISOString().slice(0,7);
+    return mutate('logsrc',id,function(rows){
+      logs.forEach(function(l){rows.push([stamp(),name,l[0],l[1],l[2]?'O':'X',l[3],l[4],Date.now()*100])});
+      return{rows:rows,res:1};
+    },{sent:0}).catch(function(){});
+  }
+  function run(b,name,pr,ctx){
+    var act=b.act,logs=[],fin;
+    if(act==='list')return getDoc('wnsrc',name).then(function(g){var r=listOut(Array.isArray(g.d)?g.d:[],pr);r.today=today();return r});
+    if(act==='hwget')return getDoc('hwsrc',name).then(function(g){return{ok:true,hw:(Array.isArray(g.d)?g.d:[]).filter(function(r){return norm(r[1])===name}).map(function(r){return{level:String(r[2]),day:Number(r[3]),score:String(r[4])}})}});
+    if(act==='pace')return Promise.all([getDoc('hwsrc',name),paceDocs()]).then(function(a){return paceFn(name,Array.isArray(a[0].d)?a[0].d:[],a[1])});
+    if(act==='hw')return mutate('hwsrc',name,hwFn(name,b),ctx).then(function(o){if(!o.noWrite)paceWrite(name,o.all);return o.res});
+    var fn=act==='add'?addFn(b.items):act==='review'?reviewFn(b.w,!!b.okk,'학생복습',logs):act==='del'?delFn(b,logs):null;
+    if(!fn)return Promise.resolve(null);
+    return mutate('wnsrc',name,fn,ctx).then(function(o){
+      if(o.noWrite)return o.res;
+      return Promise.all([logAppend(name,logs),mirror(name,o.all,pr)]).then(function(){return o.res});
+    });
+  }
+  function handle(b,ctx){
+    var name=norm(b.name);
+    if(!name||String(b.pin)!=='6900'||!ACTS[b.act])return Promise.resolve(null);
+    return gate(name).then(function(on){
+      if(!on)return null;
+      return getDoc('wnprof',name).then(function(g){
+        var pr=g.d;if(!pr||!pr.cap)return null;
+        return run(b,name,{cap:pr.cap,max:pr.max,hold:pr.hold||null},ctx);
+      });
+    });
+  }
+  W.__wnFsApi={handle:handle,listOut:listOut,addFn:addFn,reviewFn:reviewFn,delFn:delFn,hwFn:hwFn,paceFn:paceFn,shiftNx:shiftNx,datesOf:datesOf,stat:stat};
+  W.fetch=function(u,o){
+    try{
+      if(typeof u==='string'&&u.indexOf(SRV)>0&&o&&o.method==='POST'&&typeof o.body==='string'&&o.body.length<200000&&!o.keepalive){
+        var b=JSON.parse(o.body),self=this,args=arguments;
+        if(b&&ACTS[b.act]){
+          var ctx={sent:0};
+          return handle(b,ctx).then(function(r){return r?okResp(r):prev.apply(self,args)},function(e){if(ctx.sent)throw e;return prev.apply(self,args)});
+        }
+      }
+    }catch(e){}
+    return prev.apply(this,arguments);
+  };
+}catch(e){}})();
