@@ -95,8 +95,9 @@ function bookInfo(k){var m=k.match(/^(.*?)(\d+)$/),b=m?m[1]:k,n=m?m[2]:"",t=RDIN
 function P(s){try{return JSON.parse(s)}catch(e){return {}}}
 function num(s,re){var m=(s||"").match(re);return m?+m[1]:null}
 
+function fsGet(n){return fetch("https://firestore.googleapis.com/v1/projects/h-roadmap/databases/(default)/documents/vboard/"+encodeURIComponent("2000-01-01|"+n)+"?key=AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA").then(function(r){if(r.status===404)return {};if(!r.ok)throw new Error("fs "+r.status);return r.json()}).then(function(d){var c={};try{c=JSON.parse(((d.fields||{}).chk||{}).stringValue||"{}")}catch(e){}return {chk:c}});}
 function readOne(c,n){
-  return fetch(SRV+"?a=get&date=2000-01-01&name="+encodeURIComponent(n)).then(function(r){return r.json()}).then(function(j){
+  return fsGet(n).then(function(j){
     var a=(j&&j.chk&&j.chk.app)||{};var o={};
     for(var k in a){if(k.indexOf("l_")===0)o[k]=P(a[k]);}
     var r={c:c,n:n};
