@@ -2,65 +2,28 @@
 <html lang="ko" translate="no"><head><meta charset="utf-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#14303f">
+<meta name="theme-color" content="#0f766e">
 <title>FBI 문제 풀이</title>
-<link rel="stylesheet" href="fbi.css">
-<style>
-.stem{font-size:16.5px;font-weight:700;margin:2px 0 10px;white-space:pre-line}
-.sent{font-family:"Segoe UI",system-ui,sans-serif;font-size:16px;background:var(--acbg);border-radius:10px;padding:10px 12px;margin:0 0 10px}
-.ch{display:block;width:100%;text-align:left;border:2px solid var(--ln);background:var(--sf);color:var(--fg);border-radius:12px;padding:10px 12px;margin:0 0 8px;font-size:16.5px;font-family:"Segoe UI",system-ui,sans-serif}
-.ch b{font-family:"Malgun Gothic",sans-serif;margin-right:6px}
-.ch.ans{border-color:var(--ok);background:var(--okbg)}.ch.wr{border-color:var(--bad);background:var(--badbg)}
-.ch .ko{display:block;font-family:"Malgun Gothic",sans-serif;font-size:14.5px;color:var(--mu);margin-top:3px}
-.ch .why{display:block;font-family:"Malgun Gothic",sans-serif;font-size:14.5px;margin-top:4px}
-.ch .tg2{float:right;font-family:"Malgun Gothic",sans-serif;font-size:12px;font-weight:700}
-.ch:disabled{opacity:1}
-.psg{font-family:"Segoe UI",system-ui,sans-serif;font-size:15.5px;line-height:1.75}
-.psg mark{background:#ffe08a;padding:1px 2px;border-radius:3px}
-.ev{border-left:4px solid var(--co);padding:6px 12px;margin:8px 0;background:#fff6f3;border-radius:0 8px 8px 0}
-.ev .en{font-family:"Segoe UI",system-ui,sans-serif;font-size:15.5px}.ev .kk{font-size:14.5px;color:var(--mu);margin-top:2px}
-.verd{font-size:18px;font-weight:700;margin:4px 0 8px}
-.secT{font-size:13px;font-weight:700;color:var(--mu);margin:12px 0 4px}
-.trap{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;margin-right:6px;background:#fde3dc;color:#9b3a26}
-.int{display:block;font-size:13.5px;color:var(--mu);margin-top:3px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
-.chip{min-width:40px;height:40px;border-radius:10px;border:1.5px solid var(--ln);background:var(--sf);color:var(--fg);font-size:15px;font-weight:700;cursor:pointer;position:relative}
-.chip.on{border-color:var(--nv);box-shadow:0 0 0 2px var(--acbg)}.chip.ok{background:var(--okbg);border-color:var(--ok)}.chip.no{background:var(--badbg);border-color:var(--bad)}
-.omr{list-style:none;margin:0;padding:0}
-.omr li{padding:8px 0;border-bottom:1px solid var(--ln)}
-.omr .r{display:flex;align-items:center;gap:8px}
-.omr .n{width:30px;font-weight:700;font-size:16px}
-.bub{width:44px;height:44px;border-radius:50%;border:2px solid #9aa8b6;background:#fff;font-size:17px;color:var(--mu);cursor:pointer;padding:0}
-.bub.on{background:var(--nv);border-color:var(--nv);color:#fff}
-.flag{font-size:12px;color:var(--warn);background:var(--warnbg);border-radius:6px;padding:1px 6px;margin-left:6px}
-.memo{border:2px solid var(--nv);border-radius:12px;padding:12px;margin-top:12px;background:#fff}
-.memo h3{margin:0 0 6px;font-size:16px}
-.memo li{margin:4px 0;font-size:15.5px}.memo .w{font-family:"Segoe UI",system-ui,sans-serif;font-weight:700}
-.note{margin:10px 0;padding:10px 12px;border-radius:10px;font-size:14.5px;background:var(--warnbg)}
-.rv{display:inline-block;font-size:11.5px;font-weight:700;color:var(--warn);background:var(--warnbg);border-radius:6px;padding:1px 6px;margin-left:6px}
-.link{background:none;border:none;color:var(--ac);font-size:14px;cursor:pointer;padding:6px 0;text-decoration:underline}
-.res{list-style:none;margin:0;padding:0}.res li{display:flex;justify-content:space-between;align-items:center;padding:10px 4px;border-bottom:1px solid var(--ln);cursor:pointer}
-</style></head><body><div class="wrap" id="app"></div>
-<script src="words.js"></script>
-<script src="sets.js"></script>
-<script>
-const SQ=(new URLSearchParams(location.search).get('s')||'').replace(/[^a-z0-9_]/g,'');
-const SOK=SETLIST.some(x=>x.sid==SQ&&x.o);
-if(SOK){document.write('<script src="data/o_'+SQ.split('_')[1]+'.js"><\/script><script src="omr.js"><\/script>')}
-else{
-  let O={};try{O=JSON.parse(localStorage.getItem('fbi_g2_omr_v1')||'{}')}catch(e){}
-  const $=document.getElementById('app');
-  let h='<div class="nav"><a href="./">&larr; FBI 홈</a><span class="small">고2 6월</span></div><h1>문제 풀이</h1><p class="sub">풀 세트를 골라 주세요. 시험지로 10문제를 풀고, 답을 OMR에 입력해요.</p>';
-  [23,24,25].forEach(y=>{
-    h+='<div class="secT">'+y+'년 6월</div><div class="card"><ul class="res">';
-    SETLIST.filter(x=>x.y==y).forEach(x=>{
-      const m=O['g2_'+y+'_'+x.n]||O[x.sid];let st='';
-      if(!x.o)st='<span class="small">준비 중</span>';
-      else if(m&&m.sub)st='<span class="tg t-cum">'+m.score+' / '+(m.total||10)+'</span>';
-      else if(m&&m.marks&&Object.keys(m.marks).length)st='<span class="tg t-new">입력 중</span>';
-      else st='<span class="small">시작하기</span>';
-      h+='<li '+(x.o?'onclick="location.href=\'omr.html?s='+x.sid+'\'"':'style="opacity:.5;cursor:default"')+'><span>'+x.n+'번</span>'+st+'</li>'});
-    h+='</ul></div>'});
-  $.innerHTML=h;
-}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+</head><body style="margin:0"><div id="gmsg" style="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7;font-family:system-ui,sans-serif">불러오는 중</div>
+<script type="module">
+(async function(){
+var KEY="app-fbi-g2-6-omr",N=3;
+var g=document.getElementById("gmsg");
+try{
+var F=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
+var A=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
+var S=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js");
+var APP;try{APP=F.getApp()}catch(e){APP=F.initializeApp({apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.github.io",projectId:"h-roadmap",appId:"1:575520405083:web:b9f40b64cb0ae3d1a9317e"})}
+var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}catch(e){}
+await au.authStateReady();
+if(!au.currentUser){await new Promise(function(ok){var d=document.getElementById("gmsg");d.innerHTML='<div style="max-width:320px;margin:0 auto;text-align:left"><div style="font-size:17px;font-weight:700;margin-bottom:14px;text-align:center">로그인</div><input id="gn" placeholder="이름" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><input id="gp" type="password" placeholder="비밀번호" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><button id="gb" style="width:100%;font-size:16px;padding:12px;border:0;border-radius:8px;background:#3b5bdb;color:#fff;font-weight:700">열기</button><div id="ge" style="color:#c92a2a;font-size:14px;margin-top:10px;text-align:center"></div></div>';var hx=function(s){var b=new TextEncoder().encode(s),o="";for(var i=0;i<b.length;i++)o+=("0"+b[i].toString(16)).slice(-2);return o};var go=function(){var n=document.getElementById("gn").value.trim(),p=document.getElementById("gp").value;if(!n||!p){document.getElementById("ge").textContent="이름과 비밀번호를 입력해 주세요";return}document.getElementById("gb").disabled=true;A.signInWithEmailAndPassword(au,"n"+hx(n)+"@vita.local",p+"#vt").then(function(){ok()}).catch(function(){document.getElementById("gb").disabled=false;document.getElementById("ge").textContent="이름이나 비번이 맞지 않아요"})};document.getElementById("gb").onclick=go;document.getElementById("gp").onkeydown=function(e){if(e.key==="Enter")go()}})}
+var db=S.getFirestore(APP);
+var parts=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",KEY+"__"+i)).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
+var html=parts.join("");
+document.open();document.write(html);document.close();
+}catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}
+})();
 </script></body></html>
