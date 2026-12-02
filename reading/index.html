@@ -1,103 +1,29 @@
 <!doctype html>
-<html lang="ko" translate="no">
-<head>
-<meta charset="utf-8">
+<html lang="ko" translate="no"><head><meta charset="utf-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0d9488">
-<meta name="robots" content="noindex,nofollow">
-<meta name="application-name" content="독해">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="독해">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="icon" type="image/png" href="icon-192.png">
-<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f766e">
 <title>독해</title>
-<meta property="og:title" content="독해"><meta property="og:description" content="독해책 33권"><meta property="og:image" content="https://nolbada.github.io/via/reading/icon-512.png">
-
-<style>
-:root{--bg:#e6f7f4;--card:#fff;--ink:#12272a;--sub:#5a7378;--line:#cfe6e2}
-*{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;-webkit-text-size-adjust:100%}
-main{max-width:560px;margin:0 auto;padding:22px 14px 56px}
-header{display:flex;align-items:center;gap:12px;margin:0 2px 16px}
-header img{width:46px;height:46px;border-radius:12px}
-h1{flex:1;margin:0;font-size:26px;font-weight:900;letter-spacing:-.01em}
-#gear{border:0;background:none;font-size:20px;color:var(--sub);padding:8px;cursor:pointer}
-details{margin:0 0 10px;background:var(--card);border:2px solid var(--c);border-radius:16px;overflow:hidden}
-summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:15px 14px;font-size:18px;font-weight:800;background:var(--kb)}
-summary::-webkit-details-marker{display:none}
-summary small{margin-left:auto;font-size:13px;font-weight:700;color:var(--sub)}
-summary:after{content:"+";font-size:24px;font-weight:700;color:var(--c);line-height:1}
-details[open] summary:after{content:"\2212"}
-.dot{flex:none;width:12px;height:12px;border-radius:6px;background:var(--c)}
-.bks{display:grid;gap:8px;padding:10px}
-.bk{display:flex;align-items:stretch;gap:8px}
-.bk a.main{flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-size:17px;font-weight:700;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:10px;padding:14px 12px;background:#fff}
-.bk a.main:active{background:var(--kb)}
-.bk a.ex{flex:none;display:grid;place-content:center;text-decoration:none;font-size:13px;font-weight:800;color:var(--c);border:2px solid var(--c);border-radius:10px;padding:0 12px;background:#fff}
-.bk label{display:none;align-items:center;gap:6px;font-size:13px;color:var(--sub)}
-.edit .bk label{display:flex}
-.bk.off{opacity:.45}
-body:not(.edit) .bk.off{display:none}
-#guide{display:block;text-decoration:none;color:#fff;background:linear-gradient(135deg,#14b8a6,#0d9488);border-radius:16px;padding:16px 16px;margin:0 0 12px;box-shadow:0 3px 0 #0a6b62}#guide span{display:block;font-size:19px;font-weight:900}#guide small{display:block;margin-top:3px;font-size:13px;font-weight:700;opacity:.9}#guide:active{transform:translateY(2px);box-shadow:0 1px 0 #0a6b62}
-#bar{display:none;margin:0 0 12px;padding:10px 12px;border-radius:12px;background:#fff;border:1px dashed var(--c0,#0d9488);font-size:13px;color:var(--sub);line-height:1.5}
-.edit #bar{display:block}
-#bar button{margin-top:6px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 10px;font-weight:700;color:var(--ink)}
-input[type=checkbox]{width:20px;height:20px;accent-color:#0d9488}
-</style>
-</head>
-<body>
-<main>
-<header><img src="icon-192.png" alt=""><h1>독해</h1><button id="gear" aria-label="관리">⚙</button></header>
-<button id="allclr" type="button" style="display:block;width:100%;margin:0 0 12px;padding:14px 10px;font-family:inherit;font-size:17px;font-weight:800;border:2px solid #dc2626;border-radius:12px;background:#fff;color:#dc2626;cursor:pointer">전체 초기화</button>
-<script>(function(){var K=["1316reading1","1316reading2","1316reading3","bricks1","bricks2","bricks3","bricks4","hackers1","hackers2","hackers3","hackers4","hackersmaster1","hackersmaster2","hackersmaster3","hackersmaster4","hackersstarter1","hackersstarter2","readinggraphy1","readinggraphy2","readinggraphy3","readinggraphy4","readinggraphy5","readinggraphy6","tutorchallenger1","tutorchallenger2","tutorchallenger3","tutorjunior1","tutorjunior2","tutorjunior3","tutorjunior4","tutorstarter1","tutorstarter2","tutorstarter3"],G=["done","bk","unit"],X=["b1done","rg5u6"],b=document.getElementById("allclr"),t=null,L="전체 초기화";function base(){b.removeAttribute("data-arm");b.textContent=L;b.style.background="#fff";b.style.color="#dc2626";b.style.borderColor="#dc2626"}b.onclick=function(){if(!b.getAttribute("data-arm")){b.setAttribute("data-arm","1");b.textContent="한 번 더 누르면 33권 기록이 모두 지워져요";b.style.background="#dc2626";b.style.color="#fff";t=setTimeout(base,4000);return}clearTimeout(t);K.forEach(function(k){G.forEach(function(s){try{localStorage.removeItem(k+s)}catch(e){}})});X.forEach(function(k){try{localStorage.removeItem(k)}catch(e){}});b.removeAttribute("data-arm");b.textContent="초기화됨";b.style.background="#fff";b.style.color="#16a34a";b.style.borderColor="#16a34a";setTimeout(base,1800)}})();</script>
-<a id="guide" href="guide/"><span>독해책, 뭘로 시작할까요?</span><small>학년·렉사일별로 책 고르기</small></a>
-<div id="bar">체크하면 이 기기에서 그 책이 목록에서 숨겨져요. 다시 열려면 체크를 풀어 주세요.<br><button id="reset">모두 다시 보이기</button></div>
-<div id="list"></div>
-</main>
-<script>
-/* 책 추가·수정은 여기만 고치면 됩니다. [폴더이름, 책 이름] */
-const SERIES=[
- {n:"리딩튜터 주니어 스타터",c:"#ea580c",kb:"#fff4e8",b:[["tutorstarter1","1"],["tutorstarter2","2"],["tutorstarter3","3"]]},
- {n:"해커스 리딩스마트 스타터",c:"#d97706",kb:"#fff7e0",b:[["hackersstarter1","1"],["hackersstarter2","2"]]},
- {n:"리딩튜터 주니어",c:"#16a34a",kb:"#eafaf0",b:[["tutorjunior1","1"],["tutorjunior2","2"],["tutorjunior3","3"],["tutorjunior4","4"]]},
- {n:"해커스 리딩스마트",c:"#0891b2",kb:"#e6f7fb",b:[["hackers1","1"],["hackers2","2"],["hackers3","3"],["hackers4","4"]]},
- {n:"능률 1316 Reading",c:"#2563eb",kb:"#eef4ff",b:[["1316reading1","1"],["1316reading2","2"],["1316reading3","3"]]},
- {n:"브릭스 중학독해",c:"#7c3aed",kb:"#f3efff",b:[["bricks1","1"],["bricks2","2"],["bricks3","3"],["bricks4","4"]]},
- {n:"리딩그라피",c:"#c026d3",kb:"#fcefff",b:[["readinggraphy1","1"],["readinggraphy2","2"],["readinggraphy3","3"],["readinggraphy4","4"],["readinggraphy5","5"],["readinggraphy6","6"]]},
- {n:"리딩튜터 챌린저",c:"#be123c",kb:"#fff0f3",b:[["tutorchallenger1","1"],["tutorchallenger2","2"],["tutorchallenger3","3"]]},
- {n:"해커스 리딩스마트 마스터",c:"#334155",kb:"#eef1f5",b:[["hackersmaster1","1"],["hackersmaster2","2"],["hackersmaster3","3"],["hackersmaster4","4"]]}
-];
-const L=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
-const S=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-let hidden=L('rd-hidden',{}),opened=L('rd-open',{});
-const list=document.getElementById('list');
-function render(){
-  list.innerHTML='';
-  SERIES.forEach((s,i)=>{
-    const d=document.createElement('details');
-    d.style.cssText='--c:'+s.c+';--kb:'+s.kb;
-    d.open=!!opened[i];
-    d.addEventListener('toggle',()=>{opened[i]=d.open;S('rd-open',opened)});
-    const shown=s.b.filter(b=>!hidden[b[0]]).length;
-    d.innerHTML='<summary><span class="dot"></span>'+s.n+'<small>'+(document.body.classList.contains('edit')?s.b.length:shown)+'권</small></summary>';
-    const w=document.createElement('div');w.className='bks';
-    s.b.forEach(b=>{
-      const r=document.createElement('div');r.className='bk'+(hidden[b[0]]?' off':'');
-      r.innerHTML='<label><input type="checkbox" '+(hidden[b[0]]?'checked':'')+' data-id="'+b[0]+'"></label>'+
-        '<a class="main" href="../'+b[0]+'/">'+s.n+' '+b[1]+'</a>';
-      w.appendChild(r);
-    });
-    d.appendChild(w);
-    if(shown||document.body.classList.contains('edit'))list.appendChild(d);
-  });
-}
-list.addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;if(e.target.checked)hidden[id]=1;else delete hidden[id];S('rd-hidden',hidden);render()});
-document.getElementById('gear').onclick=()=>{document.body.classList.toggle('edit');render()};
-document.getElementById('reset').onclick=()=>{hidden={};S('rd-hidden',hidden);render()};
-render();
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-</script>
-</body>
-</html>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+</head><body style="margin:0"><div id="gmsg" style="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7;font-family:system-ui,sans-serif">불러오는 중</div>
+<script type="module">
+(async function(){
+var KEY="app-reading",N=1;
+var g=document.getElementById("gmsg");
+try{
+var F=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
+var A=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
+var S=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js");
+var APP;try{APP=F.getApp()}catch(e){APP=F.initializeApp({apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.github.io",projectId:"h-roadmap",appId:"1:575520405083:web:b9f40b64cb0ae3d1a9317e"})}
+var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}catch(e){}
+await au.authStateReady();
+if(!au.currentUser){await new Promise(function(ok){var d=document.getElementById("gmsg");d.innerHTML='<div style="max-width:320px;margin:0 auto;text-align:left"><div style="font-size:17px;font-weight:700;margin-bottom:14px;text-align:center">로그인</div><input id="gn" placeholder="이름" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><input id="gp" type="password" placeholder="비밀번호" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><button id="gb" style="width:100%;font-size:16px;padding:12px;border:0;border-radius:8px;background:#3b5bdb;color:#fff;font-weight:700">열기</button><div id="ge" style="color:#c92a2a;font-size:14px;margin-top:10px;text-align:center"></div></div>';var hx=function(s){var b=new TextEncoder().encode(s),o="";for(var i=0;i<b.length;i++)o+=("0"+b[i].toString(16)).slice(-2);return o};var go=function(){var n=document.getElementById("gn").value.trim(),p=document.getElementById("gp").value;if(!n||!p){document.getElementById("ge").textContent="이름과 비밀번호를 입력해 주세요";return}document.getElementById("gb").disabled=true;A.signInWithEmailAndPassword(au,"n"+hx(n)+"@vita.local",p+"#vt").then(function(){ok()}).catch(function(){document.getElementById("gb").disabled=false;document.getElementById("ge").textContent="이름이나 비번이 맞지 않아요"})};document.getElementById("gb").onclick=go;document.getElementById("gp").onkeydown=function(e){if(e.key==="Enter")go()}})}
+var db=S.getFirestore(APP);
+var parts=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",KEY+"__"+i)).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
+var html=parts.join("");
+document.open();document.write(html);document.close();
+}catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}
+})();
+</script></body></html>
