@@ -122,7 +122,23 @@ function authReady(){
     })();
   });
 }
+/* 261203: 선생님 화면에서 쉬는 기간을 바꾸면 학생 프로필 사본(wnprof/이름)의 hold 도 같이 맞춘다.
+   파이어베이스로 처리되는 학생의 목록 계산이 같은 쉬는 기간을 쓰게 하기 위해서다. 로그인 안 됐거나 실패하면 아무것도 하지 않는다(구글 서버 쪽은 화면이 그대로 처리) */
+function syncHold(name,o){
+  var n=norm(name);if(!n)return Promise.resolve();
+  var hl=((o&&o.holds)||[]).filter(function(z){return z&&z.a&&z.b}).map(function(z){return{a:String(z.a),b:String(z.b)}});
+  var hold=(!hl.length&&!(o&&o.hold))?null:{holds:hl,hold:String((o&&o.hold)||''),hs:String((o&&o.hs)||'')};
+  return authReady().then(function(ok){
+    if(!ok)return;
+    return getDoc('wnprof/'+encodeURIComponent(n)).then(function(d){
+      var p=J(d);if(!p)return;
+      p.hold=hold;
+      return tok().then(function(t){return fetch(DB+'wnprof/'+encodeURIComponent(n),{method:'PATCH',headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({fields:{j:{stringValue:JSON.stringify(p)},t:{integerValue:String(Date.now())}}})})});
+    });
+  }).catch(function(){});
+}
 W.WNFS={
+  syncHold:syncHold,
   /* 바로 읽을 수 있는 요청이면 Promise(응답 또는 null), 아니면 null 을 돌려준다. null 이면 화면이 서버에 묻는다 */
   handle:function(b){
     var f=b&&ACT[b.act];if(!f)return null;
