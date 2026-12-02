@@ -2,30 +2,28 @@
 <html lang="ko" translate="no"><head><meta charset="utf-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#14303f">
+<meta name="theme-color" content="#0f766e">
 <title>FBI 내 단어장</title>
-<link rel="stylesheet" href="fbi.css">
-</head><body><div class="wrap" id="app"></div>
-<script src="words.js"></script>
-<script>
-const $=document.getElementById('app');let mode='list',fi=0,flip=false,deck=[],hide=false;
-function list(){return Object.keys(V.w).filter(w=>V.w[w].star&&ALL[w])}
-function home(){
-  mode='list';setLast({p:'mywords'});const L=list();
-  let h='<div class="nav"><a href="./">&larr; FBI 홈</a><span class="small">내 단어장</span></div><h1>내 단어장</h1><p class="sub">외워지지 않는 단어에 별표(★)를 쳐서 모아 둔 곳이에요. 시험 보기 전에 이것만 한 번 돌려 보세요.</p>';
-  if(!L.length)h+='<div class="card"><div class="small">아직 담긴 단어가 없어요. 단어 정답이나 단어 시험에서 별표(★)를 눌러 보세요.</div></div>';
-  else{
-    h+='<div class="card"><b>별표 단어 '+L.length+'개</b><div class="two"><button class="o" style="color:var(--nv);border-color:var(--nv)" onclick="startFlash()">카드로 돌리기</button><a class="btn" style="margin-top:0;height:42px;font-size:15px;text-decoration:none;display:flex;align-items:center;justify-content:center;flex:1" href="vtest.html#star" onclick="V.sess=null;save()">시험 보기</a></div>'
-     +'<label class="small" style="display:block;margin-top:10px"><input type="checkbox" '+(hide?'checked':'')+' onchange="hide=this.checked;home()"> 뜻 가리고 보기(눌러서 확인)</label>'
-     +'<ul class="rows" style="margin-top:6px">'+L.map(w=>'<li class="rw"><div class="l"><span class="w">'+esc(w)+'</span><span class="ko" style="font-size:15px;flex:1;'+(hide?'color:transparent;background:#e8edf1;border-radius:6px;cursor:pointer':'')+'" onclick="this.style.color=\'inherit\';this.style.background=\'none\'">'+esc(ALL[w])+'</span><button class="star on" onclick="toggleStar(\''+w+'\');home()" title="빼기">&#9733;</button></div><div class="small" style="margin-left:2px">'+esc(FROM[w])+'</div></li>').join('')+'</ul></div>';
-  }
-  $.innerHTML=h}
-function startFlash(){deck=shuf(list());fi=0;flip=false;mode='flash';flash()}
-function flash(){
-  const w=deck[fi];
-  $.innerHTML='<div class="nav"><button onclick="home()">&lt; 목록</button><span class="small">'+(fi+1)+' / '+deck.length+'</span></div><div class="bar"><div style="width:'+(fi/deck.length*100)+'%"></div></div><div class="card flash" onclick="flip=!flip;flash()"><div class="fw">'+esc(w)+'</div>'+(flip?'<div class="fk">'+esc(ALL[w])+'</div>':'<div class="small" style="margin-top:10px">눌러서 뜻 보기</div>')+'</div>'
-   +'<div class="two"><button class="x" onclick="again()">아직 헷갈려요</button><button class="o" onclick="nextF()">외웠어요</button></div><div class="small" style="text-align:center;margin-top:8px">"외웠어요"를 누르면 뒤로 빠지고, "헷갈려요"는 맨 뒤에 다시 나와요.</div>'}
-function again(){deck.push(deck[fi]);nextF()}
-function nextF(){flip=false;if(fi<deck.length-1){fi++;flash()}else{$.innerHTML='<div class="nav"><button onclick="home()">&lt; 목록</button></div><h1>한 바퀴 끝</h1><div class="msg g">별표 단어를 모두 돌렸어요. 시험 보기를 눌러 확인해 보세요.</div><a class="btn" style="text-decoration:none;display:flex;align-items:center;justify-content:center" href="vtest.html#star" onclick="V.sess=null;save()">별표 단어 시험 보기</a><button class="btn sec" onclick="startFlash()">한 번 더 돌리기</button>'}}
-home();
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+</head><body style="margin:0"><div id="gmsg" style="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7;font-family:system-ui,sans-serif">불러오는 중</div>
+<script type="module">
+(async function(){
+var KEY="app-fbi-g2-6-mywords",N=1;
+var g=document.getElementById("gmsg");
+try{
+var F=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
+var A=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
+var S=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js");
+var APP;try{APP=F.getApp()}catch(e){APP=F.initializeApp({apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.github.io",projectId:"h-roadmap",appId:"1:575520405083:web:b9f40b64cb0ae3d1a9317e"})}
+var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}catch(e){}
+await au.authStateReady();
+if(!au.currentUser){await new Promise(function(ok){var d=document.getElementById("gmsg");d.innerHTML='<div style="max-width:320px;margin:0 auto;text-align:left"><div style="font-size:17px;font-weight:700;margin-bottom:14px;text-align:center">로그인</div><input id="gn" placeholder="이름" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><input id="gp" type="password" placeholder="비밀번호" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><button id="gb" style="width:100%;font-size:16px;padding:12px;border:0;border-radius:8px;background:#3b5bdb;color:#fff;font-weight:700">열기</button><div id="ge" style="color:#c92a2a;font-size:14px;margin-top:10px;text-align:center"></div></div>';var hx=function(s){var b=new TextEncoder().encode(s),o="";for(var i=0;i<b.length;i++)o+=("0"+b[i].toString(16)).slice(-2);return o};var go=function(){var n=document.getElementById("gn").value.trim(),p=document.getElementById("gp").value;if(!n||!p){document.getElementById("ge").textContent="이름과 비밀번호를 입력해 주세요";return}document.getElementById("gb").disabled=true;A.signInWithEmailAndPassword(au,"n"+hx(n)+"@vita.local",p+"#vt").then(function(){ok()}).catch(function(){document.getElementById("gb").disabled=false;document.getElementById("ge").textContent="이름이나 비번이 맞지 않아요"})};document.getElementById("gb").onclick=go;document.getElementById("gp").onkeydown=function(e){if(e.key==="Enter")go()}})}
+var db=S.getFirestore(APP);
+var parts=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",KEY+"__"+i)).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
+var html=parts.join("");
+document.open();document.write(html);document.close();
+}catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}
+})();
 </script></body></html>
