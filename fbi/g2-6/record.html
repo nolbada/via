@@ -2,48 +2,28 @@
 <html lang="ko" translate="no"><head><meta charset="utf-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#14303f">
+<meta name="theme-color" content="#0f766e">
 <title>FBI 내 기록</title>
-<link rel="stylesheet" href="fbi.css">
-<style>
-.bdg{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:1px 9px;margin-right:6px;background:#fde3dc;color:#9b3a26}
-.bdg.g{background:var(--okbg);color:var(--ok)}
-.lk{display:inline-block;margin:4px 6px 0 0;padding:6px 12px;border-radius:10px;border:1.5px solid var(--bad);background:var(--badbg);color:var(--fg);font-size:14px;font-weight:700;text-decoration:none}
-.wl{list-style:none;margin:0;padding:0}.wl li{display:flex;align-items:center;gap:8px;padding:9px 2px;border-bottom:1px solid var(--ln)}
-.wl .w{font-family:"Segoe UI",system-ui,sans-serif;font-weight:700;font-size:16px;min-width:110px}.wl .m{flex:1;font-size:14.5px;color:var(--mu)}
-.wl .c{font-size:12px;font-weight:700;color:var(--bad)}
-.sb{background:none;border:none;font-size:22px;cursor:pointer;color:#c7ced6}.sb.on{color:#e0a100}
-</style></head><body><div class="wrap" id="app"></div>
-<script src="words.js"></script>
-<script>
-const $=document.getElementById('app');
-function rd(k){try{return JSON.parse(localStorage.getItem(k)||'{}')||{}}catch(e){return {}}}
-function draw(){
-  const O=rd('fbi_g2_omr_v1'),X=rd('fbi_g2_xray_v1');
-  let h='<div class="nav"><a href="./">&larr; FBI 홈</a><span class="small">내 기록</span></div><h1>내 기록</h1><p class="sub">내가 무엇을 틀렸는지 한곳에서 볼 수 있어요. 이 기록은 이 폰(브라우저) 안에만 저장돼요.</p>';
-  /* 문제 풀이 */
-  h+='<div class="card"><b>문제 풀이</b>';
-  const sets=Object.keys(O).filter(k=>O[k]&&O[k].marks);
-  if(!sets.length)h+='<div class="small" style="margin-top:6px">아직 기록이 없어요. 문제 풀이 코너에서 OMR을 제출하면 여기에 남아요.</div>';
-  sets.forEach(k=>{const m=O[k],n=Object.keys(m.marks).length;
-    h+='<div style="margin-top:10px"><b>'+esc(m.label||k)+'</b> ';
-    if(!m.sub)h+='<span class="small">OMR 입력 중 ('+n+'문제 입력)</span> <a class="small" href="omr.html?s='+k+'">이어서 하기</a>';
-    else{const w=m.wrong||[];h+='<span class="bdg '+(w.length?'':'g')+'">'+m.score+' / '+(m.total||10)+'</span>'+(w.length?'<div class="small" style="margin-top:4px">틀린 문제를 누르면 해설이 열려요.</div>'+w.map(no=>'<a class="lk" href="omr.html?s='+k+'#exp='+no+'">'+no+'번</a>').join(''):'<span class="small">전부 맞았어요.</span>')}
-    h+='</div>'});
-  h+='</div>';
-  /* 단어 */
-  const ws=Object.keys(V.w).filter(w=>V.w[w].miss>0&&ALL[w]).sort((a,b)=>V.w[b].miss-V.w[a].miss);
-  h+='<div class="card"><b>틀렸던 단어 '+ws.length+'개</b><div class="small">별표(★)를 누르면 내 단어장에 담겨요.</div>';
-  h+=ws.length?'<ul class="wl">'+ws.map(w=>'<li><span class="w">'+esc(w)+'</span><span class="m">'+esc(ALL[w])+'</span><span class="c">'+V.w[w].miss+'번</span><button class="sb '+(isStar(w)?'on':'')+'" data-w="'+encodeURIComponent(w)+'">&#9733;</button></li>').join('')+'</ul>':'<div class="small" style="margin-top:6px">아직 틀린 단어가 없어요.</div>';
-  h+='</div>';
-  /* 문장 분석 */
-  const xs=Object.keys(X).filter(k=>X[k]&&X[k].done);
-  h+='<div class="card"><b>문장 분석</b>';
-  h+=xs.length?'<div style="margin-top:6px">'+xs.map(k=>'<div style="padding:6px 0;border-bottom:1px solid var(--ln)"><a href="xray.html#play='+encodeURIComponent(k)+'" style="color:var(--fg);text-decoration:none"><b>'+esc(k)+'</b></a> <span class="bdg '+(X[k].wr?'':'g')+'">'+(X[k].wr?'실수 '+X[k].wr+'번':'한 번에 완료')+'</span></div>').join('')+'</div>':'<div class="small" style="margin-top:6px">아직 푼 문장이 없어요.</div>';
-  h+='</div>';
-  let ST=[];try{ST=JSON.parse(localStorage.getItem('fbi_g2_xray_star_v1')||'[]')}catch(e){}
-  if(ST.length)h+='<div class="card"><b>내 문장 '+ST.length+'개</b><div class="small">별표(★)로 담아 둔 문장이에요. 누르면 바로 풀 수 있어요.</div><div style="margin-top:6px">'+ST.map(k=>'<a class="lk" style="border-color:var(--ac);background:var(--acbg)" href="xray.html#play='+encodeURIComponent(k)+'">'+esc(k)+'</a>').join('')+'</div></div>';
-  $.innerHTML=h;
-  document.querySelectorAll('.sb').forEach(b=>b.onclick=()=>{toggleStar(decodeURIComponent(b.dataset.w));draw()})}
-draw();
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+</head><body style="margin:0"><div id="gmsg" style="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7;font-family:system-ui,sans-serif">불러오는 중</div>
+<script type="module">
+(async function(){
+var KEY="app-fbi-g2-6-record",N=1;
+var g=document.getElementById("gmsg");
+try{
+var F=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
+var A=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
+var S=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js");
+var APP;try{APP=F.getApp()}catch(e){APP=F.initializeApp({apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.github.io",projectId:"h-roadmap",appId:"1:575520405083:web:b9f40b64cb0ae3d1a9317e"})}
+var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}catch(e){}
+await au.authStateReady();
+if(!au.currentUser){await new Promise(function(ok){var d=document.getElementById("gmsg");d.innerHTML='<div style="max-width:320px;margin:0 auto;text-align:left"><div style="font-size:17px;font-weight:700;margin-bottom:14px;text-align:center">로그인</div><input id="gn" placeholder="이름" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><input id="gp" type="password" placeholder="비밀번호" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><button id="gb" style="width:100%;font-size:16px;padding:12px;border:0;border-radius:8px;background:#3b5bdb;color:#fff;font-weight:700">열기</button><div id="ge" style="color:#c92a2a;font-size:14px;margin-top:10px;text-align:center"></div></div>';var hx=function(s){var b=new TextEncoder().encode(s),o="";for(var i=0;i<b.length;i++)o+=("0"+b[i].toString(16)).slice(-2);return o};var go=function(){var n=document.getElementById("gn").value.trim(),p=document.getElementById("gp").value;if(!n||!p){document.getElementById("ge").textContent="이름과 비밀번호를 입력해 주세요";return}document.getElementById("gb").disabled=true;A.signInWithEmailAndPassword(au,"n"+hx(n)+"@vita.local",p+"#vt").then(function(){ok()}).catch(function(){document.getElementById("gb").disabled=false;document.getElementById("ge").textContent="이름이나 비번이 맞지 않아요"})};document.getElementById("gb").onclick=go;document.getElementById("gp").onkeydown=function(e){if(e.key==="Enter")go()}})}
+var db=S.getFirestore(APP);
+var parts=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",KEY+"__"+i)).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
+var html=parts.join("");
+document.open();document.write(html);document.close();
+}catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}
+})();
 </script></body></html>
