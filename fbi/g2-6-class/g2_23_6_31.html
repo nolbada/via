@@ -1,26 +1,29 @@
-<!doctype html><html lang="ko" translate="no"><head><meta charset="utf-8">
-<meta name="google" content="notranslate"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui}img{max-width:100%}[hidden]{display:none!important}.hb{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:7px 12px;font-size:.85rem;min-height:36px;box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none}</style><title>고2 6월 FBI 노트</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:wght@500;600&display=swap">
-<link rel="stylesheet" href="fbi.css">
-</head><body>
-<div class="top">
-  <a class="hb" href="index.html#list">목록</a>
-  <div class="ttl" id="ttl"></div>
-  <div class="tools" id="lt">
-    <button id="bg" type="button" aria-pressed="true">단어</button><button id="bh" type="button" aria-pressed="false">해석</button><button id="bt" type="button" aria-pressed="false">화면 터치 이동</button>
-    <button id="bm" type="button">글씨 작게</button><button id="bp" type="button">글씨 크게</button>
-    <button id="beq" type="button" aria-pressed="false">전체 보기</button><button id="bhome" type="button">처음부터 다시</button>
-  </div>
-</div>
-<div class="tabs" role="tablist"><button type="button" id="tab1" role="tab" aria-selected="true">수업</button><button type="button" id="tab5" role="tab" aria-selected="false">정리</button><button type="button" id="tab2" role="tab" aria-selected="false">오지선다</button><button type="button" id="tab3" role="tab" aria-selected="false">마무리</button><button type="button" id="tab4" role="tab" aria-selected="false">지문</button></div>
-<div class="stage" id="stage">
-  <div class="col" id="cl"><div class="pass" id="pass"><div id="ptxt"></div></div></div>
-  <div class="col" id="cr"></div>
-</div>
-<div class="prep" id="p5" hidden></div>
-<div class="prep" id="p3" hidden></div>
-<div class="prep" id="p4" hidden></div>
-<div id="nbar" hidden></div>
-<div id="foot"><div class="bar"><button id="prev" type="button">이전</button><div class="st" id="st"></div><button id="next" type="button" class="go">다음</button></div></div>
-<script src="d31.js"></script><script src="fbi.js"></script>
-</body></html>
+<!doctype html>
+<html lang="ko" translate="no"><head><meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
+<title>고2 6월 FBI 노트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+</head><body style="margin:0"><div id="gmsg" style="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7;font-family:system-ui,sans-serif">불러오는 중</div>
+<script type="module">
+(async function(){
+var KEY="app-fbi-g2-6-class-g2_23_6_31",N=1;
+var g=document.getElementById("gmsg");
+try{
+var F=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
+var A=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
+var S=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js");
+var APP;try{APP=F.getApp()}catch(e){APP=F.initializeApp({apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.github.io",projectId:"h-roadmap",appId:"1:575520405083:web:b9f40b64cb0ae3d1a9317e"})}
+var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}catch(e){}
+await au.authStateReady();
+if(!au.currentUser){await new Promise(function(ok){var d=document.getElementById("gmsg");d.innerHTML='<div style="max-width:320px;margin:0 auto;text-align:left"><div style="font-size:17px;font-weight:700;margin-bottom:14px;text-align:center">로그인</div><input id="gn" placeholder="이름" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><input id="gp" type="password" placeholder="비밀번호" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><button id="gb" style="width:100%;font-size:16px;padding:12px;border:0;border-radius:8px;background:#3b5bdb;color:#fff;font-weight:700">열기</button><div id="ge" style="color:#c92a2a;font-size:14px;margin-top:10px;text-align:center"></div></div>';var hx=function(s){var b=new TextEncoder().encode(s),o="";for(var i=0;i<b.length;i++)o+=("0"+b[i].toString(16)).slice(-2);return o};var go=function(){var n=document.getElementById("gn").value.trim(),p=document.getElementById("gp").value;if(!n||!p){document.getElementById("ge").textContent="이름과 비밀번호를 입력해 주세요";return}document.getElementById("gb").disabled=true;A.signInWithEmailAndPassword(au,"n"+hx(n)+"@vita.local",p+"#vt").then(function(){ok()}).catch(function(){document.getElementById("gb").disabled=false;document.getElementById("ge").textContent="이름이나 비번이 맞지 않아요"})};document.getElementById("gb").onclick=go;document.getElementById("gp").onkeydown=function(e){if(e.key==="Enter")go()}})}
+var db=S.getFirestore(APP);
+var parts=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",KEY+"__"+i)).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
+var html=parts.join("");
+document.open();document.write(html);document.close();
+}catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}
+})();
+</script></body></html>
