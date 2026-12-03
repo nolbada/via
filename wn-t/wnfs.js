@@ -230,11 +230,23 @@ function dvAct(b){
     });
   });
 }
-return{gate:gateW,ask:ask,voidAct:voidAct,dvAct:dvAct};
+function holdAct(b){
+  var name=norm(b.name);if(!name)return Promise.resolve({ok:false,err:'name'});
+  var hl=(b.holds||[]).filter(function(z){return z&&z.a&&z.b}).map(function(z){return{a:String(z.a),b:String(z.b)}});
+  var hold={holds:hl,hold:String(b.hold||''),hs:String(b.hs||'')},empty=!hl.length&&!b.hold,key='HOLD|'+name,ctx={sent:0};
+  return prof(name).then(function(pr){if(!pr)return null;
+    return mutate('cfgsrc','all',function(rows){var i,at=-1,mx=0;for(i=0;i<rows.length;i++){mx=Math.max(mx,Number(rows[i][3])||0);if(String(rows[i][0])===key)at=i}
+      if(empty){if(at<0)return{noWrite:1,res:1};rows.splice(at,1);return{rows:rows,res:1}}
+      var pay=JSON.stringify(hold);if(at>=0)rows[at][1]=pay;else rows.push([key,pay,'',mx+1]);return{rows:rows,res:1}},ctx).then(function(){
+      return getD('wnprof',name).then(function(g){var p=g.d;if(!p||!p.cap)return;p.hold=empty?null:hold;return putD('wnprof',name,p).then(function(){return getD('wnsrc',name).then(function(s){var rows=Array.isArray(s.d)?s.d:[];return putD('wnlist',name+'_6900',listOut(rows,{cap:p.cap,max:p.max,hold:p.hold||null}))})})}).catch(noop);
+    }).then(function(){return{ok:true}});
+  });
+}
+return{gate:gateW,ask:ask,voidAct:voidAct,dvAct:dvAct,holdAct:holdAct};
 })();
-var WR={t_ask:1,t_void:1,t_dvreset:1};
+var WR={t_ask:1,t_void:1,t_dvreset:1,t_hold:1};
 function wgo(f){return function(b){return W2.gate().then(function(on){return on?f(b):null})}}
-ACT.t_ask=wgo(W2.ask);ACT.t_void=wgo(W2.voidAct);ACT.t_dvreset=wgo(W2.dvAct);
+ACT.t_ask=wgo(W2.ask);ACT.t_void=wgo(W2.voidAct);ACT.t_dvreset=wgo(W2.dvAct);ACT.t_hold=wgo(W2.holdAct);
 W.WNFS={
   syncHold:syncHold,
   /* 바로 읽을 수 있는 요청이면 Promise(응답 또는 null), 아니면 null 을 돌려준다. null 이면 화면이 서버에 묻는다 */
