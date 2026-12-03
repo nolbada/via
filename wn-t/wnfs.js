@@ -137,6 +137,104 @@ function syncHold(name,o){
     });
   }).catch(function(){});
 }
+
+/* ---- 261203 쓰기 3종(질문 지정·오답 지우기·시험 리셋): 학생 쪽 Firebase 장치(sync.js)와 같은 계산으로 Firebase 에 바로 쓴다.
+   스위치 wnprof/_sw 의 tw 가 1 일 때만 켜진다. 꺼져 있거나 실패하면 null 을 돌려줘 화면이 예전처럼 구글 서버에 묻는다. ---- */
+var W2=(function(){
+var INT=[1,3,7,15],WD=['일','월','화','수','목','금','토'];
+var DB2='https://firestore.googleapis.com/v1/projects/h-roadmap/databases/(default)/documents/';
+function enc(s){return encodeURIComponent(s)}
+function nowK(){return new Date(Date.now()+9*3600000)}
+  function iso(d){return d.toISOString().slice(0,10)}
+  function today(){return iso(nowK())}
+  function addD(d,n){var p=d.split('-');return iso(new Date(Date.UTC(+p[0],+p[1]-1,+p[2]+n)))}
+  function wdOf(d){var p=d.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).getUTCDay()}
+  function stamp(){return nowK().toISOString().slice(0,19).replace('T',' ')}
+  function norm(s){return String(s==null?'':s).replace(/\s+/g,'')}
+  function clone(o){return JSON.parse(JSON.stringify(o))}
+  
+function inHold(h,d){
+    if(!h)return false;
+    if(h.hold&&h.hs&&d>=h.hs&&d<=h.hold)return true;
+    var a=h.holds||[],i;for(i=0;i<a.length;i++)if(d>=a[i].a&&d<=a[i].b)return true;
+    return false;
+  }
+  function shiftNx(rows,h){
+    if(!h)return rows;
+    rows.forEach(function(r){
+      if(!r.nx||!r.last||r.nx<=r.last)return;
+      var p1=r.last.split('-'),p2=r.nx.split('-');
+      var remain=Math.round((Date.UTC(+p2[0],+p2[1]-1,+p2[2])-Date.UTC(+p1[0],+p1[1]-1,+p1[2]))/86400000);
+      var cur=r.last,g=0;
+      if(remain>15){cur=addD(r.nx,-1);remain=1}
+      while(remain>0&&g++<400){cur=addD(cur,1);if(!inHold(h,cur))remain--}
+      r.nx=cur;
+    });
+    return rows;
+  }
+  function pub(r){return{w:r.w,m:r.m,src:r.src,ask:r.ask,c:r.c,st:r.st,nx:r.nx,first:r.first,q:r.qid}}
+  function listOut(rows,pr){
+    var all=shiftNx(rows.filter(function(r){return !r.grad}).map(clone),pr.hold);
+    return{ok:true,cap:pr.cap,max:pr.max,items:all.map(pub)};
+  }
+  function find(rows,w){var k=String(w).toLowerCase().trim(),i;for(i=0;i<rows.length;i++)if(String(rows[i].w).toLowerCase().trim()===k)return rows[i];return null}
+  function body(rows){return rows.map(function(r){return{w:r.w,m:r.m,src:r.src,how:r.how,ask:!!r.ask,first:r.first,c:r.c,st:r.st,nx:r.nx,grad:!!r.grad,last:r.last,qid:r.qid||''}})}
+  
+function reviewFn(w,ok,kind,logs){
+    return function(rows){
+      var ex=find(rows,w);if(!ex)return{noWrite:1,res:{ok:false,err:'none'}};
+      var t=today(),before=ex.st;
+      if(ok&&kind==='선생님질문'&&ex.nx&&ex.nx>t){ex.last=t;logs.push([ex.w,kind,ok,before,ex.st]);return{rows:body(rows),res:{ok:true,st:ex.st,nx:ex.nx,grad:ex.grad,early:true},all:rows}}
+      if(ok){ex.st=ex.st+1;if(ex.st>=INT.length){ex.grad=true;ex.nx=''}else ex.nx=addD(t,INT[ex.st])}
+      else{ex.st=Math.max(0,ex.st-1);ex.grad=false;ex.nx=addD(t,INT[ex.st]);ex.c+=1}
+      ex.last=t;logs.push([ex.w,kind,ok,before,ex.grad?'졸업':ex.st]);
+      return{rows:body(rows),res:{ok:true,st:ex.st,nx:ex.nx,grad:ex.grad},all:rows};
+    };
+  }
+  
+function rq(method,path,body,q){return tok().then(function(t){return fetch(DB2+path+(q?'?'+q:''),{method:method,headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined}).then(function(r){return r.text().then(function(x){return{code:r.status,text:x}})})})}
+function getD(col,id){return rq('GET',col+'/'+enc(id)).then(function(r){if(r.code===404)return{ut:null,d:null};if(r.code!==200)throw new Error('g'+r.code);var o=JSON.parse(r.text),f=o.fields||{},j=f.j&&f.j.stringValue;return{ut:o.updateTime,d:j?JSON.parse(j):null}})}
+function putD(col,id,val,ut,isArr){var s=JSON.stringify(val);if(s.length>280000)return Promise.reject(new Error('big'));var f={j:{stringValue:s},t:{integerValue:String(Date.now())}};if(isArr)f.n={integerValue:String(val.length)};var pre=ut===undefined?'':(ut?'currentDocument.updateTime='+enc(ut):'currentDocument.exists=false');return rq('PATCH',col+'/'+enc(id),{fields:f},pre).then(function(r){return r.code})}
+function mutate(col,id,fn,ctx){var tries=0;function go(){return getD(col,id).then(function(g){var rows=Array.isArray(g.d)?g.d:[],out=fn(rows);if(!out||out.noWrite)return out;ctx.sent=1;return putD(col,id,out.rows,g.ut,true).then(function(code){if(code===200)return out;if((code===409||code===400)&&++tries<5){ctx.sent=0;return go()}throw new Error('w'+code)})})}return go()}
+function noop(){}
+function gateW(){return getD('wnprof','_sw').then(function(g){return !!(g.d&&g.d.tw)},function(){return false})}
+function prof(name){return getD('wnprof',name).then(function(g){var p=g.d;return p&&p.cap?{cap:p.cap,max:p.max,hold:p.hold||null}:null})}
+function logApp(name,logs){if(!logs.length)return Promise.resolve();var id=name+'__'+nowK().toISOString().slice(0,7);return mutate('logsrc',id,function(rows){logs.forEach(function(l){rows.push([stamp(),name,l[0],l[1],l[2]?'O':'X',l[3],l[4],Date.now()*100])});return{rows:rows,res:1}},{sent:0}).catch(noop)}
+function after(name,logs,all,pr){var m;try{m=putD('wnlist',name+'_6900',listOut(all,pr)).catch(noop)}catch(e){m=Promise.resolve()}return Promise.all([logApp(name,logs),m]).catch(noop)}
+function ask(b){
+  var name=norm(b.name);if(!name||!b.w)return Promise.resolve(null);
+  return prof(name).then(function(pr){if(!pr)return null;var logs=[],ctx={sent:0};
+    return mutate('wnsrc',name,reviewFn(b.w,!!b.okk,'선생님질문',logs),ctx).then(function(o){if(o.noWrite)return o.res;return after(name,logs,o.all,pr).then(function(){return o.res})});
+  });
+}
+function voidAct(b){
+  var name=norm(b.name),vs=String(b.src||'').trim();if(!name||!vs)return Promise.resolve({ok:false,err:'param'});
+  var has=function(r){return String(r.src||'').split(',').indexOf(vs)>=0};
+  if(b.dry)return getD('wnsrc',name).then(function(g){var rows=Array.isArray(g.d)?g.d:[],vr=rows.filter(has),one=vr.filter(function(r){return String(r.src).split(',').length===1}).length;return{ok:true,count:vr.length,del:one,keep:vr.length-one}});
+  return prof(name).then(function(pr){if(!pr)return null;var logs=[],ctx={sent:0},cnt=0,tot=0;
+    return mutate('wnsrc',name,function(rows){cnt=0;tot=0;var out=[];rows.forEach(function(r){if(!has(r)){out.push(r);return}tot++;var p=String(r.src).split(',').filter(function(x){return x!==vs});if(!p.length){cnt++;return}r.src=p.join(',');out.push(r)});logs.length=0;logs.push(['('+vs+' 오답 무효: '+cnt+'개 삭제)','선생님무효',true,'','']);return{rows:body(out),all:out,res:{ok:true,deleted:cnt,kept:tot-cnt}}},ctx).then(function(o){return after(name,logs,o.all,pr).then(function(){return o.res})});
+  });
+}
+function dvAct(b){
+  var name=norm(b.name),rl=String(b.level||'').trim(),rd=Number(b.day);if(!name||!rl||!rd)return Promise.resolve({ok:false,err:'param'});
+  return Promise.all([getD('hwsrc',name),getD('wnsrc',name)]).then(function(a){
+    var hw=Array.isArray(a[0].d)?a[0].d:[],wn=Array.isArray(a[1].d)?a[1].d:[],srows=[],minD='';
+    hw.forEach(function(r){if(norm(r[1])===name&&String(r[2])===rl&&Number(r[3])===rd){var sd=String(r[5]||'');srows.push({score:String(r[4]),date:sd});if(!minD||sd<minD)minD=sd}});
+    var isWr=function(r){return String(r.src||'').split(',').indexOf('더블보카')>=0&&String(r.how||'').split(',').indexOf('시험')>=0&&String(r.first||'')>=minD};
+    var wr=minD?wn.filter(isWr):[],onlyW=wr.filter(function(r){return String(r.src).split(',').length===1}).length;
+    if(b.dry)return{ok:true,scores:srows,count:wr.length,del:onlyW,keep:wr.length-onlyW};
+    return prof(name).then(function(pr){if(!pr)return null;var logs=[],ctx={sent:0},cnt=0,all=null;
+      return mutate('wnsrc',name,function(rows){cnt=0;var out=[];rows.forEach(function(r){if(!(minD&&isWr(r))){out.push(r);return}var p=String(r.src).split(',').filter(function(x){return x!=='더블보카'});if(!p.length){cnt++;return}r.src=p.join(',');out.push(r)});all=out;return{rows:body(out),all:out,res:1}},ctx).then(function(){
+        return mutate('hwsrc',name,function(rows){var out=rows.filter(function(r){return !(norm(r[1])===name&&String(r[2])===rl&&Number(r[3])===rd)});return{rows:out,res:1}},ctx);
+      }).then(function(){logs.push(['('+rl+' Day '+rd+' 시험 리셋: 점수 '+srows.length+'개, 오답 '+cnt+'개 삭제)','선생님무효',true,'','']);return after(name,logs,all,pr)}).then(function(){return{ok:true,scoreDeleted:srows.length,deleted:cnt,kept:wr.length-cnt}});
+    });
+  });
+}
+return{gate:gateW,ask:ask,voidAct:voidAct,dvAct:dvAct};
+})();
+var WR={t_ask:1,t_void:1,t_dvreset:1};
+function wgo(f){return function(b){return W2.gate().then(function(on){return on?f(b):null})}}
+ACT.t_ask=wgo(W2.ask);ACT.t_void=wgo(W2.voidAct);ACT.t_dvreset=wgo(W2.dvAct);
 W.WNFS={
   syncHold:syncHold,
   /* 바로 읽을 수 있는 요청이면 Promise(응답 또는 null), 아니면 null 을 돌려준다. null 이면 화면이 서버에 묻는다 */
@@ -145,7 +243,7 @@ W.WNFS={
     return authReady().then(function(ok){
       if(!ok)return null;
       var p=f(b);if(!p)return null;
-      return Promise.race([p,new Promise(function(z,j){setTimeout(function(){j(new Error('slow'))},6000)})]);
+      return WR[b.act]?p:Promise.race([p,new Promise(function(z,j){setTimeout(function(){j(new Error('slow'))},6000)})]);
     });
   }
 };
