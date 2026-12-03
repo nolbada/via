@@ -6,14 +6,17 @@
 var q=new URLSearchParams(location.search),a=q.get('a')||'';
 if(!a||!/^[A-Za-z0-9_\-\/.]+$/.test(a)||a.indexOf('..')>-1||a.charAt(0)==='/'){location.replace('/via/links/');return;}
 var MK='__shared_mem',LK='__shared_last',IDLE=1200000,ss=window.sessionStorage,now=Date.now();
+/* 학생(VITA 로그인)이 자기 지정 독해책을 열면: 이름별로 기기에 저장해 이어풀기 */
+var WN='';try{WN=(localStorage.getItem('vita-wn')||'').replace(/\s+/g,'')}catch(e){}
+var PX=(WN&&/^(tutorstarter|hackersstarter|tutorjunior|hackers|1316reading|bricks|readinggraphy|tutorchallenger|hackersmaster)\d+(\/(exit\/?)?)?$/.test(a))?'__sh:'+WN+':':'';
 try{
 var last=+ss.getItem(LK)||0;
-if(q.get('new')==='1'||now-last>IDLE){ss.removeItem(MK);}
+if(!PX&&(q.get('new')==='1'||now-last>IDLE)){ss.removeItem(MK);}
 ss.setItem(LK,String(now));
 }catch(e){}
 if(q.get('new')==='1'){try{q.delete('new');history.replaceState(null,'',location.pathname+'?'+q.toString()+location.hash);}catch(e){}}
 var url='/via/'+a,base=url.replace(/[^\/]*$/,'');
-var SHIM='(function(){var P=Storage.prototype,oG=P.getItem,oS=P.setItem,oR=P.removeItem,oC=P.clear,oK=P.key,SS=window.sessionStorage,MK="__shared_mem",LK="__shared_last",IDLE=1200000,m={};'
+var SHIM='(function(){var PX='+JSON.stringify(PX)+',P=Storage.prototype,oG=P.getItem,oS=P.setItem,oR=P.removeItem,oC=P.clear,oK=P.key,SS=window.sessionStorage,MK="__shared_mem",LK="__shared_last",IDLE=1200000,m={};'
 +'try{m=JSON.parse(oG.call(SS,MK)||"{}")}catch(e){}'
 +'function sv(){try{oS.call(SS,MK,JSON.stringify(m))}catch(e){}}'
 +'P.getItem=function(k){if(this===SS||k===\"vita-wn\"||k===\"bd-name\"||k===\"bd-cls\"||k===\"bd-t\")return oG.call(this,k);return Object.prototype.hasOwnProperty.call(m,k)?m[k]:null};'
@@ -21,10 +24,11 @@ var SHIM='(function(){var P=Storage.prototype,oG=P.getItem,oS=P.setItem,oR=P.rem
 +'P.removeItem=function(k){if(this===SS)return oR.call(this,k);delete m[k];sv()};'
 +'P.clear=function(){if(this===SS)return oC.call(this);m={};sv()};'
 +'P.key=function(i){if(this===SS)return oK.call(this,i);return Object.keys(m)[i]||null};'
-+'var T;function arm(){try{oS.call(SS,LK,String(Date.now()))}catch(e){}clearTimeout(T);T=setTimeout(function(){try{oR.call(SS,MK)}catch(e){}location.replace("/via/links/")},IDLE)}'
++'if(PX){P.getItem=function(k){if(this===SS||k===\"vita-wn\"||k===\"bd-name\"||k===\"bd-cls\"||k===\"bd-t\")return oG.call(this,k);return oG.call(this,PX+k)};P.setItem=function(k,v){if(this===SS||k===\"bd-t\")return oS.call(this,k,v);return oS.call(this,PX+k,String(v))};P.removeItem=function(k){if(this===SS)return oR.call(this,k);return oR.call(this,PX+k)};P.clear=function(){if(this===SS)return oC.call(this);var a=[],i,x;for(i=0;i<this.length;i++){x=oK.call(this,i);if(x&&x.indexOf(PX)===0)a.push(x)}for(i=0;i<a.length;i++)oR.call(this,a[i])};P.key=function(i){if(this===SS)return oK.call(this,i);var a=[],j,x;for(j=0;j<this.length;j++){x=oK.call(this,j);if(x&&x.indexOf(PX)===0)a.push(x.slice(PX.length))}return a[i]===undefined?null:a[i]}}'
++'var T;function arm(){try{oS.call(SS,LK,String(Date.now()))}catch(e){}clearTimeout(T);if(PX)return;T=setTimeout(function(){try{oR.call(SS,MK)}catch(e){}location.replace("/via/links/")},IDLE)}'
 +'["pointerdown","keydown","touchstart"].forEach(function(e){addEventListener(e,arm,{passive:true})});arm();'
 +'document.addEventListener("click",function(ev){var el=ev.target&&ev.target.closest?ev.target.closest("a[href]"):null;if(!el||el.target==="_blank")return;var h=el.getAttribute("href");if(!h||/^(#|javascript:|mailto:|tel:)/i.test(h))return;var u;try{u=new URL(el.href)}catch(e){return}if(u.origin!==location.origin||u.pathname.indexOf("/via/")!==0||u.pathname.indexOf("/via/shared/")===0||u.pathname.indexOf("/via/links/")===0)return;ev.preventDefault();location.href="/via/shared/?a="+u.pathname.slice(5)+(u.search?"&"+u.search.slice(1):"")+u.hash},true);'
-+'document.addEventListener("DOMContentLoaded",function(){var b=document.createElement("button");b.textContent="(공용) 비우기";b.style.cssText="position:fixed;right:8px;bottom:8px;z-index:2147483647;font:12px sans-serif;padding:6px 10px;border:1px solid #888;border-radius:14px;background:rgba(255,255,255,.85);color:#333;opacity:.75";b.onclick=function(){try{oR.call(SS,MK)}catch(e){}location.href="/via/links/"};document.body.appendChild(b);if(document.title.indexOf("(공용)")!==0)document.title="(공용) "+document.title});'
++'document.addEventListener("DOMContentLoaded",function(){if(PX)return;var b=document.createElement("button");b.textContent="(공용) 비우기";b.style.cssText="position:fixed;right:8px;bottom:8px;z-index:2147483647;font:12px sans-serif;padding:6px 10px;border:1px solid #888;border-radius:14px;background:rgba(255,255,255,.85);color:#333;opacity:.75";b.onclick=function(){try{oR.call(SS,MK)}catch(e){}location.href="/via/links/"};document.body.appendChild(b);if(document.title.indexOf("(공용)")!==0)document.title="(공용) "+document.title});'
 +'})();';
 /* VITA 로그인(vita 앱)을 책 앱(기본 앱)이 읽을 수 있게 복사: 이미 기본 앱 로그인이 있으면 건드리지 않는다 */
 var FK='AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA';
