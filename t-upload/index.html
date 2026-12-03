@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>선생님 자료 올리기</title>
+<style>
+  body{font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;background:#f6f5f1;color:#222;margin:0;padding:32px 16px;line-height:1.6}
+  .box{max-width:520px;margin:0 auto;background:#fff;border:1px solid #ddd;border-radius:12px;padding:24px}
+  h1{font-size:20px;margin:0 0 6px}
+  p{margin:6px 0;color:#555;font-size:15px}
+  label{display:block;margin-top:14px;font-size:14px;color:#444}
+  input[type=text]{width:100%;box-sizing:border-box;font-size:16px;padding:10px;border:1px solid #bbb;border-radius:8px}
+  button{font-size:16px;padding:12px 18px;border-radius:8px;border:1px solid #2b5cab;background:#2b5cab;color:#fff;cursor:pointer;margin-top:14px}
+  #out{margin-top:18px;padding:14px;border-radius:8px;background:#f1f3f6;font-size:15px;white-space:pre-line;min-height:24px}
+  #out.ok{background:#e6f4ea;color:#17602c}
+  #out.no{background:#fdecea;color:#9b1c1c}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>선생님 자료 올리기</h1>
+  <p>선택한 html 파일을 340,000바이트씩 나눠 Firebase(bk)에 저장하고, 다시 읽어 SHA-256이 같은지 확인합니다. 파일 내용은 이 화면 밖으로 나가지 않습니다.</p>
+  <button id="in">구글로 로그인</button>
+  <label>문서 이름 앞부분 (예: app-폴더이름)<input type="text" id="key" value="app-cheonilmun-l2-sb"></label>
+  <label>올릴 html 파일<input type="file" id="f" accept=".html"></label>
+  <div id="out">준비 중...</div>
+</div>
+<script type="module">
+import { initializeApp, getApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+const cfg={apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.github.io",projectId:"h-roadmap",appId:"1:575520405083:web:b9f40b64cb0ae3d1a9317e"};
+let APP; try{APP=getApp()}catch(e){APP=initializeApp(cfg)}
+const auth=getAuth(APP);
+const $=id=>document.getElementById(id);
+const BASE="https://firestore.googleapis.com/v1/projects/h-roadmap/databases/(default)/documents/bk/";
+const MAX=340000;
+function say(t,c){const o=$("out");o.textContent=t;o.className=c||""}
+let USER=null;
+onAuthStateChanged(auth,u=>{USER=u;$("in").style.display=u?"none":"";say(u?("로그인됨: "+u.email+"\n파일을 고르면 바로 올립니다."):"먼저 로그인해 주세요.")});
+$("in").onclick=async()=>{try{const p=new GoogleAuthProvider();p.setCustomParameters({prompt:"select_account"});await signInWithPopup(auth,p)}catch(e){say("로그인 실패: "+(e.code||e),"no")}};
+function split(text){const enc=new TextEncoder();const out=[];let cur="",bytes=0;for(const ch of text){const b=enc.encode(ch).length;if(bytes+b>MAX){out.push(cur);cur="";bytes=0}cur+=ch;bytes+=b}if(cur)out.push(cur);return out}
+async function sha(buf){const h=await crypto.subtle.digest("SHA-256",buf);return Array.from(new Uint8Array(h)).map(x=>x.toString(16).padStart(2,"0")).join("")}
+$("f").onchange=async()=>{
+  const file=$("f").files[0];if(!file)return;
+  if(!USER){say("먼저 구글로 로그인해 주세요.","no");return}
+  const key=$("key").value.trim();if(!/^app-[a-z0-9-]+$/.test(key)){say("문서 이름은 app-영문소문자-숫자 꼴이어야 합니다.","no");return}
+  try{
+    const buf=await file.arrayBuffer();const want=await sha(buf);
+    const text=new TextDecoder("utf-8",{fatal:true}).decode(buf);
+    const parts=split(text);
+    const tok=await USER.getIdToken();const H={Authorization:"Bearer "+tok,"Content-Type":"application/json"};
+    for(let i=0;i<parts.length;i++){
+      say("저장 중 "+(i+1)+" / "+parts.length+" ...");
+      const r=await fetch(BASE+key+"__"+i,{method:"PATCH",headers:H,body:JSON.stringify({fields:{j:{stringValue:parts[i]}}})});
+      if(!r.ok){say("저장 실패 (조각 "+i+", 번호 "+r.status+")","no");return}
+    }
+    let all="";
+    for(let i=0;i<parts.length;i++){
+      const r=await fetch(BASE+key+"__"+i,{headers:H});const j=await r.json();
+      all+=j.fields.j.stringValue;
+    }
+    const got=await sha(new TextEncoder().encode(all).buffer);
+    if(got===want)say("성공\n문서: "+key+"__0 ~ __"+(parts.length-1)+"\n조각 개수 N = "+parts.length+"\n파일 크기 "+buf.byteLength+" 바이트\nSHA-256 "+want.slice(0,16)+"... 일치","ok");
+    else say("읽어 본 내용이 원본과 다릅니다. 다시 시도해 주세요.","no");
+  }catch(e){say("오류: "+(e&&e.message||e),"no")}
+};
+</script>
+</body>
+</html>
