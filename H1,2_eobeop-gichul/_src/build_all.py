@@ -8,6 +8,7 @@ def under(t): return re.sub(r'([①②③④⑤])\s*<u>(.*?)</u>',lambda m:'<spa
 def src(tag):
     m=re.match(r'(\d{4})_(\d+)월_고(\d)_(\S+?)_(\d+)',tag)
     o={'부산교육청':'부산광역시교육청','인천교육청':'인천광역시교육청'}.get(m.group(4),m.group(4))
+    if m.group(1)=='2010' and m.group(2)=='6':o=f'2010학년도 6월 고{m.group(3)} 전국연합학력평가'; return f'{o} · {m.group(5)}번'
     return f'{m.group(1)}년 {m.group(2)}월 · {o} · {m.group(5)}번'
 def qblock(n,it):
     instr=it['instr'] or ('(A), (B), (C)의 각 네모 안에서 어법에 맞는 표현으로 가장 적절한 것은?' if it['kind']=='abc' else '다음 글의 밑줄 친 부분 중, 어법상 틀린 것은?')

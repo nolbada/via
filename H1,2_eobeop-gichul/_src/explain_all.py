@@ -43,6 +43,7 @@ def passage(it):
 def src(tag):
     m=re.match(r'(\d{4})_(\d+)월_고(\d)_(\S+?)_(\d+)',tag)
     o={'부산교육청':'부산광역시교육청','인천교육청':'인천광역시교육청'}.get(m.group(4),m.group(4))
+    if m.group(1)=='2010' and m.group(2)=='6':return f'2010학년도 6월 고{m.group(3)} 전국연합학력평가 · {m.group(5)}번',2010,6
     return f'{m.group(1)}년 {m.group(2)}월 · {o} · {m.group(5)}번',int(m.group(1)),int(m.group(2))
 CIR='①②③④⑤'
 def sec(n,it,d):
