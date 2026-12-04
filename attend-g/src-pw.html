@@ -113,6 +113,7 @@ button.bf{background:var(--fc);color:#fff;border:0}
 .card{border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:#fff;margin-bottom:8px}
 .mkc{margin-bottom:7px}
 .empty{color:var(--mut);font-size:14px;padding:6px 4px;grid-column:1/-1}
+.sgh{grid-column:1/-1;font-size:12px;font-weight:700;color:#7a8396;padding:8px 2px 0}.sgh:first-child{padding-top:0}
 .mkbox{grid-column:1/-1}
 .mkf{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .mkf label{display:flex;flex-direction:column;font-size:13px;color:var(--mut);gap:3px}
@@ -534,6 +535,24 @@ function renderDbar(){
   document.getElementById('dnext').disabled=false;
   document.getElementById('drec').style.display=(d===defDate(G))?'none':'';
 }
+function stuGrade(n){
+  if(GM[n])return '보충';
+  var g='';ST[G].roster.forEach(function(x){if(x.name===n)g=x.grade||'';});
+  if(G==='토'){if(g==='중3')return '예비고1';if(g==='고1'||g==='고2')return '고등';}
+  return g||'기타';
+}
+function stuOrd(g){
+  if(g==='보충')return -1;if(g==='예비고1')return 15;if(g==='고등')return 20;if(g==='기타')return 99;
+  var k={'초':0,'중':1,'고':2}[g.charAt(0)];return (k===undefined?90:k*10)+(parseInt(g.slice(1),10)||0);
+}
+function stuGrid(l){
+  var m={};l.forEach(function(n){var g=stuGrade(n);(m[g]=m[g]||[]).push(n);});
+  var ks=Object.keys(m).sort(function(a,b){return stuOrd(a)-stuOrd(b);});
+  return ks.map(function(g){
+    var arr=m[g].slice().sort(function(a,b){return a<b?-1:a>b?1:0;});
+    return (ks.length>1?'<div class="sgh">'+g+'</div>':'')+arr.map(chip).join('');
+  }).join('');
+}
 function satChips(S,names){
   var rs={},reg=S.roster.length,g={},gn=0;S.roster.forEach(function(x){rs[x.name]=1;});
   names.forEach(function(n){if(!rs[n]&&GM[n]){gn++;var k=String(GM[n]).trim()||'시간 미정';g[k]=(g[k]||0)+1;}});
@@ -589,7 +608,7 @@ function render(){
     var outL=B.out.filter(function(n){return !query||n.toLowerCase().indexOf(query)>=0;});
     var MH=
       (all.wait?'<section class="pane waitbar"><h2>등원 · 배정 전<span class="cnt" data-cnt="1">'+(NUMOFF?'-':all.wait)+'</span></h2><div class="wl">'+B.wait.map(wcard).join('')+'</div></section>':'')+
-      '<div class="wrap"><section class="pane col stu"><h2>STUDENTS<span class="cnt" data-cnt="1">'+(NUMOFF?'-':all.out)+'</span></h2>'+splitSpan(B.out)+'<div class="lst"><div class="grid">'+(outL.length?outL.map(chip).join(''):'<div class="empty">'+(all.out?'검색 결과 없음':'남은 학생 없음')+'</div>')+'</div></div></section>'+room('m',B.m)+room('f',B.f)+'</div>';
+      '<div class="wrap"><section class="pane col stu"><h2>STUDENTS<span class="cnt" data-cnt="1">'+(NUMOFF?'-':all.out)+'</span></h2>'+splitSpan(B.out)+'<div class="lst"><div class="grid">'+(outL.length?stuGrid(outL):'<div class="empty">'+(all.out?'검색 결과 없음':'남은 학생 없음')+'</div>')+'</div></div></section>'+room('m',B.m)+room('f',B.f)+'</div>';
     var mn=document.getElementById('main'),sc=[].map.call(mn.querySelectorAll('.lst'),function(x){return x.scrollTop;}),wy=window.pageYOffset;
     mn.innerHTML=(G==='보')?boMain(B,all,outL):MH;
     [].forEach.call(mn.querySelectorAll('.lst'),function(x,i){if(sc[i])x.scrollTop=sc[i];});if(wy&&window.pageYOffset!==wy)window.scrollTo(0,wy);
