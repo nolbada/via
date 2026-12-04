@@ -1,0 +1,1042 @@
+{
+ "topic": "능동태 vs 수동태",
+ "level": "심화",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The diligent applicant {} an acceptance letter by the admissions office.",
+   "options": [
+    "sent",
+    "was sent"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태 — 직접목적어만 남음",
+   "kind": "수여동사 수동",
+   "reasons": [
+    "뒤에 an acceptance letter(합격 통지서)가 있으니 목적어가 있는 문장이라서 늘 능동태를 쓴다고 생각해요. 그래서 sent(원형 send: 보내다, 능동형) 형태가 답이라고 생각해요.",
+    "동사 send(보내다)는 ‘~에게 …을 주다’처럼 목적어를 두 개 쓰는 수여동사예요. 주어 성실한 지원자가 받는 사람이고, 뒤에 직접 목적어 an acceptance letter(합격 통지서)가 하나만 남아 있어요. 그래서 수동태인 was sent(원형 send: 보내다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "성실한 지원자는 입학처로부터 합격 통지서를 받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was sent가 어법상 적절하다.",
+   "vocab": [
+    [
+     "send",
+     "보내다"
+    ],
+    [
+     "an acceptance letter",
+     "합격 통지서"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The prominent playwright {} a standing ovation by the audience.",
+   "options": [
+    "gave",
+    "was given"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태 — 직접목적어만 남음",
+   "kind": "수여동사 수동",
+   "reasons": [
+    "뒤에 a standing ovation(기립 박수)가 있으니 목적어가 있는 문장이라서 늘 능동태를 쓴다고 생각해요. 그래서 gave(원형 give: 주다, 능동형) 형태가 답이라고 생각해요.",
+    "동사 give(주다)는 ‘~에게 …을 주다’처럼 목적어를 두 개 쓰는 수여동사예요. 주어 저명한 극작가가 받는 사람이고, 뒤에 직접 목적어 a standing ovation(기립 박수)가 하나만 남아 있어요. 그래서 수동태인 was given(원형 give: 주다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "저명한 극작가는 관객들로부터 기립 박수를 받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was given이 어법상 적절하다.",
+   "vocab": [
+    [
+     "give",
+     "주다"
+    ],
+    [
+     "a standing ovation",
+     "기립 박수"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "The dedicated athlete {} the physical injury.",
+   "options": [
+    "overcame",
+    "was overcome"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 헌신적인 선수가 동작을 하는 쪽이고, 동사 뒤에 목적어 the physical injury(신체적 부상)이 이어져요. 목적어가 뒤에 있으면 능동태를 써요. 그래서 overcame(원형 overcome: 극복하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 was overcome(원형 overcome: 극복하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "헌신적인 선수는 신체적 부상을 극복했다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 overcame이 어법상 적절하다.",
+   "vocab": [
+    [
+     "overcome",
+     "극복하다"
+    ],
+    [
+     "the physical injury",
+     "신체적 부상"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The modern philosopher must {} the complicated concept.",
+   "options": [
+    "clarify",
+    "be clarified"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 현대 철학자가 동작을 하는 쪽이고, 동사 뒤에 목적어 the complicated concept(복잡한 개념)이 이어져요. 목적어가 뒤에 있으면 능동태를 써요. must(~해야 한다) 뒤에는 동사원형이 와요. 그래서 clarify(원형 clarify: 명확히 하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 be clarified(원형 clarify: 명확히 하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "현대 철학자는 그 복잡한 개념을 명확히 해야 한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 clarify가 어법상 적절하다.",
+   "vocab": [
+    [
+     "clarify",
+     "명확히 하다"
+    ],
+    [
+     "the complicated concept",
+     "복잡한 개념"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "A major disruption in the network {} during the rush hour.",
+   "options": [
+    "occurred",
+    "was occurred"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 occur(발생하다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 네트워크의 주요한 장애가 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 occurred(원형 occur: 발생하다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 was occurred(원형 occur: 발생하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "혼잡 시간대에 네트워크에 주요한 장애가 발생했다.",
+   "source_rule": "occur는 수동태로 쓸 수 없는 자동사이므로, 능동태인 occurred가 어법상 적절하다.",
+   "vocab": [
+    [
+     "occur",
+     "발생하다"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The tech startup {} substantial funding by the investor.",
+   "options": [
+    "offered",
+    "was offered"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태 — 직접목적어만 남음",
+   "kind": "수여동사 수동",
+   "reasons": [
+    "뒤에 substantial funding(상당한 자금)이 있으니 목적어가 있는 문장이라서 늘 능동태를 쓴다고 생각해요. 그래서 offered(원형 offer: 제안하다, 능동형) 형태가 답이라고 생각해요.",
+    "동사 offer(제안하다)는 ‘~에게 …을 주다’처럼 목적어를 두 개 쓰는 수여동사예요. 주어 기술 스타트업이 받는 사람이고, 뒤에 직접 목적어 substantial funding(상당한 자금)이 하나만 남아 있어요. 그래서 수동태인 was offered(원형 offer: 제안하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "기술 스타트업은 투자자에 의해 상당한 자금을 제안받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was offered가 어법상 적절하다.",
+   "vocab": [
+    [
+     "offer",
+     "제안하다"
+    ],
+    [
+     "substantial funding",
+     "상당한 자금"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The outdated software must {} for better security.",
+   "options": [
+    "replace",
+    "be replaced"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 replace(원형 replace: 교체하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 구식 소프트웨어가 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. must(~해야 한다) 뒤에서 수동태는 ‘be + 과거분사형’ 모양이에요. 그래서 be replaced(원형 replace: 교체하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "구식 소프트웨어는 더 나은 보안을 위해 교체되어야 한다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be replaced가 어법상 적절하다.",
+   "vocab": [
+    [
+     "replace",
+     "교체하다"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "The professional coach should {} the opponent's strategy carefully.",
+   "options": [
+    "analyze",
+    "be analyzed"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 프로 코치가 동작을 하는 쪽이고, 동사 뒤에 목적어 the opponent's strategy(상대방의 전략)이 이어져요. 목적어가 뒤에 있으면 능동태를 써요. should(~해야 한다) 뒤에는 동사원형이 와요. 그래서 analyze(원형 analyze: 분석하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 be analyzed(원형 analyze: 분석하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "프로 코치는 상대방의 전략을 주의 깊게 분석해야 한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 analyze가 어법상 적절하다.",
+   "vocab": [
+    [
+     "analyze",
+     "분석하다"
+    ],
+    [
+     "the opponent's strategy",
+     "상대방의 전략"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "A fierce competition for the job {} among the graduates.",
+   "options": [
+    "occurred",
+    "was occurred"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 occur(발생하다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 치열한 경쟁이 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 occurred(원형 occur: 발생하다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 was occurred(원형 occur: 발생하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "졸업생들 사이에서 그 일자리를 위한 치열한 경쟁이 발생했다.",
+   "source_rule": "occur는 수동태로 쓸 수 없는 자동사이므로, 능동태인 occurred가 어법상 적절하다.",
+   "vocab": [
+    [
+     "occur",
+     "발생하다"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The severe virus {} through contaminated water.",
+   "options": [
+    "transmitted",
+    "was transmitted"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 transmitted(원형 transmit: 전염시키다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 심각한 바이러스가 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. 그래서 was transmitted(원형 transmit: 전염시키다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "심각한 바이러스는 오염된 물을 통해 전염되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was transmitted가 어법상 적절하다.",
+   "vocab": [
+    [
+     "transmit",
+     "전염시키다"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "The controversial policy {} after massive public protests.",
+   "options": [
+    "abandoned",
+    "was abandoned"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 abandoned(원형 abandon: 철회하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 논란이 되는 정책이 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. 그래서 was abandoned(원형 abandon: 철회하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "논란이 되는 정책은 대규모 대중 시위 이후에 철회되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was abandoned가 어법상 적절하다.",
+   "vocab": [
+    [
+     "abandon",
+     "철회하다"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "A drastic shift in the market {} due to inflation.",
+   "options": [
+    "happened",
+    "was happened"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 happen(발생하다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 급격한 변화가 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 happened(원형 happen: 발생하다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 was happened(원형 happen: 발생하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "인플레이션으로 인해 시장에서 급격한 변화가 발생했다.",
+   "source_rule": "happen은 수동태로 쓸 수 없는 자동사이므로, 능동태인 happened가 어법상 적절하다.",
+   "vocab": [
+    [
+     "happen",
+     "발생하다"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The experimental drug must {} by a licensed physician.",
+   "options": [
+    "prescribe",
+    "be prescribed"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 prescribe(원형 prescribe: 처방하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 실험용 약물이 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. must(~해야 한다) 뒤에서 수동태는 ‘be + 과거분사형’ 모양이에요. 그래서 be prescribed(원형 prescribe: 처방하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "실험용 약물은 면허가 있는 의사에 의해 처방되어야 한다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be prescribed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "prescribe",
+     "처방하다"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The subconscious fear {} by the unexpected sound.",
+   "options": [
+    "triggered",
+    "was triggered"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 triggered(원형 trigger: 촉발하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 무의식적인 공포가 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. 그래서 was triggered(원형 trigger: 촉발하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "무의식적인 공포는 예상치 못한 소리에 의해 촉발되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was triggered가 어법상 적절하다.",
+   "vocab": [
+    [
+     "trigger",
+     "촉발하다"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "The academic advisor must {} the freshmen throughout the semester.",
+   "options": [
+    "guide",
+    "be guided"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 지도 교수가 동작을 하는 쪽이고, 동사 뒤에 목적어 the freshmen(신입생들)이 이어져요. 목적어가 뒤에 있으면 능동태를 써요. must(~해야 한다) 뒤에는 동사원형이 와요. 그래서 guide(원형 guide: 지도하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 be guided(원형 guide: 지도하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "지도 교수는 학기 내내 신입생들을 지도해야 한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 guide가 어법상 적절하다.",
+   "vocab": [
+    [
+     "guide",
+     "지도하다"
+    ],
+    [
+     "the freshmen",
+     "신입생들"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "The municipal court {} the unreasonable appeal.",
+   "options": [
+    "rejected",
+    "was rejected"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 지방 법원이 동작을 하는 쪽이고, 동사 뒤에 목적어 the unreasonable appeal(부당한 항소)가 이어져요. 목적어가 뒤에 있으면 능동태를 써요. 그래서 rejected(원형 reject: 기각하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 was rejected(원형 reject: 기각하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "지방 법원은 부당한 항소를 기각했다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 rejected가 어법상 적절하다.",
+   "vocab": [
+    [
+     "reject",
+     "기각하다"
+    ],
+    [
+     "the unreasonable appeal",
+     "부당한 항소"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "A significant paradigm shift {} in western philosophy.",
+   "options": [
+    "occurred",
+    "was occurred"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 occur(발생하다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 중대한 패러다임의 변화가 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 occurred(원형 occur: 발생하다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 was occurred(원형 occur: 발생하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "서양 철학에서 중대한 패러다임의 변화가 발생했다.",
+   "source_rule": "occur는 수동태로 쓸 수 없는 자동사이므로, 능동태인 occurred가 어법상 적절하다.",
+   "vocab": [
+    [
+     "occur",
+     "발생하다"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "The historical boundary {} along the river.",
+   "options": [
+    "established",
+    "was established"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 established(원형 establish: 설정하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 역사적 경계가 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. 그래서 was established(원형 establish: 설정하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "역사적 경계는 강을 따라 설정되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was established가 어법상 적절하다.",
+   "vocab": [
+    [
+     "establish",
+     "설정하다"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "The intensive training program {} for senior executives.",
+   "options": [
+    "designed",
+    "was designed"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 designed(원형 design: 설계하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 집중적인 훈련 프로그램이 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. 그래서 was designed(원형 design: 설계하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "집중적인 훈련 프로그램은 고위 경영진을 위해 설계되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was designed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "design",
+     "설계하다"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The ambitious psychologist {} a fascinating social experiment.",
+   "options": [
+    "conducted",
+    "was conducted"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 야심 찬 심리학자가 동작을 하는 쪽이고, 동사 뒤에 목적어 a fascinating social experiment(매력적인 사회 실험)이 이어져요. 목적어가 뒤에 있으면 능동태를 써요. 그래서 conducted(원형 conduct: 수행하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 was conducted(원형 conduct: 수행하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "야심 찬 심리학자는 매력적인 사회 실험을 수행했다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 conducted가 어법상 적절하다.",
+   "vocab": [
+    [
+     "conduct",
+     "수행하다"
+    ],
+    [
+     "a fascinating social experiment",
+     "매력적인 사회 실험"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "The legislative committee must {} the financial scandal thoroughly.",
+   "options": [
+    "investigate",
+    "be investigated"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 입법 위원회가 동작을 하는 쪽이고, 동사 뒤에 목적어 the financial scandal(금융 스캔들)이 이어져요. 목적어가 뒤에 있으면 능동태를 써요. must(~해야 한다) 뒤에는 동사원형이 와요. 그래서 investigate(원형 investigate: 조사하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 be investigated(원형 investigate: 조사하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "입법 위원회는 금융 스캔들을 철저히 조사해야 한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 investigate가 어법상 적절하다.",
+   "vocab": [
+    [
+     "investigate",
+     "조사하다"
+    ],
+    [
+     "the financial scandal",
+     "금융 스캔들"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "A complex personality {} various emotional traits.",
+   "options": [
+    "consists of",
+    "is consisted of"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 consist of(구성되다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 복잡한 성격이 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 consists of(원형 consist of: 구성되다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 is consisted of(원형 consist of: 구성되다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "복잡한 성격은 다양한 감정적 특성들로 구성된다.",
+   "source_rule": "consist of는 수동태로 쓸 수 없는 자동사구이므로, 능동태인 consists of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "consist of",
+     "구성되다"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The depressed teenager {} true empathy by the counselor.",
+   "options": [
+    "showed",
+    "was shown"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태 — 직접목적어만 남음",
+   "kind": "수여동사 수동",
+   "reasons": [
+    "뒤에 true empathy(진정한 공감)이 있으니 목적어가 있는 문장이라서 늘 능동태를 쓴다고 생각해요. 그래서 showed(원형 show: 보여 주다, 능동형) 형태가 답이라고 생각해요.",
+    "동사 show(보여 주다)는 ‘~에게 …을 주다’처럼 목적어를 두 개 쓰는 수여동사예요. 주어 우울한 십 대가 받는 사람이고, 뒤에 직접 목적어 true empathy(진정한 공감)이 하나만 남아 있어요. 그래서 수동태인 was shown(원형 show: 보여 주다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우울한 십 대는 상담사에 의해 진정한 공감을 경험하게 되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was shown이 어법상 적절하다.",
+   "vocab": [
+    [
+     "show",
+     "보여 주다"
+    ],
+    [
+     "true empathy",
+     "진정한 공감"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The ambiguous symbolism {} multiple cultural references.",
+   "options": [
+    "consists of",
+    "is consisted of"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 consist of(구성되다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 모호한 상징주의가 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 consists of(원형 consist of: 구성되다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 is consisted of(원형 consist of: 구성되다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "모호한 상징주의는 여러 문화적 참조들로 구성되어 있다.",
+   "source_rule": "consist of는 수동태로 쓸 수 없는 자동사구이므로, 능동태인 consists of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "consist of",
+     "구성되다"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The renowned physicist will {} the law of thermodynamics.",
+   "options": [
+    "demonstrate",
+    "be demonstrated"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 저명한 물리학자가 동작을 하는 쪽이고, 동사 뒤에 목적어 the law of thermodynamics(열역학 법칙)이 이어져요. 목적어가 뒤에 있으면 능동태를 써요. will(~할 것이다) 뒤에는 동사원형이 와요. 그래서 demonstrate(원형 demonstrate: 증명하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 be demonstrated(원형 demonstrate: 증명하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "저명한 물리학자가 열역학 법칙을 증명할 것이다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 demonstrate가 어법상 적절하다.",
+   "vocab": [
+    [
+     "demonstrate",
+     "증명하다"
+    ],
+    [
+     "the law of thermodynamics",
+     "열역학 법칙"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "The toxic waste must {} immediately.",
+   "options": [
+    "eliminate",
+    "be eliminated"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 eliminate(원형 eliminate: 제거하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 유독성 폐기물이 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. must(~해야 한다) 뒤에서 수동태는 ‘be + 과거분사형’ 모양이에요. 그래서 be eliminated(원형 eliminate: 제거하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "유독성 폐기물은 즉각적으로 제거되어야 한다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be eliminated가 어법상 적절하다.",
+   "vocab": [
+    [
+     "eliminate",
+     "제거하다"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The chronic pain {} a daily struggle for the patient.",
+   "options": [
+    "remained",
+    "was remained"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 remain(남아 있다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 만성적인 통증이 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 remained(원형 remain: 남아 있다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 was remained(원형 remain: 남아 있다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "만성적인 통증은 환자에게 매일의 고통으로 남아있었다.",
+   "source_rule": "remain은 수동태로 쓸 수 없는 자동사이므로, 능동태인 remained가 어법상 적절하다.",
+   "vocab": [
+    [
+     "remain",
+     "남아 있다"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "The environmental organization {} the massive deforestation.",
+   "options": [
+    "condemns",
+    "is condemned"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 환경 단체가 동작을 하는 쪽이고, 동사 뒤에 목적어 the massive deforestation(대규모 삼림 벌채)가 이어져요. 목적어가 뒤에 있으면 능동태를 써요. 그래서 condemns(원형 condemn: 규탄하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 is condemned(원형 condemn: 규탄하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "환경 단체는 대규모의 삼림 벌채를 규탄한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 condemns가 어법상 적절하다.",
+   "vocab": [
+    [
+     "condemn",
+     "규탄하다"
+    ],
+    [
+     "the massive deforestation",
+     "대규모 삼림 벌채"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The research institute {} advanced equipment by the sponsor.",
+   "options": [
+    "offered",
+    "was offered"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태 — 직접목적어만 남음",
+   "kind": "수여동사 수동",
+   "reasons": [
+    "뒤에 advanced equipment(첨단 장비)가 있으니 목적어가 있는 문장이라서 늘 능동태를 쓴다고 생각해요. 그래서 offered(원형 offer: 제공하다, 능동형) 형태가 답이라고 생각해요.",
+    "동사 offer(제공하다)는 ‘~에게 …을 주다’처럼 목적어를 두 개 쓰는 수여동사예요. 주어 연구소가 받는 사람이고, 뒤에 직접 목적어 advanced equipment(첨단 장비)가 하나만 남아 있어요. 그래서 수동태인 was offered(원형 offer: 제공하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "연구소는 후원자에 의해 첨단 장비를 제공받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was offered가 어법상 적절하다.",
+   "vocab": [
+    [
+     "offer",
+     "제공하다"
+    ],
+    [
+     "advanced equipment",
+     "첨단 장비"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The extreme weather conditions {} unpredictable throughout the week.",
+   "options": [
+    "remained",
+    "were remained"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 remain(남아 있다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 극단적인 기상 조건이 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 remained(원형 remain: 남아 있다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 were remained(원형 remain: 남아 있다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "극단적인 기상 조건은 일주일 내내 예측할 수 없는 상태로 남아있었다.",
+   "source_rule": "remain은 수동태로 쓸 수 없는 자동사이므로, 능동태인 remained가 어법상 적절하다.",
+   "vocab": [
+    [
+     "remain",
+     "남아 있다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The daily intake of sugar {} the recommended limit.",
+   "options": [
+    "exceeds",
+    "is exceeded"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 일일 설탕 섭취량이 동작을 하는 쪽이고, 동사 뒤에 목적어 the recommended limit(권장 한도)가 이어져요. 목적어가 뒤에 있으면 능동태를 써요. 그래서 exceeds(원형 exceed: 초과하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 is exceeded(원형 exceed: 초과하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "일일 설탕 섭취량이 권장 한도를 초과한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 exceeds가 어법상 적절하다.",
+   "vocab": [
+    [
+     "exceed",
+     "초과하다"
+    ],
+    [
+     "the recommended limit",
+     "권장 한도"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The contemporary artist {} the traditional painting style.",
+   "options": [
+    "criticized",
+    "was criticized"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 현대 미술가가 동작을 하는 쪽이고, 동사 뒤에 목적어 the traditional painting style(전통적인 회화 스타일)이 이어져요. 목적어가 뒤에 있으면 능동태를 써요. 그래서 criticized(원형 criticize: 비판하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 was criticized(원형 criticize: 비판하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "현대 미술가는 전통적인 회화 스타일을 비판했다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 criticized가 어법상 적절하다.",
+   "vocab": [
+    [
+     "criticize",
+     "비판하다"
+    ],
+    [
+     "the traditional painting style",
+     "전통적인 회화 스타일"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "The prestigious golf tournament {} due to heavy rain.",
+   "options": [
+    "postponed",
+    "was postponed"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 postponed(원형 postpone: 연기하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 명망 있는 골프 대회가 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. 그래서 was postponed(원형 postpone: 연기하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "명망 있는 골프 대회가 폭우로 인해 연기되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was postponed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "postpone",
+     "연기하다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The intricate linguistic rule {} from the textbook.",
+   "options": [
+    "omitted",
+    "was omitted"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 omitted(원형 omit: 생략하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 복잡한 언어적 규칙이 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. 그래서 was omitted(원형 omit: 생략하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "복잡한 언어적 규칙은 교과서에서 생략되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was omitted가 어법상 적절하다.",
+   "vocab": [
+    [
+     "omit",
+     "생략하다"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "An unexpected situation {} during the chemical reaction.",
+   "options": [
+    "happened",
+    "was happened"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 happen(발생하다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 예상치 못한 상황이 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 happened(원형 happen: 발생하다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 was happened(원형 happen: 발생하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "화학 반응 동안 예상치 못한 상황이 발생했다.",
+   "source_rule": "happen은 수동태로 쓸 수 없는 자동사이므로, 능동태인 happened가 어법상 적절하다.",
+   "vocab": [
+    [
+     "happen",
+     "발생하다"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The experienced programmer can {} the vast database efficiently.",
+   "options": [
+    "manipulate",
+    "be manipulated"
+   ],
+   "answer": 0,
+   "concept": "능동태 — 뒤에 목적어가 있음",
+   "kind": "능동",
+   "reasons": [
+    "주어 경험이 풍부한 프로그래머가 동작을 하는 쪽이고, 동사 뒤에 목적어 the vast database(방대한 데이터베이스)가 이어져요. 목적어가 뒤에 있으면 능동태를 써요. can(~할 수 있다) 뒤에는 동사원형이 와요. 그래서 manipulate(원형 manipulate: 조작하다, 능동형) 형태를 써요.",
+    "주어가 동작을 받는 느낌이라서 수동태를 쓴다고 생각해요. 그래서 be manipulated(원형 manipulate: 조작하다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "경험이 풍부한 프로그래머는 방대한 데이터베이스를 효율적으로 조작할 수 있다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 manipulate가 어법상 적절하다.",
+   "vocab": [
+    [
+     "manipulate",
+     "조작하다"
+    ],
+    [
+     "the vast database",
+     "방대한 데이터베이스"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The recycling facility {} a significant grant by the local council.",
+   "options": [
+    "awarded",
+    "was awarded"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태 — 직접목적어만 남음",
+   "kind": "수여동사 수동",
+   "reasons": [
+    "뒤에 a significant grant(상당한 보조금)이 있으니 목적어가 있는 문장이라서 늘 능동태를 쓴다고 생각해요. 그래서 awarded(원형 award: 수여하다, 능동형) 형태가 답이라고 생각해요.",
+    "동사 award(수여하다)는 ‘~에게 …을 주다’처럼 목적어를 두 개 쓰는 수여동사예요. 주어 재활용 시설이 받는 사람이고, 뒤에 직접 목적어 a significant grant(상당한 보조금)이 하나만 남아 있어요. 그래서 수동태인 was awarded(원형 award: 수여하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "재활용 시설은 지방 의회에 의해 상당한 보조금을 수여받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was awarded가 어법상 적절하다.",
+   "vocab": [
+    [
+     "award",
+     "수여하다"
+    ],
+    [
+     "a significant grant",
+     "상당한 보조금"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The complex protein structure {} in the laboratory.",
+   "options": [
+    "synthesized",
+    "was synthesized"
+   ],
+   "answer": 1,
+   "concept": "수동태 — 뒤에 목적어가 없음",
+   "kind": "수동",
+   "reasons": [
+    "주어가 직접 동작을 하는 쪽이라고 보고 능동태를 쓴다고 생각해요. 그래서 synthesized(원형 synthesize: 합성하다, 능동형) 형태가 답이라고 생각해요.",
+    "주어 복잡한 단백질 구조가 동작을 당하는 쪽이고, 동사 뒤에 목적어가 없어요. 목적어를 가질 수 있는 동사(타동사)인데 목적어가 없으면 수동태(‘be + 과거분사형’)를 써요. 그래서 was synthesized(원형 synthesize: 합성하다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "복잡한 단백질 구조가 실험실에서 합성되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was synthesized가 어법상 적절하다.",
+   "vocab": [
+    [
+     "synthesize",
+     "합성하다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "A faint pattern {} under the infrared light.",
+   "options": [
+    "appeared",
+    "was appeared"
+   ],
+   "answer": 0,
+   "concept": "수동태로 쓸 수 없는 자동사",
+   "kind": "자동사",
+   "reasons": [
+    "동사 appear(나타나다)는 수동태로 쓸 수 없는 자동사(목적어가 없는 동사)예요. 주어 희미한 패턴이 동작을 당하는 게 아니라 스스로 일어나는 일이라서 능동태 모양 그대로 써요. 그래서 appeared(원형 appear: 나타나다, 능동형) 형태를 써요.",
+    "뒤에 목적어가 없으니까 동작을 당하는 문장이라고 보고 수동태를 쓴다고 생각해요. 그래서 was appeared(원형 appear: 나타나다, 수동형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "희미한 패턴이 적외선 아래에 나타났다.",
+   "source_rule": "appear는 수동태로 쓸 수 없는 자동사이므로, 능동태인 appeared가 어법상 적절하다.",
+   "vocab": [
+    [
+     "appear",
+     "나타나다"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "The community {} independent status by the government.",
+   "options": [
+    "gave",
+    "was given"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태 — 직접목적어만 남음",
+   "kind": "수여동사 수동",
+   "reasons": [
+    "뒤에 independent status(독립적인 지위)가 있으니 목적어가 있는 문장이라서 늘 능동태를 쓴다고 생각해요. 그래서 gave(원형 give: 주다, 능동형) 형태가 답이라고 생각해요.",
+    "동사 give(주다)는 ‘~에게 …을 주다’처럼 목적어를 두 개 쓰는 수여동사예요. 주어 그 공동체가 받는 사람이고, 뒤에 직접 목적어 independent status(독립적인 지위)가 하나만 남아 있어요. 그래서 수동태인 was given(원형 give: 주다, 수동형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 공동체는 정부에 의해 독립적인 지위를 부여받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was given이 어법상 적절하다.",
+   "vocab": [
+    [
+     "give",
+     "주다"
+    ],
+    [
+     "independent status",
+     "독립적인 지위"
+    ]
+   ]
+  }
+ ]
+}

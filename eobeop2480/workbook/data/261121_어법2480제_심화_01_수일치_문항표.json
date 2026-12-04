@@ -1,0 +1,1066 @@
+{
+ "topic": "주어와 동사의 수 일치 — 단수 취급 주어와 복수 취급 주어",
+ "level": "심화",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "One of the challenging hiking trails maintained by local volunteers {} closed due to unexpected heavy snowfall.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "one of the 복수 명사 — 단수 동사",
+   "reasons": [
+    "‘one of the 복수 명사’는 ‘~ 중에 하나’라는 뜻이라서 주어의 중심은 one(하나)예요. 단수라서 was(원형 be: ~이다, 단수형) 형태를 써요.",
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 were(원형 be: ~이다, 복수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "지역 자원봉사자들이 관리하는 험난한 하이킹 코스 중 하나가 예상치 못한 폭설로 인해 폐쇄되었다.",
+   "source_rule": "one of the 복수 명사'는 '~ 중에 하나'라는 뜻으로, 주어의 핵은 단수 대명사인 one이다. 따라서 단수 동사인 was를 쓴다.",
+   "vocab": [
+    [
+     "trail",
+     "코스"
+    ],
+    [
+     "snowfall",
+     "내린 눈"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "Synthesizing organic compounds {} precise temperature control in the laboratory.",
+   "options": [
+    "demand",
+    "demands"
+   ],
+   "answer": 1,
+   "concept": "동명사구 주어 — 단수 취급",
+   "reasons": [
+    "바로 앞에 있는 복수 명사에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 demand(원형 demand: 요구하다, 복수형) 형태가 답이라고 생각해요.",
+    "Synthesizing organic compounds(유기 화합물을 합성하는 것)은 -ing로 시작하는 동명사구예요. 동명사구가 주어이면 하나의 일로 보아 단수 취급해서 demands(원형 demand: 요구하다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "유기 화합물을 합성하는 것은 실험실에서 정밀한 온도 조절을 요구한다.",
+   "source_rule": "동명사구(V-ing)가 주어로 쓰일 때는 항상 단수 취급한다. 따라서 단수 동사인 demands를 쓴다.",
+   "vocab": [
+    [
+     "synthesize",
+     "합성하다"
+    ],
+    [
+     "compound",
+     "화합물"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "The number of political scandals reported by major newspapers {} increased sharply over the past decade.",
+   "options": [
+    "has",
+    "have"
+   ],
+   "answer": 0,
+   "concept": "the number of — 단수 동사",
+   "reasons": [
+    "‘the number of 복수 명사’는 ‘~들의 수’라는 뜻이라서 주어의 중심은 number(수)예요. 단수라서 has(원형 have: 가지다, 단수형) 형태를 써요.",
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 have(원형 have: 가지다, 복수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "주요 신문들이 보도한 정치적 추문의 수가 지난 10년간 급격히 증가했다.",
+   "source_rule": "the number of 복수 명사'는 '~들의 수'라는 뜻으로, 주어의 핵은 단수 명사인 number이다. 따라서 단수 동사인 has를 쓴다.",
+   "vocab": [
+    [
+     "scandal",
+     "추문"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "One of the contemporary literary critics {} that poetry is losing its cultural impact.",
+   "options": [
+    "argue",
+    "argues"
+   ],
+   "answer": 1,
+   "concept": "one of the 복수 명사 — 단수 동사",
+   "reasons": [
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 argue(원형 argue: 주장하다, 복수형) 형태가 답이라고 생각해요.",
+    "‘one of the 복수 명사’는 ‘~ 중에 하나’라는 뜻이라서 주어의 중심은 one(한 명)이에요. 단수라서 argues(원형 argue: 주장하다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "현대 문학 비평가 중 한 명은 시가 문화적 영향력을 잃고 있다고 주장한다.",
+   "source_rule": "one of the 복수 명사'는 '~ 중에 하나'라는 뜻으로, 주어의 핵은 단수 대명사인 one이다. 따라서 단수 동사인 argues를 쓴다.",
+   "vocab": [
+    [
+     "critic",
+     "비평가"
+    ],
+    [
+     "impact",
+     "영향력"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "Every prospective {} seated among the current undergraduates listened attentively to the admissions presentation.",
+   "options": [
+    "student",
+    "students"
+   ],
+   "answer": 0,
+   "concept": "every/each + 단수 명사",
+   "reasons": [
+    "every(모든) 뒤에는 항상 단수 명사가 와요. 그래서 student(학생) 형태를 써요.",
+    "every(모든)는 ‘모두’라는 뜻이라서 여럿이니까 복수 명사가 온다고 생각해요. 그래서 students(학생들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "재학생들 사이에 앉은 모든 예비 학생은 입학 설명을 주의 깊게 들었다.",
+   "source_rule": "every 뒤에는 항상 단수 명사가 오며, 주어로 쓰인 'every + 단수 명사'는 단수 취급한다. 따라서 단수 명사인 student를 쓴다.",
+   "vocab": [
+    [
+     "prospective",
+     "예비의"
+    ],
+    [
+     "attentively",
+     "주의 깊게"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "One of the essential {} for university admission is a strong recommendation letter.",
+   "options": [
+    "requirement",
+    "requirements"
+   ],
+   "answer": 1,
+   "concept": "one of the + 복수 명사",
+   "reasons": [
+    "하나를 말하는 표현이니까 뒤의 명사도 단수여야 한다고 생각해요. 그래서 requirement(필요 조건) 형태가 답이라고 생각해요.",
+    "‘one of the 복수 명사’는 ‘~ 중에 하나’라는 뜻이라서 of the 뒤에는 늘 복수 명사가 와요. 그래서 requirements(필요 조건들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "대학 입학을 위한 필수 요건 중 하나는 강력한 추천서이다.",
+   "source_rule": "one of the 복수 명사'는 '~ 중에 하나'라는 뜻이므로, one of the 뒤에는 반드시 복수 명사인 requirements를 쓴다.",
+   "vocab": [
+    [
+     "essential",
+     "필수적인"
+    ],
+    [
+     "recommendation",
+     "추천"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The diversity in traveler preferences {} a need for customized tour packages.",
+   "options": [
+    "create",
+    "creates"
+   ],
+   "answer": 1,
+   "concept": "수식어를 뺀 핵심 주어에 일치",
+   "reasons": [
+    "동사 바로 앞의 preferences(선호도들)에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 create(원형 create: 만들어 내다, 복수형) 형태가 답이라고 생각해요.",
+    "in traveler preferences(여행자 선호도에 대한)은 주어를 꾸미는 말이에요. 진짜 주어는 diversity(다양성)으로 단수라서 creates(원형 create: 만들어 내다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "여행자 선호도의 다양성은 맞춤형 여행 패키지에 대한 필요성을 만들어낸다.",
+   "source_rule": "전치사구 등 수식어를 제외한 문장의 핵심 주어가 단수 명사인 diversity다. 따라서 단수 동사인 creates를 쓴다.",
+   "vocab": [
+    [
+     "diversity",
+     "다양성"
+    ],
+    [
+     "customized",
+     "맞춤형의"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "A number of controversial laws {} passed during the chaotic parliamentary session.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "a number of — 복수 동사",
+   "reasons": [
+    "number(수)가 주어의 중심이라서 단수 동사를 쓴다고 생각해요. 그래서 was(원형 be: ~이다, 단수형) 형태가 답이라고 생각해요.",
+    "‘a number of 복수 명사’는 ‘많은 ~’이라는 뜻이라서 주어의 중심은 뒤의 복수 명사 laws(법)이에요. 그래서 were(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "혼란스러운 의회 회기 동안 많은 논란이 되는 법안들이 통과되었다.",
+   "source_rule": "a number of 복수 명사'는 '많은 ~'라는 뜻으로, 주어의 핵은 number가 아니라 복수 명사인 laws이다. 따라서 복수 동사인 were를 쓴다.",
+   "vocab": [
+    [
+     "controversial",
+     "논란이 되는"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "Either the heavy taxes or the strict regulation {} foreign investors from entering the market.",
+   "options": [
+    "discourage",
+    "discourages"
+   ],
+   "answer": 1,
+   "concept": "either / neither / not only — 가까운 B에 일치",
+   "reasons": [
+    "동사는 처음에 나온 말(A)에 맞춘다고 생각해요. 그래서 discourage(원형 discourage: 막다, 복수형) 형태가 답이라고 생각해요.",
+    "‘either A or B(A나 B 중 하나)’는 동사를 가까운 B에 맞춰요. 여기서 B는 the strict regulation(엄격한 규제)로 단수라서 discourages(원형 discourage: 막다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "높은 세금이나 엄격한 규제 중 한쪽이 외국 투자자들이 시장에 진입하는 것을 막는다.",
+   "source_rule": "either A or B'는 'A나 B 둘 중 하나'라는 뜻으로, 동사와 가까운 B에 수를 일치시킨다. 여기서 B는 단수 명사인 the strict regulation이므로 단수 동사인 discourages를 쓴다.",
+   "vocab": [
+    [
+     "discourage",
+     "막다"
+    ],
+    [
+     "investor",
+     "투자자"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The fundamental theories underlying the new curriculum {} debated among the education experts.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "수식어를 뺀 핵심 주어에 일치",
+   "reasons": [
+    "동사 바로 앞의 curriculum(교육과정)에 맞춰 단수 동사를 쓴다고 생각해요. 그래서 was(원형 be: ~이다, 단수형) 형태가 답이라고 생각해요.",
+    "underlying the new curriculum(새 교육과정의 바탕이 되는)은 주어를 꾸미는 말이에요. 진짜 주어는 theories(이론들)로 복수라서 were(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새 교육 과정의 바탕이 되는 근본적인 이론들은 교육 전문가들 사이에서 논의되었다.",
+   "source_rule": "분사구 등 수식어를 제외한 문장의 핵심 주어가 복수 명사인 theories이다. 따라서 복수 동사인 were를 쓴다.",
+   "vocab": [
+    [
+     "fundamental",
+     "근본적인"
+    ],
+    [
+     "curriculum",
+     "교육과정"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "One of the most physically beneficial leisure {} for modern people is swimming.",
+   "options": [
+    "activity",
+    "activities"
+   ],
+   "answer": 1,
+   "concept": "one of the + 복수 명사",
+   "reasons": [
+    "하나를 말하는 표현이니까 뒤의 명사도 단수여야 한다고 생각해요. 그래서 activity(활동) 형태가 답이라고 생각해요.",
+    "‘one of the 복수 명사’는 ‘~ 중에 하나’라는 뜻이라서 of the 뒤에는 늘 복수 명사가 와요. 그래서 activities(활동들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "현대인에게 신체적으로 가장 유익한 여가 활동 중 하나는 수영이다.",
+   "source_rule": "one of the 복수 명사'는 '~ 중에 하나'라는 뜻이므로, one of the 뒤에는 반드시 복수 명사인 activities를 쓴다.",
+   "vocab": [
+    [
+     "beneficial",
+     "유익한"
+    ],
+    [
+     "leisure",
+     "여가"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The number of renewable energy facilities built in coastal areas {} significantly every year.",
+   "options": [
+    "increase",
+    "increases"
+   ],
+   "answer": 1,
+   "concept": "the number of — 단수 동사",
+   "reasons": [
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 increase(원형 increase: 증가하다, 복수형) 형태가 답이라고 생각해요.",
+    "‘the number of 복수 명사’는 ‘~들의 수’라는 뜻이라서 주어의 중심은 number(수)예요. 단수라서 increases(원형 increase: 증가하다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "해안 지역에 건설되는 재생 에너지 시설의 수는 매년 상당히 증가한다.",
+   "source_rule": "the number of 복수 명사'는 '~들의 수'라는 뜻으로, 주어의 핵은 단수 명사인 number이다. 따라서 단수 동사인 increases를 쓴다.",
+   "vocab": [
+    [
+     "renewable",
+     "재생 가능한"
+    ],
+    [
+     "facility",
+     "시설"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "A number of clinical trials involving the new vaccine {} conducted over the past three years.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "a number of — 복수 동사",
+   "reasons": [
+    "number(수)가 주어의 중심이라서 단수 동사를 쓴다고 생각해요. 그래서 was(원형 be: ~이다, 단수형) 형태가 답이라고 생각해요.",
+    "‘a number of 복수 명사’는 ‘많은 ~’이라는 뜻이라서 주어의 중심은 뒤의 복수 명사 trials(임상 시험)이에요. 그래서 were(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새 백신을 대상으로 한 많은 임상 시험이 지난 3년에 걸쳐 실시되었다.",
+   "source_rule": "a number of 복수 명사'는 '많은 ~'라는 뜻으로, 주어의 핵은 number가 아니라 복수 명사인 trials이다. 따라서 복수 동사인 were를 쓴다.",
+   "vocab": [
+    [
+     "clinical trial",
+     "임상 시험"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "Either the network administrator or the software engineers {} the server errors immediately.",
+   "options": [
+    "resolve",
+    "resolves"
+   ],
+   "answer": 0,
+   "concept": "either / neither / not only — 가까운 B에 일치",
+   "reasons": [
+    "‘either A or B(A나 B 중 하나)’는 동사를 가까운 B에 맞춰요. 여기서 B는 the software engineers(소프트웨어 엔지니어들)로 복수라서 resolve(원형 resolve: 해결하다, 복수형) 형태를 써요.",
+    "동사는 처음에 나온 말(A)에 맞춘다고 생각해요. 그래서 resolves(원형 resolve: 해결하다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "네트워크 관리자나 소프트웨어 엔지니어들 중 한쪽이 서버 오류를 즉시 해결한다.",
+   "source_rule": "either A or B'는 'A나 B 둘 중 하나'라는 뜻으로, 동사와 가까운 B에 수를 일치시킨다. 여기서 B는 복수 명사인 the software engineers이므로 복수 동사인 resolve를 쓴다.",
+   "vocab": [
+    [
+     "administrator",
+     "관리자"
+    ],
+    [
+     "resolve",
+     "해결하다"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "Each Renaissance masterpiece in these two galleries {} its creator's mastery of perspective.",
+   "options": [
+    "reveal",
+    "reveals"
+   ],
+   "answer": 1,
+   "concept": "every/each + 단수 명사",
+   "reasons": [
+    "each(각각의)는 여럿을 말하니까 복수 동사를 쓴다고 생각해요. 그래서 reveal(원형 reveal: 보여 주다, 복수형) 형태가 답이라고 생각해요.",
+    "‘each(각각의) + 단수 명사’는 단수 취급해요. 그래서 reveals(원형 reveal: 보여 주다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 두 미술관에 있는 각 르네상스 걸작은 원근법에 대한 그 작가의 숙달을 보여준다.",
+   "source_rule": "주어로 쓰인 'each + 단수 명사'는 항상 단수 취급한다. 따라서 단수 동사인 reveals를 쓴다.",
+   "vocab": [
+    [
+     "masterpiece",
+     "걸작"
+    ],
+    [
+     "perspective",
+     "원근법"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "Each abstract concept underlying these experimental works {} the viewers to rethink their aesthetic values.",
+   "options": [
+    "challenge",
+    "challenges"
+   ],
+   "answer": 1,
+   "concept": "every/each + 단수 명사",
+   "reasons": [
+    "each(각각의)는 여럿을 말하니까 복수 동사를 쓴다고 생각해요. 그래서 challenge(원형 challenge: 촉구하다, 복수형) 형태가 답이라고 생각해요.",
+    "‘each(각각의) + 단수 명사’는 단수 취급해요. 그래서 challenges(원형 challenge: 촉구하다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 실험적 작품들의 바탕에 있는 각 추상적 개념은 관객들이 자신의 미적 가치를 다시 생각해 보도록 촉구한다.",
+   "source_rule": "주어로 쓰인 'each + 단수 명사'는 항상 단수 취급한다. 따라서 단수 동사인 challenges를 쓴다.",
+   "vocab": [
+    [
+     "abstract",
+     "추상적인"
+    ],
+    [
+     "aesthetic",
+     "미적인"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "Neither the rich nor the poor {} entirely secure during periods of prolonged economic uncertainty.",
+   "options": [
+    "feel",
+    "feels"
+   ],
+   "answer": 0,
+   "concept": "either / neither / not only — 가까운 B에 일치",
+   "reasons": [
+    "‘neither A nor B(A도 B도 아닌)’는 동사를 가까운 B에 맞춰요. 여기서 B는 the poor(가난한 사람들)로 복수라서 feel(원형 feel: 느끼다, 복수형) 형태를 써요.",
+    "동사는 처음에 나온 말(A)에 맞춘다고 생각해요. 그래서 feels(원형 feel: 느끼다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "부유한 사람들도 가난한 사람들도 장기간 경제가 불안정한 시기에는 완전히 안정감을 느끼지 못한다.",
+   "source_rule": "neither A nor B'는 'A도 B도 아닌'이라는 뜻으로, 동사와 가까운 B에 수를 일치시킨다. 여기서 B인 the poor는 'the + 형용사'로 '가난한 사람들'을 뜻하는 복수 보통명사이므로 복수 동사인 feel을 쓴다.",
+   "vocab": [
+    [
+     "secure",
+     "안정된"
+    ],
+    [
+     "prolonged",
+     "장기적인"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "Not only the prominent historian but also the local researchers {} responsible for interpreting the ancient artifacts.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "either / neither / not only — 가까운 B에 일치",
+   "reasons": [
+    "동사는 처음에 나온 말(A)에 맞춘다고 생각해요. 그래서 is(원형 be: ~이다, 단수형) 형태가 답이라고 생각해요.",
+    "‘not only A but also B(A뿐만 아니라 B도)’는 동사를 가까운 B에 맞춰요. 여기서 B는 the local researchers(지역 연구자들)로 복수라서 are(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "저명한 역사학자뿐만 아니라 지역 연구자들도 고대 유물 해석을 담당하고 있다.",
+   "source_rule": "not only A but also B'는 'A뿐만 아니라 B도'라는 뜻으로, 동사와 가까운 B에 수를 일치시킨다. 여기서 B는 복수 명사인 the local researchers이므로 복수 동사인 are를 쓴다.",
+   "vocab": [
+    [
+     "prominent",
+     "저명한"
+    ],
+    [
+     "artifact",
+     "유물"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "Implementing sustainable recycling policies {} to the reduction of global carbon emissions.",
+   "options": [
+    "contribute",
+    "contributes"
+   ],
+   "answer": 1,
+   "concept": "동명사구 주어 — 단수 취급",
+   "reasons": [
+    "바로 앞에 있는 복수 명사에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 contribute(원형 contribute: 기여하다, 복수형) 형태가 답이라고 생각해요.",
+    "Implementing sustainable recycling policies(지속 가능한 재활용 정책을 실행하는 것)은 -ing로 시작하는 동명사구예요. 동명사구가 주어이면 하나의 일로 보아 단수 취급해서 contributes(원형 contribute: 기여하다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지속 가능한 재활용 정책을 실행하는 것은 전 세계 탄소 배출량 감소에 기여한다.",
+   "source_rule": "동명사구(V-ing)가 주어로 쓰일 때는 항상 단수 취급한다. 따라서 단수 동사인 contributes를 쓴다.",
+   "vocab": [
+    [
+     "implement",
+     "실행하다"
+    ],
+    [
+     "emission",
+     "배출"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "One of the outstanding achievements celebrated at these annual ceremonies {} a student's award-winning invention.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "one of the 복수 명사 — 단수 동사",
+   "reasons": [
+    "‘one of the 복수 명사’는 ‘~ 중에 하나’라는 뜻이라서 주어의 중심은 one(하나)예요. 단수라서 was(원형 be: ~이다, 단수형) 형태를 써요.",
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 were(원형 be: ~이다, 복수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 연례 시상식들에서 축하받은 뛰어난 성취 중 하나는 한 학생의 수상작 발명품이었다.",
+   "source_rule": "one of the 복수 명사'는 '~ 중에 하나'라는 뜻으로, 주어의 핵은 단수 대명사인 one이다. 따라서 단수 동사인 was를 쓴다.",
+   "vocab": [
+    [
+     "outstanding",
+     "뛰어난"
+    ],
+    [
+     "invention",
+     "발명품"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "Both cognitive behavioral therapy and psychoanalysis {} widely utilized in treating depression.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "both A and B — 복수 동사",
+   "reasons": [
+    "앞의 말(A)과 뒤의 말(B)이 각각 단수 모양이니까 단수 동사를 쓴다고 생각해요. 그래서 is(원형 be: ~이다, 단수형) 형태가 답이라고 생각해요.",
+    "‘both A and B’는 ‘A와 B 둘 다’라는 뜻이라서 항상 복수 취급해요. 그래서 are(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "인지 행동 치료와 정신 분석 모두 우울증 치료에 널리 활용된다.",
+   "source_rule": "both A and B'는 'A와 B 둘 다'라는 뜻으로, 항상 복수 취급한다. 따라서 복수 동사인 are를 쓴다.",
+   "vocab": [
+    [
+     "cognitive",
+     "인지의"
+    ],
+    [
+     "depression",
+     "우울증"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "Conquering steep mountains {} an immense amount of physical endurance.",
+   "options": [
+    "require",
+    "requires"
+   ],
+   "answer": 1,
+   "concept": "동명사구 주어 — 단수 취급",
+   "reasons": [
+    "바로 앞에 있는 복수 명사에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 require(원형 require: 요구하다, 복수형) 형태가 답이라고 생각해요.",
+    "Conquering steep mountains(가파른 산을 정복하는 것)은 -ing로 시작하는 동명사구예요. 동명사구가 주어이면 하나의 일로 보아 단수 취급해서 requires(원형 require: 요구하다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "가파른 산을 정복하는 것은 엄청난 육체적 인내력을 필요로 한다.",
+   "source_rule": "동명사구(V-ing)가 주어로 쓰일 때는 항상 단수 취급한다. 따라서 단수 동사인 requires를 쓴다.",
+   "vocab": [
+    [
+     "conquer",
+     "정복하다"
+    ],
+    [
+     "endurance",
+     "인내력"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "One of the autonomous vehicles developed by competing manufacturers {} tested on the crowded highway yesterday.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "one of the 복수 명사 — 단수 동사",
+   "reasons": [
+    "‘one of the 복수 명사’는 ‘~ 중에 하나’라는 뜻이라서 주어의 중심은 one(하나)예요. 단수라서 was(원형 be: ~이다, 단수형) 형태를 써요.",
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 were(원형 be: ~이다, 복수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "경쟁 제조사들이 개발한 자율주행 차량 중 하나가 어제 혼잡한 고속도로에서 테스트되었다.",
+   "source_rule": "one of the 복수 명사'는 '~ 중에 하나'라는 뜻으로, 주어의 핵은 단수 대명사인 one이다. 따라서 단수 동사인 was를 쓴다.",
+   "vocab": [
+    [
+     "autonomous",
+     "자율 주행의"
+    ],
+    [
+     "vehicle",
+     "차량"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "Neither the chief surgeon nor the medical assistants {} to proceed with the risky operation.",
+   "options": [
+    "want",
+    "wants"
+   ],
+   "answer": 0,
+   "concept": "either / neither / not only — 가까운 B에 일치",
+   "reasons": [
+    "‘neither A nor B(A도 B도 아닌)’는 동사를 가까운 B에 맞춰요. 여기서 B는 the medical assistants(의료 보조원들)로 복수라서 want(원형 want: 원하다, 복수형) 형태를 써요.",
+    "동사는 처음에 나온 말(A)에 맞춘다고 생각해요. 그래서 wants(원형 want: 원하다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수석 외과의사도 의료 보조원들도 그 위험한 수술을 진행하기를 원하지 않는다.",
+   "source_rule": "neither A nor B'는 'A도 B도 아닌'이라는 뜻으로, 동사와 가까운 B에 수를 일치시킨다. 여기서 B는 복수 명사인 the medical assistants이므로 복수 동사인 want를 쓴다.",
+   "vocab": [
+    [
+     "surgeon",
+     "외과의사"
+    ],
+    [
+     "proceed",
+     "진행하다"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "Both classical literature and contemporary fiction {} profound insights into human nature.",
+   "options": [
+    "provide",
+    "provides"
+   ],
+   "answer": 0,
+   "concept": "both A and B — 복수 동사",
+   "reasons": [
+    "‘both A and B’는 ‘A와 B 둘 다’라는 뜻이라서 항상 복수 취급해요. 그래서 provide(원형 provide: 제공하다, 복수형) 형태를 써요.",
+    "앞의 말(A)과 뒤의 말(B)이 각각 단수 모양이니까 단수 동사를 쓴다고 생각해요. 그래서 provides(원형 provide: 제공하다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "고전 문학과 현대 소설 모두 인간 본성에 대한 심오한 통찰력을 제공한다.",
+   "source_rule": "both A and B'는 'A와 B 둘 다'라는 뜻으로, 항상 복수 취급한다. 따라서 복수 동사인 provide를 쓴다.",
+   "vocab": [
+    [
+     "literature",
+     "문학"
+    ],
+    [
+     "insight",
+     "통찰력"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "The number of philosophical articles published by these two rival schools {} astonishingly high.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "the number of — 단수 동사",
+   "reasons": [
+    "‘the number of 복수 명사’는 ‘~들의 수’라는 뜻이라서 주어의 중심은 number(수)예요. 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 are(원형 be: ~이다, 복수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 두 경쟁 학파가 출판한 철학 논문의 수는 놀라울 정도로 많다.",
+   "source_rule": "the number of 복수 명사'는 '~들의 수'라는 뜻으로, 주어의 핵은 단수 명사인 number이다. 따라서 단수 동사인 is를 쓴다.",
+   "vocab": [
+    [
+     "philosophical",
+     "철학적인"
+    ],
+    [
+     "astonishingly",
+     "놀랄 만큼"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "Every sophisticated algorithm in these systems {} data at an unprecedented speed.",
+   "options": [
+    "process",
+    "processes"
+   ],
+   "answer": 1,
+   "concept": "every/each + 단수 명사",
+   "reasons": [
+    "every(모든)은 여럿을 말하니까 복수 동사를 쓴다고 생각해요. 그래서 process(원형 process: 처리하다, 복수형) 형태가 답이라고 생각해요.",
+    "‘every(모든) + 단수 명사’는 단수 취급해요. 그래서 processes(원형 process: 처리하다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 시스템들에 있는 모든 정교한 알고리즘은 전례 없는 속도로 데이터를 처리한다.",
+   "source_rule": "주어로 쓰인 'every + 단수 명사'는 항상 단수 취급한다. 따라서 단수 동사인 processes를 쓴다.",
+   "vocab": [
+    [
+     "algorithm",
+     "알고리즘"
+    ],
+    [
+     "unprecedented",
+     "전례 없는"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "A number of genetic mutations {} observed during the intensive biological research.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "a number of — 복수 동사",
+   "reasons": [
+    "number(수)가 주어의 중심이라서 단수 동사를 쓴다고 생각해요. 그래서 was(원형 be: ~이다, 단수형) 형태가 답이라고 생각해요.",
+    "‘a number of 복수 명사’는 ‘많은 ~’이라는 뜻이라서 주어의 중심은 뒤의 복수 명사 mutations(돌연변이)예요. 그래서 were(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "집중적인 생물학 연구 동안 많은 유전자 돌연변이가 관찰되었다.",
+   "source_rule": "a number of 복수 명사'는 '많은 ~'라는 뜻으로, 주어의 핵은 number가 아니라 복수 명사인 mutations이다. 따라서 복수 동사인 were를 쓴다.",
+   "vocab": [
+    [
+     "mutation",
+     "돌연변이"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "A number of ancient religious rituals {} performed at the annual festival.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "a number of — 복수 동사",
+   "reasons": [
+    "number(수)가 주어의 중심이라서 단수 동사를 쓴다고 생각해요. 그래서 was(원형 be: ~이다, 단수형) 형태가 답이라고 생각해요.",
+    "‘a number of 복수 명사’는 ‘많은 ~’이라는 뜻이라서 주어의 중심은 뒤의 복수 명사 rituals(의식)이에요. 그래서 were(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "연례 축제에서 많은 고대 종교 의식들이 수행되었다.",
+   "source_rule": "a number of 복수 명사'는 '많은 ~'라는 뜻으로, 주어의 핵은 number가 아니라 복수 명사인 rituals이다. 따라서 복수 동사인 were를 쓴다.",
+   "vocab": [
+    [
+     "ritual",
+     "의식"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "One of the fundamental {} of thermodynamics states that energy can be neither created nor destroyed.",
+   "options": [
+    "principle",
+    "principles"
+   ],
+   "answer": 1,
+   "concept": "one of the + 복수 명사",
+   "reasons": [
+    "하나를 말하는 표현이니까 뒤의 명사도 단수여야 한다고 생각해요. 그래서 principle(원리) 형태가 답이라고 생각해요.",
+    "‘one of the 복수 명사’는 ‘~ 중에 하나’라는 뜻이라서 of the 뒤에는 늘 복수 명사가 와요. 그래서 principles(원리들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "열역학의 기본 원리 중 하나는 에너지가 창조될 수도 소멸될 수도 없다고 말한다.",
+   "source_rule": "one of the 복수 명사'는 '~ 중에 하나'라는 뜻이므로, one of the 뒤에는 반드시 복수 명사인 principles를 쓴다.",
+   "vocab": [
+    [
+     "thermodynamics",
+     "열역학"
+    ],
+    [
+     "destroy",
+     "파괴하다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The number of essential nutrients in this processed food {} surprisingly low.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "the number of — 단수 동사",
+   "reasons": [
+    "‘the number of 복수 명사’는 ‘~들의 수’라는 뜻이라서 주어의 중심은 number(수)예요. 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 are(원형 be: ~이다, 복수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 가공식품에 들어있는 필수 영양소의 수는 놀랍도록 적다.",
+   "source_rule": "the number of 복수 명사'는 '~들의 수'라는 뜻으로, 주어의 핵은 단수 명사인 number이다. 따라서 단수 동사인 is를 쓴다.",
+   "vocab": [
+    [
+     "nutrient",
+     "영양소"
+    ],
+    [
+     "surprisingly",
+     "놀랍게도"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The profound implications of quantum theory {} to puzzle many classical physicists.",
+   "options": [
+    "continue",
+    "continues"
+   ],
+   "answer": 0,
+   "concept": "수식어를 뺀 핵심 주어에 일치",
+   "reasons": [
+    "of quantum theory(양자 이론의)는 주어를 꾸미는 말이에요. 진짜 주어는 implications(함의들)로 복수라서 continue(원형 continue: 계속하다, 복수형) 형태를 써요.",
+    "동사 바로 앞의 theory(이론)에 맞춰 단수 동사를 쓴다고 생각해요. 그래서 continues(원형 continue: 계속하다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "양자 이론의 심오한 의미는 많은 고전 물리학자들을 계속해서 당혹스럽게 한다.",
+   "source_rule": "전치사구 등 수식어를 제외한 문장의 핵심 주어가 복수 명사인 implications이다. 따라서 복수 동사인 continue를 쓴다.",
+   "vocab": [
+    [
+     "implication",
+     "함의"
+    ],
+    [
+     "puzzle",
+     "당혹스럽게 하다"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "Monitoring daily caloric intake {} individuals maintain a balanced and healthy lifestyle.",
+   "options": [
+    "help",
+    "helps"
+   ],
+   "answer": 1,
+   "concept": "동명사구 주어 — 단수 취급",
+   "reasons": [
+    "바로 앞에 있는 복수 명사에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 help(원형 help: 돕다, 복수형) 형태가 답이라고 생각해요.",
+    "Monitoring daily caloric intake(일일 칼로리 섭취량을 점검하는 것)은 -ing로 시작하는 동명사구예요. 동명사구가 주어이면 하나의 일로 보아 단수 취급해서 helps(원형 help: 돕다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "일일 칼로리 섭취량을 모니터링하는 것은 개인들이 균형 잡히고 건강한 생활 방식을 유지하도록 돕는다.",
+   "source_rule": "동명사구(V-ing)가 주어로 쓰일 때는 항상 단수 취급한다. 따라서 단수 동사인 helps를 쓴다.",
+   "vocab": [
+    [
+     "monitor",
+     "점검하다"
+    ],
+    [
+     "intake",
+     "섭취량"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The number of cognitive biases identified in the literature as influencing human judgment {} greater than most people realize.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "the number of — 단수 동사",
+   "reasons": [
+    "‘the number of 복수 명사’는 ‘~들의 수’라는 뜻이라서 주어의 중심은 number(수)예요. 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "of 뒤의 복수 명사가 가까이 있으니 거기에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 are(원형 be: ~이다, 복수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "문헌에서 인간의 판단에 영향을 미치는 것으로 확인된 인지 편향의 수는 대부분의 사람들이 생각하는 것보다 많다.",
+   "source_rule": "the number of 복수 명사'는 '~들의 수'라는 뜻으로, 주어의 핵은 단수 명사인 number이다. 따라서 단수 동사인 is를 쓴다.",
+   "vocab": [
+    [
+     "bias",
+     "편향"
+    ],
+    [
+     "judgment",
+     "판단"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The severe damage caused by the recent oil spills {} devastating to the marine ecosystem.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "수식어를 뺀 핵심 주어에 일치",
+   "reasons": [
+    "caused by the recent oil spills(최근 기름 유출로 인한)은 주어를 꾸미는 말이에요. 진짜 주어는 damage(피해)로 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "동사 바로 앞의 spills(유출들)에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 are(원형 be: ~이다, 복수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "최근의 기름 유출들로 인한 심각한 피해는 해양 생태계에 치명적이다.",
+   "source_rule": "분사구 등 수식어를 제외한 문장의 핵심 주어는 damage인데, damage는 불가산 명사로 항상 단수 취급한다. 따라서 단수 동사인 is를 쓴다.",
+   "vocab": [
+    [
+     "devastating",
+     "파괴적인"
+    ],
+    [
+     "ecosystem",
+     "생태계"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "Both inflation and unemployment {} serious challenges for the current administration.",
+   "options": [
+    "remain",
+    "remains"
+   ],
+   "answer": 0,
+   "concept": "both A and B — 복수 동사",
+   "reasons": [
+    "‘both A and B’는 ‘A와 B 둘 다’라는 뜻이라서 항상 복수 취급해요. 그래서 remain(원형 remain: 남아 있다, 복수형) 형태를 써요.",
+    "앞의 말(A)과 뒤의 말(B)이 각각 단수 모양이니까 단수 동사를 쓴다고 생각해요. 그래서 remains(원형 remain: 남아 있다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "인플레이션과 실업 모두 현 정부에게 심각한 과제로 남아 있다.",
+   "source_rule": "both A and B'는 'A와 B 둘 다'라는 뜻으로, 항상 복수 취급한다. 따라서 복수 동사인 remain을 쓴다.",
+   "vocab": [
+    [
+     "inflation",
+     "물가 상승"
+    ],
+    [
+     "unemployment",
+     "실업"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "A number of environmental activists opposing the dam project {} arrested near the construction site.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "a number of — 복수 동사",
+   "reasons": [
+    "number(수)가 주어의 중심이라서 단수 동사를 쓴다고 생각해요. 그래서 was(원형 be: ~이다, 단수형) 형태가 답이라고 생각해요.",
+    "‘a number of 복수 명사’는 ‘많은 ~’이라는 뜻이라서 주어의 중심은 뒤의 복수 명사 activists(운동가)예요. 그래서 were(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 댐 사업에 반대하는 많은 환경 운동가들이 건설 현장 근처에서 체포되었다.",
+   "source_rule": "a number of 복수 명사'는 '많은 ~'라는 뜻으로, 주어의 핵은 number가 아니라 복수 명사인 activists이다. 따라서 복수 동사인 were를 쓴다.",
+   "vocab": [
+    [
+     "activist",
+     "운동가"
+    ],
+    [
+     "dam",
+     "댐"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "Each psychological trauma in these patients {} itself in remarkably different ways.",
+   "options": [
+    "manifest",
+    "manifests"
+   ],
+   "answer": 1,
+   "concept": "every/each + 단수 명사",
+   "reasons": [
+    "each(각각의)는 여럿을 말하니까 복수 동사를 쓴다고 생각해요. 그래서 manifest(원형 manifest: 나타나다, 복수형) 형태가 답이라고 생각해요.",
+    "‘each(각각의) + 단수 명사’는 단수 취급해요. 그래서 manifests(원형 manifest: 나타나다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 환자들의 각 심리적 트라우마는 현저하게 다른 방식으로 나타난다.",
+   "source_rule": "주어로 쓰인 'each + 단수 명사'는 항상 단수 취급한다. 따라서 단수 동사인 manifests를 쓴다.",
+   "vocab": [
+    [
+     "trauma",
+     "트라우마"
+    ],
+    [
+     "manifest",
+     "나타나다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "Both artificial intelligence and blockchain technology {} the pinnacle of modern computing.",
+   "options": [
+    "represent",
+    "represents"
+   ],
+   "answer": 0,
+   "concept": "both A and B — 복수 동사",
+   "reasons": [
+    "‘both A and B’는 ‘A와 B 둘 다’라는 뜻이라서 항상 복수 취급해요. 그래서 represent(원형 represent: 나타내다, 복수형) 형태를 써요.",
+    "앞의 말(A)과 뒤의 말(B)이 각각 단수 모양이니까 단수 동사를 쓴다고 생각해요. 그래서 represents(원형 represent: 나타내다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "인공지능과 블록체인 기술 모두 현대 컴퓨팅의 정점을 나타낸다.",
+   "source_rule": "both A and B'는 'A와 B 둘 다'라는 뜻으로, 항상 복수 취급한다. 따라서 복수 동사인 represent를 쓴다.",
+   "vocab": [
+    [
+     "blockchain",
+     "블록체인"
+    ],
+    [
+     "pinnacle",
+     "정점"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "Analyzing complex historical documents {} an objective and critical mindset.",
+   "options": [
+    "require",
+    "requires"
+   ],
+   "answer": 1,
+   "concept": "동명사구 주어 — 단수 취급",
+   "reasons": [
+    "바로 앞에 있는 복수 명사에 맞춰 복수 동사를 쓴다고 생각해요. 그래서 require(원형 require: 요구하다, 복수형) 형태가 답이라고 생각해요.",
+    "Analyzing complex historical documents(복잡한 역사 문서를 분석하는 것)은 -ing로 시작하는 동명사구예요. 동명사구가 주어이면 하나의 일로 보아 단수 취급해서 requires(원형 require: 요구하다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "복잡한 역사 문서를 분석하는 것은 객관적이고 비판적인 사고방식을 요구한다.",
+   "source_rule": "동명사구(V-ing)가 주어로 쓰일 때는 항상 단수 취급한다. 따라서 단수 동사인 requires를 쓴다.",
+   "vocab": [
+    [
+     "analyze",
+     "분석하다"
+    ],
+    [
+     "objective",
+     "객관적인"
+    ]
+   ]
+  }
+ ]
+}

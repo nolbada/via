@@ -1,0 +1,960 @@
+{
+ "topic": "대명사의 수와 쓰임",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The girls have a deep secret, but they didn't tell {} to anyone.",
+   "options": [
+    "it",
+    "them"
+   ],
+   "answer": 0,
+   "concept": "대명사 — 가리키는 말의 수",
+   "reasons": [
+    "대명사가 가리키는 말은 a deep secret(깊은 비밀)이에요. 이 말은 단수(하나)라서 it(그것) 형태를 써요.",
+    "대명사는 문장에 나온 the girls(그 소녀들)의 수에 맞춰야 한다고 생각해요. 그래서 them(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "소녀들은 깊은 비밀을 가지고 있지만, 그들은 그것을 아무에게도 말하지 않았다.",
+   "source_rule": "지칭하는 대상이 단수 명사인 a deep secret이므로, 목적격 단수 대명사 it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "deep",
+     "깊은"
+    ],
+    [
+     "secret",
+     "비밀"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The rules for recycling in this city are stricter than {} in my town.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 this city(이 도시)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The rules(규칙들)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 도시의 재활용 규칙들은 우리 동네의 규칙들보다 더 엄격하다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The rules의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycling",
+     "재활용"
+    ],
+    [
+     "strict",
+     "엄격한"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "The old king made {} a rule to visit the castle.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "concept": "가목적어 it",
+   "reasons": [
+    "made(원형 make: 삼다) 뒤에 나온 to visit the castle(그 성을 방문하는 것)이 진짜 목적어예요. 이 긴 말 대신 가짜 목적어 it(그것)을 앞에 둬요. 그래서 it(그것)을 써요.",
+    "that(그것)이 '그것'이라는 뜻으로 더 또렷하게 가리켜 준다고 보고, 목적어 자리에는 that을 써야 한다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "늙은 왕은 그 성을 방문하는 것을 규칙으로 삼았다.",
+   "source_rule": "동사 made의 가목적어 자리이므로, it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "castle",
+     "성"
+    ],
+    [
+     "rule",
+     "규칙"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The price of the expensive cars is higher than {} of the small house.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 the expensive cars(비싼 자동차들)의 수에 맞춰야 한다고 생각해요. 그래서 it(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The price(가격)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 단수(하나)라서 that(그것) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "비싼 자동차들의 가격이 작은 집의 가격보다 더 높다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 단수 명사인 The price의 반복을 피하는 지칭 표현이므로, 단수 대명사 that이 어법상 적절하다.",
+   "vocab": [
+    [
+     "price",
+     "가격"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The principal decided that the school buses should change {} colors.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 1,
+   "concept": "소유격 — its vs their",
+   "reasons": [
+    "문장에 나온 The principal(교장 선생님)의 수에 맞춰야 한다고 생각해요. 그래서 its(그것의) 형태가 답이라고 생각해요.",
+    "소유격은 가리키는 말 the school buses(학교 버스들)의 수에 맞춰요. 이 말은 복수(여러 개)라서 their(그것들의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "교장 선생님은 학교 버스들이 색깔을 바꿔야 한다고 결정했다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 the school buses이므로, 소유격 복수 대명사 their가 어법상 적절하다.",
+   "vocab": [
+    [
+     "principal",
+     "교장 선생님"
+    ],
+    [
+     "decide",
+     "결정하다"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The students studied the bright moon and drew a picture of {}.",
+   "options": [
+    "it",
+    "them"
+   ],
+   "answer": 0,
+   "concept": "대명사 — 가리키는 말의 수",
+   "reasons": [
+    "대명사가 가리키는 말은 the bright moon(밝은 달)이에요. 이 말은 단수(하나)라서 it(그것) 형태를 써요.",
+    "대명사는 문장에 나온 the students(그 학생들)의 수에 맞춰야 한다고 생각해요. 그래서 them(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "학생들은 밝은 달을 연구했고 그것의 그림을 그렸다.",
+   "source_rule": "지칭하는 대상이 단수 명사인 the bright moon이므로, 목적격 단수 대명사 it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "moon",
+     "달"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The speed of these computers is higher than {} of the old one.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 0,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "앞에 나온 The speed(속도)를 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 단수(하나)라서 that(그것) 형태를 써요.",
+    "바로 앞에 있는 these computers(이 컴퓨터들)의 수에 맞춰야 한다고 생각해요. 그래서 those(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 컴퓨터들의 속도는 낡은 것의 속도보다 더 높다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 단수 명사인 The speed의 반복을 피하는 지칭 표현이므로, 단수 대명사 that이 어법상 적절하다.",
+   "vocab": [
+    [
+     "speed",
+     "속도"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "The artist was sad because the old paintings lost {} bright colors.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 1,
+   "concept": "소유격 — its vs their",
+   "reasons": [
+    "문장에 나온 The artist(화가)의 수에 맞춰야 한다고 생각해요. 그래서 its(그것의) 형태가 답이라고 생각해요.",
+    "소유격은 가리키는 말 the old paintings(오래된 그림들)의 수에 맞춰요. 이 말은 복수(여러 개)라서 their(그것들의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "오래된 그림들이 밝은 색채를 잃었기 때문에 화가는 슬펐다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 the old paintings이므로, 소유격 복수 대명사 their가 어법상 적절하다.",
+   "vocab": [
+    [
+     "lose",
+     "잃다"
+    ],
+    [
+     "bright",
+     "밝은"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The students in Class A are taller than {} in Class B.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 Class A(A반)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The students(학생들)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "A반 학생들이 B반 학생들보다 더 크다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The students의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 10,
+   "sentence": "The fisherman was excited because the clear rivers showed {} colorful fish.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 1,
+   "concept": "소유격 — its vs their",
+   "reasons": [
+    "문장에 나온 The fisherman(어부)의 수에 맞춰야 한다고 생각해요. 그래서 its(그것의) 형태가 답이라고 생각해요.",
+    "소유격은 가리키는 말 the clear rivers(맑은 강들)의 수에 맞춰요. 이 말은 복수(여러 개)라서 their(그것들의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "어부는 맑은 강들이 형형색색의 물고기들을 보여주었기 때문에 신이 났다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 the clear rivers이므로, 소유격 복수 대명사 their가 어법상 적절하다.",
+   "vocab": [
+    [
+     "fisherman",
+     "어부"
+    ],
+    [
+     "colorful",
+     "형형색색의"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "The doctor thought {} necessary to take a rest.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "concept": "가목적어 it",
+   "reasons": [
+    "thought(원형 think: 생각하다) 뒤에 나온 to take a rest(휴식을 취하는 것)이 진짜 목적어예요. 이 긴 말 대신 가짜 목적어 it(그것)을 앞에 둬요. 그래서 it(그것)을 써요.",
+    "that(그것)이 '그것'이라는 뜻으로 더 또렷하게 가리켜 준다고 보고, 목적어 자리에는 that을 써야 한다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "의사는 휴식을 취하는 것이 필요하다고 생각했다.",
+   "source_rule": "동사 thought의 가목적어 자리이므로, it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "necessary",
+     "필요한"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The sick children noticed that the sweet medicine lost {} taste quickly.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 0,
+   "concept": "소유격 — its vs their",
+   "reasons": [
+    "소유격은 가리키는 말 the sweet medicine(달콤한 약)의 수에 맞춰요. 이 말은 단수(하나)라서 its(그것의) 형태를 써요.",
+    "문장에 나온 The sick children(아픈 아이들)의 수에 맞춰야 한다고 생각해요. 그래서 their(그것들의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "아픈 아이들은 달콤한 약이 맛을 빨리 잃은 것을 알아차렸다.",
+   "source_rule": "지칭하는 대상이 단수 명사인 the sweet medicine이므로, 소유격 단수 대명사 its가 어법상 적절하다.",
+   "vocab": [
+    [
+     "notice",
+     "알아차리다"
+    ],
+    [
+     "taste",
+     "맛"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The young girl found {} fun to draw a picture.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "concept": "가목적어 it",
+   "reasons": [
+    "found(원형 find: 알게 되다) 뒤에 나온 to draw a picture(그림을 그리는 것)이 진짜 목적어예요. 이 긴 말 대신 가짜 목적어 it(그것)을 앞에 둬요. 그래서 it(그것)을 써요.",
+    "that(그것)이 '그것'이라는 뜻으로 더 또렷하게 가리켜 준다고 보고, 목적어 자리에는 that을 써야 한다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "어린 소녀는 그림을 그리는 것이 재미있다는 것을 알았다.",
+   "source_rule": "동사 found의 가목적어 자리이므로, it이 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 14,
+   "sentence": "The readers loved the new poem, so the library bought {}.",
+   "options": [
+    "it",
+    "them"
+   ],
+   "answer": 0,
+   "concept": "대명사 — 가리키는 말의 수",
+   "reasons": [
+    "대명사가 가리키는 말은 the new poem(새 시)예요. 이 말은 단수(하나)라서 it(그것) 형태를 써요.",
+    "대명사는 문장에 나온 the readers(독자들)의 수에 맞춰야 한다고 생각해요. 그래서 them(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "독자들이 새 시를 좋아해서 도서관은 그것을 구매했다.",
+   "source_rule": "지칭하는 대상이 단수 명사인 the new poem이므로, 목적격 단수 대명사 it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "poem",
+     "시"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "The rich man bought expensive cars and gave {} to his sons.",
+   "options": [
+    "it",
+    "them"
+   ],
+   "answer": 1,
+   "concept": "대명사 — 가리키는 말의 수",
+   "reasons": [
+    "대명사는 문장에 나온 the rich man(그 부자)의 수에 맞춰야 한다고 생각해요. 그래서 it(그것) 형태가 답이라고 생각해요.",
+    "대명사가 가리키는 말은 expensive cars(비싼 자동차들)이에요. 이 말은 복수(여러 개)라서 them(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "부자는 비싼 자동차들을 샀고 그것들을 아들들에게 주었다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 expensive cars이므로, 목적격 복수 대명사 them이 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 16,
+   "sentence": "The girl bought plastic bottles and recycled {}.",
+   "options": [
+    "it",
+    "them"
+   ],
+   "answer": 1,
+   "concept": "대명사 — 가리키는 말의 수",
+   "reasons": [
+    "대명사는 문장에 나온 the girl(그 소녀)의 수에 맞춰야 한다고 생각해요. 그래서 it(그것) 형태가 답이라고 생각해요.",
+    "대명사가 가리키는 말은 plastic bottles(플라스틱 병들)이에요. 이 말은 복수(여러 개)라서 them(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "소녀는 플라스틱 병들을 샀고 그것들을 재활용했다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 plastic bottles이므로, 목적격 복수 대명사 them이 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycle",
+     "재활용하다"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The average score of the math tests is higher than {} of the English test.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 0,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "앞에 나온 The average score(평균 점수)를 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 단수(하나)라서 that(그것) 형태를 써요.",
+    "바로 앞에 있는 the math tests(수학 시험들)의 수에 맞춰야 한다고 생각해요. 그래서 those(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수학 시험들의 평균 점수가 영어 시험의 평균 점수보다 더 높다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 단수 명사인 The average score의 반복을 피하는 지칭 표현이므로, 단수 대명사 that이 어법상 적절하다.",
+   "vocab": [
+    [
+     "average",
+     "평균의"
+    ],
+    [
+     "score",
+     "점수"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "The scientist watched as the new machines changed {} shapes in the hot water.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 1,
+   "concept": "소유격 — its vs their",
+   "reasons": [
+    "문장에 나온 The scientist(과학자)의 수에 맞춰야 한다고 생각해요. 그래서 its(그것의) 형태가 답이라고 생각해요.",
+    "소유격은 가리키는 말 the new machines(새 기계들)의 수에 맞춰요. 이 말은 복수(여러 개)라서 their(그것들의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "과학자는 새 기계들이 뜨거운 물 속에서 모양을 바꾸는 것을 지켜보았다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 the new machines이므로, 소유격 복수 대명사 their가 어법상 적절하다.",
+   "vocab": [
+    [
+     "shape",
+     "모양"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "The hacker stole the secret files, so the police are looking for {}.",
+   "options": [
+    "it",
+    "them"
+   ],
+   "answer": 1,
+   "concept": "대명사 — 가리키는 말의 수",
+   "reasons": [
+    "대명사는 문장에 나온 the hacker(그 해커)의 수에 맞춰야 한다고 생각해요. 그래서 it(그것) 형태가 답이라고 생각해요.",
+    "대명사가 가리키는 말은 the secret files(비밀 파일들)이에요. 이 말은 복수(여러 개)라서 them(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "해커가 비밀 파일들을 훔쳐서 경찰이 그것들을 찾고 있다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 the secret files이므로, 목적격 복수 대명사 them이 어법상 적절하다.",
+   "vocab": [
+    [
+     "hacker",
+     "해커"
+    ],
+    [
+     "steal",
+     "훔치다"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The rules of soccer are easier than {} of baseball.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 soccer(축구)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The rules(규칙들)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "축구의 규칙들은 야구의 규칙들보다 더 쉽다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The rules의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 21,
+   "sentence": "The boy likes the new basketballs, so he bought {}.",
+   "options": [
+    "it",
+    "them"
+   ],
+   "answer": 1,
+   "concept": "대명사 — 가리키는 말의 수",
+   "reasons": [
+    "대명사는 문장에 나온 the boy(그 소년)의 수에 맞춰야 한다고 생각해요. 그래서 it(그것) 형태가 답이라고 생각해요.",
+    "대명사가 가리키는 말은 the new basketballs(새 농구공들)이에요. 이 말은 복수(여러 개)라서 them(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "소년은 새 농구공을 좋아해서 그것들을 샀다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 the new basketballs이므로, 목적격 복수 대명사 them이 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 22,
+   "sentence": "The boys found an old map, but they soon lost {}.",
+   "options": [
+    "it",
+    "them"
+   ],
+   "answer": 0,
+   "concept": "대명사 — 가리키는 말의 수",
+   "reasons": [
+    "대명사가 가리키는 말은 an old map(오래된 지도)예요. 이 말은 단수(하나)라서 it(그것) 형태를 써요.",
+    "대명사는 문장에 나온 the boys(그 소년들)의 수에 맞춰야 한다고 생각해요. 그래서 them(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "소년들은 오래된 지도를 찾았지만, 그들은 곧 그것을 잃어버렸다.",
+   "source_rule": "지칭하는 대상이 단수 명사인 an old map이므로, 목적격 단수 대명사 it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "map",
+     "지도"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The laws of this country are older than {} of my country.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 this country(이 나라)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The laws(법들)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 나라의 법들은 우리나라의 법들보다 더 오래되었다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The laws의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": [
+    [
+     "law",
+     "법"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The calories of this apple are lower than {} of the banana.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 this apple(이 사과)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The calories(칼로리)를 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 사과의 칼로리는 바나나의 칼로리보다 더 낮다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The calories의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": [
+    [
+     "calorie",
+     "칼로리"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The weather in these mountains is nicer than {} in the city.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 these mountains(이 산들)의 수에 맞춰야 한다고 생각해요. 그래서 it(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The weather(날씨)를 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 단수(하나)라서 that(그것) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 산들의 날씨는 도시의 날씨보다 더 좋다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 단수 명사인 The weather의 반복을 피하는 지칭 표현이므로, 단수 대명사 that이 어법상 적절하다.",
+   "vocab": [
+    [
+     "weather",
+     "날씨"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "The vitamins in this fruit are better than {} in the pill.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 this fruit(이 과일)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The vitamins(비타민들)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 과일에 있는 비타민들은 알약에 있는 비타민들보다 더 좋다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The vitamins의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": [
+    [
+     "vitamin",
+     "비타민"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The design of these websites is better than {} of the old website.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 0,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "앞에 나온 The design(디자인)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 단수(하나)라서 that(그것) 형태를 써요.",
+    "바로 앞에 있는 these websites(이 웹사이트들)의 수에 맞춰야 한다고 생각해요. 그래서 those(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 웹사이트들의 디자인은 그 오래된 웹사이트의 디자인보다 더 낫다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 단수 명사인 The design의 반복을 피하는 지칭 표현이므로, 단수 대명사 that이 어법상 적절하다.",
+   "vocab": [
+    [
+     "design",
+     "디자인"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "The citizens were proud because the ancient city preserved {} walls perfectly.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 0,
+   "concept": "소유격 — its vs their",
+   "reasons": [
+    "소유격은 가리키는 말 the ancient city(고대 도시)의 수에 맞춰요. 이 말은 단수(하나)라서 its(그것의) 형태를 써요.",
+    "문장에 나온 The citizens(시민들)의 수에 맞춰야 한다고 생각해요. 그래서 their(그것들의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시민들은 그 고대 도시가 성벽을 완벽하게 보존했기 때문에 자랑스러워했다.",
+   "source_rule": "지칭하는 대상이 단수 명사인 the ancient city이므로, 소유격 단수 대명사 its가 어법상 적절하다.",
+   "vocab": [
+    [
+     "citizen",
+     "시민"
+    ],
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "preserve",
+     "보존하다"
+    ],
+    [
+     "wall",
+     "성벽"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "He noticed that the new smartphone updated {} software yesterday.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 0,
+   "concept": "소유격 — its vs their",
+   "reasons": [
+    "소유격은 가리키는 말 the new smartphone(새 스마트폰)의 수에 맞춰요. 이 말은 단수(하나)라서 its(그것의) 형태를 써요.",
+    "소프트웨어는 여러 프로그램이 모인 것이라 여러 개로 봐야 한다고 생각해요. 그래서 their(그것들의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 새 스마트폰이 어제 소프트웨어를 업데이트한 것을 알아차렸다.",
+   "source_rule": "지칭하는 대상이 단수 명사인 the new smartphone이므로, 소유격 단수 대명사 its가 어법상 적절하다.",
+   "vocab": [
+    [
+     "update",
+     "업데이트하다"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The custom of this town is different from {} of other towns.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 0,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "앞에 나온 The custom(풍습)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 단수(하나)라서 that(그것) 형태를 써요.",
+    "바로 앞에 있는 other towns(다른 마을들)의 수에 맞춰야 한다고 생각해요. 그래서 those(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 마을의 풍습은 다른 마을들의 풍습과 다르다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 단수 명사인 The custom의 반복을 피하는 지칭 표현이므로, 단수 대명사 that이 어법상 적절하다.",
+   "vocab": [
+    [
+     "custom",
+     "풍습"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The size of these trees is smaller than {} of the park's trees.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 0,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "앞에 나온 The size(크기)를 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 단수(하나)라서 that(그것) 형태를 써요.",
+    "바로 앞에 있는 these trees(이 나무들)의 수에 맞춰야 한다고 생각해요. 그래서 those(그것들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 나무들의 크기는 공원 나무들의 크기보다 더 작다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 단수 명사인 The size의 반복을 피하는 지칭 표현이므로, 단수 대명사 that이 어법상 적절하다.",
+   "vocab": [
+    [
+     "size",
+     "크기"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The victim cried because the bad rumors spread and {} origin was unknown.",
+   "options": [
+    "its",
+    "their"
+   ],
+   "answer": 1,
+   "concept": "소유격 — its vs their",
+   "reasons": [
+    "문장에 나온 The victim(피해자)의 수에 맞춰야 한다고 생각해요. 그래서 its(그것의) 형태가 답이라고 생각해요.",
+    "소유격은 가리키는 말 the bad rumors(나쁜 소문들)의 수에 맞춰요. 이 말은 복수(여러 개)라서 their(그것들의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "피해자는 나쁜 소문들이 퍼지고 그 출처를 알 수 없었기 때문에 울었다.",
+   "source_rule": "지칭하는 대상이 복수 명사인 the bad rumors이므로, 소유격 복수 대명사 their가 어법상 적절하다.",
+   "vocab": [
+    [
+     "victim",
+     "피해자"
+    ],
+    [
+     "rumor",
+     "소문"
+    ],
+    [
+     "origin",
+     "출처"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "The soccer coach makes {} a rule to run every morning.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "concept": "가목적어 it",
+   "reasons": [
+    "makes(원형 make: 삼다) 뒤에 나온 to run every morning(매일 아침 달리는 것)이 진짜 목적어예요. 이 긴 말 대신 가짜 목적어 it(그것)을 앞에 둬요. 그래서 it(그것)을 써요.",
+    "that(그것)이 '그것'이라는 뜻으로 더 또렷하게 가리켜 준다고 보고, 목적어 자리에는 that을 써야 한다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "축구 코치는 매일 아침 달리는 것을 규칙으로 삼는다.",
+   "source_rule": "동사 makes의 가목적어 자리이므로, it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "coach",
+     "코치"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The cells of a plant are different from {} of an animal.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 a plant(식물)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The cells(세포들)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "식물의 세포들은 동물의 세포들과 다르다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The cells의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cell",
+     "세포"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The feelings of a child are simpler than {} of an adult.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 a child(아이)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The feelings(감정들)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "아이의 감정들은 어른의 감정들보다 더 단순하다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The feelings의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": [
+    [
+     "feeling",
+     "감정"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The kind boy considered {} nice to help his friends.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "concept": "가목적어 it",
+   "reasons": [
+    "considered(원형 consider: 여기다) 뒤에 나온 to help his friends(친구들을 돕는 것)이 진짜 목적어예요. 이 긴 말 대신 가짜 목적어 it(그것)을 앞에 둬요. 그래서 it(그것)을 써요.",
+    "that(그것)이 '그것'이라는 뜻으로 더 또렷하게 가리켜 준다고 보고, 목적어 자리에는 that을 써야 한다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "친절한 소년은 친구들을 돕는 것이 훌륭하다고 여겼다.",
+   "source_rule": "동사 considered의 가목적어 자리이므로, it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "consider",
+     "여기다"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The strict teacher thought {} important to read many books.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "concept": "가목적어 it",
+   "reasons": [
+    "thought(원형 think: 생각하다) 뒤에 나온 to read many books(책을 많이 읽는 것)이 진짜 목적어예요. 이 긴 말 대신 가짜 목적어 it(그것)을 앞에 둬요. 그래서 it(그것)을 써요.",
+    "that(그것)이 '그것'이라는 뜻으로 더 또렷하게 가리켜 준다고 보고, 목적어 자리에는 that을 써야 한다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "엄격한 선생님은 책을 많이 읽는 것이 중요하다고 생각했다.",
+   "source_rule": "동사 thought의 가목적어 자리이므로, it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "strict",
+     "엄격한"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The scientist found {} difficult to understand the chemical reaction.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "concept": "가목적어 it",
+   "reasons": [
+    "found(원형 find: 알게 되다) 뒤에 나온 to understand the chemical reaction(그 화학 반응을 이해하는 것)이 진짜 목적어예요. 이 긴 말 대신 가짜 목적어 it(그것)을 앞에 둬요. 그래서 it(그것)을 써요.",
+    "that(그것)이 '그것'이라는 뜻으로 더 또렷하게 가리켜 준다고 보고, 목적어 자리에는 that을 써야 한다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "과학자는 그 화학 반응을 이해하는 것이 어렵다는 것을 알았다.",
+   "source_rule": "동사 found의 가목적어 자리이므로, it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "chemical",
+     "화학의"
+    ],
+    [
+     "reaction",
+     "반응"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "The stories in the book are funnier than {} in the movie.",
+   "options": [
+    "that",
+    "those"
+   ],
+   "answer": 1,
+   "concept": "that / those — 반복 피하기",
+   "reasons": [
+    "바로 앞에 있는 the book(그 책)의 수에 맞춰야 한다고 생각해요. 그래서 that(그것) 형태가 답이라고 생각해요.",
+    "앞에 나온 The stories(이야기들)을 반복하지 않으려고 대신 쓰는 말이에요. 이 말은 복수(여러 개)라서 those(그것들) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 책의 이야기들이 영화의 이야기들보다 더 재미있다.",
+   "source_rule": "뒤에 오는 전치사구의 수식을 받으며 앞에 나온 복수 명사인 The stories의 반복을 피하는 지칭 표현이므로, 복수 대명사 those가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 40,
+   "sentence": "The mayor made {} a goal to build a new park.",
+   "options": [
+    "it",
+    "that"
+   ],
+   "answer": 0,
+   "concept": "가목적어 it",
+   "reasons": [
+    "made(원형 make: 삼다) 뒤에 나온 to build a new park(새 공원을 짓는 것)이 진짜 목적어예요. 이 긴 말 대신 가짜 목적어 it(그것)을 앞에 둬요. 그래서 it(그것)을 써요.",
+    "that(그것)이 '그것'이라는 뜻으로 더 또렷하게 가리켜 준다고 보고, 목적어 자리에는 that을 써야 한다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시장은 새 공원을 짓는 것을 목표로 삼았다.",
+   "source_rule": "동사 made의 가목적어 자리이므로, it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "mayor",
+     "시장"
+    ],
+    [
+     "goal",
+     "목표"
+    ]
+   ]
+  }
+ ]
+}

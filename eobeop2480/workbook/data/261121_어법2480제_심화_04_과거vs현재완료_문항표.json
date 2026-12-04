@@ -1,0 +1,1126 @@
+{
+ "topic": "과거시제 vs 현재완료시제",
+ "level": "심화",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "Since the actor was ill, the theater manager with a calm voice {} all the tickets two days ago.",
+   "options": [
+    "refunded",
+    "has refunded"
+   ],
+   "answer": 0,
+   "concept": "Since절(이유)과 주절의 과거 시점",
+   "kind": "reason",
+   "reasons": [
+    "문장 앞의 Since(~이므로)는 이유를 나타내는 말이라서 시간과 상관없어요. 주절의 ‘two days ago(이틀 전에)’ 표현이 이미 지나간 때를 콕 집어 말하니까 refunded(원형 refund: 환불해 주다, 과거형) 형태를 써요.",
+    "문장 앞에 Since(~이므로)가 있으면 ‘~부터’ 뜻이니까 현재완료를 쓴다고 생각해요. 그래서 has refunded(원형 refund: 환불해 주다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "배우가 아팠기 때문에, 차분한 목소리의 극장 매니저는 이틀 전에 모든 표를 환불해 주었다.",
+   "source_rule": "주절에 명백한 과거 시점을 나타내는 부사구 'two days ago'가 있으므로, 과거형 refunded가 어법상 적절하다. (이유를 나타내는 접속사 Since절과 무관함)",
+   "vocab": [
+    [
+     "refund",
+     "환불해 주다"
+    ],
+    [
+     "two days ago",
+     "이틀 전에"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "Last Thursday, the board of the shipping company {} the merger plan.",
+   "options": [
+    "approved",
+    "has approved"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘Last Thursday(지난 목요일)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 approved(원형 approve: 승인하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has approved(원형 approve: 승인하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "지난 목요일에, 해운 회사의 이사회는 합병 계획을 승인했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'Last Thursday'가 있으므로, 과거형 approved가 어법상 적절하다.",
+   "vocab": [
+    [
+     "approve",
+     "승인하다"
+    ],
+    [
+     "Last Thursday",
+     "지난 목요일"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "Since 2021, the investment group from the northern district {} the historic hotel.",
+   "options": [
+    "owned",
+    "has owned"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 owned(원형 own: 소유하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since 2021(2021년부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has owned(원형 own: 소유하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "2021년부터, 북부 지구의 투자 회사는 그 유서 깊은 호텔을 소유해 오고 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since 2021'이 있으므로, 현재완료 has owned가 어법상 적절하다.",
+   "vocab": [
+    [
+     "own",
+     "소유하다"
+    ],
+    [
+     "Since 2021",
+     "2021년부터"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "From 1995 until 1999, the rock band from the small port city {} across three continents.",
+   "options": [
+    "toured",
+    "has toured"
+   ],
+   "answer": 0,
+   "concept": "끝난 과거의 기간 — 과거형",
+   "kind": "period",
+   "reasons": [
+    "‘From 1995 until 1999(1995년부터 1999년까지)’ 표현은 이미 끝나 버린 과거의 기간이에요. 지금은 이어지지 않으니 과거형을 써서 toured(원형 tour: 순회공연하다, 과거형) 형태를 써요.",
+    "기간을 말하는 표현이 나오면 늘 현재완료를 쓴다고 생각해요. 그래서 has toured(원형 tour: 순회공연하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "1995년부터 1999년까지, 작은 항구 도시 출신의 그 록 밴드는 세 대륙을 순회공연했다.",
+   "source_rule": "문두에 끝난 과거의 기간을 나타내는 'From 1995 until 1999'가 있으므로, 과거형 toured가 어법상 적절하다.",
+   "vocab": [
+    [
+     "tour",
+     "순회공연하다"
+    ],
+    [
+     "From 1995 until 1999",
+     "1995년부터 1999년까지"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "From 2008 until 2011, the struggling airline with aging planes {} its routes every year.",
+   "options": [
+    "reduced",
+    "has reduced"
+   ],
+   "answer": 0,
+   "concept": "끝난 과거의 기간 — 과거형",
+   "kind": "period",
+   "reasons": [
+    "‘From 2008 until 2011(2008년부터 2011년까지)’ 표현은 이미 끝나 버린 과거의 기간이에요. 지금은 이어지지 않으니 과거형을 써서 reduced(원형 reduce: 줄이다, 과거형) 형태를 써요.",
+    "기간을 말하는 표현이 나오면 늘 현재완료를 쓴다고 생각해요. 그래서 has reduced(원형 reduce: 줄이다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "2008년부터 2011년까지, 노후 기체를 보유한 그 어려운 항공사는 매년 노선을 줄였다.",
+   "source_rule": "문두에 끝난 과거의 기간을 나타내는 'From 2008 until 2011'이 있으므로, 과거형 reduced가 어법상 적절하다.",
+   "vocab": [
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "From 2008 until 2011",
+     "2008년부터 2011년까지"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "Since the storm was approaching, the fishing boats near the harbor {} to the dock five days ago.",
+   "options": [
+    "returned",
+    "have returned"
+   ],
+   "answer": 0,
+   "concept": "Since절(이유)과 주절의 과거 시점",
+   "kind": "reason",
+   "reasons": [
+    "문장 앞의 Since(~이므로)는 이유를 나타내는 말이라서 시간과 상관없어요. 주절의 ‘five days ago(5일 전에)’ 표현이 이미 지나간 때를 콕 집어 말하니까 returned(원형 return: 돌아오다, 과거형) 형태를 써요.",
+    "문장 앞에 Since(~이므로)가 있으면 ‘~부터’ 뜻이니까 현재완료를 쓴다고 생각해요. 그래서 have returned(원형 return: 돌아오다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "폭풍이 다가오고 있었기 때문에, 항구 근처의 어선들은 5일 전에 부두로 돌아왔다.",
+   "source_rule": "주절에 명백한 과거 시점을 나타내는 부사구 'five days ago'가 있으므로, 과거형 returned가 어법상 적절하다. (이유를 나타내는 접속사 Since절과 무관함)",
+   "vocab": [
+    [
+     "return",
+     "돌아오다"
+    ],
+    [
+     "five days ago",
+     "5일 전에"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "Since 2009, the marine biologist at the coastal institute {} on coral restoration.",
+   "options": [
+    "worked",
+    "has worked"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 worked(원형 work: 일하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since 2009(2009년부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has worked(원형 work: 일하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "2009년부터, 해안 연구소의 해양 생물학자는 산호 복원 연구를 해 오고 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since 2009'가 있으므로, 현재완료 has worked가 어법상 적절하다.",
+   "vocab": [
+    [
+     "work",
+     "일하다"
+    ],
+    [
+     "Since 2009",
+     "2009년부터"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "In 2022, the national library of the capital city {} its oldest records.",
+   "options": [
+    "digitized",
+    "has digitized"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘In 2022(2022년에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 digitized(원형 digitize: 디지털화하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has digitized(원형 digitize: 디지털화하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "2022년에, 수도의 국립 도서관은 가장 오래된 기록물들을 디지털화했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'In 2022'가 있으므로, 과거형 digitized가 어법상 적절하다.",
+   "vocab": [
+    [
+     "digitize",
+     "디지털화하다"
+    ],
+    [
+     "In 2022",
+     "2022년에"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "From 1962 until 1970, the textile factory near the river {} most of the villagers.",
+   "options": [
+    "employed",
+    "has employed"
+   ],
+   "answer": 0,
+   "concept": "끝난 과거의 기간 — 과거형",
+   "kind": "period",
+   "reasons": [
+    "‘From 1962 until 1970(1962년부터 1970년까지)’ 표현은 이미 끝나 버린 과거의 기간이에요. 지금은 이어지지 않으니 과거형을 써서 employed(원형 employ: 고용하다, 과거형) 형태를 써요.",
+    "기간을 말하는 표현이 나오면 늘 현재완료를 쓴다고 생각해요. 그래서 has employed(원형 employ: 고용하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "1962년부터 1970년까지, 강 근처의 방직 공장은 마을 사람 대부분을 고용했다.",
+   "source_rule": "문두에 끝난 과거의 기간을 나타내는 'From 1962 until 1970'이 있으므로, 과거형 employed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "employ",
+     "고용하다"
+    ],
+    [
+     "From 1962 until 1970",
+     "1962년부터 1970년까지"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "In 1953, the daring climbers of the British expedition {} the highest peak.",
+   "options": [
+    "conquered",
+    "have conquered"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘In 1953(1953년에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 conquered(원형 conquer: 정복하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 have conquered(원형 conquer: 정복하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "1953년에, 영국 원정대의 대담한 등반가들은 최고봉을 정복했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'In 1953'이 있으므로, 과거형 conquered가 어법상 적절하다.",
+   "vocab": [
+    [
+     "conquer",
+     "정복하다"
+    ],
+    [
+     "In 1953",
+     "1953년에"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "In 2006, the astronomers at the international observatory {} a distant dwarf planet.",
+   "options": [
+    "identified",
+    "have identified"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘In 2006(2006년에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 identified(원형 identify: 식별하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 have identified(원형 identify: 식별하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "2006년에, 국제 천문대의 천문학자들은 멀리 있는 왜소 행성을 식별했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'In 2006'이 있으므로, 과거형 identified가 어법상 적절하다.",
+   "vocab": [
+    [
+     "identify",
+     "식별하다"
+    ],
+    [
+     "In 2006",
+     "2006년에"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "For the past eight months, the young entrepreneur from the design school {} an online store, and she still runs the store.",
+   "options": [
+    "ran",
+    "has run"
+   ],
+   "answer": 1,
+   "concept": "For + 기간 + still — 현재완료",
+   "kind": "forstill",
+   "reasons": [
+    "기간이 이미 지나간 일이니까 과거형을 쓴다고 생각해요. 그래서 ran(원형 run: 운영하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘For the past eight months(지난 8개월 동안)’ 표현은 과거부터 지금까지 이어진 기간이고, 뒤에 still(지금도)가 나와서 지금도 계속돼요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has run(원형 run: 운영하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 8개월 동안 디자인 학교 출신의 젊은 기업가는 온라인 상점을 운영해 왔고, 지금도 그 상점을 운영하고 있다.",
+   "source_rule": "과거부터 현재까지의 기간을 나타내는 For the past eight months가 있고 뒤에 지금까지 상점을 운영하고 있다는 내용의 절(and she still runs...)이 이어지므로, 현재완료 has run이 어법상 적절하다.",
+   "vocab": [
+    [
+     "run",
+     "운영하다"
+    ],
+    [
+     "For the past eight months",
+     "지난 8개월 동안"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "Since last autumn, the young violinist from the national academy {} at the royal concert hall every weekend.",
+   "options": [
+    "performed",
+    "has performed"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 performed(원형 perform: 연주하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since last autumn(지난가을부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has performed(원형 perform: 연주하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난가을부터, 국립 아카데미 출신의 젊은 바이올리니스트는 주말마다 왕실 음악회장에서 연주해 오고 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since last autumn'이 있으므로, 현재완료 has performed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "perform",
+     "연주하다"
+    ],
+    [
+     "Since last autumn",
+     "지난가을부터"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "Since the demand was falling, the toy factory in the suburbs {} its prices last April.",
+   "options": [
+    "lowered",
+    "has lowered"
+   ],
+   "answer": 0,
+   "concept": "Since절(이유)과 주절의 과거 시점",
+   "kind": "reason",
+   "reasons": [
+    "문장 앞의 Since(~이므로)는 이유를 나타내는 말이라서 시간과 상관없어요. 주절의 ‘last April(지난 4월에)’ 표현이 이미 지나간 때를 콕 집어 말하니까 lowered(원형 lower: 낮추다, 과거형) 형태를 써요.",
+    "문장 앞에 Since(~이므로)가 있으면 ‘~부터’ 뜻이니까 현재완료를 쓴다고 생각해요. 그래서 has lowered(원형 lower: 낮추다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수요가 줄고 있었기 때문에, 교외의 장난감 공장은 지난 4월에 가격을 내렸다.",
+   "source_rule": "주절에 명백한 과거 시점을 나타내는 부사구 'last April'이 있으므로, 과거형 lowered가 어법상 적절하다. (이유를 나타내는 접속사 Since절과 무관함)",
+   "vocab": [
+    [
+     "lower",
+     "낮추다"
+    ],
+    [
+     "last April",
+     "지난 4월에"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "From last January until last April, the wildlife photographers in the frozen valley {} the wolf pack.",
+   "options": [
+    "tracked",
+    "have tracked"
+   ],
+   "answer": 0,
+   "concept": "끝난 과거의 기간 — 과거형",
+   "kind": "period",
+   "reasons": [
+    "‘From last January until last April(지난 1월부터 지난 4월까지)’ 표현은 이미 끝나 버린 과거의 기간이에요. 지금은 이어지지 않으니 과거형을 써서 tracked(원형 track: 추적하다, 과거형) 형태를 써요.",
+    "기간을 말하는 표현이 나오면 늘 현재완료를 쓴다고 생각해요. 그래서 have tracked(원형 track: 추적하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "지난 1월부터 지난 4월까지 얼어붙은 계곡의 야생동물 사진작가들은 늑대 무리를 추적했다.",
+   "source_rule": "문두에 명백한 과거의 기간을 나타내는 'From last January until last April'이 있으므로, 과거형 tracked가 어법상 적절하다.",
+   "vocab": [
+    [
+     "track",
+     "추적하다"
+    ],
+    [
+     "From last January until last April",
+     "지난 1월부터 지난 4월까지"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "Four days ago, the night guard at the jewelry store {} a strange noise.",
+   "options": [
+    "reported",
+    "has reported"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘Four days ago(4일 전에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 reported(원형 report: 신고하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has reported(원형 report: 신고하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "4일 전에, 보석 가게의 야간 경비원은 이상한 소리를 신고했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'Four days ago'가 있으므로, 과거형 reported가 어법상 적절하다.",
+   "vocab": [
+    [
+     "report",
+     "신고하다"
+    ],
+    [
+     "Four days ago",
+     "4일 전에"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "For the last five years, the senior editor of the science journal {} the review process, and he still runs the monthly meetings.",
+   "options": [
+    "ran",
+    "has run"
+   ],
+   "answer": 1,
+   "concept": "For + 기간 + still — 현재완료",
+   "kind": "forstill",
+   "reasons": [
+    "기간이 이미 지나간 일이니까 과거형을 쓴다고 생각해요. 그래서 ran(원형 run: 운영하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘For the last five years(지난 5년 동안)’ 표현은 과거부터 지금까지 이어진 기간이고, 뒤에 still(지금도)가 나와서 지금도 계속돼요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has run(원형 run: 운영하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 5년 동안 그 과학 학술지의 수석 편집장은 심사 과정을 총괄해(운영해) 왔고, 지금도 매달 열리는 회의를 운영한다.",
+   "source_rule": "과거부터 현재까지의 기간을 나타내는 For the last five years가 있고 뒤에 지금까지 총괄하고 있다는 내용의 절(and he still runs...)이 이어지므로, 현재완료 has run이 어법상 적절하다.",
+   "vocab": [
+    [
+     "run",
+     "운영하다"
+    ],
+    [
+     "For the last five years",
+     "지난 5년 동안"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "Since the evidence was weak, the judge of the district court {} the suspect three hours ago.",
+   "options": [
+    "released",
+    "has released"
+   ],
+   "answer": 0,
+   "concept": "Since절(이유)과 주절의 과거 시점",
+   "kind": "reason",
+   "reasons": [
+    "문장 앞의 Since(~이므로)는 이유를 나타내는 말이라서 시간과 상관없어요. 주절의 ‘three hours ago(3시간 전에)’ 표현이 이미 지나간 때를 콕 집어 말하니까 released(원형 release: 석방하다, 과거형) 형태를 써요.",
+    "문장 앞에 Since(~이므로)가 있으면 ‘~부터’ 뜻이니까 현재완료를 쓴다고 생각해요. 그래서 has released(원형 release: 석방하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "증거가 빈약했기 때문에, 지방 법원의 판사는 3시간 전에 용의자를 석방했다.",
+   "source_rule": "주절에 명백한 과거 시점을 나타내는 부사구 'three hours ago'가 있으므로, 과거형 released가 어법상 적절하다. (이유를 나타내는 접속사 Since절과 무관함)",
+   "vocab": [
+    [
+     "release",
+     "석방하다"
+    ],
+    [
+     "three hours ago",
+     "3시간 전에"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "Since last week, the defending champion of the chess league {} the top ranking.",
+   "options": [
+    "held",
+    "has held"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 held(원형 hold: 유지하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since last week(지난주부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has held(원형 hold: 유지하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난주부터, 체스 리그의 디펜딩 챔피언은 1위 랭킹을 유지해 오고 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since last week'가 있으므로, 현재완료 has held가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hold",
+     "유지하다"
+    ],
+    [
+     "Since last week",
+     "지난주부터"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "For the last three years, the generous merchant of the market district {} the orphanage, and he still serves its meal program.",
+   "options": [
+    "served",
+    "has served"
+   ],
+   "answer": 1,
+   "concept": "For + 기간 + still — 현재완료",
+   "kind": "forstill",
+   "reasons": [
+    "기간이 이미 지나간 일이니까 과거형을 쓴다고 생각해요. 그래서 served(원형 serve: 봉사하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘For the last three years(지난 3년 동안)’ 표현은 과거부터 지금까지 이어진 기간이고, 뒤에 still(지금도)가 나와서 지금도 계속돼요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has served(원형 serve: 봉사하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 3년 동안 그 시장 구역의 너그러운 상인은 고아원을 위해 봉사해(도와) 왔고, 지금도 그곳의 식사 프로그램을 돕고 있다.",
+   "source_rule": "과거부터 현재까지의 기간을 나타내는 For the last three years가 있고 뒤에 지금까지 돕고 있다는 내용의 절(and he still serves...)이 이어지므로, 현재완료 has served가 어법상 적절하다.",
+   "vocab": [
+    [
+     "serve",
+     "봉사하다"
+    ],
+    [
+     "For the last three years",
+     "지난 3년 동안"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "Since 2018, the humble monk of the mountain temple {} meals to hikers.",
+   "options": [
+    "served",
+    "has served"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 served(원형 serve: 대접하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since 2018(2018년부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has served(원형 serve: 대접하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "2018년부터, 산사의 겸손한 승려는 등산객들에게 식사를 대접해 오고 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since 2018'이 있으므로, 현재완료 has served가 어법상 적절하다.",
+   "vocab": [
+    [
+     "serve",
+     "대접하다"
+    ],
+    [
+     "Since 2018",
+     "2018년부터"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "Yesterday, the head chef of the seaside restaurant {} a special holiday menu.",
+   "options": [
+    "prepared",
+    "has prepared"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘Yesterday(어제)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 prepared(원형 prepare: 준비하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has prepared(원형 prepare: 준비하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "어제, 바닷가 식당의 수석 요리사는 특별 휴일 메뉴를 준비했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사 'Yesterday'가 있으므로, 과거형 prepared가 어법상 적절하다.",
+   "vocab": [
+    [
+     "prepare",
+     "준비하다"
+    ],
+    [
+     "Yesterday",
+     "어제"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "For the past two decades, the industrious caretaker of the old lighthouse {} the daily logbook, and he still keeps the record updated.",
+   "options": [
+    "kept",
+    "has kept"
+   ],
+   "answer": 1,
+   "concept": "For + 기간 + still — 현재완료",
+   "kind": "forstill",
+   "reasons": [
+    "기간이 이미 지나간 일이니까 과거형을 쓴다고 생각해요. 그래서 kept(원형 keep: 작성하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘For the past two decades(지난 20년 동안)’ 표현은 과거부터 지금까지 이어진 기간이고, 뒤에 still(지금도)가 나와서 지금도 계속돼요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has kept(원형 keep: 작성하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 20년 동안, 오래된 등대의 부지런한 관리인은 매일 일지를 작성해 왔으며, 그는 여전히 그 기록을 최신 상태로 유지하고 있다.",
+   "source_rule": "과거부터 현재까지의 기간을 나타내는 For the past two decades가 있고 뒤에 지금까지 기록하고 있다는 내용의 절(and he still keeps...)이 이어지므로, 현재완료 has kept가 어법상 적절하다.",
+   "vocab": [
+    [
+     "keep",
+     "작성하다"
+    ],
+    [
+     "For the past two decades",
+     "지난 20년 동안"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "Since the printer was jammed, the busy secretary on the third floor {} the documents in person a few minutes ago.",
+   "options": [
+    "delivered",
+    "has delivered"
+   ],
+   "answer": 0,
+   "concept": "Since절(이유)과 주절의 과거 시점",
+   "kind": "reason",
+   "reasons": [
+    "문장 앞의 Since(~이므로)는 이유를 나타내는 말이라서 시간과 상관없어요. 주절의 ‘a few minutes ago(몇 분 전에)’ 표현이 이미 지나간 때를 콕 집어 말하니까 delivered(원형 deliver: 전달하다, 과거형) 형태를 써요.",
+    "문장 앞에 Since(~이므로)가 있으면 ‘~부터’ 뜻이니까 현재완료를 쓴다고 생각해요. 그래서 has delivered(원형 deliver: 전달하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "프린터가 걸렸기 때문에, 3층의 바쁜 비서는 몇 분 전에 서류를 직접 전달했다.",
+   "source_rule": "주절에 명백한 과거 시점을 나타내는 부사구 'a few minutes ago'가 있으므로, 과거형 delivered가 어법상 적절하다. (이유를 나타내는 접속사 Since절과 무관함)",
+   "vocab": [
+    [
+     "deliver",
+     "전달하다"
+    ],
+    [
+     "a few minutes ago",
+     "몇 분 전에"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "Since the water pipe was leaking, the landlord of the brick building {} the basement yesterday morning.",
+   "options": [
+    "closed",
+    "has closed"
+   ],
+   "answer": 0,
+   "concept": "Since절(이유)과 주절의 과거 시점",
+   "kind": "reason",
+   "reasons": [
+    "문장 앞의 Since(~이므로)는 이유를 나타내는 말이라서 시간과 상관없어요. 주절의 ‘yesterday morning(어제 아침에)’ 표현이 이미 지나간 때를 콕 집어 말하니까 closed(원형 close: 폐쇄하다, 과거형) 형태를 써요.",
+    "문장 앞에 Since(~이므로)가 있으면 ‘~부터’ 뜻이니까 현재완료를 쓴다고 생각해요. 그래서 has closed(원형 close: 폐쇄하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수도관이 새고 있었기 때문에, 벽돌 건물의 집주인은 어제 아침에 지하실을 폐쇄했다.",
+   "source_rule": "주절에 명백한 과거 시점을 나타내는 부사구 'yesterday morning'이 있으므로, 과거형 closed가 어법상 적절하다. (이유를 나타내는 접속사 Since절과 무관함)",
+   "vocab": [
+    [
+     "close",
+     "폐쇄하다"
+    ],
+    [
+     "yesterday morning",
+     "어제 아침에"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "Since last October, the main gate of the abandoned mine {} firmly shut.",
+   "options": [
+    "remained",
+    "has remained"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 remained(원형 remain: 계속 ~한 채로 있다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since last October(지난 10월부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has remained(원형 remain: 계속 ~한 채로 있다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 10월부터, 그 버려진 광산의 정문은 굳게 닫힌 채로 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since last October'가 있으므로, 현재완료 has remained가 어법상 적절하다.",
+   "vocab": [
+    [
+     "remain",
+     "계속 ~한 채로 있다"
+    ],
+    [
+     "Since last October",
+     "지난 10월부터"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "In 1987, the automobile company in the industrial city {} its millionth car.",
+   "options": [
+    "produced",
+    "has produced"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘In 1987(1987년에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 produced(원형 produce: 생산하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has produced(원형 produce: 생산하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "1987년에, 그 공업 도시의 자동차 회사는 100만 번째 자동차를 생산했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'In 1987'이 있으므로, 과거형 produced가 어법상 적절하다.",
+   "vocab": [
+    [
+     "produce",
+     "생산하다"
+    ],
+    [
+     "In 1987",
+     "1987년에"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "In 2013, the electronics firm with bold designs {} the curved screen.",
+   "options": [
+    "unveiled",
+    "has unveiled"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘In 2013(2013년에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 unveiled(원형 unveil: 공개하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has unveiled(원형 unveil: 공개하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "2013년에, 대담한 디자인의 그 전자 회사는 곡면 스크린을 공개했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'In 2013'이 있으므로, 과거형 unveiled가 어법상 적절하다.",
+   "vocab": [
+    [
+     "unveil",
+     "공개하다"
+    ],
+    [
+     "In 2013",
+     "2013년에"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "Half an hour ago, the anxious father in the waiting room {} the good news.",
+   "options": [
+    "received",
+    "has received"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘Half an hour ago(30분 전에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 received(원형 receive: 받다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has received(원형 receive: 받다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "30분 전에, 대기실에 있던 초조한 아버지는 좋은 소식을 받았다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'Half an hour ago'가 있으므로, 과거형 received가 어법상 적절하다.",
+   "vocab": [
+    [
+     "receive",
+     "받다"
+    ],
+    [
+     "Half an hour ago",
+     "30분 전에"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "Since 2015, the curator of the maritime museum {} the captain's log in a sealed case.",
+   "options": [
+    "kept",
+    "has kept"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 kept(원형 keep: 보관하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since 2015(2015년부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has kept(원형 keep: 보관하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "2015년부터, 해양 박물관의 큐레이터는 선장의 항해 일지를 밀봉된 진열장에 보관해 오고 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since 2015'가 있으므로, 현재완료 has kept가 어법상 적절하다.",
+   "vocab": [
+    [
+     "keep",
+     "보관하다"
+    ],
+    [
+     "Since 2015",
+     "2015년부터"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "Since the harvest was poor, the worried farmers of the mountain village {} their cattle last Saturday.",
+   "options": [
+    "sold",
+    "have sold"
+   ],
+   "answer": 0,
+   "concept": "Since절(이유)과 주절의 과거 시점",
+   "kind": "reason",
+   "reasons": [
+    "문장 앞의 Since(~이므로)는 이유를 나타내는 말이라서 시간과 상관없어요. 주절의 ‘last Saturday(지난 토요일에)’ 표현이 이미 지나간 때를 콕 집어 말하니까 sold(원형 sell: 팔다, 과거형) 형태를 써요.",
+    "문장 앞에 Since(~이므로)가 있으면 ‘~부터’ 뜻이니까 현재완료를 쓴다고 생각해요. 그래서 have sold(원형 sell: 팔다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수확이 좋지 않았기 때문에, 산골 마을의 걱정에 잠긴 농부들은 지난 토요일에 소를 팔았다.",
+   "source_rule": "주절에 명백한 과거 시점을 나타내는 부사구 'last Saturday'가 있으므로, 과거형 sold가 어법상 적절하다. (이유를 나타내는 접속사 Since절과 무관함)",
+   "vocab": [
+    [
+     "sell",
+     "팔다"
+    ],
+    [
+     "last Saturday",
+     "지난 토요일에"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "From last July until last October, the archaeologists at the desert site {} the buried temple.",
+   "options": [
+    "excavated",
+    "have excavated"
+   ],
+   "answer": 0,
+   "concept": "끝난 과거의 기간 — 과거형",
+   "kind": "period",
+   "reasons": [
+    "‘From last July until last October(지난 7월부터 지난 10월까지)’ 표현은 이미 끝나 버린 과거의 기간이에요. 지금은 이어지지 않으니 과거형을 써서 excavated(원형 excavate: 발굴하다, 과거형) 형태를 써요.",
+    "기간을 말하는 표현이 나오면 늘 현재완료를 쓴다고 생각해요. 그래서 have excavated(원형 excavate: 발굴하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "지난 7월부터 지난 10월까지 사막 유적지의 고고학자들은 묻혀 있던 신전을 발굴했다.",
+   "source_rule": "문두에 명백한 과거의 기간을 나타내는 'From last July until last October'가 있으므로, 과거형 excavated가 어법상 적절하다.",
+   "vocab": [
+    [
+     "excavate",
+     "발굴하다"
+    ],
+    [
+     "From last July until last October",
+     "지난 7월부터 지난 10월까지"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "In 1931, the construction workers on the steel frame {} the famous tower.",
+   "options": [
+    "completed",
+    "have completed"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘In 1931(1931년에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 completed(원형 complete: 완공하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 have completed(원형 complete: 완공하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "1931년에, 철골 위의 건설 노동자들은 그 유명한 타워를 완공했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'In 1931'이 있으므로, 과거형 completed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "complete",
+     "완공하다"
+    ],
+    [
+     "In 1931",
+     "1931년에"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "For the past nine months, the careful archivist in the city hall {} the wartime letters, and she still keeps the fragile pages safe.",
+   "options": [
+    "kept",
+    "has kept"
+   ],
+   "answer": 1,
+   "concept": "For + 기간 + still — 현재완료",
+   "kind": "forstill",
+   "reasons": [
+    "기간이 이미 지나간 일이니까 과거형을 쓴다고 생각해요. 그래서 kept(원형 keep: 보관하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘For the past nine months(지난 9개월 동안)’ 표현은 과거부터 지금까지 이어진 기간이고, 뒤에 still(지금도)가 나와서 지금도 계속돼요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has kept(원형 keep: 보관하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 9개월 동안 시청의 꼼꼼한 기록물 관리자는 전시 편지들을 보관해 왔고, 지금도 그 깨지기 쉬운 문서들을 안전하게 보관하고 있다.",
+   "source_rule": "과거부터 현재까지의 기간을 나타내는 For the past nine months가 있고 뒤에 지금까지 보관하고 있다는 내용의 절(and she still keeps...)이 이어지므로, 현재완료 has kept가 어법상 적절하다.",
+   "vocab": [
+    [
+     "keep",
+     "보관하다"
+    ],
+    [
+     "For the past nine months",
+     "지난 9개월 동안"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "For the last four months, the trainer at the rescue center {} with the injured eagles, and he still works for their daily care.",
+   "options": [
+    "worked",
+    "has worked"
+   ],
+   "answer": 1,
+   "concept": "For + 기간 + still — 현재완료",
+   "kind": "forstill",
+   "reasons": [
+    "기간이 이미 지나간 일이니까 과거형을 쓴다고 생각해요. 그래서 worked(원형 work: 일하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘For the last four months(지난 4개월 동안)’ 표현은 과거부터 지금까지 이어진 기간이고, 뒤에 still(지금도)가 나와서 지금도 계속돼요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has worked(원형 work: 일하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 4개월 동안 구조 센터의 훈련사는 부상당한 독수리들과 함께 일해(돌보아) 왔고, 지금도 그들의 일상적인 보살핌을 위해 일한다.",
+   "source_rule": "과거부터 현재까지의 기간을 나타내는 For the last four months가 있고 뒤에 지금까지 일하고 있다는 내용의 절(and he still works...)이 이어지므로, 현재완료 has worked가 어법상 적절하다.",
+   "vocab": [
+    [
+     "work",
+     "일하다"
+    ],
+    [
+     "For the last four months",
+     "지난 4개월 동안"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "Since last winter, the film crew on the mountain location {} the survival documentary.",
+   "options": [
+    "filmed",
+    "has filmed"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 filmed(원형 film: 촬영하다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since last winter(지난겨울부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has filmed(원형 film: 촬영하다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난겨울부터, 산악 촬영지의 영화 제작진은 그 생존 다큐멘터리를 촬영해 오고 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since last winter'가 있으므로, 현재완료 has filmed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "film",
+     "촬영하다"
+    ],
+    [
+     "Since last winter",
+     "지난겨울부터"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "Since last June, the retired teacher with decades of experience {} free evening classes.",
+   "options": [
+    "taught",
+    "has taught"
+   ],
+   "answer": 1,
+   "concept": "Since + 시점 — 현재완료",
+   "kind": "since",
+   "reasons": [
+    "시작한 때가 이미 지나갔으니까 과거형을 쓴다고 생각해요. 그래서 taught(원형 teach: 가르치다, 과거형) 형태가 답이라고 생각해요.",
+    "‘Since last June(지난 6월부터)’ 표현은 과거에 시작해서 지금까지 이어지는 일을 말해요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has taught(원형 teach: 가르치다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 6월부터, 수십 년의 경력을 가진 그 은퇴 교사는 무료 야간 수업을 가르쳐 오고 있다.",
+   "source_rule": "문두에 과거 시점 이후의 계속을 나타내는 'Since last June'이 있으므로, 현재완료 has taught가 어법상 적절하다.",
+   "vocab": [
+    [
+     "teach",
+     "가르치다"
+    ],
+    [
+     "Since last June",
+     "지난 6월부터"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "Last spring, the research vessel with forty crew members {} the deep trench.",
+   "options": [
+    "explored",
+    "has explored"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘Last spring(지난봄에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 explored(원형 explore: 탐사하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has explored(원형 explore: 탐사하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "지난봄에, 40명의 승무원을 태운 조사선은 깊은 해구를 탐사했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'Last spring'이 있으므로, 과거형 explored가 어법상 적절하다.",
+   "vocab": [
+    [
+     "explore",
+     "탐사하다"
+    ],
+    [
+     "Last spring",
+     "지난봄에"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "Last December, the city council of the coastal town {} plastic bags.",
+   "options": [
+    "banned",
+    "has banned"
+   ],
+   "answer": 0,
+   "concept": "명백한 과거 시점 — 과거형",
+   "kind": "past",
+   "reasons": [
+    "‘Last December(지난 12월에)’ 표현은 이미 지나간 한 때를 콕 집어 말해요. 이런 때에는 현재와 이어지지 않는 과거형을 써서 banned(원형 ban: 금지하다, 과거형) 형태를 써요.",
+    "지난 일의 결과가 지금도 남아 있는 것 같으니까 현재완료를 쓴다고 생각해요. 그래서 has banned(원형 ban: 금지하다, 현재완료형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "지난 12월에, 해안 도시의 시의회는 비닐봉지를 금지했다.",
+   "source_rule": "문두에 명백한 과거 시점을 나타내는 부사구 'Last December'가 있으므로, 과거형 banned가 어법상 적절하다.",
+   "vocab": [
+    [
+     "ban",
+     "금지하다"
+    ],
+    [
+     "Last December",
+     "지난 12월에"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "For the past six years, the conductor of the youth orchestra {} the young musicians, and she still teaches the weekly rehearsals.",
+   "options": [
+    "taught",
+    "has taught"
+   ],
+   "answer": 1,
+   "concept": "For + 기간 + still — 현재완료",
+   "kind": "forstill",
+   "reasons": [
+    "기간이 이미 지나간 일이니까 과거형을 쓴다고 생각해요. 그래서 taught(원형 teach: 가르치다, 과거형) 형태가 답이라고 생각해요.",
+    "‘For the past six years(지난 6년 동안)’ 표현은 과거부터 지금까지 이어진 기간이고, 뒤에 still(지금도)가 나와서 지금도 계속돼요. 지금까지 이어지는 일은 현재완료(have/has + 과거분사형) 모양을 써서 has taught(원형 teach: 가르치다, 현재완료형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지난 6년 동안 그 청소년 오케스트라의 지휘자는 어린 음악가들을 가르쳐 왔고, 지금도 매주 연습을 지도한다.",
+   "source_rule": "과거부터 현재까지의 기간을 나타내는 For the past six years가 있고 뒤에 지금까지 가르치고 있다는 내용의 절(and she still teaches...)이 이어지므로, 현재완료 has taught가 어법상 적절하다.",
+   "vocab": [
+    [
+     "teach",
+     "가르치다"
+    ],
+    [
+     "For the past six years",
+     "지난 6년 동안"
+    ]
+   ]
+  }
+ ]
+}

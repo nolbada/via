@@ -1,0 +1,966 @@
+{
+ "topic": "형용사 vs 부사",
+ "level": "심화",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The ambitious valedictorian spoke {} about her future career aspirations.",
+   "options": [
+    "honestly",
+    "honest"
+   ],
+   "answer": 0,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 spoke(원형 speak: 말하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 honestly(정직하게, 부사) 형태를 써요.",
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 honest(정직한, 형용사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 야심 찬 졸업생 대표는 자신의 미래 진로 포부에 대해 정직하게 말했다.",
+   "source_rule": "동사(spoke)를 수식하는 자리이므로, 부사인 honestly가 어법상 적절하다.",
+   "vocab": [
+    [
+     "speak",
+     "말하다"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The classical theater remained {} after the tragic performance.",
+   "options": [
+    "silent",
+    "silently"
+   ],
+   "answer": 0,
+   "concept": "상태 동사 + 형용사 보어",
+   "kind": "상태 동사 + 형용사 보어",
+   "reasons": [
+    "동사 remained(원형 remain: 남아 있다, 과거형)은 ‘~한 상태로 있다’처럼 주어의 상태를 나타내요. 이런 동사 뒤에는 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 silent(고요한, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 silently(고요하게, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "고전 극장은 비극적인 공연이 끝난 후 고요하게 남아 있었다.",
+   "source_rule": "상태를 나타내는 동사(remained) 뒤의 보어 자리이므로, 형용사인 silent가 어법상 적절하다.",
+   "vocab": [
+    [
+     "remain",
+     "남아 있다"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "The organic ingredients stayed {} without any artificial preservatives.",
+   "options": [
+    "freshly",
+    "fresh"
+   ],
+   "answer": 1,
+   "concept": "상태 동사 + 형용사 보어",
+   "kind": "상태 동사 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 freshly(새로, 부사) 형태가 답이라고 생각해요.",
+    "동사 stayed(원형 stay: 머무르다, 과거형)은 ‘~한 상태로 있다’처럼 주어의 상태를 나타내요. 이런 동사 뒤에는 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 fresh(신선한, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 유기농 재료들은 어떤 인공 방부제 없이도 신선하게 유지되었다.",
+   "source_rule": "상태를 나타내는 동사(stayed) 뒤의 보어 자리이므로, 형용사인 fresh가 어법상 적절하다.",
+   "vocab": [
+    [
+     "stay",
+     "머무르다"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The therapist found the diagnostic tool {}.",
+   "options": [
+    "more complex",
+    "more complexly"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 found(원형 find: 알아내다, 과거형)은 목적어 the diagnostic tool(진단 도구) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 more complex(더 복잡한, 형용사 비교급) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 more complexly(더 복잡하게, 부사 비교급) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 치료사는 그 진단 도구가 더 복잡하다는 것을 알아냈다.",
+   "source_rule": "5형식 동사(found)의 목적어(the diagnostic tool) 뒤 보어 자리이므로, 형용사의 비교급인 more complex가 어법상 적절하다.",
+   "vocab": [
+    [
+     "find",
+     "알아내다"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The forged legal document looked entirely {}.",
+   "options": [
+    "strangely",
+    "strange"
+   ],
+   "answer": 1,
+   "concept": "감각동사 + 형용사 보어",
+   "kind": "감각동사 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 strangely(이상하게, 부사) 형태가 답이라고 생각해요.",
+    "동사 looked(원형 look: 보이다, 과거형)은 ‘~하게 보이다·느껴지다’처럼 감각을 나타내는 동사예요. 이런 동사 뒤에는 주어의 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 strange(이상한, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 위조된 법적 문서는 전적으로 이상해 보였다.",
+   "source_rule": "감각동사(looked) 뒤의 보어 자리이므로, 형용사인 strange가 어법상 적절하다.",
+   "vocab": [
+    [
+     "look",
+     "보이다"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The adventurous hikers found the mountain trail {}.",
+   "options": [
+    "more difficult",
+    "more difficultly"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 found(원형 find: 알게 되다, 과거형)은 목적어 the mountain trail(산길) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 more difficult(더 어려운, 형용사 비교급) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 more difficultly(더 어렵게, 부사 비교급) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 모험심 강한 등산객들은 그 산길이 더 어렵다는 것을 알게 되었다.",
+   "source_rule": "5형식 동사(found)의 목적어(the mountain trail) 뒤 보어 자리이므로, 형용사의 비교급인 more difficult가 어법상 적절하다.",
+   "vocab": [
+    [
+     "find",
+     "알게 되다"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The newly discovered lunar rock felt exceptionally {}.",
+   "options": [
+    "smoothly",
+    "smooth"
+   ],
+   "answer": 1,
+   "concept": "감각동사 + 형용사 보어",
+   "kind": "감각동사 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 smoothly(매끄럽게, 부사) 형태가 답이라고 생각해요.",
+    "동사 felt(원형 feel: 느껴지다, 과거형)은 ‘~하게 보이다·느껴지다’처럼 감각을 나타내는 동사예요. 이런 동사 뒤에는 주어의 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 smooth(매끄러운, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새로 발견된 월석(달의 암석)은 유난히 매끄러운 느낌이었다.",
+   "source_rule": "감각동사(felt) 뒤의 보어 자리이므로, 형용사인 smooth가 어법상 적절하다.",
+   "vocab": [
+    [
+     "feel",
+     "느껴지다"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "The brilliant lighting made the intricate painting {}.",
+   "options": [
+    "more visibly",
+    "more visible"
+   ],
+   "answer": 1,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 more visibly(더 눈에 띄게, 부사 비교급) 형태가 답이라고 생각해요.",
+    "동사 made(원형 make: 만들다, 과거형)은 목적어 the intricate painting(복잡한 그림) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 more visible(더 눈에 보이는, 형용사 비교급) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "눈부신 조명은 그 복잡한 그림을 더 잘 보이게 만들었다.",
+   "source_rule": "5형식 동사(made)의 목적어(the intricate painting) 뒤 보어 자리이므로, 형용사의 비교급인 more visible이 어법상 적절하다.",
+   "vocab": [
+    [
+     "make",
+     "만들다"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The chemical compound remained {} during the reaction.",
+   "options": [
+    "stable",
+    "stably"
+   ],
+   "answer": 0,
+   "concept": "상태 동사 + 형용사 보어",
+   "kind": "상태 동사 + 형용사 보어",
+   "reasons": [
+    "동사 remained(원형 remain: 남아 있다, 과거형)은 ‘~한 상태로 있다’처럼 주어의 상태를 나타내요. 이런 동사 뒤에는 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 stable(안정적인, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 stably(안정적으로, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 화학 화합물은 반응이 일어나는 동안 안정적으로 유지되었다.",
+   "source_rule": "상태를 나타내는 동사(remained) 뒤의 보어 자리이므로, 형용사인 stable이 어법상 적절하다.",
+   "vocab": [
+    [
+     "remain",
+     "남아 있다"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The introverted boy stayed {} throughout the group discussion.",
+   "options": [
+    "quietly",
+    "quiet"
+   ],
+   "answer": 1,
+   "concept": "상태 동사 + 형용사 보어",
+   "kind": "상태 동사 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 quietly(조용히, 부사) 형태가 답이라고 생각해요.",
+    "동사 stayed(원형 stay: 머무르다, 과거형)은 ‘~한 상태로 있다’처럼 주어의 상태를 나타내요. 이런 동사 뒤에는 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 quiet(조용한, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "내향적인 소년은 그룹 토론 내내 조용히 있었다.",
+   "source_rule": "상태를 나타내는 동사(stayed) 뒤의 보어 자리이므로, 형용사인 quiet가 어법상 적절하다.",
+   "vocab": [
+    [
+     "stay",
+     "머무르다"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "The international committee considered the Olympic arena {}.",
+   "options": [
+    "modernly",
+    "modern"
+   ],
+   "answer": 1,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 modernly(현대적으로, 부사) 형태가 답이라고 생각해요.",
+    "동사 considered(원형 consider: 여기다, 과거형)은 목적어 the Olympic arena(올림픽 경기장) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 modern(현대적인, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "국제 위원회는 올림픽 경기장을 현대적이라고 여겼다.",
+   "source_rule": "5형식 동사(considered)의 목적어(the Olympic arena) 뒤 보어 자리이므로, 형용사인 modern이 어법상 적절하다.",
+   "vocab": [
+    [
+     "consider",
+     "여기다"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The veteran diplomat spoke {} during the tense negotiations.",
+   "options": [
+    "cautious",
+    "cautiously"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 cautious(신중한, 형용사) 형태가 답이라고 생각해요.",
+    "동사 spoke(원형 speak: 말하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 cautiously(신중하게, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 노련한 외교관은 긴장된 협상 중에 신중하게 말했다.",
+   "source_rule": "동사(spoke)를 수식하는 자리이므로, 부사인 cautiously가 어법상 적절하다.",
+   "vocab": [
+    [
+     "speak",
+     "말하다"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The volunteer firefighters responded {} to the sudden forest fire.",
+   "options": [
+    "efficient",
+    "efficiently"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 efficient(효율적인, 형용사) 형태가 답이라고 생각해요.",
+    "동사 responded(원형 respond: 대응하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 efficiently(효율적으로, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "자원봉사 소방대원들은 갑작스러운 산불에 효율적으로 대응했다.",
+   "source_rule": "동사(responded)를 수식하는 자리이므로, 부사인 efficiently가 어법상 적절하다.",
+   "vocab": [
+    [
+     "respond",
+     "대응하다"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The ancient poetic verses sounded {}.",
+   "options": [
+    "familiarly",
+    "familiar"
+   ],
+   "answer": 1,
+   "concept": "감각동사 + 형용사 보어",
+   "kind": "감각동사 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 familiarly(친숙하게, 부사) 형태가 답이라고 생각해요.",
+    "동사 sounded(원형 sound: 들리다, 과거형)은 ‘~하게 보이다·느껴지다’처럼 감각을 나타내는 동사예요. 이런 동사 뒤에는 주어의 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 familiar(친숙한, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 고대 시구들은 친숙하게 들렸다.",
+   "source_rule": "감각동사(sounded) 뒤의 보어 자리이므로, 형용사인 familiar가 어법상 적절하다.",
+   "vocab": [
+    [
+     "sound",
+     "들리다"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "The surgeon kept the operating room {} for the delicate procedure.",
+   "options": [
+    "bright",
+    "brightly"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 kept(원형 keep: 유지하다, 과거형)은 목적어 the operating room(수술실) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 bright(밝은, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 brightly(밝게, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 외과의사는 섬세한 수술을 위해 수술실을 밝게 유지했다.",
+   "source_rule": "5형식 동사(kept)의 목적어(the operating room) 뒤 보어 자리이므로, 형용사인 bright가 어법상 적절하다.",
+   "vocab": [
+    [
+     "keep",
+     "유지하다"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "The archaeologists considered the unearthed artifact {}.",
+   "options": [
+    "valuable",
+    "valuably"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 considered(원형 consider: 여기다, 과거형)은 목적어 the unearthed artifact(발굴된 유물) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 valuable(가치 있는, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 valuably(가치 있게, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 고고학자들은 발굴된 유물이 가치 있다고 여겼다.",
+   "source_rule": "5형식 동사(considered)의 목적어(the unearthed artifact) 뒤 보어 자리이므로, 형용사인 valuable이 어법상 적절하다.",
+   "vocab": [
+    [
+     "consider",
+     "여기다"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The experienced pilot behaved {} during the emergency landing.",
+   "options": [
+    "professional",
+    "professionally"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 professional(전문적인, 형용사) 형태가 답이라고 생각해요.",
+    "동사 behaved(원형 behave: 행동하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 professionally(프로답게, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 숙련된 조종사는 비상 착륙 중에 프로답게 행동했다.",
+   "source_rule": "동사(behaved)를 수식하는 자리이므로, 부사인 professionally가 어법상 적절하다.",
+   "vocab": [
+    [
+     "behave",
+     "행동하다"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "The strict nutritionist considered the organic fruits {} than any supplement.",
+   "options": [
+    "more necessary",
+    "more necessarily"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 considered(원형 consider: 여기다, 과거형)은 목적어 the organic fruits(유기농 과일) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 more necessary(더 필수적인, 형용사 비교급) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 more necessarily(더 필수적으로, 부사 비교급) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 엄격한 영양사는 유기농 과일이 어떤 보충제보다 더 필수적이라고 여겼다.",
+   "source_rule": "5형식 동사(considered)의 목적어(the organic fruits) 뒤 보어 자리이므로, 형용사의 비교급인 more necessary가 어법상 적절하다.",
+   "vocab": [
+    [
+     "consider",
+     "여기다"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "The environmental activists reacted {} to the new carbon tax.",
+   "options": [
+    "positively",
+    "positive"
+   ],
+   "answer": 0,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 reacted(원형 react: 반응하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 positively(긍정적으로, 부사) 형태를 써요.",
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 positive(긍정적인, 형용사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 환경 운동가들은 새로운 탄소세에 긍정적으로 반응했다.",
+   "source_rule": "동사(reacted)를 수식하는 자리이므로, 부사인 positively가 어법상 적절하다.",
+   "vocab": [
+    [
+     "react",
+     "반응하다"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The legislative assembly considered the newly built courthouse {}.",
+   "options": [
+    "modern",
+    "modernly"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 considered(원형 consider: 여기다, 과거형)은 목적어 the newly built courthouse(새로 지어진 법원 건물) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 modern(현대적인, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 modernly(현대적으로, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "입법 의회는 새로 지어진 법원 건물을 현대적이라고 평가했다.",
+   "source_rule": "5형식 동사(considered)의 목적어(the newly built courthouse) 뒤 보어 자리이므로, 형용사인 modern이 어법상 적절하다.",
+   "vocab": [
+    [
+     "consider",
+     "여기다"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "The apprentice listened {} to the master craftsman's instructions.",
+   "options": [
+    "patient",
+    "patiently"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 patient(참을성 있는, 형용사) 형태가 답이라고 생각해요.",
+    "동사 listened(원형 listen: 듣다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 patiently(참을성 있게, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 견습생은 장인의 지시를 참을성 있게 들었다.",
+   "source_rule": "동사(listened)를 수식하는 자리이므로, 부사인 patiently가 어법상 적절하다.",
+   "vocab": [
+    [
+     "listen",
+     "듣다"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "The renowned critic considered the contemporary sculpture {}.",
+   "options": [
+    "worthless",
+    "worthlessly"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 considered(원형 consider: 여기다, 과거형)은 목적어 the contemporary sculpture(현대 조각품) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 worthless(가치 없는, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 worthlessly(가치 없이, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 저명한 비평가는 그 현대 조각품을 가치 없다고 여겼다.",
+   "source_rule": "5형식 동사(considered)의 목적어(the contemporary sculpture) 뒤 보어 자리이므로, 형용사인 worthless가 어법상 적절하다.",
+   "vocab": [
+    [
+     "consider",
+     "여기다"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The dedicated civil rights lawyer behaved {} in the courtroom.",
+   "options": [
+    "professional",
+    "professionally"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 professional(전문적인, 형용사) 형태가 답이라고 생각해요.",
+    "동사 behaved(원형 behave: 행동하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 professionally(프로답게, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 헌신적인 민권 변호사는 법정에서 프로답게 행동했다.",
+   "source_rule": "동사(behaved)를 수식하는 자리이므로, 부사인 professionally가 어법상 적절하다.",
+   "vocab": [
+    [
+     "behave",
+     "행동하다"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The scientists found the solar panels {}.",
+   "options": [
+    "importantly",
+    "important"
+   ],
+   "answer": 1,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 importantly(중요하게, 부사) 형태가 답이라고 생각해요.",
+    "동사 found(원형 find: 깨닫다, 과거형)은 목적어 the solar panels(태양광 패널) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 important(중요한, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 과학자들은 태양광 패널이 중요하다는 것을 깨달았다.",
+   "source_rule": "5형식 동사(found)의 목적어(the solar panels) 뒤 보어 자리이므로, 형용사인 important가 어법상 적절하다.",
+   "vocab": [
+    [
+     "find",
+     "깨닫다"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The global temperature seemed {} before the era of rapid industrialization.",
+   "options": [
+    "constantly",
+    "constant"
+   ],
+   "answer": 1,
+   "concept": "상태 동사 + 형용사 보어",
+   "kind": "상태 동사 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 constantly(끊임없이, 부사) 형태가 답이라고 생각해요.",
+    "동사 seemed(원형 seem: ~해 보이다, 과거형)은 ‘~한 상태로 있다’처럼 주어의 상태를 나타내요. 이런 동사 뒤에는 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 constant(일정한, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "전 지구적 기온은 급속한 산업화 시대 이전에는 일정해 보였다.",
+   "source_rule": "상태를 나타내는 동사(seemed) 뒤의 보어 자리이므로, 형용사인 constant가 어법상 적절하다.",
+   "vocab": [
+    [
+     "seem",
+     "~해 보이다"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "The defendant spoke {} about his role in the fraud.",
+   "options": [
+    "frank",
+    "frankly"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 frank(솔직한, 형용사) 형태가 답이라고 생각해요.",
+    "동사 spoke(원형 speak: 말하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 frankly(솔직하게, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 피고인은 사기 사건에서 자신이 한 역할에 대해 솔직하게 말했다.",
+   "source_rule": "동사(spoke)를 수식하는 자리이므로, 부사인 frankly가 어법상 적절하다.",
+   "vocab": [
+    [
+     "speak",
+     "말하다"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The federal government found the flood barrier {}.",
+   "options": [
+    "more important",
+    "more importantly"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 found(원형 find: 여기다, 과거형)은 목적어 the flood barrier(홍수 방벽) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 more important(더 중요한, 형용사 비교급) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 more importantly(더 중요하게, 부사 비교급) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "연방 정부는 홍수 방벽을 더 중요하게 여겼다.",
+   "source_rule": "5형식 동사(found)의 목적어(the flood barrier) 뒤 보어 자리이므로, 형용사의 비교급인 more important가 어법상 적절하다.",
+   "vocab": [
+    [
+     "find",
+     "여기다"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "The therapeutic chair felt very {} to the exhausted patients.",
+   "options": [
+    "soft",
+    "softly"
+   ],
+   "answer": 0,
+   "concept": "감각동사 + 형용사 보어",
+   "kind": "감각동사 + 형용사 보어",
+   "reasons": [
+    "동사 felt(원형 feel: 느껴지다, 과거형)은 ‘~하게 보이다·느껴지다’처럼 감각을 나타내는 동사예요. 이런 동사 뒤에는 주어의 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 soft(부드러운, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 softly(부드럽게, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 치료용 의자는 지친 환자들에게 매우 부드럽게 느껴졌다.",
+   "source_rule": "감각동사(felt) 뒤의 보어 자리이므로, 형용사인 soft가 어법상 적절하다.",
+   "vocab": [
+    [
+     "feel",
+     "느껴지다"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The autonomous vehicle reacted {} to the sudden pedestrian movement.",
+   "options": [
+    "responsible",
+    "responsibly"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 responsible(책임감 있는, 형용사) 형태가 답이라고 생각해요.",
+    "동사 reacted(원형 react: 반응하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 responsibly(책임감 있게, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 자율 주행 차량은 갑작스러운 보행자의 움직임에 책임감 있게 반응했다.",
+   "source_rule": "동사(reacted)를 수식하는 자리이므로, 부사인 responsibly가 어법상 적절하다.",
+   "vocab": [
+    [
+     "react",
+     "반응하다"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The school gym stayed {} during the final exam week.",
+   "options": [
+    "dark",
+    "darkly"
+   ],
+   "answer": 0,
+   "concept": "상태 동사 + 형용사 보어",
+   "kind": "상태 동사 + 형용사 보어",
+   "reasons": [
+    "동사 stayed(원형 stay: 머무르다, 과거형)은 ‘~한 상태로 있다’처럼 주어의 상태를 나타내요. 이런 동사 뒤에는 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 dark(어두운, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 darkly(어둡게, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "학교 체육관은 기말고사 주간 동안 어두운 채로 있었다.",
+   "source_rule": "상태를 나타내는 동사(stayed) 뒤의 보어 자리이므로, 형용사인 dark가 어법상 적절하다.",
+   "vocab": [
+    [
+     "stay",
+     "머무르다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The finance minister spoke {} about next year's budget.",
+   "options": [
+    "confident",
+    "confidently"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 confident(자신 있는, 형용사) 형태가 답이라고 생각해요.",
+    "동사 spoke(원형 speak: 말하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 confidently(자신 있게, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "재무 장관은 내년 예산에 대해 자신 있게 말했다.",
+   "source_rule": "동사(spoke)를 수식하는 자리이므로, 부사인 confidently가 어법상 적절하다.",
+   "vocab": [
+    [
+     "speak",
+     "말하다"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The polluted atmospheric air smelled {} during the industrial boom.",
+   "options": [
+    "awfully",
+    "awful"
+   ],
+   "answer": 1,
+   "concept": "감각동사 + 형용사 보어",
+   "kind": "감각동사 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 awfully(몹시, 부사) 형태가 답이라고 생각해요.",
+    "동사 smelled(원형 smell: 냄새가 나다, 과거형)은 ‘~하게 보이다·느껴지다’처럼 감각을 나타내는 동사예요. 이런 동사 뒤에는 주어의 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 awful(끔찍한, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 오염된 대기 공기는 산업 붐 기간 동안 끔찍한 냄새가 났다.",
+   "source_rule": "감각동사(smelled) 뒤의 보어 자리이므로, 형용사인 awful이 어법상 적절하다.",
+   "vocab": [
+    [
+     "smell",
+     "냄새가 나다"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "The experienced investors reacted {} during the market crash.",
+   "options": [
+    "calm",
+    "calmly"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 calm(차분한, 형용사) 형태가 답이라고 생각해요.",
+    "동사 reacted(원형 react: 반응하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 calmly(차분하게, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 경험 많은 투자자들은 시장 폭락 동안 차분하게 반응했다.",
+   "source_rule": "동사(reacted)를 수식하는 자리이므로, 부사인 calmly가 어법상 적절하다.",
+   "vocab": [
+    [
+     "react",
+     "반응하다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The human body works {} when one maintains a balanced diet.",
+   "options": [
+    "efficient",
+    "efficiently"
+   ],
+   "answer": 1,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 efficient(효율적인, 형용사) 형태가 답이라고 생각해요.",
+    "동사 works(원형 work: 작동하다, 현재 단수형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 efficiently(효율적으로, 부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "인체는 균형 잡힌 식단을 유지할 때 효율적으로 작동한다.",
+   "source_rule": "동사(works)를 수식하는 자리이므로, 부사인 efficiently가 어법상 적절하다.",
+   "vocab": [
+    [
+     "work",
+     "작동하다"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The software engineers considered the new hardware {}.",
+   "options": [
+    "valuably",
+    "valuable"
+   ],
+   "answer": 1,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 valuably(가치 있게, 부사) 형태가 답이라고 생각해요.",
+    "동사 considered(원형 consider: 여기다, 과거형)은 목적어 the new hardware(새 하드웨어) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 valuable(가치 있는, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 소프트웨어 엔지니어들은 새 하드웨어를 가치 있다고 여겼다.",
+   "source_rule": "5형식 동사(considered)의 목적어(the new hardware) 뒤 보어 자리이므로, 형용사인 valuable이 어법상 적절하다.",
+   "vocab": [
+    [
+     "consider",
+     "여기다"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The traumatized patient reacted {} to the therapist's questions.",
+   "options": [
+    "patiently",
+    "patient"
+   ],
+   "answer": 0,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 reacted(원형 react: 반응하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 patiently(참을성 있게, 부사) 형태를 써요.",
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 patient(참을성 있는, 형용사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 트라우마를 겪은 환자는 치료사의 질문에 참을성 있게 반응했다.",
+   "source_rule": "동사(reacted)를 수식하는 자리이므로, 부사인 patiently가 어법상 적절하다.",
+   "vocab": [
+    [
+     "react",
+     "반응하다"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The extensive renovation left the university auditorium {}.",
+   "options": [
+    "more spacious",
+    "more spaciously"
+   ],
+   "answer": 0,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 left(원형 leave: 남겨 두다, 과거형)은 목적어 the university auditorium(대학 강당) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 more spacious(더 넓은, 형용사 비교급) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 more spaciously(더 넓게, 부사 비교급) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "대대적인 개조 작업은 대학 강당을 더 넓게 남겨 두었다.",
+   "source_rule": "5형식 동사(left)의 목적어(the university auditorium) 뒤 보어 자리이므로, 형용사의 비교급인 more spacious가 어법상 적절하다.",
+   "vocab": [
+    [
+     "leave",
+     "남겨 두다"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The traditional regional cuisine tasted wonderfully {}.",
+   "options": [
+    "spicy",
+    "spicily"
+   ],
+   "answer": 0,
+   "concept": "감각동사 + 형용사 보어",
+   "kind": "감각동사 + 형용사 보어",
+   "reasons": [
+    "동사 tasted(원형 taste: 맛이 나다, 과거형)은 ‘~하게 보이다·느껴지다’처럼 감각을 나타내는 동사예요. 이런 동사 뒤에는 주어의 상태를 설명하는 보어가 오고, 보어 자리에는 형용사를 써요. 그래서 spicy(매콤한, 형용사) 형태를 써요.",
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 spicily(매콤하게, 부사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 전통적인 지역 요리는 놀라울 정도로 매콤한 맛이 났다.",
+   "source_rule": "감각동사(tasted) 뒤의 보어 자리이므로, 형용사인 spicy가 어법상 적절하다.",
+   "vocab": [
+    [
+     "taste",
+     "맛이 나다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "The new laboratory sensor reacted {} to tiny changes in pressure.",
+   "options": [
+    "accurately",
+    "accurate"
+   ],
+   "answer": 0,
+   "concept": "부사 — 동사를 꾸밈",
+   "kind": "부사 — 동사를 꾸밈",
+   "reasons": [
+    "동사 reacted(원형 react: 반응하다, 과거형)의 행동이 ‘어떻게’ 이루어졌는지를 꾸며 주는 자리예요. 동사를 꾸며 주는 말은 부사를 써요. 그래서 accurately(정확하게, 부사) 형태를 써요.",
+    "동사 바로 뒤 빈칸은 주어의 상태를 말하는 보어 자리라서 형용사가 맞다고 생각해요. 그래서 accurate(정확한, 형용사) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "새 실험실 센서는 미세한 압력 변화에 정확하게 반응했다.",
+   "source_rule": "동사(reacted)를 수식하는 자리이므로, 부사인 accurately가 어법상 적절하다.",
+   "vocab": [
+    [
+     "react",
+     "반응하다"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "The demanding curriculum made the reference books {}.",
+   "options": [
+    "necessarily",
+    "necessary"
+   ],
+   "answer": 1,
+   "concept": "5형식 동사 + 목적어 + 형용사 보어",
+   "kind": "5형식 동사 + 목적어 + 형용사 보어",
+   "reasons": [
+    "동사 뒤 빈칸이니까 동사를 꾸며 주는 부사가 맞다고 생각해요. 그래서 necessarily(필수적으로, 부사) 형태가 답이라고 생각해요.",
+    "동사 made(원형 make: 만들다, 과거형)은 목적어 the reference books(참고서들) 뒤에 목적어의 상태를 설명하는 보어가 오는 동사예요. 보어 자리에는 형용사를 써요. 그래서 necessary(필수적인, 형용사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 까다로운 교육 과정은 참고서들을 필수적으로 만들었다.",
+   "source_rule": "5형식 동사(made)의 목적어(the reference books) 뒤 보어 자리이므로, 형용사인 necessary가 어법상 적절하다.",
+   "vocab": [
+    [
+     "make",
+     "만들다"
+    ]
+   ]
+  }
+ ]
+}

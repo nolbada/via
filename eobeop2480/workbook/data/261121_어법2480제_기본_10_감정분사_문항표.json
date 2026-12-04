@@ -1,0 +1,1018 @@
+{
+ "topic": "감정분사 -ing vs -ed",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The soccer game was very {}.",
+   "options": [
+    "excited",
+    "exciting"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "경기를 보면 사람이 신이 나니까 -ed를 써야 한다고 생각해요. 그래서 excited(원형 excite: 신나게 하다)가 답이라고 생각해요.",
+    "주어 The soccer game(축구 경기)는 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 exciting(원형 excite: 신나게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 축구 경기는 매우 흥미진진했다.",
+   "source_rule": "주어(The soccer game)가 감정을 유발하는 쪽이므로, 현재분사인 exciting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "exciting",
+     "흥미진진한"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The man who wastes water is {} to us.",
+   "options": [
+    "annoyed",
+    "annoying"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "주어가 사람이면 늘 -ed를 써야 한다고 생각해요. 그래서 annoyed(원형 annoy: 짜증 나게 하다)가 답이라고 생각해요.",
+    "The man who wastes water(물을 낭비하는 그 남자)는 사람이지만, 뒤의 to us(우리)에게 감정을 일으키는 쪽이에요. 그래서 -ing annoying(원형 annoy: 짜증 나게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "물을 낭비하는 그 남자는 우리에게 짜증을 유발한다.",
+   "source_rule": "사람 주어(The man who wastes water)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(us)이 필수적으로 동반되므로, 현재분사인 annoying이 어법상 적절하다.",
+   "vocab": [
+    [
+     "waste",
+     "낭비하다"
+    ],
+    [
+     "annoying",
+     "짜증을 유발하는"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "The sad poem made the girl {} with love.",
+   "options": [
+    "disappointed",
+    "disappointing"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "목적어 the girl(소녀)가 감정을 느끼는 쪽이고, 뒤의 with love(사랑)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 disappointed(원형 disappoint: 실망시키다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 실망을 준 건 사랑이니까 -ing를 써야 한다고 생각해요. 그래서 disappointing(원형 disappoint: 실망시키다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 슬픈 시는 소녀가 사랑에 대해 실망하게 만들었다.",
+   "source_rule": "목적어(the girl)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(with)와 원인(love)이 동반되므로, 과거분사인 disappointed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "disappointed",
+     "실망한"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The corrupt politician was {} to the public.",
+   "options": [
+    "disappointed",
+    "disappointing"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "사람 주어는 감정을 느끼는 쪽이니까 -ed를 써야 한다고 생각해요. 그래서 disappointed(원형 disappoint: 실망시키다)가 답이라고 생각해요.",
+    "The corrupt politician(그 부패한 정치인)은 사람이지만, 뒤의 to the public(대중)에게 감정을 일으키는 쪽이에요. 그래서 -ing disappointing(원형 disappoint: 실망시키다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 부패한 정치인은 대중들에게 실망스러웠다.",
+   "source_rule": "사람 주어(The corrupt politician)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(the public)이 필수적으로 동반되므로, 현재분사인 disappointing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "corrupt",
+     "부패한"
+    ],
+    [
+     "politician",
+     "정치인"
+    ],
+    [
+     "public",
+     "대중"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The new school rule is {}.",
+   "options": [
+    "confused",
+    "confusing"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "규칙 때문에 사람이 헷갈리니까 -ed를 써야 한다고 생각해요. 그래서 confused(원형 confuse: 혼란스럽게 하다)가 답이라고 생각해요.",
+    "주어 The new school rule(새 학교 규칙)은 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 confusing(원형 confuse: 혼란스럽게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새 학교 규칙은 혼란스럽다.",
+   "source_rule": "주어(The new school rule)가 감정을 유발하는 쪽이므로, 현재분사인 confusing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "confusing",
+     "혼란스러운"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The artist felt {} with her beautiful painting.",
+   "options": [
+    "satisfied",
+    "satisfying"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The artist(그 화가)가 감정을 느끼는 쪽이고, 뒤의 with her beautiful painting(자신의 아름다운 그림)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 satisfied(원형 satisfy: 만족시키다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 만족을 주는 건 그림이니까 -ing를 써야 한다고 생각해요. 그래서 satisfying(원형 satisfy: 만족시키다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 화가는 자신의 아름다운 그림에 만족감을 느꼈다.",
+   "source_rule": "주어(The artist)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(with)와 감정의 원인(her beautiful painting)이 동반되므로, 과거분사인 satisfied가 어법상 적절하다.",
+   "vocab": [
+    [
+     "satisfied",
+     "만족한"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The new city law is {}.",
+   "options": [
+    "satisfied",
+    "satisfying"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "법 때문에 사람이 만족하니까 -ed를 써야 한다고 생각해요. 그래서 satisfied(원형 satisfy: 만족시키다)가 답이라고 생각해요.",
+    "주어 The new city law(새로운 도시 법안)은 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 satisfying(원형 satisfy: 만족시키다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새로운 도시 법안은 만족스럽다.",
+   "source_rule": "주어(The new city law)가 감정을 유발하는 쪽이므로, 현재분사인 satisfying이 어법상 적절하다.",
+   "vocab": [
+    [
+     "law",
+     "법"
+    ],
+    [
+     "satisfying",
+     "만족스러운"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "The young student was {} in the space science book.",
+   "options": [
+    "interested",
+    "interesting"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The young student(그 어린 학생)이 감정을 느끼는 쪽이고, 뒤의 in the space science book(우주 과학책)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 interested(원형 interest: 흥미를 끌다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 흥미를 주는 건 책이니까 -ing를 써야 한다고 생각해요. 그래서 interesting(원형 interest: 흥미를 끌다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 어린 학생은 우주 과학책에 흥미가 있었다.",
+   "source_rule": "주어(The young student)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(in)와 감정의 원인(the space science book)이 동반되므로, 과거분사인 interested가 어법상 적절하다.",
+   "vocab": [
+    [
+     "interested",
+     "관심이 있는"
+    ],
+    [
+     "space",
+     "우주"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The healthy food is {}.",
+   "options": [
+    "satisfied",
+    "satisfying"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "음식을 먹으면 사람이 만족하니까 -ed를 써야 한다고 생각해요. 그래서 satisfied(원형 satisfy: 만족시키다)가 답이라고 생각해요.",
+    "주어 The healthy food(그 건강한 음식)은 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 satisfying(원형 satisfy: 만족시키다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 건강한 음식은 만족감을 준다.",
+   "source_rule": "주어(The healthy food)가 감정을 유발하는 쪽이므로, 현재분사인 satisfying이 어법상 적절하다.",
+   "vocab": [
+    [
+     "satisfying",
+     "만족감을 주는"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The bad driver was {} to the passengers.",
+   "options": [
+    "frightened",
+    "frightening"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "주어가 사람이니까 무서움을 느끼는 쪽이라서 -ed를 써야 한다고 생각해요. 그래서 frightened(원형 frighten: 겁먹게 하다)가 답이라고 생각해요.",
+    "The bad driver(그 나쁜 운전자)는 사람이지만, 뒤의 to the passengers(승객들)에게 감정을 일으키는 쪽이에요. 그래서 -ing frightening(원형 frighten: 겁먹게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 나쁜 운전자는 승객들에게 공포를 주었다.",
+   "source_rule": "사람 주어(The bad driver)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(the passengers)이 필수적으로 동반되므로, 현재분사인 frightening이 어법상 적절하다.",
+   "vocab": [
+    [
+     "frightening",
+     "무섭게 하는"
+    ],
+    [
+     "passenger",
+     "승객"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "The mean boy was {} to his classmates.",
+   "options": [
+    "annoyed",
+    "annoying"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "주어가 사람이면 늘 -ed를 써야 한다고 생각해요. 그래서 annoyed(원형 annoy: 짜증 나게 하다)가 답이라고 생각해요.",
+    "The mean boy(그 못된 소년)은 사람이지만, 뒤의 to his classmates(반 친구들)에게 감정을 일으키는 쪽이에요. 그래서 -ing annoying(원형 annoy: 짜증 나게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 못된 소년은 반 친구들에게 짜증 나는 존재였다.",
+   "source_rule": "사람 주어(The mean boy)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(his classmates)이 필수적으로 동반되므로, 현재분사인 annoying이 어법상 적절하다.",
+   "vocab": [
+    [
+     "mean",
+     "못된"
+    ],
+    [
+     "annoying",
+     "짜증 나게 하는"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The classic novel is {}.",
+   "options": [
+    "bored",
+    "boring"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "소설을 읽는 사람이 지루하니까 -ed를 써야 한다고 생각해요. 그래서 bored(원형 bore: 지루하게 하다)가 답이라고 생각해요.",
+    "주어 The classic novel(그 고전 소설)은 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 boring(원형 bore: 지루하게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 고전 소설은 지루하다.",
+   "source_rule": "주어(The classic novel)가 감정을 유발하는 쪽이므로, 현재분사인 boring이 어법상 적절하다.",
+   "vocab": [
+    [
+     "classic",
+     "고전의"
+    ],
+    [
+     "novel",
+     "소설"
+    ],
+    [
+     "boring",
+     "지루한"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The science experiment was {}.",
+   "options": [
+    "excited",
+    "exciting"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "실험을 본 사람이 신이 나니까 -ed를 써야 한다고 생각해요. 그래서 excited(원형 excite: 신나게 하다)가 답이라고 생각해요.",
+    "주어 The science experiment(그 과학 실험)은 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 exciting(원형 excite: 신나게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 과학 실험은 흥미로웠다.",
+   "source_rule": "주어(The science experiment)가 감정을 유발하는 쪽이므로, 현재분사인 exciting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "experiment",
+     "실험"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The judge found the crime {}.",
+   "options": [
+    "frightened",
+    "frightening"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "범죄를 보고 사람이 무서워하니까 -ed를 써야 한다고 생각해요. 그래서 frightened(원형 frighten: 겁먹게 하다)가 답이라고 생각해요.",
+    "목적어 the crime(그 범죄)는 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 frightening(원형 frighten: 겁먹게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "판사는 그 범죄가 무섭다는 것을 알았다.",
+   "source_rule": "목적어(the crime)가 감정을 유발하는 쪽이므로, 현재분사인 frightening이 어법상 적절하다.",
+   "vocab": [
+    [
+     "judge",
+     "판사"
+    ],
+    [
+     "crime",
+     "범죄"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "The slow runner was {} to the team.",
+   "options": [
+    "disappointed",
+    "disappointing"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "사람 주어는 감정을 느끼는 쪽이니까 -ed를 써야 한다고 생각해요. 그래서 disappointed(원형 disappoint: 실망시키다)가 답이라고 생각해요.",
+    "The slow runner(그 느린 달리기 선수)는 사람이지만, 뒤의 to the team(팀)에게 감정을 일으키는 쪽이에요. 그래서 -ing disappointing(원형 disappoint: 실망시키다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 느린 달리기 선수는 팀에게 실망스러웠다.",
+   "source_rule": "사람 주어(The slow runner)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(the team)이 필수적으로 동반되므로, 현재분사인 disappointing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "disappointing",
+     "실망스러운"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "I found the ancient map {}.",
+   "options": [
+    "confused",
+    "confusing"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "지도를 보고 사람이 헷갈리니까 -ed를 써야 한다고 생각해요. 그래서 confused(원형 confuse: 혼란스럽게 하다)가 답이라고 생각해요.",
+    "목적어 the ancient map(그 고대 지도)는 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 confusing(원형 confuse: 혼란스럽게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 그 고대 지도가 혼란스럽다는 것을 알았다.",
+   "source_rule": "목적어(the ancient map)가 감정을 유발하는 쪽이므로, 현재분사인 confusing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "ancient",
+     "고대의"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The historian felt {} at the discovery.",
+   "options": [
+    "surprised",
+    "surprising"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The historian(그 역사가)가 감정을 느끼는 쪽이고, 뒤의 at the discovery(그 발견)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 surprised(원형 surprise: 놀라게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 놀라움을 준 건 발견이니까 -ing를 써야 한다고 생각해요. 그래서 surprising(원형 surprise: 놀라게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 역사가는 그 발견에 놀라움을 느꼈다.",
+   "source_rule": "주어(The historian)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(at)와 감정의 원인(the discovery)이 동반되므로, 과거분사인 surprised가 어법상 적절하다.",
+   "vocab": [
+    [
+     "historian",
+     "역사가"
+    ],
+    [
+     "discovery",
+     "발견"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "The students were {} at the chemical reaction.",
+   "options": [
+    "amazed",
+    "amazing"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The students(학생들)이 감정을 느끼는 쪽이고, 뒤의 at the chemical reaction(화학 반응)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 amazed(원형 amaze: 놀라게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 놀라움을 준 건 화학 반응이니까 -ing를 써야 한다고 생각해요. 그래서 amazing(원형 amaze: 놀라게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "학생들은 화학 반응에 놀랐다.",
+   "source_rule": "주어(The students)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(at)와 감정의 원인(the chemical reaction)이 동반되므로, 과거분사인 amazed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "amazed",
+     "놀란"
+    ],
+    [
+     "chemical",
+     "화학의"
+    ],
+    [
+     "reaction",
+     "반응"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "The kind nurse was {} to the patients.",
+   "options": [
+    "amazed",
+    "amazing"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "주어가 사람이니까 놀라움을 느끼는 쪽이라서 -ed를 써야 한다고 생각해요. 그래서 amazed(원형 amaze: 놀라게 하다)가 답이라고 생각해요.",
+    "The kind nurse(그 친절한 간호사)는 사람이지만, 뒤의 to the patients(환자들)에게 감정을 일으키는 쪽이에요. 그래서 -ing amazing(원형 amaze: 놀라게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 친절한 간호사는 환자들에게 놀라운 사람이었다.",
+   "source_rule": "사람 주어(The kind nurse)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(the patients)이 필수적으로 동반되므로, 현재분사인 amazing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "amazing",
+     "놀라운"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The dirty river makes me {} about the pollution.",
+   "options": [
+    "annoyed",
+    "annoying"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "목적어 me(나)가 감정을 느끼는 쪽이고, 뒤의 about the pollution(그 오염)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 annoyed(원형 annoy: 짜증 나게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 짜증을 준 건 오염이니까 -ing를 써야 한다고 생각해요. 그래서 annoying(원형 annoy: 짜증 나게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 더러운 강은 내가 그 오염에 대해 짜증 나게 만든다.",
+   "source_rule": "목적어(me)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(about)와 원인(the pollution)이 동반되므로, 과거분사인 annoyed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "pollution",
+     "오염"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "We found the new machine {}.",
+   "options": [
+    "surprised",
+    "surprising"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "기계를 보고 사람이 놀라니까 -ed를 써야 한다고 생각해요. 그래서 surprised(원형 surprise: 놀라게 하다)가 답이라고 생각해요.",
+    "목적어 the new machine(그 새로운 기계)는 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 surprising(원형 surprise: 놀라게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 그 새로운 기계가 놀랍다는 것을 알았다.",
+   "source_rule": "목적어(the new machine)가 감정을 유발하는 쪽이므로, 현재분사인 surprising이 어법상 적절하다.",
+   "vocab": [
+    [
+     "machine",
+     "기계"
+    ],
+    [
+     "surprising",
+     "놀라운"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "The sick child felt {} of the big needle.",
+   "options": [
+    "frightened",
+    "frightening"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The sick child(아픈 아이)가 감정을 느끼는 쪽이고, 뒤의 of the big needle(큰 주삿바늘)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 frightened(원형 frighten: 겁먹게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 무서움을 주는 건 주삿바늘이니까 -ing를 써야 한다고 생각해요. 그래서 frightening(원형 frighten: 겁먹게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "아픈 아이는 큰 주삿바늘에 두려움을 느꼈다.",
+   "source_rule": "주어(The sick child)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(of)와 감정의 원인(the big needle)이 동반되므로, 과거분사인 frightened가 어법상 적절하다.",
+   "vocab": [
+    [
+     "needle",
+     "주삿바늘"
+    ],
+    [
+     "frightened",
+     "겁먹은"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The true story of the ancient queen was {}.",
+   "options": [
+    "surprised",
+    "surprising"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "이야기를 들은 사람이 놀라니까 -ed를 써야 한다고 생각해요. 그래서 surprised(원형 surprise: 놀라게 하다)가 답이라고 생각해요.",
+    "주어 The true story of the ancient queen(그 고대 여왕의 진짜 이야기)는 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 surprising(원형 surprise: 놀라게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 고대 여왕의 진짜 이야기는 놀라웠다.",
+   "source_rule": "주어(The true story of the ancient queen)가 감정을 유발하는 쪽이므로, 현재분사인 surprising이 어법상 적절하다.",
+   "vocab": [
+    [
+     "queen",
+     "여왕"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The citizens were {} by the changing rules.",
+   "options": [
+    "confused",
+    "confusing"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The citizens(시민들)이 감정을 느끼는 쪽이고, 뒤의 by the changing rules(변하는 규칙들)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 confused(원형 confuse: 혼란스럽게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 혼란을 준 건 규칙이니까 -ing를 써야 한다고 생각해요. 그래서 confusing(원형 confuse: 혼란스럽게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시민들은 변하는 규칙들에 의해 혼란스러웠다.",
+   "source_rule": "주어(The citizens)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(by)와 감정의 원인(the changing rules)이 동반되므로, 과거분사인 confused가 어법상 적절하다.",
+   "vocab": [
+    [
+     "citizen",
+     "시민"
+    ],
+    [
+     "confused",
+     "혼란스러운"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The kind words made him {} with his life.",
+   "options": [
+    "satisfied",
+    "satisfying"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "목적어 him(그)가 감정을 느끼는 쪽이고, 뒤의 with his life(자신의 삶)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 satisfied(원형 satisfy: 만족시키다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 만족을 준 건 삶이니까 -ing를 써야 한다고 생각해요. 그래서 satisfying(원형 satisfy: 만족시키다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "친절한 말들은 그가 자신의 삶에 만족하게 만들었다.",
+   "source_rule": "목적어(him)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(with)와 원인(his life)이 동반되므로, 과거분사인 satisfied가 어법상 적절하다.",
+   "vocab": [
+    [
+     "satisfied",
+     "만족한"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "The famous scientist is {} to his students.",
+   "options": [
+    "amazed",
+    "amazing"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "주어가 사람이면 늘 -ed를 써야 한다고 생각해요. 그래서 amazed(원형 amaze: 놀라게 하다)가 답이라고 생각해요.",
+    "The famous scientist(그 유명한 과학자)는 사람이지만, 뒤의 to his students(그의 학생들)에게 감정을 일으키는 쪽이에요. 그래서 -ing amazing(원형 amaze: 놀라게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 유명한 과학자는 그의 학생들에게 놀라운 존재이다.",
+   "source_rule": "사람 주어(The famous scientist)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(his students)이 필수적으로 동반되므로, 현재분사인 amazing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "amazing",
+     "놀라운"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The angry principal was {} to the young students.",
+   "options": [
+    "frightened",
+    "frightening"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "사람 주어는 감정을 느끼는 쪽이니까 -ed를 써야 한다고 생각해요. 그래서 frightened(원형 frighten: 겁먹게 하다)가 답이라고 생각해요.",
+    "The angry principal(화가 난 교장 선생님)은 사람이지만, 뒤의 to the young students(어린 학생들)에게 감정을 일으키는 쪽이에요. 그래서 -ing frightening(원형 frighten: 겁먹게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "화가 난 교장 선생님은 어린 학생들에게 두려움을 주었다.",
+   "source_rule": "사람 주어(The angry principal)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(the young students)이 필수적으로 동반되므로, 현재분사인 frightening이 어법상 적절하다.",
+   "vocab": [
+    [
+     "principal",
+     "교장 선생님"
+    ],
+    [
+     "frightening",
+     "무섭게 하는"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "The volunteers were {} with the clean park.",
+   "options": [
+    "satisfied",
+    "satisfying"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The volunteers(자원봉사자들)이 감정을 느끼는 쪽이고, 뒤의 with the clean park(깨끗한 공원)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 satisfied(원형 satisfy: 만족시키다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 만족을 준 건 깨끗한 공원이니까 -ing를 써야 한다고 생각해요. 그래서 satisfying(원형 satisfy: 만족시키다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "자원봉사자들은 깨끗한 공원에 만족했다.",
+   "source_rule": "주어(The volunteers)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(with)와 감정의 원인(the clean park)이 동반되므로, 과거분사인 satisfied가 어법상 적절하다.",
+   "vocab": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The spicy food made him {} at the taste.",
+   "options": [
+    "surprised",
+    "surprising"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "목적어 him(그)가 감정을 느끼는 쪽이고, 뒤의 at the taste(그 맛)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 surprised(원형 surprise: 놀라게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 놀라움을 준 건 맛이니까 -ing를 써야 한다고 생각해요. 그래서 surprising(원형 surprise: 놀라게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 매운 음식은 그가 그 맛에 놀라게 만들었다.",
+   "source_rule": "목적어(him)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(at)와 원인(the taste)이 동반되므로, 과거분사인 surprised가 어법상 적절하다.",
+   "vocab": [
+    [
+     "spicy",
+     "매운"
+    ],
+    [
+     "taste",
+     "맛"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The bad weather made the travelers {} with the trip.",
+   "options": [
+    "bored",
+    "boring"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "목적어 the travelers(여행객들)이 감정을 느끼는 쪽이고, 뒤의 with the trip(그 여행)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 bored(원형 bore: 지루하게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 지루함을 준 건 여행이니까 -ing를 써야 한다고 생각해요. 그래서 boring(원형 bore: 지루하게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나쁜 날씨는 여행객들이 그 여행에 지루함을 느끼게 만들었다.",
+   "source_rule": "목적어(the travelers)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(with)와 원인(the trip)이 동반되므로, 과거분사인 bored가 어법상 적절하다.",
+   "vocab": [
+    [
+     "traveler",
+     "여행객"
+    ],
+    [
+     "bored",
+     "지루해하는"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The police found the traffic accident {}.",
+   "options": [
+    "shocked",
+    "shocking"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "사고를 보고 사람이 충격을 받으니까 -ed를 써야 한다고 생각해요. 그래서 shocked(원형 shock: 충격을 주다)가 답이라고 생각해요.",
+    "목적어 the traffic accident(그 교통사고)는 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 shocking(원형 shock: 충격을 주다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "경찰은 그 교통사고가 충격적이라는 것을 알게 되었다.",
+   "source_rule": "목적어(the traffic accident)가 감정을 유발하는 쪽이므로, 현재분사인 shocking이 어법상 적절하다.",
+   "vocab": [
+    [
+     "accident",
+     "사고"
+    ],
+    [
+     "shocking",
+     "충격적인"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The user was {} at the slow internet.",
+   "options": [
+    "annoyed",
+    "annoying"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The user(사용자)가 감정을 느끼는 쪽이고, 뒤의 at the slow internet(느린 인터넷)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 annoyed(원형 annoy: 짜증 나게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 짜증을 준 건 인터넷이니까 -ing를 써야 한다고 생각해요. 그래서 annoying(원형 annoy: 짜증 나게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "사용자는 느린 인터넷에 짜증이 났다.",
+   "source_rule": "주어(The user)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(at)와 감정의 원인(the slow internet)이 동반되므로, 과거분사인 annoyed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "user",
+     "사용자"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "She felt {} about her friend's lie.",
+   "options": [
+    "disappointed",
+    "disappointing"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 She(그녀)가 감정을 느끼는 쪽이고, 뒤의 about her friend's lie(친구의 거짓말)이 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 disappointed(원형 disappoint: 실망시키다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 실망을 준 건 거짓말이니까 -ing를 써야 한다고 생각해요. 그래서 disappointing(원형 disappoint: 실망시키다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 친구의 거짓말에 대해 실망감을 느꼈다.",
+   "source_rule": "주어(She)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(about)와 감정의 원인(her friend's lie)이 동반되므로, 과거분사인 disappointed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "lie",
+     "거짓말"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "His sudden anger was {}.",
+   "options": [
+    "surprised",
+    "surprising"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "분노를 본 사람이 놀라니까 -ed를 써야 한다고 생각해요. 그래서 surprised(원형 surprise: 놀라게 하다)가 답이라고 생각해요.",
+    "주어 His sudden anger(그의 갑작스러운 분노)는 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 surprising(원형 surprise: 놀라게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그의 갑작스러운 분노는 놀라웠다.",
+   "source_rule": "주어(His sudden anger)가 감정을 유발하는 쪽이므로, 현재분사인 surprising이 어법상 적절하다.",
+   "vocab": [
+    [
+     "sudden",
+     "갑작스러운"
+    ],
+    [
+     "anger",
+     "분노"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "I found the math test very {}.",
+   "options": [
+    "bored",
+    "boring"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "시험을 보고 사람이 지루하니까 -ed를 써야 한다고 생각해요. 그래서 bored(원형 bore: 지루하게 하다)가 답이라고 생각해요.",
+    "목적어 the math test(그 수학 시험)은 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 boring(원형 bore: 지루하게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 수학 시험이 매우 지루하다는 것을 알았다.",
+   "source_rule": "목적어(the math test)가 감정을 유발하는 쪽이므로, 현재분사인 boring이 어법상 적절하다.",
+   "vocab": [
+    [
+     "boring",
+     "지루한"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The player felt {} about his mistake.",
+   "options": [
+    "embarrassed",
+    "embarrassing"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The player(그 선수)가 감정을 느끼는 쪽이고, 뒤의 about his mistake(자신의 실수)가 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 embarrassed(원형 embarrass: 당황하게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 당황을 준 건 실수니까 -ing를 써야 한다고 생각해요. 그래서 embarrassing(원형 embarrass: 당황하게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 선수는 자신의 실수에 대해 당황했다.",
+   "source_rule": "주어(The player)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(about)와 감정의 원인(his mistake)이 동반되므로, 과거분사인 embarrassed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "embarrassed",
+     "당황한"
+    ],
+    [
+     "mistake",
+     "실수"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The rude actor was {} to his fans.",
+   "options": [
+    "embarrassed",
+    "embarrassing"
+   ],
+   "answer": 1,
+   "concept": "사람 주어지만 감정을 일으킴 — -ing",
+   "reasons": [
+    "주어가 사람이니까 당황을 느끼는 쪽이라서 -ed를 써야 한다고 생각해요. 그래서 embarrassed(원형 embarrass: 당황하게 하다)가 답이라고 생각해요.",
+    "The rude actor(그 무례한 배우)는 사람이지만, 뒤의 to his fans(그의 팬들)에게 감정을 일으키는 쪽이에요. 그래서 -ing embarrassing(원형 embarrass: 당황하게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 무례한 배우는 그의 팬들에게 당혹스러웠다.",
+   "source_rule": "사람 주어(The rude actor)지만 감정을 유발하는 쪽이며 빈칸 뒤에 to와 감정을 느끼는 대상(his fans)이 필수적으로 동반되므로, 현재분사인 embarrassing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "rude",
+     "무례한"
+    ],
+    [
+     "embarrassing",
+     "당혹스럽게 하는"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The new computer game is {}.",
+   "options": [
+    "excited",
+    "exciting"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "게임을 하는 사람이 신이 나니까 -ed를 써야 한다고 생각해요. 그래서 excited(원형 excite: 신나게 하다)가 답이라고 생각해요.",
+    "주어 The new computer game(새 컴퓨터 게임)은 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 exciting(원형 excite: 신나게 하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새 컴퓨터 게임은 흥미진진하다.",
+   "source_rule": "주어(The new computer game)가 감정을 유발하는 쪽이므로, 현재분사인 exciting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "exciting",
+     "흥미진진한"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "The news about the dirty beach is {}.",
+   "options": [
+    "disappointed",
+    "disappointing"
+   ],
+   "answer": 1,
+   "concept": "감정을 일으키는 쪽 — -ing",
+   "reasons": [
+    "뉴스를 들은 사람이 실망하니까 -ed를 써야 한다고 생각해요. 그래서 disappointed(원형 disappoint: 실망시키다)가 답이라고 생각해요.",
+    "주어 The news about the dirty beach(더러운 해변에 관한 뉴스)는 감정을 일으키는 쪽이에요. 감정을 일으키면 -ing를 써요. 그래서 disappointing(원형 disappoint: 실망시키다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "더러운 해변에 관한 뉴스는 실망스럽다.",
+   "source_rule": "주어(The news about the dirty beach)가 감정을 유발하는 쪽이므로, 현재분사인 disappointing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "disappointing",
+     "실망스러운"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "The teacher was {} at my high score.",
+   "options": [
+    "surprised",
+    "surprising"
+   ],
+   "answer": 0,
+   "concept": "감정을 느끼는 쪽 — -ed",
+   "reasons": [
+    "주어 The teacher(선생님)이 감정을 느끼는 쪽이고, 뒤의 at my high score(나의 높은 점수)가 감정의 원인을 알려 줘요. 느끼는 쪽이면 -ed를 써요. 그래서 surprised(원형 surprise: 놀라게 하다)를 써요.",
+    "감정을 일으키는 원인 쪽을 기준으로 보고, 놀라움을 준 건 점수니까 -ing를 써야 한다고 생각해요. 그래서 surprising(원형 surprise: 놀라게 하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "선생님은 나의 높은 점수에 놀라셨다.",
+   "source_rule": "주어(The teacher)가 감정을 느끼는 쪽이며 빈칸 뒤에 전치사(at)와 감정의 원인(my high score)이 동반되므로, 과거분사인 surprised가 어법상 적절하다.",
+   "vocab": [
+    [
+     "surprised",
+     "놀란"
+    ]
+   ]
+  }
+ ]
+}

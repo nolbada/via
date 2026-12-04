@@ -1,0 +1,973 @@
+{
+ "topic": "대동사",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The music app uses less memory than the video games {}.",
+   "options": [
+    "do",
+    "does"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절의 동사가 일반동사 uses(원형 use: 사용하다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the video games(비디오 게임들)이 복수라서 do(원형 do: 하다) 형태를 써요.",
+    "앞 절 주어 The music app(음악 앱)이 단수니까 대동사도 단수 형태를 써야 한다고 생각해요. 그래서 does(원형 do: 하다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 음악 앱은 비디오 게임들이 사용하는 것보다 더 적은 메모리를 사용한다.",
+   "source_rule": "앞 절의 동사가 일반동사 uses이고 대동사의 주어 the video games가 복수이므로, 수 일치에 따라 복수형 대동사 do가 어법상 적절하다.",
+   "vocab": [
+    [
+     "memory",
+     "메모리"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "Water is healthier than sweet drinks {}.",
+   "options": [
+    "do",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 be동사 (복수)",
+   "reasons": [
+    "비교하는 문장 뒤 대동사는 늘 do를 쓴다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 be동사 is(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 sweet drinks(단 음료들)이 복수라서 are(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "물이 단 음료들보다 더 건강에 좋다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 비교 구문 뒤에 위치하므로, 대동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "healthy",
+     "건강한"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "The students studied harder last semester than they {} now.",
+   "options": [
+    "do",
+    "did"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "대동사도 자기 절의 시간 단서 now(지금)에 맞춰요. 앞 절은 과거이지만 이 절은 현재라서 do(원형 do: 하다) 형태를 써요.",
+    "앞 절이 과거니까 대동사도 똑같이 과거 형태를 써야 한다고 생각해요. 그래서 did(원형 do: 하다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 학생들은 지금 그러는 것보다 지난 학기에 더 열심히 공부했다.",
+   "source_rule": "앞 절의 동사가 과거형 studied이지만 대동사 뒤에 현재 시점 단서 now가 있으므로, 대동사의 시제는 자신이 속한 절의 시점에 맞춘다. 따라서 현재형 대동사 do가 어법상 적절하다.",
+   "vocab": [
+    [
+     "semester",
+     "학기"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "A kind word is more powerful than angry shouts {}.",
+   "options": [
+    "do",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 be동사 (복수)",
+   "reasons": [
+    "비교하는 문장 뒤 대동사는 늘 do를 쓴다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 be동사 is(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 angry shouts(화난 외침들)이 복수라서 are(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "친절한 말 한마디가 화난 외침들보다 더 강력하다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 비교 구문 뒤에 위치하므로, 대동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "powerful",
+     "강력한"
+    ],
+    [
+     "shout",
+     "외침"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The river is dirtier now than it {} ten years ago.",
+   "options": [
+    "is",
+    "was"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "앞 절이 현재니까 대동사도 똑같이 현재 형태를 써야 한다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "대동사도 자기 절의 시간 단서 ten years ago(10년 전)에 맞춰요. 앞 절은 현재이지만 이 절은 과거라서 was(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 강은 10년 전에 그랬던 것보다 지금 더 더럽다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 과거 시점 단서 'ten years ago'가 명시되어 있으므로, 시제 일치에 따라 과거형 대동사 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "dirty",
+     "더러운"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The mountain is higher than the hills {}.",
+   "options": [
+    "do",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 be동사 (복수)",
+   "reasons": [
+    "비교하는 문장 뒤 대동사는 늘 do를 쓴다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 be동사 is(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the hills(그 언덕들)이 복수라서 are(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 산은 그 언덕들보다 더 높다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 비교 구문 뒤에 위치하므로, 대동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hill",
+     "언덕"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "Clean air can help people more than money {}.",
+   "options": [
+    "is",
+    "can"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 조동사",
+   "reasons": [
+    "비교하는 문장 뒤에는 늘 be동사를 쓴다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 조동사 can help(조동사 can + 동사원형)이에요. 조동사를 대신하니까 can(원형 can: ~할 수 있다) 형태를 그대로 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "깨끗한 공기는 돈이 그럴 수 있는 것보다 사람들을 더 많이 도울 수 있다.",
+   "source_rule": "앞 절의 동사가 '조동사 can + 동사원형'(can help)이므로 than 뒤에는 조동사 can이 남는다. be동사 is는 앞 절에 없으므로 쓸 수 없다. 따라서 can이 어법상 적절하다.",
+   "vocab": [
+    [
+     "clean",
+     "깨끗한"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "The old maps show rivers better than the new map {}.",
+   "options": [
+    "do",
+    "does"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절 주어 The old maps(오래된 지도들)이 복수니까 대동사도 복수 형태를 써야 한다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 일반동사 show(원형 show: 보여 주다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the new map(새 지도)가 단수라서 does(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "오래된 지도들은 새 지도가 보여주는 것보다 강들을 더 잘 보여준다.",
+   "source_rule": "앞 절의 동사가 일반동사 'show'이고 대동사의 주어 'the new map'이 단수이므로, 수 일치에 따라 단수형 대동사 does가 어법상 적절하다.",
+   "vocab": [
+    [
+     "map",
+     "지도"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The test tube was much hotter an hour ago than it {} now.",
+   "options": [
+    "is",
+    "was"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "대동사도 자기 절의 시간 단서 now(지금)에 맞춰요. 앞 절은 과거이지만 이 절은 현재라서 is(원형 be: ~이다) 형태를 써요.",
+    "앞 절이 과거니까 대동사도 똑같이 과거 형태를 써야 한다고 생각해요. 그래서 was(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 시험관은 지금 그런 것보다 한 시간 전에 훨씬 더 뜨거웠다.",
+   "source_rule": "앞 절의 동사가 과거형 was이지만 대동사 뒤에 현재 시점 단서 now가 있으므로, 대동사의 시제는 자신이 속한 절의 시점에 맞춘다. 따라서 현재형 대동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "test tube",
+     "시험관"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The artists paint pictures faster than the writer {}.",
+   "options": [
+    "do",
+    "does"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절 주어 The artists(화가들)이 복수니까 대동사도 복수 형태를 써야 한다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 일반동사 paint(원형 paint: 그리다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the writer(작가)가 단수라서 does(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 화가들은 그 작가가 그리는 것보다 그림을 더 빨리 그린다.",
+   "source_rule": "앞 절의 동사가 일반동사 'paint'이고 대동사의 주어 'the writer'가 단수이므로, 수 일치에 따라 단수형 대동사 does가 어법상 적절하다.",
+   "vocab": [
+    [
+     "artist",
+     "화가"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "The library is quieter than the classrooms {}.",
+   "options": [
+    "do",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 be동사 (복수)",
+   "reasons": [
+    "비교하는 문장 뒤 대동사는 늘 do를 쓴다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 be동사 is(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the classrooms(교실들)이 복수라서 are(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 도서관은 교실들보다 더 조용하다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 비교 구문 뒤에 위치하므로, 대동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "quiet",
+     "조용한"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The city was more dangerous in the 1990s than it {} today.",
+   "options": [
+    "is",
+    "was"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "대동사도 자기 절의 시간 단서 today(오늘날)에 맞춰요. 앞 절은 과거이지만 이 절은 현재라서 is(원형 be: ~이다) 형태를 써요.",
+    "앞 절이 과거니까 대동사도 똑같이 과거 형태를 써야 한다고 생각해요. 그래서 was(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 도시는 오늘날 그런 것보다 1990년대에 더 위험했다.",
+   "source_rule": "앞 절의 동사가 과거형 was이지만 대동사 뒤에 현재 시점 단서 today가 있으므로, 대동사의 시제는 자신이 속한 절의 시점에 맞춘다. 따라서 현재형 대동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "dangerous",
+     "위험한"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The math test is easier than the science exam {} yesterday.",
+   "options": [
+    "is",
+    "was"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "앞 절이 현재니까 대동사도 똑같이 현재 형태를 써야 한다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "대동사도 자기 절의 시간 단서 yesterday(어제)에 맞춰요. 앞 절은 현재이지만 이 절은 과거라서 was(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 수학 시험은 어제 과학 시험이 그랬던 것보다 더 쉽다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 과거 시점 단서 'yesterday'가 명시되어 있으므로, 시제 일치에 따라 과거형 대동사 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "exam",
+     "시험"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The apples are cheaper than the watermelon {}.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 be동사 (단수)",
+   "reasons": [
+    "앞 절의 동사가 be동사 are(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the watermelon(수박)이 단수라서 is(원형 be: ~이다) 형태를 써요.",
+    "앞 절 주어 The apples(그 사과들)이 복수니까 대동사도 복수 형태를 써야 한다고 생각해요. 그래서 are(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 사과들은 그 수박보다 더 싸다.",
+   "source_rule": "앞 절의 동사가 be동사 'are'이고 대동사의 주어 'the watermelon'이 단수이므로, 수 일치에 따라 단수형 대동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cheap",
+     "싼"
+    ],
+    [
+     "watermelon",
+     "수박"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "We recycle paper more often than we {} last year.",
+   "options": [
+    "do",
+    "did"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "앞 절이 현재니까 대동사도 똑같이 현재 형태를 써야 한다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "대동사도 자기 절의 시간 단서 last year(작년)에 맞춰요. 앞 절은 현재이지만 이 절은 과거라서 did(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 작년에 그랬던 것보다 종이를 더 자주 재활용한다.",
+   "source_rule": "앞 절의 동사가 일반동사 'recycle'이고 과거 시점 단서 'last year'가 명시되어 있으므로, 시제 일치에 따라 과거형 대동사 did가 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycle",
+     "재활용하다"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "The English lesson is more difficult than the Spanish lessons {}.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 be동사 (복수)",
+   "reasons": [
+    "앞 절 주어 The English lesson(영어 수업)이 단수니까 대동사도 단수 형태를 써야 한다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 be동사 is(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the Spanish lessons(스페인어 수업들)이 복수라서 are(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "영어 수업이 스페인어 수업들보다 더 어렵다.",
+   "source_rule": "앞 절의 동사가 be동사 is이고 대동사의 주어 the Spanish lessons가 복수이므로, 수 일치에 따라 복수형 대동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "difficult",
+     "어려운"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The new laws are stricter than the old rule {}.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 be동사 (단수)",
+   "reasons": [
+    "앞 절의 동사가 be동사 are(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the old rule(옛 규칙)이 단수라서 is(원형 be: ~이다) 형태를 써요.",
+    "앞 절 주어 The new laws(새 법들)이 복수니까 대동사도 복수 형태를 써야 한다고 생각해요. 그래서 are(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "새 법률들은 옛날 규칙보다 더 엄격하다.",
+   "source_rule": "앞 절의 동사가 be동사 are이고 대동사의 주어 the old rule이 단수이므로, 수 일치에 따라 단수형 대동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "strict",
+     "엄격한"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "The teachers explain the rules better than the principal {}.",
+   "options": [
+    "is",
+    "does"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "비교하는 문장 뒤에는 늘 be동사를 쓴다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 일반동사 explain(원형 explain: 설명하다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the principal(교장선생님)이 단수라서 does(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 선생님들은 교장선생님이 설명하시는 것보다 규칙을 더 잘 설명한다.",
+   "source_rule": "앞 절의 동사가 일반동사 'explain'이고 비교 구문 뒤에 위치하므로, do의 대동사 does가 어법상 적절하다.",
+   "vocab": [
+    [
+     "principal",
+     "교장 선생님"
+    ],
+    [
+     "explain",
+     "설명하다"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "Fresh vegetables provide more vitamins than fast food {}.",
+   "options": [
+    "is",
+    "does"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "비교하는 문장 뒤에는 늘 be동사를 쓴다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 일반동사 provide(원형 provide: 제공하다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 fast food(패스트푸드)가 단수라서 does(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "신선한 채소들은 패스트푸드가 제공하는 것보다 더 많은 비타민을 제공한다.",
+   "source_rule": "앞 절의 동사가 일반동사 'provide'이고 비교 구문 뒤에 위치하므로, do의 대동사 does가 어법상 적절하다.",
+   "vocab": [
+    [
+     "vitamin",
+     "비타민"
+    ],
+    [
+     "provide",
+     "제공하다"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The chemical reacted more slowly yesterday than it {} today.",
+   "options": [
+    "did",
+    "does"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "앞 절이 과거니까 대동사도 똑같이 과거 형태를 써야 한다고 생각해요. 그래서 did(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "대동사도 자기 절의 시간 단서 today(오늘)에 맞춰요. 앞 절은 과거이지만 이 절은 현재라서 does(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 화학물질은 오늘 그러는 것보다 어제 더 느리게 반응했다.",
+   "source_rule": "앞 절의 동사가 과거형 reacted이지만 대동사 뒤에 현재 시점 단서 today가 있으므로, 대동사의 시제는 자신이 속한 절의 시점에 맞춘다. 따라서 현재형 대동사 does가 어법상 적절하다.",
+   "vocab": [
+    [
+     "chemical",
+     "화학 물질"
+    ],
+    [
+     "react",
+     "반응하다"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "The nurse recommends exercise less strongly than the doctors {}.",
+   "options": [
+    "do",
+    "does"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절의 동사가 일반동사 recommends(원형 recommend: 추천하다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the doctors(의사들)이 복수라서 do(원형 do: 하다) 형태를 써요.",
+    "앞 절 주어 The nurse(간호사)가 단수니까 대동사도 단수 형태를 써야 한다고 생각해요. 그래서 does(원형 do: 하다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 간호사는 의사들이 권장하는 것보다 덜 강력하게 운동을 권장한다.",
+   "source_rule": "앞 절의 동사가 일반동사 recommends이고 대동사의 주어 the doctors가 복수이므로, 수 일치에 따라 복수형 대동사 do가 어법상 적절하다.",
+   "vocab": [
+    [
+     "recommend",
+     "추천하다"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "The baseball game is more exciting than the golf matches {}.",
+   "options": [
+    "do",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 be동사 (복수)",
+   "reasons": [
+    "비교하는 문장 뒤 대동사는 늘 do를 쓴다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 be동사 is(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the golf matches(골프 경기들)이 복수라서 are(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 야구 경기는 그 골프 경기들보다 더 흥미진진하다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 비교 구문 뒤에 위치하므로, 대동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "exciting",
+     "흥미진진한"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The players run faster than the coach {}.",
+   "options": [
+    "is",
+    "does"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "비교하는 문장 뒤에는 늘 be동사를 쓴다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 일반동사 run(원형 run: 달리다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the coach(코치)가 단수라서 does(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 선수들은 코치가 달리는 것보다 더 빨리 달린다.",
+   "source_rule": "앞 절의 동사가 일반동사 'run'이고 비교 구문 뒤에 위치하므로, do의 대동사 does가 어법상 적절하다.",
+   "vocab": [
+    [
+     "coach",
+     "코치"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The traditional clothes are more beautiful than this uniform {}.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 be동사 (단수)",
+   "reasons": [
+    "앞 절의 동사가 be동사 are(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 this uniform(이 교복)이 단수라서 is(원형 be: ~이다) 형태를 써요.",
+    "앞 절 주어 The traditional clothes(전통 의상들)이 복수니까 대동사도 복수 형태를 써야 한다고 생각해요. 그래서 are(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 전통 의상들은 이 교복보다 더 아름답다.",
+   "source_rule": "앞 절의 동사가 be동사 'are'이고 대동사의 주어 'this uniform'이 단수이므로, 수 일치에 따라 단수형 대동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "traditional",
+     "전통의"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The citizens pay more taxes than the king {}.",
+   "options": [
+    "do",
+    "does"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절 주어 The citizens(시민들)이 복수니까 대동사도 복수 형태를 써야 한다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 일반동사 pay(원형 pay: 내다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the king(왕)이 단수라서 does(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "시민들은 왕이 내는 것보다 더 많은 세금을 낸다.",
+   "source_rule": "앞 절의 동사가 일반동사 'pay'이고 대동사의 주어 'the king'이 단수이므로, 수 일치에 따라 단수형 대동사 does가 어법상 적절하다.",
+   "vocab": [
+    [
+     "tax",
+     "세금"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "Solar panels will save more energy in the future than they {} now.",
+   "options": [
+    "do",
+    "will"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "대동사도 자기 절의 시간 단서 now(지금)에 맞춰요. 앞 절은 미래이지만 이 절은 현재라서 do(원형 do: 하다) 형태를 써요.",
+    "앞 절이 미래니까 대동사도 똑같이 미래 형태를 써야 한다고 생각해요. 그래서 will(원형 will: ~할 것이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "태양광 패널은 지금 그러는 것보다 미래에 더 많은 에너지를 절약할 것이다.",
+   "source_rule": "앞 절은 미래(will save)이지만 대동사 뒤에 현재 시점 단서 now가 있으므로 현재의 사실을 나타내야 한다. 따라서 will이 아니라 현재형 대동사 do가 어법상 적절하다.",
+   "vocab": [
+    [
+     "solar panel",
+     "태양광 패널"
+    ],
+    [
+     "save",
+     "절약하다"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The scientists find new stars faster than the student {}.",
+   "options": [
+    "do",
+    "does"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절 주어 The scientists(과학자들)이 복수니까 대동사도 복수 형태를 써야 한다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 일반동사 find(원형 find: 찾다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the student(학생)이 단수라서 does(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 과학자들은 그 학생이 찾는 것보다 새로운 별들을 더 빨리 찾는다.",
+   "source_rule": "앞 절의 동사가 일반동사 'find'이고 대동사의 주어 'the student'가 단수이므로, 수 일치에 따라 단수형 대동사 does가 어법상 적절하다.",
+   "vocab": [
+    [
+     "scientist",
+     "과학자"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "Friends support you more than strangers {}.",
+   "options": [
+    "do",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절의 동사가 일반동사 support(원형 support: 지지하다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 strangers(낯선 사람들)이 복수라서 do(원형 do: 하다) 형태를 써요.",
+    "비교하는 문장 뒤에는 늘 be동사를 쓴다고 생각해요. 그래서 are(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "친구들은 낯선 사람들이 그러는 것보다 당신을 더 많이 지지한다.",
+   "source_rule": "앞 절의 동사가 일반동사 'support'이고 비교 구문 뒤에 위치하므로, 대동사 do가 어법상 적절하다.",
+   "vocab": [
+    [
+     "support",
+     "지지하다"
+    ],
+    [
+     "stranger",
+     "낯선 사람"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The new smartphones can run heavier apps than the old laptop {}.",
+   "options": [
+    "is",
+    "can"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 조동사",
+   "reasons": [
+    "비교하는 문장 뒤에는 늘 be동사를 쓴다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 조동사 can run(조동사 can + 동사원형)이에요. 조동사를 대신하니까 can(원형 can: ~할 수 있다) 형태를 그대로 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새 스마트폰들은 오래된 노트북이 그럴 수 있는 것보다 더 무거운 앱들을 실행할 수 있다.",
+   "source_rule": "앞 절의 동사가 '조동사 can + 동사원형'(can run)이므로 than 뒤에는 조동사 can이 남는다. be동사 is는 앞 절에 없으므로 쓸 수 없다. 따라서 can이 어법상 적절하다.",
+   "vocab": [
+    [
+     "heavy",
+     "무거운"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The factory produces more cars than it {} last year.",
+   "options": [
+    "did",
+    "does"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "대동사도 자기 절의 시간 단서 last year(작년)에 맞춰요. 앞 절은 현재이지만 이 절은 과거라서 did(원형 do: 하다) 형태를 써요.",
+    "앞 절이 현재니까 대동사도 똑같이 현재 형태를 써야 한다고 생각해요. 그래서 does(원형 do: 하다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 공장은 작년에 그랬던 것보다 더 많은 자동차를 생산한다.",
+   "source_rule": "앞 절의 동사가 일반동사 'produces'이고 과거 시점 단서 'last year'가 명시되어 있으므로, 시제 일치에 따라 과거형 대동사 did가 어법상 적절하다.",
+   "vocab": [
+    [
+     "factory",
+     "공장"
+    ],
+    [
+     "produce",
+     "생산하다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "I read books more often than I {} last year.",
+   "options": [
+    "do",
+    "did"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "앞 절이 현재니까 대동사도 똑같이 현재 형태를 써야 한다고 생각해요. 그래서 do(원형 do: 하다) 형태가 답이라고 생각해요.",
+    "대동사도 자기 절의 시간 단서 last year(작년)에 맞춰요. 앞 절은 현재이지만 이 절은 과거라서 did(원형 do: 하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 작년에 그랬던 것보다 책을 더 자주 읽는다.",
+   "source_rule": "앞 절의 동사가 일반동사 'read'이고 과거 시점 단서 'last year'가 명시되어 있으므로, 시제 일치에 따라 과거형 대동사 did가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 32,
+   "sentence": "The Romans built roads better than the Greeks {}.",
+   "options": [
+    "did",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절의 동사가 일반동사의 과거형 built(원형 build: 짓다)예요. 일반동사를 대신하니까 대동사는 do 계열이고, 과거라서 did(원형 do: 하다) 형태를 써요.",
+    "비교하는 문장 뒤에는 늘 be동사를 쓴다고 생각해요. 그래서 were(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "로마인들은 그리스인들이 그랬던 것보다 도로를 더 잘 건설했다.",
+   "source_rule": "앞 절의 동사가 일반동사 'built'이고 비교 구문 뒤에 위치하므로, do의 대동사 did가 어법상 적절하다.",
+   "vocab": [
+    [
+     "Roman",
+     "로마인"
+    ],
+    [
+     "Greek",
+     "그리스인"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "Computers could solve problems faster in 2010 than humans {} today.",
+   "options": [
+    "can",
+    "could"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "대동사도 자기 절의 시간 단서 today(오늘날)에 맞춰요. 앞 절은 과거이지만 이 절은 현재라서 can(원형 can: ~할 수 있다) 형태를 써요.",
+    "앞 절이 과거니까 대동사도 똑같이 과거 형태를 써야 한다고 생각해요. 그래서 could(원형 can: ~할 수 있다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "컴퓨터는 오늘날 인간이 그럴 수 있는 것보다 2010년에 이미 더 빠르게 문제를 풀 수 있었다.",
+   "source_rule": "앞 절은 과거(could solve)이지만 대동사 뒤에 현재 시점 단서 today가 있으므로, 조동사도 자신이 속한 절의 시점에 맞춘다. 따라서 과거형 could가 아니라 현재형 can이 어법상 적절하다.",
+   "vocab": [
+    [
+     "solve",
+     "풀다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The planet is bigger than the moons {}.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 be동사 (복수)",
+   "reasons": [
+    "앞 절 주어 The planet(그 행성)이 단수니까 대동사도 단수 형태를 써야 한다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 be동사 is(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the moons(그 위성들)이 복수라서 are(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 행성은 그 위성들보다 더 크다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 대동사의 주어 'the moons'가 복수이므로, 수 일치에 따라 복수형 대동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "planet",
+     "행성"
+    ],
+    [
+     "moon",
+     "위성"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The painting is more famous now than it {} in the past.",
+   "options": [
+    "is",
+    "was"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "앞 절이 현재니까 대동사도 똑같이 현재 형태를 써야 한다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "대동사도 자기 절의 시간 단서 in the past(옛날)에 맞춰요. 앞 절은 현재이지만 이 절은 과거라서 was(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 그림은 과거에 그랬던 것보다 지금 더 유명하다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 과거 시점 단서 'in the past'가 명시되어 있으므로, 시제 일치에 따라 과거형 대동사 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "famous",
+     "유명한"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The beginner dives more cautiously than the professional swimmers {}.",
+   "options": [
+    "do",
+    "does"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 일반동사",
+   "reasons": [
+    "앞 절의 동사가 일반동사 dives(원형 dive: 잠수하다)예요. 일반동사를 대신하니까 대동사는 do 계열을 써요. 대동사의 주어 the professional swimmers(전문 수영선수들)이 복수라서 do(원형 do: 하다) 형태를 써요.",
+    "앞 절 주어 The beginner(초보자)가 단수니까 대동사도 단수 형태를 써야 한다고 생각해요. 그래서 does(원형 do: 하다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "초보자는 전문 수영선수들이 잠수하는 것보다 더 조심스럽게 잠수한다.",
+   "source_rule": "앞 절의 동사가 일반동사 dives이고 대동사의 주어 the professional swimmers가 복수이므로, 수 일치에 따라 복수형 대동사 do가 어법상 적절하다.",
+   "vocab": [
+    [
+     "beginner",
+     "초보자"
+    ],
+    [
+     "cautiously",
+     "조심스럽게"
+    ],
+    [
+     "dive",
+     "잠수하다"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The baby was much sadder an hour ago than she {} now.",
+   "options": [
+    "is",
+    "was"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "대동사도 자기 절의 시간 단서 now(지금)에 맞춰요. 앞 절은 과거이지만 이 절은 현재라서 is(원형 be: ~이다) 형태를 써요.",
+    "앞 절이 과거니까 대동사도 똑같이 과거 형태를 써야 한다고 생각해요. 그래서 was(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 아기는 지금 그런 것보다 한 시간 전에 훨씬 더 슬퍼했다.",
+   "source_rule": "앞 절의 동사가 과거형 was이지만 대동사 뒤에 현재 시점 단서 now가 있으므로, 대동사의 시제는 자신이 속한 절의 시점에 맞춘다. 따라서 현재형 대동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "sad",
+     "슬픈"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The internet connection is slower than the mobile networks {}.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "대동사 — 앞 절이 be동사 (복수)",
+   "reasons": [
+    "앞 절 주어 The internet connection(인터넷 연결)이 단수니까 대동사도 단수 형태를 써야 한다고 생각해요. 그래서 is(원형 be: ~이다) 형태가 답이라고 생각해요.",
+    "앞 절의 동사가 be동사 is(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the mobile networks(모바일 네트워크들)이 복수라서 are(원형 be: ~이다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "인터넷 연결이 그 모바일 네트워크들보다 더 느리다.",
+   "source_rule": "앞 절의 동사가 be동사 'is'이고 대동사의 주어 'the mobile networks'가 복수이므로, 수 일치에 따라 복수형 대동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "connection",
+     "연결"
+    ],
+    [
+     "slow",
+     "느린"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "The soccer balls are heavier than the volleyball {}.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 앞 절이 be동사 (단수)",
+   "reasons": [
+    "앞 절의 동사가 be동사 are(원형 be: ~이다)예요. be동사를 대신하니까 대동사도 be동사를 써요. 대동사의 주어 the volleyball(배구공)이 단수라서 is(원형 be: ~이다) 형태를 써요.",
+    "앞 절 주어 The soccer balls(축구공들)이 복수니까 대동사도 복수 형태를 써야 한다고 생각해요. 그래서 are(원형 be: ~이다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 축구공들은 그 배구공보다 더 무겁다.",
+   "source_rule": "앞 절의 동사가 be동사 'are'이고 대동사의 주어 'the volleyball'이 단수이므로, 수 일치에 따라 단수형 대동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "heavy",
+     "무거운"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "The children smiled less often last year than they {} now.",
+   "options": [
+    "do",
+    "did"
+   ],
+   "answer": 0,
+   "concept": "대동사 — 자기 절의 시제",
+   "reasons": [
+    "대동사도 자기 절의 시간 단서 now(지금)에 맞춰요. 앞 절은 과거이지만 이 절은 현재라서 do(원형 do: 하다) 형태를 써요.",
+    "앞 절이 과거니까 대동사도 똑같이 과거 형태를 써야 한다고 생각해요. 그래서 did(원형 do: 하다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 아이들은 지금 그러는 것보다 작년에 덜 자주 웃었다.",
+   "source_rule": "앞 절의 동사가 과거형 smiled이지만 대동사 뒤에 현재 시점 단서 now가 있으므로, 대동사의 시제는 자신이 속한 절의 시점에 맞춘다. 따라서 현재형 대동사 do가 어법상 적절하다.",
+   "vocab": [
+    [
+     "smile",
+     "웃다"
+    ]
+   ]
+  }
+ ]
+}

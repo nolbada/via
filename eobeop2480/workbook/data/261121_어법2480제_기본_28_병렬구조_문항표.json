@@ -1,0 +1,962 @@
+{
+ "topic": "병렬 구조",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "A good trip needs not only a clear plan but also {}.",
+   "options": [
+    "comfortable shoes",
+    "walking comfortably"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 a clear plan(분명한 계획), 즉 명사예요. 그래서 B도 comfortable shoes(편안한 신발) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 walking comfortably(편안하게 걷는 것, 원형 walk) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "좋은 여행은 명확한 계획뿐만 아니라 편안한 신발도 필요로 한다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 명사인 a clear plan이므로, 병렬을 이루는 같은 명사 형태인 comfortable shoes가 어법상 적절하다.",
+   "vocab": [
+    [
+     "shoes",
+     "신발"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The smart car is famous for not only saving gas but also {}.",
+   "options": [
+    "accident prevention",
+    "preventing accidents"
+   ],
+   "answer": 1,
+   "concept": "not only A but also B — 동명사끼리",
+   "reasons": [
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 accident prevention(사고 예방) 형태가 답이라고 생각해요.",
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 saving gas(가스를 절약하는 것, 원형 save), 즉 동명사예요. 그래서 B도 preventing accidents(사고를 예방하는 것, 원형 prevent) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "스마트카는 가스를 절약하는 것뿐만 아니라 사고를 예방하는 것으로도 유명하다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 동명사인 saving이므로, 병렬을 이루는 같은 동명사구 형태인 preventing accidents가 어법상 적절하다.",
+   "vocab": [
+    [
+     "prevent",
+     "예방하다"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "The students decided to collect old bottles or {} the local park.",
+   "options": [
+    "cleaning",
+    "to clean"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "or(또는) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 cleaning(청소하는 것, 원형 clean) 형태가 답이라고 생각해요.",
+    "등위접속사 or(또는)은 같은 모양끼리 이어 줘요. 앞 말은 to collect(모으기), 즉 to+동사원형 모양이에요. 그래서 to clean(청소하기, 원형 clean) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "학생들은 오래된 병들을 모으거나 지역 공원을 청소하기로 결정했다.",
+   "source_rule": "등위접속사 or가 decided의 목적어인 to collect와 연결되어 병렬을 이루므로, 같은 형태인 to clean이 어법상 적절하다.",
+   "vocab": [
+    [
+     "collect",
+     "모으다"
+    ],
+    [
+     "bottle",
+     "병"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "A good citizen's duty is not only following rules but also {} in elections.",
+   "options": [
+    "voting",
+    "participation"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 동명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 following rules(규칙을 따르는 것, 원형 follow), 즉 동명사예요. 그래서 B도 voting(투표하는 것, 원형 vote) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 participation(참여) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "좋은 시민의 의무는 규칙을 따르는 것뿐만 아니라 선거에서 투표하는 것이다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 동명사인 following이므로, 병렬을 이루는 같은 동명사 형태인 voting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "duty",
+     "의무"
+    ],
+    [
+     "election",
+     "선거"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The doctor told me to take the medicine and {} in bed.",
+   "options": [
+    "to rest",
+    "resting"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to take(먹기), 즉 to+동사원형 모양이에요. 그래서 to rest(쉬기, 원형 rest) 형태를 써요.",
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 resting(쉬는 것, 원형 rest) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "의사는 나에게 약을 먹고 침대에서 쉴 것을 당부했다.",
+   "source_rule": "등위접속사 and가 told의 목적격 보어인 to take와 연결되어 병렬을 이루므로, 같은 형태인 to rest가 어법상 적절하다.",
+   "vocab": [
+    [
+     "medicine",
+     "약"
+    ],
+    [
+     "rest",
+     "쉬다"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "Solving math problems, memorizing English words, and {} exams are part of school life.",
+   "options": [
+    "taking",
+    "to take"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 Solving math problems(수학 문제를 푸는 것, 원형 solve), 즉 동명사(-ing) 모양이에요. 그래서 taking(치르는 것, 원형 take) 형태를 써요.",
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to take(치르기, 원형 take) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수학 문제를 풀고, 영어 단어를 암기하고, 시험을 치르는 것은 학교생활의 일부이다.",
+   "source_rule": "등위접속사 and가 주어인 Solving math problems, memorizing English words와 연결되어 병렬을 이루므로, 같은 형태인 taking이 어법상 적절하다.",
+   "vocab": [
+    [
+     "memorize",
+     "외우다"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The museum shows not only ancient history but also {}.",
+   "options": [
+    "old maps",
+    "making old maps"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 ancient history(고대 역사), 즉 명사예요. 그래서 B도 old maps(오래된 지도) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 making old maps(오래된 지도를 만드는 것, 원형 make) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 박물관은 고대 역사뿐만 아니라 오래된 지도들도 보여준다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 명사인 ancient history이므로, 병렬을 이루는 같은 명사 형태인 old maps가 어법상 적절하다.",
+   "vocab": [
+    [
+     "ancient",
+     "고대의"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "Learning English means not only reading books but also {} with others.",
+   "options": [
+    "speaking",
+    "conversation"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 동명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 reading books(책을 읽는 것, 원형 read), 즉 동명사예요. 그래서 B도 speaking(말하는 것, 원형 speak) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 conversation(대화) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "영어를 배우는 것은 책을 읽는 것뿐만 아니라 다른 사람들과 말하는 것도 의미한다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 동명사인 reading이므로, 병렬을 이루는 같은 동명사 형태인 speaking이 어법상 적절하다.",
+   "vocab": [
+    [
+     "conversation",
+     "대화"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "Her hobby is not only collecting stamps but also {} of birds.",
+   "options": [
+    "taking pictures",
+    "photography"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 동명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 collecting stamps(우표를 모으는 것, 원형 collect), 즉 동명사예요. 그래서 B도 taking pictures(사진을 찍는 것, 원형 take) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 photography(사진 촬영) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀의 취미는 우표를 수집하는 것뿐만 아니라 새 사진을 찍는 것이다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 동명사인 collecting이므로, 병렬을 이루는 같은 동명사구 형태인 taking pictures가 어법상 적절하다.",
+   "vocab": [
+    [
+     "stamp",
+     "우표"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The mayor plans to build more houses, to open a hospital, and {} new jobs.",
+   "options": [
+    "creating",
+    "to create"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 creating(창출하는 것, 원형 create) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to build, to open(짓기, 열기), 즉 to+동사원형 모양이에요. 그래서 to create(창출하기, 원형 create) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "시장은 집을 더 짓고, 병원을 열고, 새로운 일자리를 창출할 계획이다.",
+   "source_rule": "등위접속사 and가 plans의 목적어인 to build, to open과 연결되어 병렬을 이루므로, 같은 형태인 to create가 어법상 적절하다.",
+   "vocab": [
+    [
+     "mayor",
+     "시장"
+    ],
+    [
+     "hospital",
+     "병원"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "Paying taxes, obeying the law, and {} neighbors make a better society.",
+   "options": [
+    "to help",
+    "helping"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to help(돕기, 원형 help) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 Paying taxes(세금을 내는 것, 원형 pay), 즉 동명사(-ing) 모양이에요. 그래서 helping(돕는 것, 원형 help) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "세금을 내고, 법을 준수하고, 이웃을 돕는 것은 더 나은 사회를 만든다.",
+   "source_rule": "등위접속사 and가 주어인 Paying taxes, obeying the law와 연결되어 병렬을 이루므로, 같은 형태인 helping이 어법상 적절하다.",
+   "vocab": [
+    [
+     "tax",
+     "세금"
+    ],
+    [
+     "obey",
+     "지키다"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The painting shows not only beautiful colors but also {}.",
+   "options": [
+    "deep feelings",
+    "feeling deeply"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 beautiful colors(아름다운 색깔), 즉 명사예요. 그래서 B도 deep feelings(깊은 감정) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 feeling deeply(깊게 느끼는 것, 원형 feel) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 그림은 아름다운 색채뿐만 아니라 깊은 감정도 보여준다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 명사인 beautiful colors이므로, 병렬을 이루는 같은 명사 형태인 deep feelings가 어법상 적절하다.",
+   "vocab": [
+    [
+     "painting",
+     "그림"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "Watching the stars, recording data, and {} science books are my hobbies.",
+   "options": [
+    "to read",
+    "reading"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to read(읽기, 원형 read) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 Watching the stars(별을 관찰하는 것, 원형 watch), 즉 동명사(-ing) 모양이에요. 그래서 reading(읽는 것, 원형 read) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "별을 관찰하고, 데이터를 기록하고, 과학 책을 읽는 것이 나의 취미이다.",
+   "source_rule": "등위접속사 and가 주어인 Watching the stars, recording data와 연결되어 병렬을 이루므로, 같은 형태인 reading이 어법상 적절하다.",
+   "vocab": [
+    [
+     "record",
+     "기록하다"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The internet provides not only fast news but also {}.",
+   "options": [
+    "useful information",
+    "informing usefully"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 fast news(빠른 뉴스), 즉 명사예요. 그래서 B도 useful information(유용한 정보) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 informing usefully(유용하게 알리는 것, 원형 inform) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "인터넷은 빠른 뉴스뿐만 아니라 유용한 정보도 제공한다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 명사인 fast news이므로, 병렬을 이루는 같은 명사 형태인 useful information이 어법상 적절하다.",
+   "vocab": [
+    [
+     "provide",
+     "제공하다"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "Science requires not only careful observation but also {}.",
+   "options": [
+    "accurate tests",
+    "testing accurately"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 careful observation(주의 깊은 관찰), 즉 명사예요. 그래서 B도 accurate tests(정확한 시험) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 testing accurately(정확하게 시험하는 것, 원형 test) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "과학은 주의 깊은 관찰뿐만 아니라 정확한 테스트도 요구한다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 명사인 careful observation이므로, 병렬을 이루는 같은 명사 형태인 accurate tests가 어법상 적절하다.",
+   "vocab": [
+    [
+     "observation",
+     "관찰"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "Turning off lights, using less water, and {} trees help our earth.",
+   "options": [
+    "planting",
+    "to plant"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 Turning off lights(불을 끄는 것, 원형 turn off), 즉 동명사(-ing) 모양이에요. 그래서 planting(심는 것, 원형 plant) 형태를 써요.",
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to plant(심기, 원형 plant) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "불을 끄고, 물을 덜 사용하고, 나무를 심는 것은 우리의 지구를 돕는다.",
+   "source_rule": "등위접속사 and가 주어인 Turning off lights, using less water와 연결되어 병렬을 이루므로, 같은 형태인 planting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "plant",
+     "심다"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The new law brought not only safe streets but also {}.",
+   "options": [
+    "clean parks",
+    "cleaning parks"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 safe streets(안전한 거리), 즉 명사예요. 그래서 B도 clean parks(깨끗한 공원) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 cleaning parks(공원을 청소하는 것, 원형 clean) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "새 법률은 안전한 거리뿐만 아니라 깨끗한 공원도 가져왔다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 명사인 safe streets이므로, 병렬을 이루는 같은 명사 형태인 clean parks가 어법상 적절하다.",
+   "vocab": [
+    [
+     "law",
+     "법"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "Reading novels, writing short stories, or {} pictures makes me happy.",
+   "options": [
+    "to draw",
+    "drawing"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to draw(그리기, 원형 draw) 형태가 답이라고 생각해요.",
+    "등위접속사 or(또는)은 같은 모양끼리 이어 줘요. 앞 말은 Reading novels(소설을 읽는 것, 원형 read), 즉 동명사(-ing) 모양이에요. 그래서 drawing(그리는 것, 원형 draw) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "소설을 읽거나, 단편 소설을 쓰거나 그림을 그리는 것이 나를 행복하게 만든다.",
+   "source_rule": "등위접속사 or가 주어인 Reading novels, writing short stories와 연결되어 병렬을 이루므로, 같은 형태인 drawing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "novel",
+     "소설"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "I hope to enter a good high school and {} a great job later.",
+   "options": [
+    "to get",
+    "getting"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to enter(들어가기), 즉 to+동사원형 모양이에요. 그래서 to get(얻기, 원형 get) 형태를 써요.",
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 getting(얻는 것, 원형 get) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 좋은 고등학교에 들어가서 나중에 훌륭한 직업을 갖기를 희망한다.",
+   "source_rule": "등위접속사 and가 hope의 목적어인 to enter와 연결되어 병렬을 이루므로, 같은 형태인 to get이 어법상 적절하다.",
+   "vocab": [
+    [
+     "enter",
+     "들어가다"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "Eating fresh fruit and {} enough water are good for your health.",
+   "options": [
+    "drinking",
+    "to drink"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 Eating fresh fruit(신선한 과일을 먹는 것, 원형 eat), 즉 동명사(-ing) 모양이에요. 그래서 drinking(마시는 것, 원형 drink) 형태를 써요.",
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to drink(마시기, 원형 drink) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "신선한 과일을 먹고 충분한 물을 마시는 것은 건강에 좋다.",
+   "source_rule": "등위접속사 and가 주어인 Eating fresh fruit와 연결되어 병렬을 이루므로, 같은 형태인 drinking이 어법상 적절하다.",
+   "vocab": [
+    [
+     "fresh",
+     "신선한"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "The experiment needs not only mixing chemicals but also {} the results.",
+   "options": [
+    "observing",
+    "observation of"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 동명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 mixing chemicals(화학 물질을 섞는 것, 원형 mix), 즉 동명사예요. 그래서 B도 observing(관찰하는 것, 원형 observe) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 observation of(~의 관찰) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 실험은 화학 물질을 섞는 것뿐만 아니라 결과를 관찰하는 것도 필요로 한다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 동명사인 mixing이므로, 병렬을 이루는 같은 동명사 형태인 observing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "chemical",
+     "화학 물질"
+    ],
+    [
+     "observe",
+     "관찰하다"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "He is good at explaining difficult rules and {} other students.",
+   "options": [
+    "to help",
+    "helping"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to help(돕기, 원형 help) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 explaining(설명하는 것, 원형 explain), 즉 동명사(-ing) 모양이에요. 그래서 helping(돕는 것, 원형 help) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 어려운 규칙을 설명하고 다른 학생들을 돕는 것을 잘한다.",
+   "source_rule": "등위접속사 and가 전치사 at의 목적어인 explaining과 연결되어 병렬을 이루므로, 같은 형태인 helping이 어법상 적절하다.",
+   "vocab": [
+    [
+     "explain",
+     "설명하다"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The new smartphone is great for taking photos and {} video games.",
+   "options": [
+    "playing",
+    "to play"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 taking(찍는 것, 원형 take), 즉 동명사(-ing) 모양이에요. 그래서 playing(하는 것, 원형 play) 형태를 써요.",
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to play(하기, 원형 play) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 새 스마트폰은 사진을 찍고 비디오 게임을 하기에 아주 좋다.",
+   "source_rule": "등위접속사 and가 전치사 for의 목적어인 taking과 연결되어 병렬을 이루므로, 같은 형태인 playing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "smartphone",
+     "스마트폰"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "He wants to learn Spanish, to write poems, and {} a famous writer.",
+   "options": [
+    "becoming",
+    "to become"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 becoming(되는 것, 원형 become) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to learn, to write(배우기, 쓰기), 즉 to+동사원형 모양이에요. 그래서 to become(되기, 원형 become) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 스페인어를 배우고, 시를 쓰고, 유명한 작가가 되기를 원한다.",
+   "source_rule": "등위접속사 and가 wants의 목적어인 to learn, to write와 연결되어 병렬을 이루므로, 같은 형태인 to become이 어법상 적절하다.",
+   "vocab": [
+    [
+     "poem",
+     "시"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "She promised to forgive her friend and {} for her own mistake.",
+   "options": [
+    "apologizing",
+    "to apologize"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 apologizing(사과하는 것, 원형 apologize) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to forgive(용서하기), 즉 to+동사원형 모양이에요. 그래서 to apologize(사과하기, 원형 apologize) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 친구를 용서하고 자신의 잘못에 대해 사과하기로 약속했다.",
+   "source_rule": "등위접속사 and가 promised의 목적어인 to forgive와 연결되어 병렬을 이루므로, 같은 형태인 to apologize가 어법상 적절하다.",
+   "vocab": [
+    [
+     "forgive",
+     "용서하다"
+    ],
+    [
+     "apologize",
+     "사과하다"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "Sweet food can cause not only bad teeth but also {}.",
+   "options": [
+    "a stomachache",
+    "hurting your stomach"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 bad teeth(충치), 즉 명사예요. 그래서 B도 a stomachache(복통) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 hurting your stomach(배를 아프게 하는 것, 원형 hurt) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "단 음식은 충치뿐만 아니라 복통도 유발할 수 있다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 명사인 bad teeth이므로, 병렬을 이루는 같은 명사 형태인 a stomachache가 어법상 적절하다.",
+   "vocab": [
+    [
+     "stomachache",
+     "복통"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "We can protect the earth by riding bikes or {} energy.",
+   "options": [
+    "saving",
+    "to save"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "등위접속사 or(또는)은 같은 모양끼리 이어 줘요. 앞 말은 riding(타는 것, 원형 ride), 즉 동명사(-ing) 모양이에요. 그래서 saving(절약하는 것, 원형 save) 형태를 써요.",
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to save(절약하기, 원형 save) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 자전거를 타거나 에너지를 절약함으로써 지구를 보호할 수 있다.",
+   "source_rule": "등위접속사 or가 전치사 by의 목적어인 riding과 연결되어 병렬을 이루므로, 같은 형태인 saving이 어법상 적절하다.",
+   "vocab": [
+    [
+     "protect",
+     "보호하다"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "He apologized for telling a lie and {} her feelings.",
+   "options": [
+    "to hurt",
+    "hurting"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to hurt(상하게 하기, 원형 hurt) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 telling(말하는 것, 원형 tell), 즉 동명사(-ing) 모양이에요. 그래서 hurting(상하게 하는 것, 원형 hurt) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 거짓말을 하고 그녀의 감정을 상하게 한 것에 대해 사과했다.",
+   "source_rule": "등위접속사 and가 전치사 for의 목적어인 telling과 연결되어 병렬을 이루므로, 같은 형태인 hurting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "lie",
+     "거짓말"
+    ],
+    [
+     "hurt",
+     "상하게 하다"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The king wanted to build a large temple and {} for his people.",
+   "options": [
+    "to pray",
+    "praying"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to build(짓기), 즉 to+동사원형 모양이에요. 그래서 to pray(기도하기, 원형 pray) 형태를 써요.",
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 praying(기도하는 것, 원형 pray) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "왕은 큰 사원을 짓고 그의 백성들을 위해 기도하기를 원했다.",
+   "source_rule": "등위접속사 and가 wanted의 목적어인 to build와 연결되어 병렬을 이루므로, 같은 형태인 to pray가 어법상 적절하다.",
+   "vocab": [
+    [
+     "temple",
+     "사원"
+    ],
+    [
+     "pray",
+     "기도하다"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "We promised to save water, to recycle paper, and {} the environment.",
+   "options": [
+    "to protect",
+    "protecting"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to save, to recycle(절약하기, 재활용하기), 즉 to+동사원형 모양이에요. 그래서 to protect(보호하기, 원형 protect) 형태를 써요.",
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 protecting(보호하는 것, 원형 protect) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 물을 절약하고, 종이를 재활용하고, 환경을 보호하기로 약속했다.",
+   "source_rule": "등위접속사 and가 promised의 목적어인 to save, to recycle과 연결되어 병렬을 이루므로, 같은 형태인 to protect가 어법상 적절하다.",
+   "vocab": [
+    [
+     "environment",
+     "환경"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The teacher asked us to read the book, to write a report, and {} our ideas.",
+   "options": [
+    "to present",
+    "presenting"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to read, to write(읽기, 쓰기), 즉 to+동사원형 모양이에요. 그래서 to present(발표하기, 원형 present) 형태를 써요.",
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 presenting(발표하는 것, 원형 present) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "선생님은 우리에게 책을 읽고, 보고서를 쓰고, 우리의 생각을 발표하도록 요청하셨다.",
+   "source_rule": "등위접속사 and가 asked의 목적격 보어인 to read, to write와 연결되어 병렬을 이루므로, 같은 형태인 to present가 어법상 적절하다.",
+   "vocab": [
+    [
+     "present",
+     "발표하다"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "I enjoy listening to music or {} tennis in my free time.",
+   "options": [
+    "playing",
+    "to play"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "등위접속사 or(또는)은 같은 모양끼리 이어 줘요. 앞 말은 listening(듣는 것, 원형 listen), 즉 동명사(-ing) 모양이에요. 그래서 playing(치는 것, 원형 play) 형태를 써요.",
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to play(치기, 원형 play) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 여가 시간에 음악을 듣거나 테니스 치는 것을 즐긴다.",
+   "source_rule": "등위접속사 or가 enjoy의 목적어인 listening과 연결되어 병렬을 이루므로, 같은 형태인 playing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "free time",
+     "여가 시간"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "They enjoyed wearing traditional clothes and {} at the festival.",
+   "options": [
+    "dancing",
+    "to dance"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 wearing(입는 것, 원형 wear), 즉 동명사(-ing) 모양이에요. 그래서 dancing(춤추는 것, 원형 dance) 형태를 써요.",
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to dance(춤추기, 원형 dance) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그들은 축제에서 전통 의상을 입고 춤추는 것을 즐겼다.",
+   "source_rule": "등위접속사 and가 enjoyed의 목적어인 wearing과 연결되어 병렬을 이루므로, 같은 형태인 dancing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "traditional",
+     "전통의"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "You need to download the app and {} a new password.",
+   "options": [
+    "creating",
+    "to create"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 creating(생성하는 것, 원형 create) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to download(내려받기), 즉 to+동사원형 모양이에요. 그래서 to create(생성하기, 원형 create) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "너는 앱을 다운로드하고 새 비밀번호를 생성해야 한다.",
+   "source_rule": "등위접속사 and가 need의 목적어인 to download와 연결되어 병렬을 이루므로, 같은 형태인 to create가 어법상 적절하다.",
+   "vocab": [
+    [
+     "password",
+     "비밀번호"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "To make good friends, you need to listen carefully, to smile often, and {} them.",
+   "options": [
+    "to help",
+    "helping"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to listen, to smile(듣기, 웃기), 즉 to+동사원형 모양이에요. 그래서 to help(돕기, 원형 help) 형태를 써요.",
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 helping(돕는 것, 원형 help) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "좋은 친구를 사귀기 위해서, 너는 주의 깊게 듣고, 자주 웃고, 그들을 도울 필요가 있다.",
+   "source_rule": "등위접속사 and가 need의 목적어인 to listen, to smile과 연결되어 병렬을 이루므로, 같은 형태인 to help가 어법상 적절하다.",
+   "vocab": [
+    [
+     "carefully",
+     "주의 깊게"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "My goal is to learn swimming and {} to Hawaii.",
+   "options": [
+    "traveling",
+    "to travel"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 traveling(여행하는 것, 원형 travel) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to learn(배우기), 즉 to+동사원형 모양이에요. 그래서 to travel(여행하기, 원형 travel) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "내 목표는 수영을 배우고 하와이로 여행을 가는 것이다.",
+   "source_rule": "등위접속사 and가 주격 보어인 to learn과 연결되어 병렬을 이루므로, 같은 형태인 to travel이 어법상 적절하다.",
+   "vocab": [
+    [
+     "goal",
+     "목표"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "Keeping secrets, sharing happy moments, and {} each other are important in a relationship.",
+   "options": [
+    "respecting",
+    "to respect"
+   ],
+   "answer": 0,
+   "concept": "등위접속사 병렬 — 동명사끼리",
+   "reasons": [
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 Keeping secrets(비밀을 지키는 것, 원형 keep), 즉 동명사(-ing) 모양이에요. 그래서 respecting(존중하는 것, 원형 respect) 형태를 써요.",
+    "동사 앞에는 to 한 단어만 붙이면 어떤 동사에도 쓸 수 있다고 생각해요. 그래서 to respect(존중하기, 원형 respect) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "비밀을 지키고, 행복한 순간을 나누고, 서로를 존중하는 것은 관계에서 중요하다.",
+   "source_rule": "등위접속사 and가 주어인 Keeping secrets, sharing happy moments와 연결되어 병렬을 이루므로, 같은 형태인 respecting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "respect",
+     "존중하다"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The custom includes not only visiting family but also {} special food.",
+   "options": [
+    "sharing",
+    "distribution of"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 동명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 visiting family(가족을 방문하는 것, 원형 visit), 즉 동명사예요. 그래서 B도 sharing(나누는 것, 원형 share) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 distribution of(~의 분배) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 풍습은 가족을 방문하는 것뿐만 아니라 특별한 음식을 나누는 것도 포함한다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 동명사인 visiting이므로, 병렬을 이루는 같은 동명사 형태인 sharing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "custom",
+     "풍습"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "Losing weight requires not only exercising regularly but also {} healthy food.",
+   "options": [
+    "eating",
+    "consumption of"
+   ],
+   "answer": 0,
+   "concept": "not only A but also B — 동명사끼리",
+   "reasons": [
+    "not only A but also B(A뿐만 아니라 B도)는 같은 모양끼리 짝지어요. A 자리의 말은 exercising regularly(규칙적으로 운동하는 것, 원형 exercise), 즉 동명사예요. 그래서 B도 eating(먹는 것, 원형 eat) 형태를 써요.",
+    "뜻만 통하면 짝이 되는 말과 모양이 달라도 된다고 생각해요. 그래서 consumption of(~의 소비) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "체중을 줄이는 것은 규칙적으로 운동하는 것뿐만 아니라 건강한 음식을 먹는 것도 요구한다.",
+   "source_rule": "상관접속사 not only A but also B 구문에서 A가 동명사인 exercising이므로, 병렬을 이루는 같은 동명사 형태인 eating이 어법상 적절하다.",
+   "vocab": [
+    [
+     "lose weight",
+     "체중을 줄이다"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "The scientist tried to find new stars, to observe the moon, and {} pictures of the sky.",
+   "options": [
+    "taking",
+    "to take"
+   ],
+   "answer": 1,
+   "concept": "등위접속사 병렬 — to부정사끼리",
+   "reasons": [
+    "and(그리고) 뒤에는 동사에 -ing 글자를 붙인 모양을 쓰는 것이 더 자연스럽다고 생각해요. 그래서 taking(찍는 것, 원형 take) 형태가 답이라고 생각해요.",
+    "등위접속사 and(그리고)는 같은 모양끼리 이어 줘요. 앞 말은 to find, to observe(찾기, 관찰하기), 즉 to+동사원형 모양이에요. 그래서 to take(찍기, 원형 take) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 과학자는 새로운 별을 찾고, 달을 관찰하고, 하늘의 사진을 찍으려고 노력했다.",
+   "source_rule": "등위접속사 and가 tried의 목적어인 to find, to observe와 연결되어 병렬을 이루므로, 같은 형태인 to take가 어법상 적절하다.",
+   "vocab": [
+    [
+     "scientist",
+     "과학자"
+    ]
+   ]
+  }
+ ]
+}

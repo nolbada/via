@@ -1,0 +1,1046 @@
+{
+ "topic": "주어와 동사의 수 일치 — 부분 표현",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "Eighty percent of success {} not giving up.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "percent+단수",
+   "reasons": [
+    "‘eighty percent of’ 뒤에는 success(성공)가 와요. success는 셀 수 없는 단수 명사라서 단수 동사 is(원형 be: ~이다)를 써요. 동사는 percent가 아니라 of 뒤의 명사에 맞춰요.",
+    "eighty(80)는 1보다 훨씬 큰 숫자라서 ‘80퍼센트’는 여러 개를 말하는 복수예요. 그래서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "성공의 80퍼센트는 포기하지 않는 것이다.",
+   "source_rule": "부분 표현 'eighty percent of' 뒤에 단수명사(success)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "success",
+     "성공"
+    ],
+    [
+     "give up",
+     "포기하다"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "Two-thirds of the buildings {} damaged by the strong wind.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "분수+복수",
+   "reasons": [
+    "two-thirds(3분의 2)는 ‘하나의 분수’라서 한 덩어리 수치예요. 분수는 단수 취급하니까 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘two-thirds of’ 뒤에는 the buildings(그 건물들)가 와요. buildings는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 건물들의 3분의 2가 강풍으로 인해 피해를 입었다.",
+   "source_rule": "부분 표현 'two-thirds of' 뒤에 복수명사(buildings)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "damage",
+     "피해를 입히다"
+    ],
+    [
+     "strong wind",
+     "강풍"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "Half of the room {} painted blue by my dad.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "half+단수",
+   "reasons": [
+    "‘half of’ 뒤에는 the room(그 방)이 와요. room은 하나(단수)라서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "방을 반으로 나누면 벽, 바닥처럼 여러 부분이 생기니까 ‘방의 절반’은 복수예요. 그래서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 방의 절반은 우리 아빠에 의해 파란색으로 칠해졌다.",
+   "source_rule": "부분 표현 'half of' 뒤에 단수명사(room)가 왔으므로, 단수동사인 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "paint",
+     "칠하다"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "Half of the island {} covered with green trees.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "half+단수",
+   "reasons": [
+    "‘half of’ 뒤에는 the island(그 섬)가 와요. island는 하나라서 단수 동사 is(원형 be: ~이다)를 써요. green trees(푸른 나무들)는 covered with(~로 덮인) 뒤에 있는 말이라 동사와 상관없어요.",
+    "문장 끝에 trees(나무들)가 복수이고, 섬이 나무들로 덮여 있으니까 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 섬의 절반은 푸른 나무들로 덮여 있다.",
+   "source_rule": "부분 표현 'half of' 뒤에 단수명사(island)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "island",
+     "섬"
+    ],
+    [
+     "cover",
+     "덮다"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "Most of the computers {} broken in the computer room.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "most+복수",
+   "reasons": [
+    "문장 끝의 the computer room(컴퓨터실)이 하나라서 단수라고 생각해요. 그래서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "‘most of’ 뒤에는 the computers(그 컴퓨터들)가 와요. computers는 복수라서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "컴퓨터실에 있는 컴퓨터들 대부분이 고장 났다.",
+   "source_rule": "부분 표현 'most of' 뒤에 복수명사(computers)가 왔으므로, 복수동사인 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "broken",
+     "고장 난"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "Some of the pictures {} hanging on the wall.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "some+복수",
+   "reasons": [
+    "some은 ‘어떤’이라는 뜻만 떠올리고 하나라고 생각해요. 그래서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "‘some of’ 뒤에는 the pictures(그림들)가 와요. pictures는 복수라서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 그림들 중 일부는 벽에 걸려 있다.",
+   "source_rule": "부분 표현 'some of' 뒤에 복수명사(pictures)가 왔으므로, 복수동사인 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hang",
+     "걸려 있다"
+    ],
+    [
+     "wall",
+     "벽"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "Some of the students {} playing basketball on the playground.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "some+복수",
+   "reasons": [
+    "‘일부’는 학생들 중 한 무리(group)를 말해서 하나의 덩어리예요. 그래서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘some of’ 뒤에는 the students(학생들)가 와요. students는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "학생들 중 일부는 운동장에서 농구를 하고 있었다.",
+   "source_rule": "부분 표현 'some of' 뒤에 복수명사(students)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "playground",
+     "운동장"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "Half of the house {} cleaned this morning.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "half+단수",
+   "reasons": [
+    "‘half of’ 뒤에는 the house(그 집)가 와요. house는 하나라서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "집에는 방, 부엌, 거실처럼 여러 곳이 있으니까 ‘집의 절반’은 여러 곳을 말해요. 그래서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 집의 절반은 오늘 아침에 청소되었다.",
+   "source_rule": "부분 표현 'half of' 뒤에 단수명사(house)가 왔으므로, 단수동사인 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "clean",
+     "청소하다"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The rest of the paper {} ready for the art project.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "the rest+단수",
+   "reasons": [
+    "‘the rest of’ 뒤에는 the paper(그 종이)가 와요. paper는 셀 수 없는 단수 명사라서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "rest(나머지)는 남은 것들을 모두 합쳐 여러 개를 뜻해서, of 뒤에 단수 명사가 와도 복수라고 생각해요. 그래서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나머지 종이는 미술 프로젝트를 위해 준비되어 있다.",
+   "source_rule": "부분 표현 'the rest of' 뒤에 단수명사(paper)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "rest",
+     "나머지"
+    ],
+    [
+     "ready",
+     "준비된"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "Most of my friends {} video games.",
+   "options": [
+    "play",
+    "plays"
+   ],
+   "answer": 0,
+   "concept": "most+복수",
+   "reasons": [
+    "‘most of’ 뒤에는 my friends(내 친구들)가 와요. friends는 복수라서 복수 동사 play(원형 play: ~을 하다)를 써요.",
+    "‘대부분’은 비율을 나타내는 하나의 말이라서 단수 취급해요. 그래서 단수 동사 plays(원형 play: ~을 하다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "내 친구들의 대부분은 비디오 게임을 한다.",
+   "source_rule": "부분 표현 'most of' 뒤에 복수명사(friends)가 왔으므로, 복수동사인 play가 어법상 적절하다.",
+   "vocab": [
+    [
+     "video game",
+     "비디오 게임"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "Some of the dogs {} a habit of barking at night.",
+   "options": [
+    "has",
+    "have"
+   ],
+   "answer": 1,
+   "concept": "some+복수",
+   "reasons": [
+    "뒤에 있는 a habit(습관 하나)이 단수라서 동사도 단수라고 생각해요. 그래서 단수 동사 has(원형 have: 가지다)를 써요.",
+    "‘some of’ 뒤에는 the dogs(그 개들)가 와요. dogs는 복수라서 복수 동사 have(원형 have: 가지다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "개들 중 일부는 밤에 짖는 습관이 있다.",
+   "source_rule": "부분 표현 'some of' 뒤에 복수명사(dogs)가 왔으므로, 복수동사인 have가 어법상 적절하다.",
+   "vocab": [
+    [
+     "habit",
+     "습관"
+    ],
+    [
+     "bark",
+     "짖다"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The rest of the homework {} very easy to finish.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "the rest+단수",
+   "reasons": [
+    "‘the rest of’ 뒤에는 the homework(그 숙제)가 와요. homework는 셀 수 없는 단수 명사라서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "숙제는 여러 과목, 여러 문제가 있으니까 ‘나머지 숙제’는 여러 개예요. 그래서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나머지 숙제는 끝마치기에 매우 쉽다.",
+   "source_rule": "부분 표현 'the rest of' 뒤에 단수명사(homework)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "homework",
+     "숙제"
+    ],
+    [
+     "finish",
+     "끝마치다"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The rest of the cheese {} in the plastic bag.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "the rest+단수",
+   "reasons": [
+    "‘the rest of’ 뒤에는 the cheese(그 치즈)가 와요. cheese는 셀 수 없는 단수 명사라서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "남은 치즈는 잘라 놓은 여러 조각이라고 생각해요. 여러 조각이니까 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나머지 치즈는 비닐봉지 안에 있다.",
+   "source_rule": "부분 표현 'the rest of' 뒤에 단수명사(cheese)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cheese",
+     "치즈"
+    ],
+    [
+     "plastic bag",
+     "비닐봉지"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "Three-fifths of the books {} borrowed from the library.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "분수+복수",
+   "reasons": [
+    "빌려 간 책 ‘5분의 3’은 전체 책 중 한 묶음이에요. 한 묶음이니까 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘three-fifths of’ 뒤에는 the books(그 책들)가 와요. books는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 책들의 5분의 3은 도서관에서 대출되었다.",
+   "source_rule": "부분 표현 'three-fifths of' 뒤에 복수명사(books)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "borrow",
+     "빌리다"
+    ],
+    [
+     "library",
+     "도서관"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "Some of the trees {} losing their leaves in autumn.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "some+복수",
+   "reasons": [
+    "some에는 -s가 붙지 않아서 단수 모양이에요. 그래서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "‘some of’ 뒤에는 the trees(그 나무들)가 와요. trees는 복수라서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 나무들 중 일부는 가을에 잎이 떨어지고 있다.",
+   "source_rule": "부분 표현 'some of' 뒤에 복수명사(trees)가 왔으므로, 복수동사인 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "lose",
+     "잃다, (잎을) 떨어뜨리다"
+    ],
+    [
+     "leaf",
+     "잎"
+    ],
+    [
+     "autumn",
+     "가을"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "Half of the students {} baseball.",
+   "options": [
+    "like",
+    "likes"
+   ],
+   "answer": 0,
+   "concept": "half+복수",
+   "reasons": [
+    "‘half of’ 뒤에는 the students(학생들)가 와요. students는 복수라서 복수 동사 like(원형 like: 좋아하다)를 써요.",
+    "half는 ‘반(a half)’이라는 하나의 덩어리예요. 그래서 단수 동사 likes(원형 like: 좋아하다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "학생들의 절반은 야구를 좋아한다.",
+   "source_rule": "부분 표현 'half of' 뒤에 복수명사(students)가 왔으므로, 복수동사인 like가 어법상 적절하다.",
+   "vocab": [
+    [
+     "baseball",
+     "야구"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "Fifty percent of the land {} used for growing rice.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "percent+단수",
+   "reasons": [
+    "‘fifty percent of’ 뒤에는 the land(그 땅)가 와요. land는 셀 수 없는 단수 명사라서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "벼를 키우는 땅은 논이 여러 곳이에요. 여러 곳이니까 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 땅의 50퍼센트는 벼를 재배하는 데 사용된다.",
+   "source_rule": "부분 표현 'fifty percent of' 뒤에 단수명사(land)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "land",
+     "땅"
+    ],
+    [
+     "rice",
+     "쌀, 벼"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "The rest of the milk {} in the small refrigerator.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "the rest+단수",
+   "reasons": [
+    "‘the rest of’ 뒤에는 the milk(그 우유)가 와요. milk는 셀 수 없는 단수 명사라서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "남은 우유는 우유 팩 여러 개라고 생각해요. 여러 개니까 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나머지 우유는 작은 냉장고에 있다.",
+   "source_rule": "부분 표현 'the rest of' 뒤에 단수명사(milk)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "refrigerator",
+     "냉장고"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "Three-quarters of the dolls {} small and cute.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "분수+복수",
+   "reasons": [
+    "three-quarters(4분의 3)는 하나로 묶인 한 덩어리 비율이에요. 그래서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "‘three-quarters of’ 뒤에는 the dolls(그 인형들)가 와요. dolls는 복수라서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 인형들의 4분의 3은 작고 귀엽다.",
+   "source_rule": "부분 표현 'three-quarters of' 뒤에 복수명사(dolls)가 왔으므로, 복수동사인 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "doll",
+     "인형"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "One-third of the students {} absent from school today.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "분수+복수",
+   "reasons": [
+    "one-third(3분의 1)에서 one이 ‘하나’이니까 단수예요. 그래서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘one-third(3분의 1) of’ 뒤에는 the students(학생들)가 와요. students는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "오늘 학생들의 3분의 1이 학교에 결석했다.",
+   "source_rule": "부분 표현 'one-third of' 뒤에 복수명사(students)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "absent",
+     "결석한"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "Four-fifths of the land {} vegetables.",
+   "options": [
+    "produce",
+    "produces"
+   ],
+   "answer": 1,
+   "concept": "분수+단수",
+   "reasons": [
+    "four-fifths(5분의 4)의 fifths에 -s가 붙어 있고 four(4)도 1보다 크니까 복수라고 생각해요. 그래서 복수 동사 produce(원형 produce: 생산하다)를 써요.",
+    "‘four-fifths(5분의 4) of’ 뒤에는 the land(그 땅)가 와요. land는 셀 수 없는 단수 명사라서 -s가 붙은 단수 동사 produces(원형 produce: 생산하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 땅의 5분의 4는 채소를 생산한다.",
+   "source_rule": "부분 표현 'four-fifths of' 뒤에 단수명사(land)가 왔으므로, 단수동사인 produces가 어법상 적절하다.",
+   "vocab": [
+    [
+     "produce",
+     "생산하다"
+    ],
+    [
+     "vegetable",
+     "채소"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "Two-fifths of the river {} to the ocean.",
+   "options": [
+    "flow",
+    "flows"
+   ],
+   "answer": 1,
+   "concept": "분수+단수",
+   "reasons": [
+    "강은 길어서 ‘5분의 2’라고 하면 위쪽, 가운데처럼 여러 구간이 돼요. 여러 구간이니까 복수 동사 flow(원형 flow: 흐르다)를 써요.",
+    "‘two-fifths(5분의 2) of’ 뒤에는 the river(그 강)가 와요. river는 하나라서 -s가 붙은 단수 동사 flows(원형 flow: 흐르다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 강의 5분의 2가 바다로 흐른다.",
+   "source_rule": "부분 표현 'two-fifths of' 뒤에 단수명사(river)가 왔으므로, 단수동사인 flows가 어법상 적절하다.",
+   "vocab": [
+    [
+     "flow",
+     "흐르다"
+    ],
+    [
+     "ocean",
+     "바다"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "Most of the desks {} moved to the new hall.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "most+복수",
+   "reasons": [
+    "문장 끝의 the new hall(새 홀)이 하나라서 단수라고 생각해요. 그래서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘most of’ 뒤에는 the desks(그 책상들)가 와요. desks는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "책상들 대부분은 새 홀로 옮겨졌다.",
+   "source_rule": "부분 표현 'most of' 뒤에 복수명사(desks)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "desk",
+     "책상"
+    ],
+    [
+     "move",
+     "옮기다"
+    ],
+    [
+     "hall",
+     "홀, 강당"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "Ninety percent of people {} music.",
+   "options": [
+    "enjoy",
+    "enjoys"
+   ],
+   "answer": 0,
+   "concept": "percent+복수",
+   "reasons": [
+    "‘ninety percent of’ 뒤에는 people(사람들)이 와요. people은 -s가 없어도 복수라서 복수 동사 enjoy(원형 enjoy: 즐기다)를 써요.",
+    "people에는 -s가 없어서 단수처럼 보여요. 그래서 단수 동사 enjoys(원형 enjoy: 즐기다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "사람들의 90%는 음악을 즐긴다.",
+   "source_rule": "부분 표현 'ninety percent of' 뒤에 복수명사(people)가 왔으므로, 복수동사인 enjoy가 어법상 적절하다.",
+   "vocab": [
+    [
+     "enjoy",
+     "즐기다"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "Some of the chairs {} broken in the old classroom.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "some+복수",
+   "reasons": [
+    "‘one of the chairs(의자들 중 하나)는 is(원형 be: ~이다)’처럼 some of도 앞말 some에 맞춰야 한다고 생각해요. 그래서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "‘some of’ 뒤에는 the chairs(그 의자들)가 와요. chairs는 복수라서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "낡은 교실에 있는 의자들 중 일부가 부서졌다.",
+   "source_rule": "부분 표현 'some of' 뒤에 복수명사(chairs)가 왔으므로, 복수동사인 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "chair",
+     "의자"
+    ],
+    [
+     "classroom",
+     "교실"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "Twenty percent of the money {} saved in the bank.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "percent+단수",
+   "reasons": [
+    "‘twenty percent of’ 뒤에는 the money(그 돈)가 와요. money는 셀 수 없는 단수 명사라서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "돈은 동전과 지폐가 여러 개 모인 거예요. 여러 개니까 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 돈의 20퍼센트는 은행에 저축되어 있다.",
+   "source_rule": "부분 표현 'twenty percent of' 뒤에 단수명사(money)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "save",
+     "저축하다"
+    ],
+    [
+     "bank",
+     "은행"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "Half of the bread {} sliced for breakfast.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "half+단수",
+   "reasons": [
+    "‘half of’ 뒤에는 the bread(그 빵)가 와요. bread는 셀 수 없는 단수 명사라서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "빵을 썰면(slice) 조각이 여러 개가 돼요. 여러 조각이니까 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 빵의 절반은 아침 식사를 위해 썰려 있었다.",
+   "source_rule": "부분 표현 'half of' 뒤에 단수명사(bread)가 왔으므로, 단수동사인 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "slice",
+     "썰다"
+    ],
+    [
+     "bread",
+     "빵"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "Most of the shoes {} wet from the heavy rain.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "most+복수",
+   "reasons": [
+    "shoes는 두 짝이 한 켤레(a pair)로 묶여 하나라고 생각해요. ‘a pair of shoes’가 단수인 것과 헷갈린 거예요. 그래서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘most of’ 뒤에는 the shoes(그 신발들)가 와요. shoes는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 신발들 대부분은 폭우로 젖었다.",
+   "source_rule": "부분 표현 'most of' 뒤에 복수명사(shoes)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "wet",
+     "젖은"
+    ],
+    [
+     "heavy rain",
+     "폭우"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "Seventy percent of the water {} clean enough to drink.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "percent+단수",
+   "reasons": [
+    "‘seventy percent of’ 뒤에는 the water(그 물)가 와요. water는 셀 수 없는 단수 명사라서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "물은 강, 호수, 샘처럼 여러 곳에서 와요. 여러 곳이니까 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 물의 70퍼센트는 마실 수 있을 만큼 충분히 깨끗하다.",
+   "source_rule": "부분 표현 'seventy percent of' 뒤에 단수명사(water)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "clean",
+     "깨끗한"
+    ],
+    [
+     "enough",
+     "충분히"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "Ten percent of the project {} finished by the team.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "percent+단수",
+   "reasons": [
+    "‘ten percent of’ 뒤에는 the project(그 프로젝트)가 와요. project는 하나라서 단수 동사 is(원형 be: ~이다)를 써요.",
+    "by the team(팀에 의해)의 team은 여러 명으로 이루어져 있어요. 그래서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 프로젝트의 10퍼센트가 팀에 의해 완료되었다.",
+   "source_rule": "부분 표현 'ten percent of' 뒤에 단수명사(project)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "project",
+     "프로젝트"
+    ],
+    [
+     "finish",
+     "끝내다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "Most of the book {} read by the student yesterday.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "most+단수",
+   "reasons": [
+    "‘most of’ 뒤에는 the book(그 책)이 와요. book은 하나라서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "most는 ‘대부분’이라서 많다는 뜻이니까 복수라고 생각해요. 그래서 of 뒤에 단수 명사가 와도 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "어제 그 책의 대부분이 학생에 의해 읽혔다.",
+   "source_rule": "부분 표현 'most of' 뒤에 단수명사(book)가 왔으므로, 단수동사인 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "yesterday",
+     "어제"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "Half of the park {} closed for special repairs.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "half+단수",
+   "reasons": [
+    "‘half of’ 뒤에는 the park(그 공원)가 와요. park는 하나라서 단수 동사 was(원형 be: ~이다)를 써요. special repairs(특별 보수)는 for(~을 위해) 뒤에 있는 말이라 동사와 상관없어요.",
+    "문장 끝에 repairs(수리들)가 복수라서 문장 전체가 복수라고 생각해요. 그래서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 공원의 절반은 특별 보수를 위해 폐쇄되었다.",
+   "source_rule": "부분 표현 'half of' 뒤에 단수명사(park)가 왔으므로, 단수동사인 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "close",
+     "닫다"
+    ],
+    [
+     "repair",
+     "수리"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "Most of the windows {} washed by the students.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "most+복수",
+   "reasons": [
+    "most(대부분)는 -s가 없는 한 단어라서 주어의 중심이라고 생각하고, of 뒤의 windows(창문들)는 안 봐요. 그래서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘most of’ 뒤에는 the windows(그 창문들)가 와요. windows는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "창문들 대부분은 학생들에 의해 닦였다.",
+   "source_rule": "부분 표현 'most of' 뒤에 복수명사(windows)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "wash",
+     "닦다, 씻다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "One-fourth of the trees {} growing fast in the garden.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "분수+복수",
+   "reasons": [
+    "one-fourth(4분의 1)의 fourth는 ‘네 번째’라는 하나의 말이에요. 하나의 말이니까 단수 동사 is(원형 be: ~이다)를 써요.",
+    "‘one-fourth of’ 뒤에는 the trees(그 나무들)가 와요. trees는 복수라서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 나무들의 4분의 1이 정원에서 빠르게 자라고 있다.",
+   "source_rule": "부분 표현 'one-fourth of' 뒤에 복수명사(trees)가 왔으므로, 복수동사인 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "grow",
+     "자라다"
+    ],
+    [
+     "garden",
+     "정원"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "Some of the cars {} parked in front of the school.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "some+복수",
+   "reasons": [
+    "some은 ‘전체 중 일부분’이라는 하나의 부분이에요. 하나의 부분이니까 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘some of’ 뒤에는 the cars(그 차들)가 와요. cars는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "차들 중 일부는 학교 앞에 주차되어 있었다.",
+   "source_rule": "부분 표현 'some of' 뒤에 복수명사(cars)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "park",
+     "주차하다"
+    ],
+    [
+     "in front of",
+     "~ 앞에"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The rest of the pie {} sweet and salty.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "the rest+단수",
+   "reasons": [
+    "‘the rest of’ 뒤에는 the pie(그 파이)가 와요. pie는 하나라서 단수 동사 is(원형 be: ~이다)를 써요. sweet(달콤한)과 salty(짭짤한)는 pie를 설명하는 말이에요.",
+    "sweet(달콤한)과 salty(짭짤한) 두 가지 맛이니까 ‘A and B’처럼 복수라고 생각해요. 그래서 복수 동사 are(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 파이의 나머지 부분은 달고 짭짤하다.",
+   "source_rule": "부분 표현 'the rest of' 뒤에 단수명사(pie)가 왔으므로, 단수동사인 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "pie",
+     "파이"
+    ],
+    [
+     "sweet",
+     "달콤한"
+    ],
+    [
+     "salty",
+     "짭짤한"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "Some of the boxes {} heavy to carry upstairs.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "some+복수",
+   "reasons": [
+    "some(일부)이 ‘상자 한 무더기’라는 하나의 말이라고 생각해요. 그래서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘some of’ 뒤에는 the boxes(그 상자들)가 와요. boxes는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 상자들 중 일부는 위층으로 나르기에 무거웠다.",
+   "source_rule": "부분 표현 'some of' 뒤에 복수명사(boxes)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "heavy",
+     "무거운"
+    ],
+    [
+     "upstairs",
+     "위층으로"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The rest of the cake {} on the table.",
+   "options": [
+    "remain",
+    "remains"
+   ],
+   "answer": 1,
+   "concept": "the rest+단수",
+   "reasons": [
+    "‘the rest’는 ‘나머지 전부’라서 항상 여러 개라고 생각해요. 그래서 of 뒤가 무엇이든 복수 동사 remain(원형 remain: 남아 있다)을 써요.",
+    "‘the rest of’ 뒤에는 the cake(그 케이크)가 와요. cake는 하나라서 -s가 붙은 단수 동사 remains(원형 remain: 남아 있다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "케이크의 남은 부분은 탁자 위에 남아 있다.",
+   "source_rule": "부분 표현 'the rest of' 뒤에 단수명사(cake)가 왔으므로, 단수동사인 remains가 어법상 적절하다.",
+   "vocab": [
+    [
+     "remain",
+     "남아 있다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "Most of the flowers {} planted by the science club.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 1,
+   "concept": "most+복수",
+   "reasons": [
+    "문장 끝의 the science club(과학 동아리)이 하나라서 단수라고 생각해요. 그래서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "‘most of’ 뒤에는 the flowers(그 꽃들)가 와요. flowers는 복수라서 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 꽃들의 대부분은 과학 동아리에 의해 심어졌다.",
+   "source_rule": "부분 표현 'most of' 뒤에 복수명사(flowers)가 왔으므로, 복수동사인 were가 어법상 적절하다.",
+   "vocab": [
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "science club",
+     "과학 동아리"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "Half of the cake {} eaten by my little brother.",
+   "options": [
+    "was",
+    "were"
+   ],
+   "answer": 0,
+   "concept": "half+단수",
+   "reasons": [
+    "‘half of’ 뒤에는 the cake(그 케이크)가 와요. cake는 하나라서 단수 동사 was(원형 be: ~이다)를 써요.",
+    "half(절반)는 ‘반쪽 두 개(halves)’처럼 둘로 나뉘어요. 둘이니까 복수 동사 were(원형 be: ~이다)를 써요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 케이크의 절반은 내 남동생이 먹었다.",
+   "source_rule": "부분 표현 'half of' 뒤에 단수명사(cake)가 왔으므로, 단수동사인 was가 어법상 적절하다.",
+   "vocab": [
+    [
+     "eat",
+     "먹다"
+    ],
+    [
+     "little brother",
+     "남동생"
+    ]
+   ]
+  }
+ ]
+}

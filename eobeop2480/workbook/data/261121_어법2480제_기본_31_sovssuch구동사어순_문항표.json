@@ -1,0 +1,966 @@
+{
+ "topic": "so vs such / 구동사의 어순",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "It was {} a hot day that we needed more water.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such a + 형용사 + 단수명사",
+   "reasons": [
+    "뒤에 a hot day(더운 날)처럼 'a+형용사+단수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너무 더운 날이어서 우리는 더 많은 물이 필요했다.",
+   "source_rule": "뒤에 'a+형용사+단수명사'의 어순이 이어지므로, 'such+a/an+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "such",
+     "그렇게 ~한"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "Your hat is on the bed, so {} before you go out.",
+   "options": [
+    "put it on",
+    "put on it"
+   ],
+   "answer": 0,
+   "concept": "구동사(동사+부사)의 대명사 목적어",
+   "reasons": [
+    "put on(쓰다)는 동사와 부사가 합쳐진 구동사예요. 목적어가 대명사면 동사와 부사 사이에 넣어서 put it on(그것을 쓰다, 원형 put on: 쓰다; 동사+대명사+부사) 형태를 써요.",
+    "목적어는 늘 맨 뒤에 온다고 생각해요. 그래서 put on it(그것을 쓰다, 원형 put on: 쓰다; 부사가 대명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너의 모자가 침대 위에 있으니, 외출하기 전에 그것을 써라.",
+   "source_rule": "구동사(동사+부사)의 목적어가 대명사일 경우 '동사+대명사 목적어+부사'의 어순을 취해야 하므로, put it on이 어법상 적절하다.",
+   "vocab": [
+    [
+     "hat",
+     "모자"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "It is {} a famous painting that many people come to see it.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 1,
+   "concept": "such a + 형용사 + 단수명사",
+   "reasons": [
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 a famous painting(유명한 그림)처럼 'a+형용사+단수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그것은 너무 유명한 그림이어서 많은 사람들이 보러 온다.",
+   "source_rule": "뒤에 'a+형용사+단수명사'의 어순이 이어지므로, 'such+a/an+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "famous",
+     "유명한"
+    ],
+    [
+     "painting",
+     "그림"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The old law causes many problems, so the lawmakers should {} soon.",
+   "options": [
+    "deal with it",
+    "deal it with"
+   ],
+   "answer": 0,
+   "concept": "구동사(동사+전치사)는 목적어를 뒤에",
+   "reasons": [
+    "deal with(처리하다)는 동사와 전치사가 합쳐진 구동사예요. 이때는 목적어가 대명사여도 전치사 뒤에 와서 deal with it(그것을 처리하다, 원형 deal with: 처리하다; 동사+전치사+대명사) 형태를 써요.",
+    "대명사는 늘 동사 바로 뒤에 온다고 생각해요. 그래서 deal it with(그것을 처리하다, 원형 deal with: 처리하다; 전치사가 대명사 뒤) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 오래된 법은 많은 문제를 일으키므로, 입법자들은 곧 그것을 처리해야 한다.",
+   "source_rule": "deal with는 '동사+전치사'로 이루어진 구동사이므로 목적어가 대명사여도 전치사 뒤에 와야 한다. 따라서 deal with it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "lawmaker",
+     "입법자"
+    ],
+    [
+     "law",
+     "법"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The light is on in the classroom, so please {}.",
+   "options": [
+    "turn off it",
+    "turn it off"
+   ],
+   "answer": 1,
+   "concept": "구동사(동사+부사)의 대명사 목적어",
+   "reasons": [
+    "목적어는 늘 맨 뒤에 온다고 생각해요. 그래서 turn off it(그것을 끄다, 원형 turn off: 끄다; 부사가 대명사 앞) 형태가 답이라고 생각해요.",
+    "turn off(끄다)는 동사와 부사가 합쳐진 구동사예요. 목적어가 대명사면 동사와 부사 사이에 넣어서 turn it off(그것을 끄다, 원형 turn off: 끄다; 동사+대명사+부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "교실에 불이 켜져 있으니, 그것을 꺼주세요.",
+   "source_rule": "구동사(동사+부사)의 목적어가 대명사일 경우 '동사+대명사 목적어+부사'의 어순을 취해야 하므로, turn it off가 어법상 적절하다.",
+   "vocab": [
+    [
+     "light",
+     "불"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "They gave me {} good tips that I solved the problem.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 1,
+   "concept": "such + 형용사 + 복수명사",
+   "reasons": [
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 good tips(좋은 조언들)처럼 a 없이 '형용사+복수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그들이 너무 좋은 조언들을 주어서 나는 문제를 해결했다.",
+   "source_rule": "뒤에 관사 없이 '형용사+복수명사'가 이어지므로, 명사를 수식하여 'such+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "tip",
+     "조언"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "I took {} many trips that I was very tired.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 0,
+   "concept": "so many/much + 명사",
+   "reasons": [
+    "뒤에 many trips(많은 여행)처럼 many(많은)이나 much(많은)이 있는 명사가 이어져요. 이때는 so many(너무 많은)이나 so much(너무 많은) 모양을 쓰고, such(너무: 명사 앞)은 함께 쓰지 않아요. 그래서 so(너무: 형용사 앞) 형태를 써요.",
+    "뒤에 명사가 있으니 늘 such(너무: 명사 앞)을 쓴다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 너무 많은 여행을 해서 매우 피곤했다.",
+   "source_rule": "뒤에 명사가 있지만 그 앞에 수량형용사 many가 있으므로, 'so+many/much+명사+that' 구문을 이루는 so가 어법상 적절하다. such는 many와 함께 쓰지 않는다.",
+   "vocab": [
+    [
+     "trip",
+     "여행"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "Your shoes are dirty, so please {} in the hospital.",
+   "options": [
+    "take them off",
+    "take off them"
+   ],
+   "answer": 0,
+   "concept": "구동사(동사+부사)의 대명사 목적어",
+   "reasons": [
+    "take off(벗다)는 동사와 부사가 합쳐진 구동사예요. 목적어가 대명사면 동사와 부사 사이에 넣어서 take them off(그것들을 벗다, 원형 take off: 벗다; 동사+대명사+부사) 형태를 써요.",
+    "목적어는 늘 맨 뒤에 온다고 생각해요. 그래서 take off them(그것들을 벗다, 원형 take off: 벗다; 부사가 대명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너의 신발이 더러우니, 병원에서는 그것들을 벗어주세요.",
+   "source_rule": "구동사(동사+부사)의 목적어가 대명사일 경우 '동사+대명사 목적어+부사'의 어순을 취해야 하므로, take them off가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hospital",
+     "병원"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The river is {} dirty that fish cannot live there.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 0,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "뒤에 형용사 dirty(더러운)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요.",
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 강은 너무 더러워서 물고기들이 그곳에 살 수 없다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "river",
+     "강"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The soccer game was {} exciting that everyone cheered loudly.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 1,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 형용사 exciting(흥미진진한)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "축구 경기가 너무 흥미진진해서 모두가 큰 소리로 환호했다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "exciting",
+     "흥미진진한"
+    ],
+    [
+     "cheer",
+     "환호하다"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "The computer is off, so please {}.",
+   "options": [
+    "turn on it",
+    "turn it on"
+   ],
+   "answer": 1,
+   "concept": "구동사(동사+부사)의 대명사 목적어",
+   "reasons": [
+    "목적어는 늘 맨 뒤에 온다고 생각해요. 그래서 turn on it(그것을 켜다, 원형 turn on: 켜다; 부사가 대명사 앞) 형태가 답이라고 생각해요.",
+    "turn on(켜다)는 동사와 부사가 합쳐진 구동사예요. 목적어가 대명사면 동사와 부사 사이에 넣어서 turn it on(그것을 켜다, 원형 turn on: 켜다; 동사+대명사+부사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "컴퓨터가 꺼져 있으니, 그것을 켜주세요.",
+   "source_rule": "구동사(동사+부사)의 목적어가 대명사일 경우 '동사+대명사 목적어+부사'의 어순을 취해야 하므로, turn it on이 어법상 적절하다.",
+   "vocab": [
+    [
+     "computer",
+     "컴퓨터"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "She is {} a kind girl that she has many friends.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such a + 형용사 + 단수명사",
+   "reasons": [
+    "뒤에 a kind girl(친절한 소녀)처럼 'a+형용사+단수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 너무 친절한 소녀여서 친구가 많다.",
+   "source_rule": "뒤에 'a+형용사+단수명사'의 어순이 이어지므로, 'such+a/an+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "kind",
+     "친절한"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "They are {} good players that they win every match.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such + 형용사 + 복수명사",
+   "reasons": [
+    "뒤에 good players(훌륭한 선수들)처럼 a 없이 '형용사+복수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그들은 너무 훌륭한 선수들이어서 모든 경기에서 이긴다.",
+   "source_rule": "뒤에 관사 없이 '형용사+복수명사'가 이어지므로, 명사를 수식하여 'such+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "player",
+     "선수"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "My friend lost her coat, so we {} together.",
+   "options": [
+    "looked for it",
+    "looked it for"
+   ],
+   "answer": 0,
+   "concept": "구동사(동사+전치사)는 목적어를 뒤에",
+   "reasons": [
+    "look for(찾다)는 동사와 전치사가 합쳐진 구동사예요. 이때는 목적어가 대명사여도 전치사 뒤에 와서 looked for it(그것을 찾다, 원형 look for: 찾다; 동사+전치사+대명사) 형태를 써요.",
+    "대명사는 늘 동사 바로 뒤에 온다고 생각해요. 그래서 looked it for(그것을 찾다, 원형 look for: 찾다; 전치사가 대명사 뒤) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "내 친구가 코트를 잃어버려서 우리는 함께 그것을 찾았다.",
+   "source_rule": "look for는 '동사+전치사'로 이루어진 구동사이므로 목적어가 대명사여도 전치사 뒤에 와야 한다. 따라서 looked for it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "coat",
+     "코트"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "They are {} poor people that the city must help them.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such + 형용사 + 복수명사",
+   "reasons": [
+    "뒤에 poor people(가난한 사람들)처럼 a 없이 '형용사+복수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그들은 너무 가난한 사람들이어서 도시가 그들을 도와야만 한다.",
+   "source_rule": "뒤에 관사 없이 '형용사+복수명사'가 이어지므로, 명사를 수식하여 'such+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "poor",
+     "가난한"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "There are {} many fast animals that we can't catch them all.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 0,
+   "concept": "so many/much + 명사",
+   "reasons": [
+    "뒤에 many fast animals(많은 빠른 동물)처럼 many(많은)이나 much(많은)이 있는 명사가 이어져요. 이때는 so many(너무 많은)이나 so much(너무 많은) 모양을 쓰고, such(너무: 명사 앞)은 함께 쓰지 않아요. 그래서 so(너무: 형용사 앞) 형태를 써요.",
+    "뒤에 명사가 있으니 늘 such(너무: 명사 앞)을 쓴다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너무 많은 빠른 동물들이 있어서 우리는 그것들을 전부 잡을 수 없다.",
+   "source_rule": "뒤에 명사가 있지만 그 앞에 수량형용사 many가 있으므로, 'so+many/much+명사+that' 구문을 이루는 so가 어법상 적절하다. such는 many와 함께 쓰지 않는다.",
+   "vocab": [
+    [
+     "catch",
+     "잡다"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The star is {} bright that we can see it at night.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 1,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 형용사 bright(밝은)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 별은 너무 밝아서 우리는 밤에 그것을 볼 수 있다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "bright",
+     "밝은"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "They ask {} difficult questions that I can't answer them.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 1,
+   "concept": "such + 형용사 + 복수명사",
+   "reasons": [
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 difficult questions(어려운 질문들)처럼 a 없이 '형용사+복수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그들은 너무 어려운 질문들을 해서 나는 대답할 수 없다.",
+   "source_rule": "뒤에 관사 없이 '형용사+복수명사'가 이어지므로, 명사를 수식하여 'such+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "difficult",
+     "어려운"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "It is {} a small cell that you need a microscope.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such a + 형용사 + 단수명사",
+   "reasons": [
+    "뒤에 a small cell(작은 세포)처럼 'a+형용사+단수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그것은 너무 작은 세포여서 당신은 현미경이 필요하다.",
+   "source_rule": "뒤에 'a+형용사+단수명사'의 어순이 이어지므로, 'such+a/an+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cell",
+     "세포"
+    ],
+    [
+     "microscope",
+     "현미경"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The writer wrote {} sad stories that I cried.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such + 형용사 + 복수명사",
+   "reasons": [
+    "뒤에 sad stories(슬픈 이야기들)처럼 a 없이 '형용사+복수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "작가가 너무 슬픈 이야기들을 써서 나는 울었다.",
+   "source_rule": "뒤에 관사 없이 '형용사+복수명사'가 이어지므로, 명사를 수식하여 'such+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "sad",
+     "슬픈"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "Trash is on the floor, so please {} now.",
+   "options": [
+    "pick it up",
+    "pick up it"
+   ],
+   "answer": 0,
+   "concept": "구동사(동사+부사)의 대명사 목적어",
+   "reasons": [
+    "pick up(줍다)는 동사와 부사가 합쳐진 구동사예요. 목적어가 대명사면 동사와 부사 사이에 넣어서 pick it up(그것을 줍다, 원형 pick up: 줍다; 동사+대명사+부사) 형태를 써요.",
+    "목적어는 늘 맨 뒤에 온다고 생각해요. 그래서 pick up it(그것을 줍다, 원형 pick up: 줍다; 부사가 대명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "쓰레기가 바닥에 있으니, 지금 그것을 주워주세요.",
+   "source_rule": "구동사(동사+부사)의 목적어가 대명사일 경우 '동사+대명사 목적어+부사'의 어순을 취해야 하므로, pick it up이 어법상 적절하다.",
+   "vocab": [
+    [
+     "trash",
+     "쓰레기"
+    ],
+    [
+     "floor",
+     "바닥"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "We produce {} bad chemicals that the earth is sick.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 1,
+   "concept": "such + 형용사 + 복수명사",
+   "reasons": [
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 bad chemicals(나쁜 화학 물질들)처럼 a 없이 '형용사+복수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리가 너무 나쁜 화학물질들을 생산해서 지구가 병들고 있다.",
+   "source_rule": "뒤에 관사 없이 '형용사+복수명사'가 이어지므로, 명사를 수식하여 'such+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "chemical",
+     "화학 물질"
+    ],
+    [
+     "produce",
+     "생산하다"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "It is {} a sweet fruit that everyone wants more.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such a + 형용사 + 단수명사",
+   "reasons": [
+    "뒤에 a sweet fruit(달콤한 과일)처럼 'a+형용사+단수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너무 달콤한 과일이어서 모두가 더 원한다.",
+   "source_rule": "뒤에 'a+형용사+단수명사'의 어순이 이어지므로, 'such+a/an+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "sweet",
+     "달콤한"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The mayor had {} much work that he called a meeting.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 0,
+   "concept": "so many/much + 명사",
+   "reasons": [
+    "뒤에 much work(많은 일)처럼 many(많은)이나 much(많은)이 있는 명사가 이어져요. 이때는 so many(너무 많은)이나 so much(너무 많은) 모양을 쓰고, such(너무: 명사 앞)은 함께 쓰지 않아요. 그래서 so(너무: 형용사 앞) 형태를 써요.",
+    "뒤에 명사가 있으니 늘 such(너무: 명사 앞)을 쓴다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시장은 너무 많은 일이 있어서 회의를 소집했다.",
+   "source_rule": "뒤에 명사가 있지만 그 앞에 수량형용사 much가 있으므로, 'so+many/much+명사+that' 구문을 이루는 so가 어법상 적절하다. such는 much와 함께 쓰지 않는다.",
+   "vocab": [
+    [
+     "mayor",
+     "시장"
+    ],
+    [
+     "meeting",
+     "회의"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "I eat {} much healthy food that I rarely get sick.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 0,
+   "concept": "so many/much + 명사",
+   "reasons": [
+    "뒤에 much healthy food(건강에 좋은 많은 음식)처럼 many(많은)이나 much(많은)이 있는 명사가 이어져요. 이때는 so many(너무 많은)이나 so much(너무 많은) 모양을 쓰고, such(너무: 명사 앞)은 함께 쓰지 않아요. 그래서 so(너무: 형용사 앞) 형태를 써요.",
+    "뒤에 명사가 있으니 늘 such(너무: 명사 앞)을 쓴다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 건강에 좋은 음식을 너무 많이 먹어서 좀처럼 아프지 않는다.",
+   "source_rule": "뒤에 명사가 있지만 그 앞에 수량형용사 much가 있으므로, 'so+many/much+명사+that' 구문을 이루는 so가 어법상 적절하다. such는 much와 함께 쓰지 않는다.",
+   "vocab": [
+    [
+     "rarely",
+     "좀처럼 ~않다"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "The medicine was {} bitter that the boy cried.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 1,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 형용사 bitter(쓴)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 약은 너무 써서 소년이 울었다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "bitter",
+     "쓴"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The math test was {} hard that many students failed.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 0,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "뒤에 형용사 hard(어려운)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요.",
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수학 시험이 너무 어려워서 많은 학생들이 낙제했다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "fail",
+     "낙제하다"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "He is {} a smart teacher that everyone likes him.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such a + 형용사 + 단수명사",
+   "reasons": [
+    "뒤에 a smart teacher(똑똑한 선생님)처럼 'a+형용사+단수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 너무 똑똑한 선생님이어서 모두가 그를 좋아한다.",
+   "source_rule": "뒤에 'a+형용사+단수명사'의 어순이 이어지므로, 'such+a/an+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "smart",
+     "똑똑한"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The new machine is expensive, so please {} carefully.",
+   "options": [
+    "look after it",
+    "look it after"
+   ],
+   "answer": 0,
+   "concept": "구동사(동사+전치사)는 목적어를 뒤에",
+   "reasons": [
+    "look after(돌보다)는 동사와 전치사가 합쳐진 구동사예요. 이때는 목적어가 대명사여도 전치사 뒤에 와서 look after it(그것을 돌보다, 원형 look after: 돌보다; 동사+전치사+대명사) 형태를 써요.",
+    "대명사는 늘 동사 바로 뒤에 온다고 생각해요. 그래서 look it after(그것을 돌보다, 원형 look after: 돌보다; 전치사가 대명사 뒤) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "새 기계는 비싸니, 그것을 조심스럽게 관리해 주세요.",
+   "source_rule": "look after는 '동사+전치사'로 이루어진 구동사이므로 목적어가 대명사여도 전치사 뒤에 와야 한다. 따라서 look after it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "machine",
+     "기계"
+    ],
+    [
+     "expensive",
+     "비싼"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "It was {} a bad app that I deleted it yesterday.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such a + 형용사 + 단수명사",
+   "reasons": [
+    "뒤에 a bad app(나쁜 앱)처럼 'a+형용사+단수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너무 나쁜 앱이어서 나는 어제 그것을 삭제했다.",
+   "source_rule": "뒤에 'a+형용사+단수명사'의 어순이 이어지므로, 'such+a/an+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "delete",
+     "삭제하다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "He was {} angry that he didn't say a word.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 1,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 형용사 angry(화난)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 너무 화가 나서 한마디도 하지 않았다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "angry",
+     "화난"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The ancient king owned a gold crown and {} every day.",
+   "options": [
+    "put it on",
+    "put on it"
+   ],
+   "answer": 0,
+   "concept": "구동사(동사+부사)의 대명사 목적어",
+   "reasons": [
+    "put on(착용하다)는 동사와 부사가 합쳐진 구동사예요. 목적어가 대명사면 동사와 부사 사이에 넣어서 put it on(그것을 착용하다, 원형 put on: 착용하다; 동사+대명사+부사) 형태를 써요.",
+    "목적어는 늘 맨 뒤에 온다고 생각해요. 그래서 put on it(그것을 착용하다, 원형 put on: 착용하다; 부사가 대명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "고대 왕은 황금 왕관을 가지고 있었고 매일 그것을 착용했다.",
+   "source_rule": "구동사(동사+부사)의 목적어가 대명사일 경우 '동사+대명사 목적어+부사'의 어순을 취해야 하므로, put it on이 어법상 적절하다.",
+   "vocab": [
+    [
+     "crown",
+     "왕관"
+    ],
+    [
+     "ancient",
+     "고대의"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "It is {} a high mountain that we can't climb it.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 0,
+   "concept": "such a + 형용사 + 단수명사",
+   "reasons": [
+    "뒤에 a high mountain(높은 산)처럼 'a+형용사+단수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요.",
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그것은 너무 높은 산이어서 우리는 그 산에 오를 수 없다.",
+   "source_rule": "뒤에 'a+형용사+단수명사'의 어순이 이어지므로, 'such+a/an+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "mountain",
+     "산"
+    ],
+    [
+     "climb",
+     "오르다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The price of the house was {} high that nobody bought it.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 1,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 형용사 high(높은)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 집의 가격이 너무 높아서 아무도 그것을 사지 않았다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "price",
+     "가격"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The poem is {} beautiful that I read it twice.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 1,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 형용사 beautiful(아름다운)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 시는 너무 아름다워서 나는 그것을 두 번 읽었다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "poem",
+     "시"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "They sell {} expensive cars that ordinary people cannot buy them.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 1,
+   "concept": "such + 형용사 + 복수명사",
+   "reasons": [
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 expensive cars(비싼 자동차들)처럼 a 없이 '형용사+복수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그들은 너무 비싼 차들을 팔아서 평범한 사람들은 그것들을 살 수 없다.",
+   "source_rule": "뒤에 관사 없이 '형용사+복수명사'가 이어지므로, 명사를 수식하여 'such+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "ordinary",
+     "평범한"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The song is beautiful, so let's {} again.",
+   "options": [
+    "listen to it",
+    "listen it to"
+   ],
+   "answer": 0,
+   "concept": "구동사(동사+전치사)는 목적어를 뒤에",
+   "reasons": [
+    "listen to(듣다)는 동사와 전치사가 합쳐진 구동사예요. 이때는 목적어가 대명사여도 전치사 뒤에 와서 listen to it(그것을 듣다, 원형 listen to: 듣다; 동사+전치사+대명사) 형태를 써요.",
+    "대명사는 늘 동사 바로 뒤에 온다고 생각해요. 그래서 listen it to(그것을 듣다, 원형 listen to: 듣다; 전치사가 대명사 뒤) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 노래가 아름다우니 다시 들어보자.",
+   "source_rule": "listen to는 '동사+전치사'로 이루어진 구동사이므로 목적어가 대명사여도 전치사 뒤에 와야 한다. 따라서 listen to it이 어법상 적절하다.",
+   "vocab": [
+    [
+     "again",
+     "다시"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The internet is {} fast that I can download movies quickly.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 0,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "뒤에 형용사 fast(빠른)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요.",
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "인터넷이 너무 빨라서 나는 영화들을 빠르게 다운로드할 수 있다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "download",
+     "내려받다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "The old custom was {} interesting that many people liked it.",
+   "options": [
+    "such",
+    "so"
+   ],
+   "answer": 1,
+   "concept": "so + 형용사 (명사 없음)",
+   "reasons": [
+    "명사가 없어도 such(너무: 명사 앞)을 쓰면 뜻이 더 강해진다고 생각해요. 그래서 such(너무: 명사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 형용사 interesting(흥미로운)만 있고 명사가 없어요. 형용사만 꾸밀 때는 so(너무: 형용사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 오래된 풍습은 너무 흥미로워서 많은 사람들이 그것을 좋아했다.",
+   "source_rule": "뒤에 명사 없이 형용사가 단독으로 쓰였으므로, 'so+형용사+that' 구문을 이루는 so가 어법상 적절하다.",
+   "vocab": [
+    [
+     "custom",
+     "풍습"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "They have {} beautiful traditions that everyone loves them.",
+   "options": [
+    "so",
+    "such"
+   ],
+   "answer": 1,
+   "concept": "such + 형용사 + 복수명사",
+   "reasons": [
+    "so(너무: 형용사 앞)과 such(너무: 명사 앞)은 뜻이 비슷하니까 서로 바꿔 써도 된다고 생각해요. 그래서 so(너무: 형용사 앞) 형태가 답이라고 생각해요.",
+    "뒤에 beautiful traditions(아름다운 전통들)처럼 a 없이 '형용사+복수명사'가 이어져요. 명사까지 꾸밀 때는 such(너무: 명사 앞)을 써서 이 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그들은 너무 아름다운 전통들을 가지고 있어서 모두가 그것들을 사랑한다.",
+   "source_rule": "뒤에 관사 없이 '형용사+복수명사'가 이어지므로, 명사를 수식하여 'such+형용사+명사' 구문을 이루는 such가 어법상 적절하다.",
+   "vocab": [
+    [
+     "tradition",
+     "전통"
+    ]
+   ]
+  }
+ ]
+}

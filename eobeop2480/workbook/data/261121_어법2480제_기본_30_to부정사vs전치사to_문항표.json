@@ -1,0 +1,958 @@
+{
+ "topic": "to부정사 vs 전치사 to",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "He is looking forward to {} his new classmates.",
+   "options": [
+    "meet",
+    "meeting"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 meet(만나다) 형태가 답이라고 생각해요.",
+    "look forward to(~을 고대하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 meeting(만나는 것, 원형 meet) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 그의 새로운 반 친구들을 만나기를 고대하고 있다.",
+   "source_rule": "look forward to의 to는 전치사로 뒤에 동명사가 와야 하므로, meeting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "classmate",
+     "반 친구"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The mayor changed the law to {}.",
+   "options": [
+    "reduce taxes",
+    "the reduction of taxes"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 reduce taxes(세금을 줄이다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 the reduction of taxes(세금 감소) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시장은 세금을 줄이기 위해 법을 바꾸었다.",
+   "source_rule": "목적(~하기 위해)을 나타내며 뒤에 목적어 taxes를 취해야 하므로, 동사원형이 이끄는 to부정사 reduce taxes가 어법상 적절하다. 명사구 the reduction of taxes는 목적을 나타낼 수 없다.",
+   "vocab": [
+    [
+     "mayor",
+     "시장"
+    ],
+    [
+     "tax",
+     "세금"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "I bought a ticket to Hawaii to {} in the race.",
+   "options": [
+    "compete",
+    "competition"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 compete(경쟁하다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 competition(경쟁) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 경주에서 경쟁하기 위해 하와이행 표를 샀다.",
+   "source_rule": "문맥상 하와이행 표를 구매한 목적을 나타내는 to부정사가 필요하므로, 동사 compete가 어법상 적절하다.",
+   "vocab": [
+    [
+     "compete",
+     "경쟁하다"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The rule is important due to {}.",
+   "options": [
+    "public safety",
+    "keep the public safe"
+   ],
+   "answer": 0,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "due to(~ 때문에)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 public safety(공공 안전) 형태를 써요.",
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 keep the public safe(대중을 안전하게 지키다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 규칙은 공공 안전 때문에 중요하다.",
+   "source_rule": "due to의 to는 전치사로 뒤에 명사구가 와야 하므로, public safety가 어법상 적절하다.",
+   "vocab": [
+    [
+     "public",
+     "공공의"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The king decided to {} the capital to a safer place.",
+   "options": [
+    "move",
+    "moving"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 decided(원형 decide: 결정하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 move(옮기다) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 moving(옮기는 것, 원형 move) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "왕은 더 안전한 곳으로 수도를 옮기기로 결정했다.",
+   "source_rule": "동사 decide 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 move가 어법상 적절하다.",
+   "vocab": [
+    [
+     "capital",
+     "수도"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "Her beautiful voice contributed to {}.",
+   "options": [
+    "succeed",
+    "her success"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 succeed(성공하다) 형태가 답이라고 생각해요.",
+    "contribute to(~에 기여하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 her success(그녀의 성공) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀의 아름다운 목소리는 그녀의 성공에 기여했다.",
+   "source_rule": "contribute to의 to는 전치사이므로 뒤에 명사가 와야 한다. 따라서 명사구 her success가 어법상 적절하다.",
+   "vocab": [
+    [
+     "contribute",
+     "기여하다"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "She objected to {} a lie to her best friend.",
+   "options": [
+    "tell",
+    "telling"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 tell(말하다) 형태가 답이라고 생각해요.",
+    "object to(~에 반대하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 telling(말하는 것, 원형 tell) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 가장 친한 친구에게 거짓말하는 것에 반대했다.",
+   "source_rule": "object to의 to는 전치사로 뒤에 동명사가 와야 하므로, telling이 어법상 적절하다.",
+   "vocab": [
+    [
+     "object",
+     "반대하다"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "The heavy rain led to {} in the small village.",
+   "options": [
+    "the flood",
+    "cause a flood"
+   ],
+   "answer": 0,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "lead to(~로 이어지다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 the flood(홍수) 형태를 써요.",
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 cause a flood(홍수를 일으키다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "폭우는 그 작은 마을에 홍수를 초래했다.",
+   "source_rule": "lead to의 to는 전치사로 뒤에 명사구가 와야 하므로, the flood가 어법상 적절하다.",
+   "vocab": [
+    [
+     "flood",
+     "홍수"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The scientist did an experiment to {} his new theory.",
+   "options": [
+    "proof",
+    "prove"
+   ],
+   "answer": 1,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 proof(증거) 형태가 답이라고 생각해요.",
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 prove(증명하다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 과학자는 자신의 새로운 이론을 증명하기 위해 실험을 했다.",
+   "source_rule": "명사구(his new theory)가 목적어로 이어지고 있어 명사를 직접 이끄는 to부정사가 필요하므로, 동사 prove가 어법상 적절하다.",
+   "vocab": [
+    [
+     "prove",
+     "증명하다"
+    ],
+    [
+     "theory",
+     "이론"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "I used the internet to {} with my friends.",
+   "options": [
+    "connect",
+    "connection"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 connect(연결하다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 connection(연결) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 친구들과 연락하기 위해 인터넷을 사용했다.",
+   "source_rule": "문맥상 인터넷을 사용한 목적을 나타내는 to부정사가 필요하므로, 동사 connect가 어법상 적절하다.",
+   "vocab": [
+    [
+     "connect",
+     "연결하다"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "This special machine is used to {} the moon in the observatory.",
+   "options": [
+    "observe",
+    "observing"
+   ],
+   "answer": 0,
+   "concept": "be used to + 동사원형 (~하는 데 사용되다)",
+   "reasons": [
+    "주어가 기계(도구)라서 be used to(~하는 데 사용되다)의 뜻이 돼요. 그래서 observe(관찰하다) 형태를 써요.",
+    "be used to(~하는 데 사용되다) 뒤에도 늘 동명사만 쓴다고 생각해요. 그래서 observing(관찰하는 것, 원형 observe) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 특수한 기계는 천문대에서 달을 관찰하는 데 사용된다.",
+   "source_rule": "be used to 뒤에 동사원형이 오면 '~하는 데 사용되다'라는 뜻이 된다. 주어(This special machine)가 관찰하는 데 쓰이는 도구이고 뒤에 목적어 the moon이 이어지므로, 동사원형 observe가 어법상 적절하다.",
+   "vocab": [
+    [
+     "observatory",
+     "천문대"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The doctor is used to {} many patients every day.",
+   "options": [
+    "treat",
+    "treating"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 treat(치료하다) 형태가 답이라고 생각해요.",
+    "be used to(~에 익숙하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 treating(치료하는 것, 원형 treat) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 의사는 매일 많은 환자들을 치료하는 데 익숙하다.",
+   "source_rule": "be used to(~하는 데 익숙하다)의 to는 전치사로 뒤에 동명사가 와야 하므로, treating이 어법상 적절하다.",
+   "vocab": [
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "treat",
+     "치료하다"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "We need a good plan to {}.",
+   "options": [
+    "protect the clean environment",
+    "the protection of the clean environment"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 protect the clean environment(깨끗한 환경을 보호하다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 the protection of the clean environment(깨끗한 환경의 보호) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 깨끗한 환경을 보호하기 위한 좋은 계획이 필요하다.",
+   "source_rule": "목적(~하기 위해)을 나타내며 뒤에 목적어 the clean environment를 취해야 하므로, 동사원형이 이끄는 to부정사 protect the clean environment가 어법상 적절하다. 명사구 the protection of the clean environment는 목적을 나타낼 수 없다.",
+   "vocab": [
+    [
+     "protect",
+     "보호하다"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "He went to the old palace to {} the ancient custom.",
+   "options": [
+    "discover",
+    "discovery"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 discover(발견하다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 discovery(발견) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 고대의 풍습을 발견하기 위해 오래된 궁전으로 갔다.",
+   "source_rule": "명사구(the ancient custom)가 목적어로 이어지고 있어 명사를 직접 이끄는 to부정사가 필요하므로, 동사 discover가 어법상 적절하다.",
+   "vocab": [
+    [
+     "palace",
+     "궁전"
+    ],
+    [
+     "custom",
+     "풍습"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "She promised to {} the stars every night.",
+   "options": [
+    "study",
+    "studying"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 promised(원형 promise: 약속하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 study(연구하다) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 studying(연구하는 것, 원형 study) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 매일 밤 별들을 연구하기로 약속했다.",
+   "source_rule": "동사 promise 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 study가 어법상 적절하다.",
+   "vocab": [
+    [
+     "promise",
+     "약속하다"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "We agreed to {} each other after the big fight.",
+   "options": [
+    "forgive",
+    "forgiving"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 agreed(원형 agree: 동의하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 forgive(용서하다) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 forgiving(용서하는 것, 원형 forgive) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 큰 싸움 후에 서로를 용서하기로 동의했다.",
+   "source_rule": "동사 agree 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 forgive가 어법상 적절하다.",
+   "vocab": [
+    [
+     "forgive",
+     "용서하다"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The writer is used to {} novels at night.",
+   "options": [
+    "write",
+    "writing"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 write(쓰다) 형태가 답이라고 생각해요.",
+    "be used to(~에 익숙하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 writing(쓰는 것, 원형 write) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 작가는 밤에 소설을 쓰는 데 익숙하다.",
+   "source_rule": "be used to(~하는 데 익숙하다)의 to는 전치사로 뒤에 동명사가 와야 하므로, writing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "novel",
+     "소설"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "He gave her a gift to {}.",
+   "options": [
+    "express his true feelings",
+    "the expression of his true feelings"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 express his true feelings(그의 진심을 표현하다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 the expression of his true feelings(그의 진심의 표현) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 자신의 진심을 표현하기 위해 그녀에게 선물을 주었다.",
+   "source_rule": "목적(~하기 위해)을 나타내며 뒤에 목적어 his true feelings를 취해야 하므로, 동사원형이 이끄는 to부정사 express his true feelings가 어법상 적절하다. 명사구 the expression of his true feelings는 목적을 나타낼 수 없다.",
+   "vocab": [
+    [
+     "express",
+     "표현하다"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "She devoted all her time to {} tennis.",
+   "options": [
+    "practice",
+    "practicing"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 practice(연습하다) 형태가 답이라고 생각해요.",
+    "devote to(~에 바치다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 practicing(연습하는 것, 원형 practice) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 테니스를 연습하는 데 자신의 모든 시간을 바쳤다.",
+   "source_rule": "devote to의 to는 전치사로 뒤에 동명사가 와야 하므로, practicing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "devote",
+     "바치다"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The bad food led to {}.",
+   "options": [
+    "a stomachache",
+    "hurt his stomach"
+   ],
+   "answer": 0,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "lead to(~로 이어지다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 a stomachache(복통) 형태를 써요.",
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 hurt his stomach(그의 배를 아프게 하다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 나쁜 음식은 복통을 초래했다.",
+   "source_rule": "lead to의 to는 전치사로 뒤에 명사구가 와야 하므로, a stomachache가 어법상 적절하다.",
+   "vocab": [
+    [
+     "stomachache",
+     "복통"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "The astronaut has the ability to {} in outer space.",
+   "options": [
+    "survive",
+    "survival"
+   ],
+   "answer": 0,
+   "concept": "명사를 꾸미는 to부정사",
+   "reasons": [
+    "명사 ability(능력)을 뒤에서 꾸미는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 survive(살아남다) 형태를 써요.",
+    "명사를 꾸미는 자리라서 to 뒤에도 명사가 온다고 생각해요. 그래서 survival(생존) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 우주비행사는 우주 공간에서 생존할 능력이 있다.",
+   "source_rule": "명사 the ability를 뒤에서 수식하며 '~할'이라는 뜻을 나타내는 to부정사 자리이므로, 동사원형 survive가 어법상 적절하다.",
+   "vocab": [
+    [
+     "survive",
+     "살아남다"
+    ],
+    [
+     "outer space",
+     "우주 공간"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "Students are eager to {} about space exploration.",
+   "options": [
+    "learn",
+    "learning"
+   ],
+   "answer": 0,
+   "concept": "be eager to + 동사원형",
+   "reasons": [
+    "be eager to(~하기를 열망하다)의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 learn(배우다) 형태를 써요.",
+    "eager(열망하는) 뒤에 to(~로)가 있으면 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 learning(배우는 것, 원형 learn) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "학생들은 우주 탐사에 대해 배우기를 열망한다.",
+   "source_rule": "be eager to(~하기를 열망하다)는 형용사 eager 뒤에 to부정사를 취하므로, 동사원형 learn이 어법상 적절하다.",
+   "vocab": [
+    [
+     "eager",
+     "열망하는"
+    ],
+    [
+     "exploration",
+     "탐사"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The old machine is used to {} paper from wood.",
+   "options": [
+    "make",
+    "making"
+   ],
+   "answer": 0,
+   "concept": "be used to + 동사원형 (~하는 데 사용되다)",
+   "reasons": [
+    "주어가 기계(도구)라서 be used to(~하는 데 사용되다)의 뜻이 돼요. 그래서 make(만들다) 형태를 써요.",
+    "be used to(~하는 데 사용되다) 뒤에도 늘 동명사만 쓴다고 생각해요. 그래서 making(만드는 것, 원형 make) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 오래된 기계는 나무로 종이를 만드는 데 사용된다.",
+   "source_rule": "be used to 뒤에 동사원형이 오면 '~하는 데 사용되다'라는 뜻이 된다. 주어(The old machine)가 종이를 만드는 데 쓰이는 도구이고 뒤에 목적어 paper가 이어지므로, 동사원형 make가 어법상 적절하다.",
+   "vocab": [
+    [
+     "paper",
+     "종이"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "His hard work contributed to {}.",
+   "options": [
+    "win",
+    "his victory"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 win(이기다) 형태가 답이라고 생각해요.",
+    "contribute to(~에 기여하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 his victory(그의 승리) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그의 노력은 그의 승리에 기여했다.",
+   "source_rule": "contribute to의 to는 전치사이므로 뒤에 명사가 와야 한다. 따라서 명사구 his victory가 어법상 적절하다.",
+   "vocab": [
+    [
+     "victory",
+     "승리"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "Bad weather led to {} on the road.",
+   "options": [
+    "block traffic",
+    "a terrible traffic jam"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 block traffic(교통을 막다) 형태가 답이라고 생각해요.",
+    "lead to(~로 이어지다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 a terrible traffic jam(끔찍한 교통 체증) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나쁜 날씨가 도로에 끔찍한 교통 체증을 초래했다.",
+   "source_rule": "lead to의 to는 전치사로 뒤에 명사구가 와야 하므로, a terrible traffic jam이 어법상 적절하다.",
+   "vocab": [
+    [
+     "traffic jam",
+     "교통 체증"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "In addition to {} hard, she reads many books every week.",
+   "options": [
+    "study",
+    "studying"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 study(공부하다) 형태가 답이라고 생각해요.",
+    "in addition to(~에 더하여)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 studying(공부하는 것, 원형 study) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "열심히 공부하는 것에 더하여, 그녀는 매주 많은 책을 읽는다.",
+   "source_rule": "in addition to의 to는 전치사이므로 뒤에 동명사가 와야 한다. 따라서 studying이 어법상 적절하다.",
+   "vocab": [
+    [
+     "in addition to",
+     "~에 더하여"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "Citizens are opposed to {} more taxes.",
+   "options": [
+    "pay",
+    "paying"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 pay(내다) 형태가 답이라고 생각해요.",
+    "be opposed to(~에 반대하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 paying(내는 것, 원형 pay) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "시민들은 세금을 더 내는 것에 반대한다.",
+   "source_rule": "be opposed to의 to는 전치사로 뒤에 동명사가 와야 하므로, paying이 어법상 적절하다.",
+   "vocab": [
+    [
+     "citizen",
+     "시민"
+    ],
+    [
+     "oppose",
+     "반대하다"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "I plan to {} a great teacher in the future.",
+   "options": [
+    "become",
+    "becoming"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 plan(원형 plan: 계획하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 become(되다) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 becoming(되는 것, 원형 become) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 미래에 훌륭한 선생님이 될 계획이다.",
+   "source_rule": "동사 plan 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 become이 어법상 적절하다.",
+   "vocab": [
+    [
+     "future",
+     "미래"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The sick boy hopes to {} sweet fruit again.",
+   "options": [
+    "eat",
+    "eating"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 hopes(원형 hope: 희망하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 eat(먹다) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 eating(먹는 것, 원형 eat) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "아픈 소년은 다시 단 과일을 먹기를 희망한다.",
+   "source_rule": "동사 hope 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 eat이 어법상 적절하다.",
+   "vocab": [
+    [
+     "sick",
+     "아픈"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "He used beautiful colors to {}.",
+   "options": [
+    "create a painting",
+    "the creation of a painting"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 create a painting(그림을 그리다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 the creation of a painting(그림의 창작) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 그림을 그리기 위해 아름다운 색깔들을 사용했다.",
+   "source_rule": "목적(~하기 위해)을 나타내며 뒤에 목적어 a painting을 취해야 하므로, 동사원형이 이끄는 to부정사 create a painting이 어법상 적절하다. 명사구 the creation of a painting은 목적을 나타낼 수 없다.",
+   "vocab": [
+    [
+     "create",
+     "만들어 내다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "She refused to {} the song in front of people.",
+   "options": [
+    "sing",
+    "singing"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 refused(원형 refuse: 거절하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 sing(부르다, 원형 sing) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 singing(부르는 것, 원형 sing) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 사람들 앞에서 그 노래를 부르는 것을 거절했다.",
+   "source_rule": "동사 refuse 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 sing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "refuse",
+     "거절하다"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "Thanks to {}, our town is very clean.",
+   "options": [
+    "the recycling program",
+    "recycle waste"
+   ],
+   "answer": 0,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "thanks to(~ 덕분에)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 the recycling program(재활용 프로그램) 형태를 써요.",
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 recycle waste(쓰레기를 재활용하다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "재활용 프로그램 덕분에 우리 마을은 매우 깨끗하다.",
+   "source_rule": "Thanks to의 to는 전치사이므로 뒤에 명사구가 와야 하며, 동사원형구 recycle waste는 올 수 없으므로 the recycling program이 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycle",
+     "재활용하다"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "You need enough sleep to {} your health.",
+   "options": [
+    "maintain",
+    "maintenance"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 maintain(유지하다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 maintenance(유지) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "당신은 건강을 유지하기 위해 충분한 수면이 필요하다.",
+   "source_rule": "명사구(your health)가 목적어로 이어지고 있어 명사를 직접 이끄는 to부정사가 필요하므로, maintain이 어법상 적절하다.",
+   "vocab": [
+    [
+     "maintain",
+     "유지하다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The team expects to {} the soccer game today.",
+   "options": [
+    "win",
+    "winning"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 expects(원형 expect: 기대하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 win(이기다) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 winning(이기는 것, 원형 win) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 팀은 오늘 축구 경기에서 이기기를 기대한다.",
+   "source_rule": "동사 expect 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 win이 어법상 적절하다.",
+   "vocab": [
+    [
+     "expect",
+     "기대하다"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The country decided to {} poor people.",
+   "options": [
+    "help",
+    "helping"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 decided(원형 decide: 결정하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 help(돕다) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 helping(돕는 것, 원형 help) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "국가는 가난한 사람들을 돕기로 결정했다.",
+   "source_rule": "동사 decide 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 help가 어법상 적절하다.",
+   "vocab": [
+    [
+     "poor",
+     "가난한"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The student studied hard to {} for the math exam.",
+   "options": [
+    "prepare",
+    "preparation"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 목적(~하기 위해)",
+   "reasons": [
+    "'~하기 위해'라는 목적을 나타내는 to부정사예요. 이때 to 뒤에는 동사원형이 와요. 그래서 prepare(준비하다) 형태를 써요.",
+    "목적도 명사로 말할 수 있어서 to 뒤에 명사를 써도 된다고 생각해요. 그래서 preparation(준비) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 학생은 수학 시험을 준비하기 위해 열심히 공부했다.",
+   "source_rule": "문맥상 열심히 공부하는 것의 목적을 나타내는 to부정사가 필요하므로, 동사 prepare가 어법상 적절하다.",
+   "vocab": [
+    [
+     "prepare",
+     "준비하다"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "When it comes to {}, my father is the best in our family.",
+   "options": [
+    "cook",
+    "cooking"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 cook(요리하다) 형태가 답이라고 생각해요.",
+    "when it comes to(~에 관해서라면)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 cooking(요리하는 것, 원형 cook) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "요리에 관해서라면, 우리 아버지가 우리 가족 중 최고이다.",
+   "source_rule": "when it comes to의 to는 전치사이므로 뒤에 동명사가 와야 한다. 따라서 cooking이 어법상 적절하다.",
+   "vocab": [
+    [
+     "when it comes to",
+     "~에 관해서라면"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "People hope to {} plastic waste in the ocean.",
+   "options": [
+    "reduce",
+    "reducing"
+   ],
+   "answer": 0,
+   "concept": "to부정사 — 동사 뒤의 to",
+   "reasons": [
+    "동사 hope(원형 hope: 희망하다) 뒤의 to(~하다)는 to부정사의 to(~하기)예요. 그래서 to 뒤에는 동사원형을 써서 reduce(줄이다) 형태를 써요.",
+    "동사 뒤에 to(~로)가 있으면 늘 전치사 to(~로)라서 동명사가 온다고 생각해요. 그래서 reducing(줄이는 것, 원형 reduce) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "사람들은 바다의 플라스틱 쓰레기를 줄이기를 희망한다.",
+   "source_rule": "동사 hope 뒤의 to는 to부정사의 to이므로 동사원형이 이어져야 한다. 따라서 reduce가 어법상 적절하다.",
+   "vocab": [
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "waste",
+     "쓰레기"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "We are looking forward to {} the historical museum next week.",
+   "options": [
+    "visit",
+    "visiting"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 visit(방문하다) 형태가 답이라고 생각해요.",
+    "look forward to(~을 고대하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 visiting(방문하는 것, 원형 visit) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 다음 주에 역사 박물관을 방문하기를 고대하고 있다.",
+   "source_rule": "look forward to의 to는 전치사로 뒤에 동명사가 와야 하므로, visiting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "historical",
+     "역사적인"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "My grandmother is not used to {} a smartphone.",
+   "options": [
+    "use",
+    "using"
+   ],
+   "answer": 1,
+   "concept": "전치사 to — 뒤에 명사/동명사",
+   "reasons": [
+    "to 뒤에는 늘 동사원형이 온다고 생각해요. 그래서 use(사용하다) 형태가 답이라고 생각해요.",
+    "be used to(~에 익숙하다)에서 쓰인 to(~로)는 전치사예요. 전치사 뒤에는 명사나 동명사(-ing 모양)이 와요. 그래서 using(사용하는 것, 원형 use) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리 할머니는 스마트폰을 사용하는 것에 익숙하지 않으시다.",
+   "source_rule": "be used to(~하는 데 익숙하다)의 to는 전치사로 뒤에 동명사가 와야 하므로, using이 어법상 적절하다.",
+   "vocab": [
+    [
+     "smartphone",
+     "스마트폰"
+    ]
+   ]
+  }
+ ]
+}

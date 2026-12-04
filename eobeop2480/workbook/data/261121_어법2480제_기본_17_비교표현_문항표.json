@@ -1,0 +1,935 @@
+{
+ "topic": "비교 표현",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "Riding a bike is {} more exciting than walking.",
+   "options": [
+    "very",
+    "even"
+   ],
+   "answer": 1,
+   "concept": "비교급 강조",
+   "reasons": [
+    "very(매우) 형태가 '매우'라는 뜻이라서 어떤 말이든 강조할 수 있다고 생각해요.",
+    "비교급 more exciting(더 신나는)을 강조하는 자리예요. 비교급을 강조할 때는 even(훨씬) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "자전거를 타는 것은 걷는 것보다 훨씬 더 신난다.",
+   "source_rule": "비교급 more exciting을 강조할 때는 even을 써야 하므로, even이 어법상 적절하다.",
+   "vocab": [
+    [
+     "exciting",
+     "신나는"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The old map made in the 1500s is as {} as the gold coin.",
+   "options": [
+    "valuable",
+    "more valuable"
+   ],
+   "answer": 0,
+   "concept": "as 원급 as",
+   "reasons": [
+    "as와 as 사이에는 두 대상이 똑같은 정도일 때 쓰는 원래 모양(원급)을 써요. 그래서 valuable(가치 있는) 형태를 써요.",
+    "비교하는 문장이니까 비교급을 써야 한다고 생각해요. 그래서 more valuable(더 가치 있는) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "1500년대에 만들어진 그 오래된 지도는 그 금화만큼 가치가 있다.",
+   "source_rule": "as와 as 사이에는 원급이 쓰여야 하므로, valuable이 어법상 적절하다.",
+   "vocab": [
+    [
+     "valuable",
+     "가치 있는"
+    ],
+    [
+     "map",
+     "지도"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "Mars is not as {} as Earth.",
+   "options": [
+    "large",
+    "larger"
+   ],
+   "answer": 0,
+   "concept": "as 원급 as",
+   "reasons": [
+    "as와 as 사이에는 두 대상이 똑같은 정도일 때 쓰는 원래 모양(원급)을 써요. 그래서 large(큰) 형태를 써요.",
+    "비교하는 문장이니까 비교급을 써야 한다고 생각해요. 그래서 larger(더 큰) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "화성은 지구만큼 크지 않다.",
+   "source_rule": "as와 as 사이에는 원급이 쓰여야 하므로, large가 어법상 적절하다.",
+   "vocab": [
+    [
+     "Mars",
+     "화성"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "This smartphone is {} useful for students like my brother.",
+   "options": [
+    "very",
+    "much"
+   ],
+   "answer": 0,
+   "concept": "원급 강조",
+   "reasons": [
+    "useful(유용한)은 원급이에요. 원급 형용사를 강조할 때는 very(매우) 형태를 써요.",
+    "much(훨씬) 형태가 더 세게 강조해 준다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 스마트폰은 내 남동생 같은 학생들에게 매우 유용하다.",
+   "source_rule": "원급 형용사 useful을 강조할 때는 very를 써야 하므로, very가 어법상 적절하다.",
+   "vocab": [
+    [
+     "useful",
+     "유용한"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The less water we use, {} our earth becomes.",
+   "options": [
+    "safer",
+    "the safer"
+   ],
+   "answer": 1,
+   "concept": "the 비교급, the 비교급",
+   "reasons": [
+    "the 없이 비교급만 써도 된다고 생각해요. 그래서 safer(더 안전한) 형태가 답이라고 생각해요.",
+    "'~할수록 더 ~하다'는 'the 비교급, the 비교급' 짝으로 써요. 그래서 the safer(더 안전한) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리가 물을 더 적게 사용할수록, 우리의 지구는 더 안전해진다.",
+   "source_rule": "'…할수록 더 ~하다'라는 의미의 「the+비교급, the+비교급」 표현이므로, the가 포함된 the safer가 어법상 적절하다.",
+   "vocab": [
+    [
+     "earth",
+     "지구"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "A good friend is as {} as family.",
+   "options": [
+    "important",
+    "most important"
+   ],
+   "answer": 0,
+   "concept": "as 원급 as",
+   "reasons": [
+    "as와 as 사이에는 두 대상이 똑같은 정도일 때 쓰는 원래 모양(원급)을 써요. 그래서 important(중요한) 형태를 써요.",
+    "'가장'이라는 뜻의 최상급을 써야 더 강하게 비교된다고 생각해요. 그래서 most important(가장 중요한) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "좋은 친구는 가족만큼 중요하다.",
+   "source_rule": "as와 as 사이에는 최상급이 아닌 원급이 쓰여야 하므로, important가 어법상 적절하다.",
+   "vocab": [
+    [
+     "important",
+     "중요한"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The traditional dance is {} older than the modern dance.",
+   "options": [
+    "very",
+    "much"
+   ],
+   "answer": 1,
+   "concept": "비교급 강조",
+   "reasons": [
+    "very(매우) 형태가 '매우'라는 뜻이라서 어떤 말이든 강조할 수 있다고 생각해요.",
+    "비교급 older(더 오래된)을 강조하는 자리예요. 비교급을 강조할 때는 much(훨씬) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "전통 춤은 현대 무용보다 훨씬 더 오래되었다.",
+   "source_rule": "비교급 older를 강조할 때는 much를 써야 하므로, much가 어법상 적절하다.",
+   "vocab": [
+    [
+     "traditional",
+     "전통의"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "Fresh fruit is better for you {} sweet candy.",
+   "options": [
+    "than",
+    "as"
+   ],
+   "answer": 0,
+   "concept": "비교급 than",
+   "reasons": [
+    "비교급 better(더 좋은) 뒤에는 비교 대상 앞에 than(~보다) 형태를 써요.",
+    "as도 비교하는 말이라서 비교급 뒤에 써도 된다고 생각해요. 그래서 as(~만큼) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "신선한 과일이 달콤한 사탕보다 너에게 더 좋다.",
+   "source_rule": "비교급 better의 짝으로는 than이 와야 하므로, than이 어법상 적절하다.",
+   "vocab": [
+    [
+     "fresh",
+     "신선한"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "This medicine is twice as {} as that one.",
+   "options": [
+    "effective",
+    "more effective"
+   ],
+   "answer": 0,
+   "concept": "배수사 as 원급 as",
+   "reasons": [
+    "twice 같은 배수 표현 뒤에도 'as + 원급 + as' 모양을 써요. 그래서 effective(효과적인) 형태를 써요.",
+    "'배 더'라는 해석에 '더'가 들어 있으니 비교급을 써야 한다고 생각해요. 그래서 more effective(더 효과적인) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 약은 저 약보다 두 배 더 효과적이다.",
+   "source_rule": "배수사 뒤에는 as + 원급 + as 형태가 쓰여야 하므로, effective가 어법상 적절하다.",
+   "vocab": [
+    [
+     "effective",
+     "효과적인"
+    ],
+    [
+     "medicine",
+     "약"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The steeper the hill is, {} the ball rolls.",
+   "options": [
+    "the fastest",
+    "the faster"
+   ],
+   "answer": 1,
+   "concept": "the 비교급, the 비교급",
+   "reasons": [
+    "'~할수록 가장 ~하다'는 뜻이라고 보고 최상급을 써야 한다고 생각해요. 그래서 the fastest(가장 빠르게) 형태가 답이라고 생각해요.",
+    "'~할수록 더 ~하다'는 'the 비교급, the 비교급' 짝이라서 최상급이 아니라 비교급을 써요. 그래서 the faster(더 빠르게) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "언덕이 가파를수록 공은 더 빨리 굴러간다.",
+   "source_rule": "'…할수록 더 ~하다'라는 의미는 「the+비교급, the+비교급」으로 나타내므로, 최상급이 아닌 비교급 the faster가 어법상 적절하다.",
+   "vocab": [
+    [
+     "steep",
+     "가파른"
+    ],
+    [
+     "roll",
+     "구르다"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "Water is as heavy {} this strange liquid.",
+   "options": [
+    "than",
+    "as"
+   ],
+   "answer": 1,
+   "concept": "as 원급 as 짝",
+   "reasons": [
+    "비교하는 문장에는 늘 than을 써야 한다고 생각해요. 그래서 than(~보다) 형태가 답이라고 생각해요.",
+    "원급 heavy(무거운) 앞에 as가 이미 있어요. as ~ as가 짝을 이루니까 as(~만큼) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "물은 이 이상한 액체만큼 무겁다.",
+   "source_rule": "원급 heavy의 짝으로는 as가 와야 하므로, as가 어법상 적절하다.",
+   "vocab": [
+    [
+     "liquid",
+     "액체"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The more foreign books you read, {} you learn new expressions.",
+   "options": [
+    "the more easily",
+    "the most easily"
+   ],
+   "answer": 0,
+   "concept": "the 비교급, the 비교급",
+   "reasons": [
+    "'~할수록 더 ~하다'는 'the 비교급, the 비교급' 짝이라서 최상급이 아니라 비교급을 써요. 그래서 the more easily(더 쉽게) 형태를 써요.",
+    "'~할수록 가장 ~하다'는 뜻이라고 보고 최상급을 써야 한다고 생각해요. 그래서 the most easily(가장 쉽게) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "당신이 외국 서적을 많이 읽을수록, 당신은 새로운 표현을 더 쉽게 배운다.",
+   "source_rule": "'…할수록 더 ~하다'라는 의미는 「the+비교급, the+비교급」으로 나타내므로, 비교급 형태인 the more easily가 어법상 적절하다.",
+   "vocab": [
+    [
+     "foreign",
+     "외국의"
+    ],
+    [
+     "expression",
+     "표현"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The colorful painting is {} pretty, just like a real flower.",
+   "options": [
+    "much",
+    "very"
+   ],
+   "answer": 1,
+   "concept": "원급 강조",
+   "reasons": [
+    "much(훨씬) 형태가 더 세게 강조해 준다고 생각해요.",
+    "pretty(예쁜)은 원급이에요. 원급 형용사를 강조할 때는 very(매우) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 다채로운 그림은 진짜 꽃처럼 매우 예쁘다.",
+   "source_rule": "원급 형용사 pretty를 강조할 때는 very를 써야 하므로, very가 어법상 적절하다.",
+   "vocab": [
+    [
+     "colorful",
+     "다채로운"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The new law is stricter {} the old rule.",
+   "options": [
+    "as",
+    "than"
+   ],
+   "answer": 1,
+   "concept": "비교급 than",
+   "reasons": [
+    "as도 비교하는 말이라서 비교급 뒤에 써도 된다고 생각해요. 그래서 as(~만큼) 형태가 답이라고 생각해요.",
+    "비교급 stricter(더 엄격한) 뒤에는 비교 대상 앞에 than(~보다) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 새 법은 오래된 규칙보다 더 엄격하다.",
+   "source_rule": "비교급 stricter의 짝으로는 than이 와야 하므로, than이 어법상 적절하다.",
+   "vocab": [
+    [
+     "strict",
+     "엄격한"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "The history book is {} thick, unlike the thin storybook.",
+   "options": [
+    "very",
+    "much"
+   ],
+   "answer": 0,
+   "concept": "원급 강조",
+   "reasons": [
+    "thick(두꺼운)은 원급이에요. 원급 형용사를 강조할 때는 very(매우) 형태를 써요.",
+    "much(훨씬) 형태가 더 세게 강조해 준다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 역사책은 얇은 동화책과 달리 매우 두껍다.",
+   "source_rule": "원급 형용사 thick을 강조할 때는 very를 써야 하므로, very가 어법상 적절하다.",
+   "vocab": [
+    [
+     "thick",
+     "두꺼운"
+    ],
+    [
+     "thin",
+     "얇은"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "The older the castle is, {} its walls become.",
+   "options": [
+    "weaker",
+    "the weaker"
+   ],
+   "answer": 1,
+   "concept": "the 비교급, the 비교급",
+   "reasons": [
+    "the 없이 비교급만 써도 된다고 생각해요. 그래서 weaker(더 약한) 형태가 답이라고 생각해요.",
+    "'~할수록 더 ~하다'는 'the 비교급, the 비교급' 짝으로 써요. 그래서 the weaker(더 약한) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "성이 더 오래될수록, 성벽은 더 약해진다.",
+   "source_rule": "'…할수록 더 ~하다'라는 의미는 「the+비교급, the+비교급」으로 나타내므로, the가 포함된 the weaker가 어법상 적절하다.",
+   "vocab": [
+    [
+     "castle",
+     "성"
+    ],
+    [
+     "wall",
+     "성벽"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The bus trip is as exciting {} the train trip.",
+   "options": [
+    "as",
+    "than"
+   ],
+   "answer": 0,
+   "concept": "as 원급 as 짝",
+   "reasons": [
+    "원급 exciting(신나는) 앞에 as가 이미 있어요. as ~ as가 짝을 이루니까 as(~만큼) 형태를 써요.",
+    "비교하는 문장에는 늘 than을 써야 한다고 생각해요. 그래서 than(~보다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "버스 여행은 기차 여행만큼 신난다.",
+   "source_rule": "원급 exciting의 짝으로는 as가 와야 하므로, as가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 18,
+   "sentence": "Paper bags are as {} as cloth bags in this store.",
+   "options": [
+    "popular",
+    "more popular"
+   ],
+   "answer": 0,
+   "concept": "as 원급 as",
+   "reasons": [
+    "as와 as 사이에는 두 대상이 똑같은 정도일 때 쓰는 원래 모양(원급)을 써요. 그래서 popular(인기 있는) 형태를 써요.",
+    "비교하는 문장이니까 비교급을 써야 한다고 생각해요. 그래서 more popular(더 인기 있는) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 가게에서는 종이봉투가 천 가방만큼 인기가 있다.",
+   "source_rule": "as와 as 사이에는 원급이 쓰여야 하므로, popular가 어법상 적절하다.",
+   "vocab": [
+    [
+     "popular",
+     "인기 있는"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "Seoul is bigger than any other {} in Korea.",
+   "options": [
+    "city",
+    "cities"
+   ],
+   "answer": 0,
+   "concept": "비교급 than any other + 단수명사",
+   "reasons": [
+    "any other 뒤에는 단수명사가 와요. 그래서 city(도시) 형태를 써요.",
+    "비교 대상이 여러 도시라고 보고 복수형을 써야 한다고 생각해요. 그래서 cities(도시들) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "서울은 한국의 다른 어떤 도시보다 더 크다.",
+   "source_rule": "'비교급 + than any other + 단수명사'는 '다른 어떤 ~보다 더 …하다'라는 뜻으로 최상급의 의미를 나타내며, any other 뒤에는 단수명사가 온다. 따라서 city가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 20,
+   "sentence": "The math test was as {} as the science test.",
+   "options": [
+    "most difficult",
+    "difficult"
+   ],
+   "answer": 1,
+   "concept": "as 원급 as",
+   "reasons": [
+    "'가장'이라는 뜻의 최상급을 써야 더 강하게 비교된다고 생각해요. 그래서 most difficult(가장 어려운) 형태가 답이라고 생각해요.",
+    "as와 as 사이에는 두 대상이 똑같은 정도일 때 쓰는 원래 모양(원급)을 써요. 그래서 difficult(어려운) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 수학 시험은 과학 시험만큼 어려웠다.",
+   "source_rule": "as와 as 사이에는 최상급이 아닌 원급이 쓰여야 하므로, difficult가 어법상 적절하다.",
+   "vocab": [
+    [
+     "difficult",
+     "어려운"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "Sleeping well is {} than eating late at night.",
+   "options": [
+    "more important",
+    "the more important"
+   ],
+   "answer": 0,
+   "concept": "than 앞 비교급 — the 없음",
+   "reasons": [
+    "뒤에 than(~보다)이 있는 비교 구문에서는 비교급만 쓰고 the를 붙이지 않아요. 그래서 more important(더 중요한) 형태를 써요.",
+    "비교급 앞에는 늘 the를 붙인다고 생각해요. 그래서 the more important(더 중요한) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "잘 자는 것이 밤늦게 먹는 것보다 더 중요하다.",
+   "source_rule": "뒤에 than이 있는 비교 구문에서는 the 없이 비교급만 쓰므로, 정관사 the가 없는 more important가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 22,
+   "sentence": "The earlier we start, {} we arrive at the hotel.",
+   "options": [
+    "the sooner",
+    "the soonest"
+   ],
+   "answer": 0,
+   "concept": "the 비교급, the 비교급",
+   "reasons": [
+    "'~할수록 더 ~하다'는 'the 비교급, the 비교급' 짝이라서 최상급이 아니라 비교급을 써요. 그래서 the sooner(더 일찍) 형태를 써요.",
+    "'~할수록 가장 ~하다'는 뜻이라고 보고 최상급을 써야 한다고 생각해요. 그래서 the soonest(가장 일찍) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리가 더 일찍 출발할수록, 우리는 호텔에 더 일찍 도착한다.",
+   "source_rule": "'the 비교급 ~, the 비교급' 구문이 되어야 하므로, 최상급이 아닌 the sooner가 어법상 적절하다.",
+   "vocab": [
+    [
+     "arrive",
+     "도착하다"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "She is a {} kind girl to her close friends.",
+   "options": [
+    "much",
+    "very"
+   ],
+   "answer": 1,
+   "concept": "원급 강조",
+   "reasons": [
+    "much(훨씬) 형태가 더 세게 강조해 준다고 생각해요.",
+    "kind(친절한)은 원급이에요. 원급 형용사를 강조할 때는 very(매우) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 친한 친구들에게 매우 친절한 소녀이다.",
+   "source_rule": "원급 형용사 kind를 강조할 때는 very를 써야 하므로, very가 어법상 적절하다.",
+   "vocab": [
+    [
+     "close",
+     "친한"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The subway is {} than the bus.",
+   "options": [
+    "the faster",
+    "faster"
+   ],
+   "answer": 1,
+   "concept": "than 앞 비교급 — the 없음",
+   "reasons": [
+    "비교급 앞에는 늘 the를 붙인다고 생각해요. 그래서 the faster(더 빠른) 형태가 답이라고 생각해요.",
+    "뒤에 than(~보다)이 있는 비교 구문에서는 비교급만 쓰고 the를 붙이지 않아요. 그래서 faster(더 빠른) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지하철은 버스보다 더 빠르다.",
+   "source_rule": "뒤에 than이 있는 비교 구문에서는 the 없이 비교급만 쓰므로, 정관사 the가 없는 faster가 어법상 적절하다.",
+   "vocab": [
+    [
+     "subway",
+     "지하철"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The more you exercise, {} you become.",
+   "options": [
+    "the stronger",
+    "stronger"
+   ],
+   "answer": 0,
+   "concept": "the 비교급, the 비교급",
+   "reasons": [
+    "'~할수록 더 ~하다'는 'the 비교급, the 비교급' 짝으로 써요. 그래서 the stronger(더 강한) 형태를 써요.",
+    "the 없이 비교급만 써도 된다고 생각해요. 그래서 stronger(더 강한) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "네가 더 많이 운동할수록, 너는 더 강해진다.",
+   "source_rule": "'…할수록 더 ~하다'라는 의미의 「the+비교급, the+비교급」 표현이므로, the가 포함된 the stronger가 어법상 적절하다.",
+   "vocab": [
+    [
+     "exercise",
+     "운동하다"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "This traditional Korean song is as {} as the old poem.",
+   "options": [
+    "beautiful",
+    "most beautiful"
+   ],
+   "answer": 0,
+   "concept": "as 원급 as",
+   "reasons": [
+    "as와 as 사이에는 두 대상이 똑같은 정도일 때 쓰는 원래 모양(원급)을 써요. 그래서 beautiful(아름다운) 형태를 써요.",
+    "'가장'이라는 뜻의 최상급을 써야 더 강하게 비교된다고 생각해요. 그래서 most beautiful(가장 아름다운) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 한국 전통 노래는 그 오래된 시만큼 아름답다.",
+   "source_rule": "as와 as 사이에는 최상급이 아닌 원급이 쓰여야 하므로, beautiful이 어법상 적절하다.",
+   "vocab": [
+    [
+     "traditional",
+     "전통의"
+    ],
+    [
+     "poem",
+     "시"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The harder you study, {} you become.",
+   "options": [
+    "the smartest",
+    "the smarter"
+   ],
+   "answer": 1,
+   "concept": "the 비교급, the 비교급",
+   "reasons": [
+    "'~할수록 가장 ~하다'는 뜻이라고 보고 최상급을 써야 한다고 생각해요. 그래서 the smartest(가장 똑똑한) 형태가 답이라고 생각해요.",
+    "'~할수록 더 ~하다'는 'the 비교급, the 비교급' 짝이라서 최상급이 아니라 비교급을 써요. 그래서 the smarter(더 똑똑한) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "네가 더 열심히 공부할수록, 너는 더 똑똑해진다.",
+   "source_rule": "'the 비교급 ~, the 비교급' 구문이 되어야 하므로, 최상급이 아닌 the smarter가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 28,
+   "sentence": "Using solar energy is {} cleaner than using oil.",
+   "options": [
+    "much",
+    "very"
+   ],
+   "answer": 0,
+   "concept": "비교급 강조",
+   "reasons": [
+    "비교급 cleaner(더 깨끗한)을 강조하는 자리예요. 비교급을 강조할 때는 much(훨씬) 형태를 써요.",
+    "very(매우) 형태가 '매우'라는 뜻이라서 어떤 말이든 강조할 수 있다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "태양 에너지를 사용하는 것이 석유를 사용하는 것보다 훨씬 더 깨끗하다.",
+   "source_rule": "비교급 cleaner를 강조할 때는 much를 써야 하므로, much가 어법상 적절하다.",
+   "vocab": [
+    [
+     "solar",
+     "태양의"
+    ],
+    [
+     "oil",
+     "석유"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "Swimming is as {} as soccer in this town.",
+   "options": [
+    "more popular",
+    "popular"
+   ],
+   "answer": 1,
+   "concept": "as 원급 as",
+   "reasons": [
+    "비교하는 문장이니까 비교급을 써야 한다고 생각해요. 그래서 more popular(더 인기 있는) 형태가 답이라고 생각해요.",
+    "as와 as 사이에는 두 대상이 똑같은 정도일 때 쓰는 원래 모양(원급)을 써요. 그래서 popular(인기 있는) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 마을에서는 수영이 축구만큼 인기가 있다.",
+   "source_rule": "as와 as 사이에는 원급이 쓰여야 하므로, popular가 어법상 적절하다.",
+   "vocab": [
+    [
+     "swimming",
+     "수영"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The sun is {} hotter than the moon.",
+   "options": [
+    "very",
+    "far"
+   ],
+   "answer": 1,
+   "concept": "비교급 강조",
+   "reasons": [
+    "very(매우) 형태가 '매우'라는 뜻이라서 어떤 말이든 강조할 수 있다고 생각해요.",
+    "비교급 hotter(더 뜨거운)을 강조하는 자리예요. 비교급을 강조할 때는 far(훨씬) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "태양은 달보다 훨씬 더 뜨겁다.",
+   "source_rule": "비교급 hotter를 강조할 때는 far를 써야 하므로, far가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 31,
+   "sentence": "My new computer is as {} as your smartphone.",
+   "options": [
+    "fastest",
+    "fast"
+   ],
+   "answer": 1,
+   "concept": "as 원급 as",
+   "reasons": [
+    "'가장'이라는 뜻의 최상급을 써야 더 강하게 비교된다고 생각해요. 그래서 fastest(가장 빠른) 형태가 답이라고 생각해요.",
+    "as와 as 사이에는 두 대상이 똑같은 정도일 때 쓰는 원래 모양(원급)을 써요. 그래서 fast(빠른) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "내 새 컴퓨터는 네 스마트폰만큼 빠르다.",
+   "source_rule": "as와 as 사이에는 최상급이 아닌 원급이 쓰여야 하므로, fast가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 32,
+   "sentence": "A true friend is {} than a fake friend.",
+   "options": [
+    "better",
+    "the better"
+   ],
+   "answer": 0,
+   "concept": "than 앞 비교급 — the 없음",
+   "reasons": [
+    "뒤에 than(~보다)이 있는 비교 구문에서는 비교급만 쓰고 the를 붙이지 않아요. 그래서 better(더 좋은) 형태를 써요.",
+    "비교급 앞에는 늘 the를 붙인다고 생각해요. 그래서 the better(더 좋은) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "진정한 친구가 가짜 친구보다 더 낫다.",
+   "source_rule": "뒤에 than이 있는 비교 구문에서는 the 없이 비교급만 쓰므로, 정관사 the가 없는 better가 어법상 적절하다.",
+   "vocab": [
+    [
+     "fake",
+     "가짜의"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "This rope is three times as {} as that one.",
+   "options": [
+    "long",
+    "longer"
+   ],
+   "answer": 0,
+   "concept": "배수사 as 원급 as",
+   "reasons": [
+    "three times 같은 배수 표현 뒤에도 'as + 원급 + as' 모양을 써요. 그래서 long(긴) 형태를 써요.",
+    "'배 더'라는 해석에 '더'가 들어 있으니 비교급을 써야 한다고 생각해요. 그래서 longer(더 긴) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 밧줄은 저것보다 세 배 더 길다.",
+   "source_rule": "배수사 뒤에는 as + 원급 + as 형태가 쓰여야 하므로, long이 어법상 적절하다.",
+   "vocab": [
+    [
+     "rope",
+     "밧줄"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The bread is twice as {} as the milk.",
+   "options": [
+    "more expensive",
+    "expensive"
+   ],
+   "answer": 1,
+   "concept": "배수사 as 원급 as",
+   "reasons": [
+    "'배 더'라는 해석에 '더'가 들어 있으니 비교급을 써야 한다고 생각해요. 그래서 more expensive(더 비싼) 형태가 답이라고 생각해요.",
+    "twice 같은 배수 표현 뒤에도 'as + 원급 + as' 모양을 써요. 그래서 expensive(비싼) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "빵은 우유보다 두 배 더 비싸다.",
+   "source_rule": "배수사 뒤에는 as + 원급 + as 형태가 쓰여야 하므로, expensive가 어법상 적절하다.",
+   "vocab": [
+    [
+     "bread",
+     "빵"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "Recycling plastic is more helpful {} burning it.",
+   "options": [
+    "than",
+    "as"
+   ],
+   "answer": 0,
+   "concept": "비교급 than",
+   "reasons": [
+    "비교급 more helpful(더 도움이 되는) 뒤에는 비교 대상 앞에 than(~보다) 형태를 써요.",
+    "as도 비교하는 말이라서 비교급 뒤에 써도 된다고 생각해요. 그래서 as(~만큼) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "플라스틱을 재활용하는 것이 그것을 태우는 것보다 더 도움이 된다.",
+   "source_rule": "비교급 more helpful의 짝으로는 than이 와야 하므로, than이 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycle",
+     "재활용하다"
+    ],
+    [
+     "helpful",
+     "도움이 되는"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The new painting is as famous {} the old one.",
+   "options": [
+    "as",
+    "than"
+   ],
+   "answer": 0,
+   "concept": "as 원급 as 짝",
+   "reasons": [
+    "원급 famous(유명한) 앞에 as가 이미 있어요. as ~ as가 짝을 이루니까 as(~만큼) 형태를 써요.",
+    "비교하는 문장에는 늘 than을 써야 한다고 생각해요. 그래서 than(~보다) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "새 그림은 오래된 것만큼 유명하다.",
+   "source_rule": "원급 famous의 짝으로는 as가 와야 하므로, as가 어법상 적절하다.",
+   "vocab": [
+    [
+     "famous",
+     "유명한"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "Reading a book is as useful {} listening to a teacher.",
+   "options": [
+    "than",
+    "as"
+   ],
+   "answer": 1,
+   "concept": "as 원급 as 짝",
+   "reasons": [
+    "비교하는 문장에는 늘 than을 써야 한다고 생각해요. 그래서 than(~보다) 형태가 답이라고 생각해요.",
+    "원급 useful(유용한) 앞에 as가 이미 있어요. as ~ as가 짝을 이루니까 as(~만큼) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "책을 읽는 것은 선생님의 말씀을 듣는 것만큼 유용하다.",
+   "source_rule": "원급 useful의 짝으로는 as가 와야 하므로, as가 어법상 적절하다.",
+   "vocab": [
+    [
+     "useful",
+     "유용한"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "A peaceful society is {} than a society with war.",
+   "options": [
+    "the happier",
+    "happier"
+   ],
+   "answer": 1,
+   "concept": "than 앞 비교급 — the 없음",
+   "reasons": [
+    "비교급 앞에는 늘 the를 붙인다고 생각해요. 그래서 the happier(더 행복한) 형태가 답이라고 생각해요.",
+    "뒤에 than(~보다)이 있는 비교 구문에서는 비교급만 쓰고 the를 붙이지 않아요. 그래서 happier(더 행복한) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "평화로운 사회가 전쟁이 있는 사회보다 더 행복하다.",
+   "source_rule": "뒤에 than이 있는 비교 구문에서는 the 없이 비교급만 쓰므로, 정관사 the가 없는 happier가 어법상 적절하다.",
+   "vocab": [
+    [
+     "peaceful",
+     "평화로운"
+    ],
+    [
+     "society",
+     "사회"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "The cheaper the price is, {} the product sells.",
+   "options": [
+    "better",
+    "the better"
+   ],
+   "answer": 1,
+   "concept": "the 비교급, the 비교급",
+   "reasons": [
+    "the 없이 비교급만 써도 된다고 생각해요. 그래서 better(더 잘) 형태가 답이라고 생각해요.",
+    "'~할수록 더 ~하다'는 'the 비교급, the 비교급' 짝으로 써요. 그래서 the better(더 잘) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "가격이 더 저렴할수록 제품은 더 잘 팔린다.",
+   "source_rule": "'…할수록 더 ~하다'라는 의미의 「the+비교급, the+비교급」 표현이므로, the가 포함된 the better가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cheap",
+     "싼"
+    ],
+    [
+     "price",
+     "가격"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "This new train is twice as {} as the old bus.",
+   "options": [
+    "faster",
+    "fast"
+   ],
+   "answer": 1,
+   "concept": "배수사 as 원급 as",
+   "reasons": [
+    "'배 더'라는 해석에 '더'가 들어 있으니 비교급을 써야 한다고 생각해요. 그래서 faster(더 빠른) 형태가 답이라고 생각해요.",
+    "twice 같은 배수 표현 뒤에도 'as + 원급 + as' 모양을 써요. 그래서 fast(빠른) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 새 기차는 낡은 버스보다 두 배 더 빠르다.",
+   "source_rule": "배수사 뒤에는 as + 원급 + as 형태가 쓰여야 하므로, fast가 어법상 적절하다.",
+   "vocab": []
+  }
+ ]
+}

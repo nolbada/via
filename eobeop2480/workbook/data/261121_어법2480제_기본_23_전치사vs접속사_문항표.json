@@ -1,0 +1,974 @@
+{
+ "topic": "혼동하기 쉬운 전치사 vs 접속사",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The historic cathedral suffered serious damage {} the heavy rain.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 because(접속사: ~하기 때문에) 형태가 답이라고 생각해요.",
+    "뒤에 the heavy rain(폭우)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 because of(전치사: ~ 때문에) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 역사적인 대성당은 폭우 때문에 심각한 피해를 입었다.",
+   "source_rule": "뒤에 명사구(the heavy rain)가 이어지므로 전치사인 because of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cathedral",
+     "대성당"
+    ],
+    [
+     "suffer",
+     "겪다"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "Some citizens did not support the local leader {} he tried his best.",
+   "options": [
+    "in spite of",
+    "even though"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 in spite of(전치사: ~에도 불구하고) 형태가 답이라고 생각해요.",
+    "뒤에 주어 he(그가)와 동사 tried(원형 try: 노력하다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 even though(접속사: ~이지만) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 지역 지도자가 최선을 다했음에도 불구하고 몇몇 시민들은 그를 지지하지 않았다.",
+   "source_rule": "뒤에 주어(he)와 동사(tried), 목적어(his best)를 갖춘 완전한 절이 이어지므로 양보를 나타내는 접속사 even though가 어법상 적절하다.",
+   "vocab": [
+    [
+     "citizen",
+     "시민"
+    ],
+    [
+     "support",
+     "지지하다"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "She writes exciting stories {} she has a rich imagination.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 she(그녀가)와 동사 has(원형 have: 가지다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 because(접속사: ~하기 때문에) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 because of(전치사: ~ 때문에) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 풍부한 상상력을 가지고 있기 때문에 흥미진진한 이야기를 쓴다.",
+   "source_rule": "뒤에 주어(she), 동사(has), 목적어(a rich imagination)를 갖춘 완전한 절이 이어지므로 접속사 because가 어법상 적절하다.",
+   "vocab": [
+    [
+     "imagination",
+     "상상력"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "Some people waste water {} the strict rule.",
+   "options": [
+    "even though",
+    "in spite of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 even though(접속사: ~이지만) 형태가 답이라고 생각해요.",
+    "뒤에 the strict rule(엄격한 규칙)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 in spite of(전치사: ~에도 불구하고) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "엄격한 규칙에도 불구하고 몇몇 사람들은 물을 낭비한다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the strict rule)가 이어지므로, 전치사 in spite of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "waste",
+     "낭비하다"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The students must be quiet {} the math exam.",
+   "options": [
+    "during",
+    "while"
+   ],
+   "answer": 0,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뒤에 the math exam(수학 시험)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 during(전치사: ~ 동안) 형태를 써요.",
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 while(접속사: ~하는 동안) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수학 시험 동안 학생들은 조용히 해야 한다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the math exam)가 이어지므로, 전치사 during이 어법상 적절하다.",
+   "vocab": [
+    [
+     "quiet",
+     "조용한"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "Teenagers can watch online videos anywhere {} the fast internet connection.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 because(접속사: ~하기 때문에) 형태가 답이라고 생각해요.",
+    "뒤에 the fast internet connection(빠른 인터넷 연결)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 because of(전치사: ~ 때문에) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "십대들은 빠른 인터넷 연결 덕분에 어디서나 온라인 동영상을 시청할 수 있다.",
+   "source_rule": "뒤에 주어와 동사를 갖춘 절(문장)이 아니라 명사구(the fast internet connection)가 이어지므로 전치사인 because of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "connection",
+     "연결"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "Many students got good grades {} the test was hard.",
+   "options": [
+    "despite",
+    "although"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 despite(전치사: ~에도 불구하고) 형태가 답이라고 생각해요.",
+    "뒤에 주어 the test(그 시험이)와 동사 was(원형 be: ~이다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 although(접속사: ~이지만) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "시험이 어려웠음에도 불구하고 많은 학생들이 좋은 성적을 받았다.",
+   "source_rule": "빈칸 뒤에 주어(the test), 동사(was), 보어(hard)를 갖춘 완전한 절이 이어지므로, 접속사 although가 어법상 적절하다.",
+   "vocab": [
+    [
+     "grade",
+     "성적"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "She went to school today {} a bad cold.",
+   "options": [
+    "although",
+    "despite"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 although(접속사: ~이지만) 형태가 답이라고 생각해요.",
+    "뒤에 a bad cold(심한 감기)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 despite(전치사: ~에도 불구하고) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "심한 감기에도 불구하고 그녀는 오늘 학교에 갔다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(a bad cold)가 이어지므로, 전치사 despite가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cold",
+     "감기"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The city bus arrived on time {} the traffic was heavy.",
+   "options": [
+    "even though",
+    "in spite of"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 the traffic(교통이)와 동사 was(원형 be: ~이다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 even though(접속사: ~이지만) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 in spite of(전치사: ~에도 불구하고) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시내버스는 교통 체증이 심했음에도 불구하고 정시에 도착했다.",
+   "source_rule": "뒤에 주어(the traffic)와 동사(was), 보어(heavy)를 온전히 갖춘 절이 이어지므로 양보를 나타내는 접속사 even though가 어법상 적절하다.",
+   "vocab": [
+    [
+     "traffic",
+     "교통"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "We will pick up trash {} we clean the park.",
+   "options": [
+    "during",
+    "while"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 during(전치사: ~ 동안) 형태가 답이라고 생각해요.",
+    "뒤에 주어 we(우리가)와 동사 clean(원형 clean: 청소하다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 while(접속사: ~하는 동안) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 공원을 청소하는 동안 쓰레기를 주울 것이다.",
+   "source_rule": "뒤에 주어(we), 동사(clean), 목적어(the park)를 갖춘 완전한 절이 이어지므로, 접속사 while이 어법상 적절하다.",
+   "vocab": [
+    [
+     "pick up",
+     "줍다"
+    ],
+    [
+     "trash",
+     "쓰레기"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "We found an old stone bridge {} the villagers gave us no directions.",
+   "options": [
+    "in spite of",
+    "even though"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 in spite of(전치사: ~에도 불구하고) 형태가 답이라고 생각해요.",
+    "뒤에 주어 the villagers(마을 사람들이)와 동사 gave(원형 give: 주다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 even though(접속사: ~이지만) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "마을 사람들이 우리에게 길을 알려 주지 않았음에도 불구하고, 우리는 오래된 돌다리를 찾았다.",
+   "source_rule": "뒤에 주어(the villagers)와 일반동사(gave), 목적어(us no directions)를 갖춘 완전한 절이 이어지므로 접속사 even though가 어법상 적절하다.",
+   "vocab": [
+    [
+     "bridge",
+     "다리"
+    ],
+    [
+     "villager",
+     "마을 사람"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The volunteers planted trees {} the rocky soil.",
+   "options": [
+    "although",
+    "despite"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 although(접속사: ~이지만) 형태가 답이라고 생각해요.",
+    "뒤에 the rocky soil(돌투성이 흙)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 despite(전치사: ~에도 불구하고) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "자원봉사자들은 돌투성이 흙에도 불구하고 나무를 심었다.",
+   "source_rule": "뒤에 명사구(the rocky soil)가 이어지므로, 전치사 despite가 어법상 적절하다.",
+   "vocab": [
+    [
+     "plant",
+     "심다"
+    ],
+    [
+     "soil",
+     "흙"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "Students held colorful posters {} the school election campaign.",
+   "options": [
+    "while",
+    "during"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 while(접속사: ~하는 동안) 형태가 답이라고 생각해요.",
+    "뒤에 the school election campaign(학교 선거 운동)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 during(전치사: ~ 동안) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "학생들은 학교 선거 운동 기간 동안 알록달록한 포스터를 들고 있었다.",
+   "source_rule": "뒤에 관사가 포함된 명사구(the school election campaign)가 이어지므로, 특정 기간을 나타내는 전치사 during이 어법상 적절하다.",
+   "vocab": [
+    [
+     "campaign",
+     "운동"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "He practices every day {} he loves baseball.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 he(그가)와 동사 loves(원형 love: 사랑하다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 because(접속사: ~하기 때문에) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 because of(전치사: ~ 때문에) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 야구를 사랑하기 때문에 매일 연습한다.",
+   "source_rule": "뒤에 주어(he), 동사(loves), 목적어(baseball)를 갖춘 완전한 절이 이어지므로, 이유를 나타내는 접속사 because가 어법상 적절하다.",
+   "vocab": [
+    [
+     "practice",
+     "연습하다"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "He often makes mistakes {} he studies hard.",
+   "options": [
+    "in spite of",
+    "even though"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 in spite of(전치사: ~에도 불구하고) 형태가 답이라고 생각해요.",
+    "뒤에 주어 he(그가)와 동사 studies(원형 study: 공부하다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 even though(접속사: ~이지만) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그가 열심히 공부함에도 불구하고 그는 종종 실수를 한다.",
+   "source_rule": "뒤에 주어(he), 동사(studies), 부사(hard)를 갖춘 완전한 절이 이어지므로, 양보를 나타내는 접속사 even though가 어법상 적절하다.",
+   "vocab": [
+    [
+     "mistake",
+     "실수"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "I usually listen to music {} I draw a picture.",
+   "options": [
+    "while",
+    "during"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 I(내가)와 동사 draw(원형 draw: 그리다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 while(접속사: ~하는 동안) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 during(전치사: ~ 동안) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 그림을 그리는 동안 보통 음악을 듣는다.",
+   "source_rule": "뒤에 주어(I), 동사(draw), 목적어(a picture)를 갖춘 완전한 절이 이어지므로, 시간을 나타내는 접속사 while이 어법상 적절하다.",
+   "vocab": [
+    [
+     "draw",
+     "그리다"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "We mixed the two chemicals {} the science class.",
+   "options": [
+    "while",
+    "during"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 while(접속사: ~하는 동안) 형태가 답이라고 생각해요.",
+    "뒤에 the science class(과학 수업)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 during(전치사: ~ 동안) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 과학 시간 동안 두 화학 물질을 섞었다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the science class)가 이어지므로, 전치사 during이 어법상 적절하다.",
+   "vocab": [
+    [
+     "chemical",
+     "화학 물질"
+    ],
+    [
+     "mix",
+     "섞다"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "Your body repairs itself {} you sleep at night.",
+   "options": [
+    "during",
+    "while"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 during(전치사: ~ 동안) 형태가 답이라고 생각해요.",
+    "뒤에 주어 you(당신이)와 동사 sleep(원형 sleep: 자다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 while(접속사: ~하는 동안) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "당신이 밤에 잠을 자는 동안 당신의 몸은 스스로를 회복한다.",
+   "source_rule": "뒤에 주어(you), 동사(sleep), 부사구(at night)를 갖춘 완전한 절이 이어지므로, 시간을 나타내는 접속사 while이 어법상 적절하다.",
+   "vocab": [
+    [
+     "repair",
+     "회복시키다"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "We can save many trees {} people recycle paper.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 people(사람들이)와 동사 recycle(원형 recycle: 재활용하다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 because(접속사: ~하기 때문에) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 because of(전치사: ~ 때문에) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "사람들이 종이를 재활용하기 때문에 우리는 많은 나무를 구할 수 있다.",
+   "source_rule": "뒤에 주어(people), 동사(recycle), 목적어(paper)를 갖춘 완전한 절이 이어지므로, 이유를 나타내는 접속사 because가 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycle",
+     "재활용하다"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The stars are actually very big {} they look small from the Earth.",
+   "options": [
+    "even though",
+    "in spite of"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 they(그것들이)와 동사 look(원형 look: ~로 보이다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 even though(접속사: ~이지만) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 in spite of(전치사: ~에도 불구하고) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "별들은 지구에서 보기에 작아 보이지만 실제로는 매우 크다.",
+   "source_rule": "뒤에 주어(they)와 동사(look), 보어(small)를 모두 갖춘 완전한 절이 이어지므로 양보를 나타내는 접속사 even though가 어법상 적절하다.",
+   "vocab": [
+    [
+     "actually",
+     "실제로"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "The boy wrote a great story {} his young age.",
+   "options": [
+    "although",
+    "despite"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 although(접속사: ~이지만) 형태가 답이라고 생각해요.",
+    "뒤에 his young age(그의 어린 나이)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 despite(전치사: ~에도 불구하고) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그의 어린 나이에도 불구하고 그 소년은 훌륭한 이야기를 썼다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(his young age)가 이어지므로, 전치사 despite가 어법상 적절하다.",
+   "vocab": [
+    [
+     "age",
+     "나이"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "I enjoy my school life {} the fun club activities.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 because(접속사: ~하기 때문에) 형태가 답이라고 생각해요.",
+    "뒤에 the fun club activities(재미있는 동아리 활동)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 because of(전치사: ~ 때문에) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 재미있는 동아리 활동들 때문에 학교생활을 즐겁게 하고 있다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the fun club activities)가 이어지므로, 전치사 because of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "activity",
+     "활동"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The smartphone works well {} its battery level is low.",
+   "options": [
+    "although",
+    "despite"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 its battery level(그것의 배터리 잔량이)와 동사 is(원형 be: ~이다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 although(접속사: ~이지만) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 despite(전치사: ~에도 불구하고) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 스마트폰은 배터리 잔량이 낮음에도 불구하고 잘 작동한다.",
+   "source_rule": "뒤에 주어(its battery level), 동사(is), 보어(low)를 갖춘 완전한 절이 이어지므로 양보의 접속사 although가 어법상 적절하다.",
+   "vocab": [
+    [
+     "battery",
+     "배터리"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The school zone became much safer {} the strict traffic law.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 because(접속사: ~하기 때문에) 형태가 답이라고 생각해요.",
+    "뒤에 the strict traffic law(엄격한 교통 법규)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 because of(전치사: ~ 때문에) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "스쿨존(어린이 보호구역)은 엄격한 교통 법규 덕분에 훨씬 더 안전해졌다.",
+   "source_rule": "뒤에 주어와 동사를 갖춘 절(문장)이 아니라, 관사와 형용사가 붙은 명사구(the strict traffic law)가 이어지므로 이유를 나타내는 전치사 because of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "law",
+     "법"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "I usually read a webtoon {} the bus ride.",
+   "options": [
+    "during",
+    "while"
+   ],
+   "answer": 0,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뒤에 the bus ride(버스 타기)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 during(전치사: ~ 동안) 형태를 써요.",
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 while(접속사: ~하는 동안) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 버스를 타는 동안 보통 웹툰을 읽는다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the bus ride)가 이어지므로, 전치사 during이 어법상 적절하다.",
+   "vocab": [
+    [
+     "webtoon",
+     "웹툰"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "We can understand our feelings {} we talk together.",
+   "options": [
+    "during",
+    "while"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 during(전치사: ~ 동안) 형태가 답이라고 생각해요.",
+    "뒤에 주어 we(우리가)와 동사 talk(원형 talk: 이야기하다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 while(접속사: ~하는 동안) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 함께 이야기하는 동안 우리의 감정을 이해할 수 있다.",
+   "source_rule": "뒤에 주어(we), 동사(talk)를 갖춘 완전한 절이 이어지므로, 시간을 나타내는 접속사 while이 어법상 적절하다.",
+   "vocab": [
+    [
+     "feeling",
+     "감정"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The reaction happened quickly {} the scientists lowered the temperature.",
+   "options": [
+    "although",
+    "despite"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 the scientists(과학자들이)와 동사 lowered(원형 lower: 낮추다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 although(접속사: ~이지만) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 despite(전치사: ~에도 불구하고) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "과학자들이 온도를 낮췄음에도 불구하고, 그 반응은 빠르게 일어났다.",
+   "source_rule": "뒤에 주어(the scientists)와 일반동사(lowered), 목적어(the temperature)를 갖춘 완전한 절이 이어지므로 접속사 although가 어법상 적절하다.",
+   "vocab": [
+    [
+     "reaction",
+     "반응"
+    ],
+    [
+     "temperature",
+     "온도"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "We will explore the popular theme park {} we stay in London.",
+   "options": [
+    "during",
+    "while"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 during(전치사: ~ 동안) 형태가 답이라고 생각해요.",
+    "뒤에 주어 we(우리가)와 동사 stay(원형 stay: 머무르다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 while(접속사: ~하는 동안) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 런던에 머무는 동안 인기 있는 테마파크를 탐방할 것이다.",
+   "source_rule": "뒤에 주어(we)와 동사(stay)를 갖춘 완전한 절이 이어지므로 시간을 나타내는 접속사 while이 어법상 적절하다.",
+   "vocab": [
+    [
+     "explore",
+     "탐방하다"
+    ],
+    [
+     "theme park",
+     "테마파크"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The runner finished the race {} his knee injury.",
+   "options": [
+    "even though",
+    "in spite of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 even though(접속사: ~이지만) 형태가 답이라고 생각해요.",
+    "뒤에 his knee injury(그의 무릎 부상)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 in spite of(전치사: ~에도 불구하고) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그의 무릎 부상에도 불구하고 그 달리기 선수는 경주를 마쳤다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(his knee injury)가 이어지므로, 전치사 in spite of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "injury",
+     "부상"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The friends share their secrets {} they trust each other.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 they(그들이)와 동사 trust(원형 trust: 신뢰하다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 because(접속사: ~하기 때문에) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 because of(전치사: ~ 때문에) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 친구들은 서로를 신뢰하기 때문에 비밀을 공유한다.",
+   "source_rule": "뒤에 주어(they), 동사(trust), 목적어(each other)를 갖춘 완전한 절이 이어지므로, 이유를 나타내는 접속사 because가 어법상 적절하다.",
+   "vocab": [
+    [
+     "secret",
+     "비밀"
+    ],
+    [
+     "trust",
+     "신뢰하다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The boy is very healthy {} he eats fresh vegetables.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 0,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뒤에 주어 he(그가)와 동사 eats(원형 eat: 먹다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 because(접속사: ~하기 때문에) 형태를 써요.",
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 because of(전치사: ~ 때문에) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 소년은 신선한 채소를 먹기 때문에 매우 건강하다.",
+   "source_rule": "뒤에 주어(he), 동사(eats), 목적어(fresh vegetables)를 갖춘 완전한 절이 이어지므로, 이유를 나타내는 접속사 because가 어법상 적절하다.",
+   "vocab": [
+    [
+     "healthy",
+     "건강한"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The village was very quiet {} the long ceremony.",
+   "options": [
+    "during",
+    "while"
+   ],
+   "answer": 0,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뒤에 the long ceremony(긴 의식)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 during(전치사: ~ 동안) 형태를 써요.",
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 while(접속사: ~하는 동안) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 긴 의식 동안 마을은 매우 조용했다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the long ceremony)가 이어지므로, 전치사 during이 어법상 적절하다.",
+   "vocab": [
+    [
+     "ceremony",
+     "의식"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "They became good friends again {} the big argument.",
+   "options": [
+    "even though",
+    "in spite of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 even though(접속사: ~이지만) 형태가 답이라고 생각해요.",
+    "뒤에 the big argument(큰 말다툼)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 in spite of(전치사: ~에도 불구하고) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "큰 말다툼에도 불구하고 그들은 다시 좋은 친구가 되었다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the big argument)가 이어지므로, 전치사 in spite of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "argument",
+     "말다툼"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "He bought the limited-edition sneakers {} their price was high.",
+   "options": [
+    "despite",
+    "although"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 despite(전치사: ~에도 불구하고) 형태가 답이라고 생각해요.",
+    "뒤에 주어 their price(그것들의 가격이)와 동사 was(원형 be: ~이다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 although(접속사: ~이지만) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 한정판 운동화의 가격이 비쌌음에도 불구하고 그는 그것들을 샀다.",
+   "source_rule": "뒤에 주어(their price), 동사(was), 주격 보어(high) 형태로 완전한 절이 이어지므로 양보를 나타내는 접속사 although가 어법상 적절하다.",
+   "vocab": [
+    [
+     "limited-edition",
+     "한정판의"
+    ],
+    [
+     "sneakers",
+     "운동화"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The country was strong {} the king was young.",
+   "options": [
+    "despite",
+    "although"
+   ],
+   "answer": 1,
+   "concept": "접속사 + 완전한 절",
+   "reasons": [
+    "뜻이 같으니까 전치사도 절 앞에 쓸 수 있다고 생각해요. 그래서 despite(전치사: ~에도 불구하고) 형태가 답이라고 생각해요.",
+    "뒤에 주어 the king(왕이)와 동사 was(원형 be: ~이다)를 갖춘 완전한 절이 이어져요. 절 앞에는 접속사를 써서 although(접속사: ~이지만) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "왕이 어렸음에도 불구하고 그 나라는 강했다.",
+   "source_rule": "뒤에 주어(the king), 동사(was), 보어(young)를 갖춘 완전한 절이 이어지므로, 접속사 although가 어법상 적절하다.",
+   "vocab": [
+    [
+     "king",
+     "왕"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "She stayed calm {} his angry voice.",
+   "options": [
+    "despite",
+    "although"
+   ],
+   "answer": 0,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뒤에 his angry voice(그의 화난 목소리)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 despite(전치사: ~에도 불구하고) 형태를 써요.",
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 although(접속사: ~이지만) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그의 화난 목소리에도 불구하고 그녀는 차분함을 유지했다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(his angry voice)가 이어지므로, 전치사 despite가 어법상 적절하다.",
+   "vocab": [
+    [
+     "calm",
+     "차분한"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The apple falls to the ground {} the Earth's gravity.",
+   "options": [
+    "because",
+    "because of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 because(접속사: ~하기 때문에) 형태가 답이라고 생각해요.",
+    "뒤에 the Earth's gravity(지구의 중력)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 because of(전치사: ~ 때문에) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "사과는 지구의 중력 때문에 땅으로 떨어진다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the Earth's gravity)가 이어지므로, 전치사 because of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "gravity",
+     "중력"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The digital drawing looks amazing {} the mismatched colors.",
+   "options": [
+    "even though",
+    "in spite of"
+   ],
+   "answer": 1,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 even though(접속사: ~이지만) 형태가 답이라고 생각해요.",
+    "뒤에 the mismatched colors(어울리지 않는 색깔)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 in spite of(전치사: ~에도 불구하고) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 디지털 그림은 어울리지 않는 색상들에도 불구하고 멋져 보인다.",
+   "source_rule": "뒤에 '주어+동사' 구조의 절이 아니라 명사구(the mismatched colors)가 이어지므로 전치사인 in spite of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "mismatched",
+     "어울리지 않는"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "I drank the herbal medicine {} the bitter taste.",
+   "options": [
+    "in spite of",
+    "even though"
+   ],
+   "answer": 0,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뒤에 the bitter taste(쓴맛)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 in spite of(전치사: ~에도 불구하고) 형태를 써요.",
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 even though(접속사: ~이지만) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 쓴맛에도 불구하고 한약을 마셨다.",
+   "source_rule": "빈칸 뒤에 주어와 동사가 없는 명사구(the bitter taste)가 이어지므로, 전치사 in spite of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "herbal medicine",
+     "한약"
+    ],
+    [
+     "bitter",
+     "쓴"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "I continued skiing {} my leg pain.",
+   "options": [
+    "despite",
+    "although"
+   ],
+   "answer": 0,
+   "concept": "전치사 + 명사구",
+   "reasons": [
+    "뒤에 my leg pain(내 다리 통증)처럼 주어와 동사가 없는 명사구가 이어져요. 명사구 앞에는 전치사를 써서 despite(전치사: ~에도 불구하고) 형태를 써요.",
+    "뜻이 같으니까 접속사도 명사구 앞에 쓸 수 있다고 생각해요. 그래서 although(접속사: ~이지만) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 다리 통증에도 불구하고 계속 스키를 탔다.",
+   "source_rule": "뒤에 주어와 동사를 갖춘 절이 아니라 명사구(my leg pain)가 이어지므로, 전치사 despite가 어법상 적절하다.",
+   "vocab": [
+    [
+     "skiing",
+     "스키 타기"
+    ]
+   ]
+  }
+ ]
+}

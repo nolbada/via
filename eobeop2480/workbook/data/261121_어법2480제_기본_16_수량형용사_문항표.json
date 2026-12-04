@@ -1,0 +1,953 @@
+{
+ "topic": "수량형용사",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The boy has {} friends, so he is always lonely.",
+   "options": [
+    "few",
+    "a few"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "friends(친구들)은 셀 수 있는 명사이고, 뒤의 so he is always lonely(그래서 항상 외로워요)로 보아 '거의 없다'(부정)는 뜻이에요. 그래서 few(거의 없는) 형태를 써요.",
+    "관사 a가 붙은 쪽이 '더 적다'는 뜻이라고 보고 a few(몇 개의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 소년은 친구가 거의 없어서, 항상 외롭다.",
+   "source_rule": "가산 복수명사 friends 앞에서, 문맥상 친구가 거의 없었다는 의미가 적절하므로 few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "lonely",
+     "외로운"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The desert has {} rain all year.",
+   "options": [
+    "few",
+    "little"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "rain(비)를 하나, 둘 셀 수 있다고 보고, 셀 수 있는 명사 앞에 쓰는 few(거의 없는) 형태가 답이라고 생각해요.",
+    "rain(비)는 셀 수 없는 명사예요. 그래서 셀 수 없는 명사 앞에 쓰는 little(거의 없는) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "사막은 일 년 내내 비가 거의 내리지 않는다.",
+   "source_rule": "불가산명사(rain) 앞이므로, little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "desert",
+     "사막"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "{} vitamins are important for health.",
+   "options": [
+    "All",
+    "Every"
+   ],
+   "answer": 0,
+   "concept": "All + 복수명사",
+   "reasons": [
+    "뒤에 복수명사 vitamins(비타민들)과 복수 동사 are(원형 be: ~이다)가 이어져요. All(모든)은 복수명사와 함께 쓰는 말이라서 All(모든) 형태를 써요.",
+    "Every(모든)도 '모든'이라는 뜻이라서 복수명사와 함께 써도 된다고 보고 Every(모든) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "모든 비타민들은 건강에 중요하다.",
+   "source_rule": "뒤에 복수명사(vitamins)와 복수동사(are)가 이어지므로, All이 어법상 적절하다.",
+   "vocab": [
+    [
+     "vitamin",
+     "비타민"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The teacher gave {} hints, so the students could not solve the problem.",
+   "options": [
+    "few",
+    "a few"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "hints(힌트들)은 셀 수 있는 명사이고, 뒤의 so the students could not solve the problem(학생들이 문제를 풀 수 없었어요)로 보아 '거의 없다'(부정)는 뜻이에요. 그래서 few(거의 없는) 형태를 써요.",
+    "관사 a가 붙은 쪽이 '더 적다'는 뜻이라고 보고 a few(몇 개의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "선생님이 힌트를 거의 주지 않아서, 학생들은 문제를 풀 수 없었다.",
+   "source_rule": "가산 복수명사 hints 앞에서, 문맥상 힌트가 거의 없었다는 의미가 적절하므로 few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hint",
+     "힌트"
+    ],
+    [
+     "solve",
+     "풀다"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "{} plant needs water to grow.",
+   "options": [
+    "All",
+    "Every"
+   ],
+   "answer": 1,
+   "concept": "Every + 단수명사",
+   "reasons": [
+    "All(모든)도 '모든'이라는 뜻이라서 단수명사 앞에도 쓸 수 있다고 보고 All(모든) 형태가 답이라고 생각해요.",
+    "뒤에 단수명사 plant(식물)과 단수 동사 needs(원형 need: 필요로 하다)가 이어져요. Every(모든)는 단수명사와 함께 쓰는 말이라서 Every(모든) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "모든 식물은 자라기 위해 물이 필요하다.",
+   "source_rule": "뒤에 가산 단수명사(plant)와 단수동사(needs)가 이어지므로, Every가 어법상 적절하다.",
+   "vocab": [
+    [
+     "plant",
+     "식물"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The wise man needs {} wealth to be happy.",
+   "options": [
+    "few",
+    "little"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "wealth(재산)을 하나, 둘 셀 수 있다고 보고, 셀 수 있는 명사 앞에 쓰는 few(거의 없는) 형태가 답이라고 생각해요.",
+    "wealth(재산)은 셀 수 없는 명사예요. 그래서 셀 수 없는 명사 앞에 쓰는 little(거의 없는) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "지혜로운 남자는 행복해지기 위해 부가 거의 필요하지 않다.",
+   "source_rule": "불가산명사(wealth) 앞이므로, little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "wealth",
+     "재산"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "{} computers in this room are new.",
+   "options": [
+    "All",
+    "Every"
+   ],
+   "answer": 0,
+   "concept": "All + 복수명사",
+   "reasons": [
+    "뒤에 복수명사 computers(컴퓨터들)과 복수 동사 are(원형 be: ~이다)가 이어져요. All(모든)은 복수명사와 함께 쓰는 말이라서 All(모든) 형태를 써요.",
+    "Every(모든)도 '모든'이라는 뜻이라서 복수명사와 함께 써도 된다고 보고 Every(모든) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 방에 있는 모든 컴퓨터들은 새것이다.",
+   "source_rule": "뒤에 복수명사(computers)와 복수동사(are)가 이어지므로, All이 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 8,
+   "sentence": "The old temple has {} clean water, so visitors can drink it.",
+   "options": [
+    "little",
+    "a little"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "관사 a가 없는 쪽이 '조금 있다'는 뜻이라고 보고 little(거의 없는) 형태가 답이라고 생각해요.",
+    "clean water(깨끗한 물)은 셀 수 없는 명사이고, 뒤의 so visitors can drink it(방문객들이 마실 수 있어요)로 보아 '약간 있다'(긍정)는 뜻이에요. 그래서 a little(약간의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "오래된 사원에는 약간의 깨끗한 물이 있어서, 방문객들이 그것을 마실 수 있다.",
+   "source_rule": "불가산명사 clean water 앞에서, 문맥상 깨끗한 물이 약간 있었다는 의미가 적절하므로 a little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "temple",
+     "사원"
+    ],
+    [
+     "visitor",
+     "방문객"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The kind girl shared {} cookies with me.",
+   "options": [
+    "a few",
+    "a little"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "cookies(쿠키들)은 셀 수 있는 명사예요. 그래서 셀 수 있는 명사 앞에 쓰는 a few(몇 개의) 형태를 써요.",
+    "cookies(쿠키들)을 덩어리로 보고 셀 수 없는 명사라고 생각해서, 셀 수 없는 명사 앞에 쓰는 a little(약간의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 친절한 소녀는 나와 쿠키 몇 개를 나누었다.",
+   "source_rule": "가산 복수명사(cookies) 앞이므로, a few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "share",
+     "나누다"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The new law changed {} rules in our town.",
+   "options": [
+    "a few",
+    "a little"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "rules(규칙들)은 셀 수 있는 명사예요. 그래서 셀 수 있는 명사 앞에 쓰는 a few(몇 개의) 형태를 써요.",
+    "rules(규칙들)을 덩어리로 보고 셀 수 없는 명사라고 생각해서, 셀 수 없는 명사 앞에 쓰는 a little(약간의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "새 법은 우리 마을의 몇 가지 규칙들을 바꾸었다.",
+   "source_rule": "가산 복수명사(rules) 앞이므로, a few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "law",
+     "법"
+    ],
+    [
+     "rule",
+     "규칙"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "I have {} information about the city, so I cannot guide you.",
+   "options": [
+    "little",
+    "a little"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "information(정보)는 셀 수 없는 명사이고, 뒤의 so I cannot guide you(당신을 안내할 수 없어요)로 보아 '거의 없다'(부정)는 뜻이에요. 그래서 little(거의 없는) 형태를 써요.",
+    "관사 a가 붙은 쪽이 '더 적다'는 뜻이라고 보고 a little(약간의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 그 도시에 대한 정보가 거의 없어서, 당신을 안내할 수 없다.",
+   "source_rule": "불가산명사 information 앞에서, 문맥상 그 도시에 대한 정보가 거의 없었다는 의미가 적절하므로 little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "information",
+     "정보"
+    ],
+    [
+     "guide",
+     "안내하다"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The doctor gave me {} medicine, so I feel better now.",
+   "options": [
+    "little",
+    "a little"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "관사 a가 없는 쪽이 '조금 있다'는 뜻이라고 보고 little(거의 없는) 형태가 답이라고 생각해요.",
+    "medicine(약)은 셀 수 없는 명사이고, 뒤의 so I feel better now(지금 기분이 나아졌어요)로 보아 '약간 있다'(긍정)는 뜻이에요. 그래서 a little(약간의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "의사가 나에게 약간의 약을 주어서, 나는 지금 기분이 더 나아졌다.",
+   "source_rule": "불가산명사 medicine 앞에서, 문맥상 약을 약간 받았다는 의미가 적절하므로 a little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "medicine",
+     "약"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "There is {} oxygen in the box, so the bug cannot live.",
+   "options": [
+    "little",
+    "a little"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "oxygen(산소)는 셀 수 없는 명사이고, 뒤의 so the bug cannot live(벌레가 살 수 없어요)로 보아 '거의 없다'(부정)는 뜻이에요. 그래서 little(거의 없는) 형태를 써요.",
+    "관사 a가 붙은 쪽이 '더 적다'는 뜻이라고 보고 a little(약간의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "상자 안에 산소가 거의 없어서, 벌레가 살 수 없다.",
+   "source_rule": "불가산명사 oxygen 앞에서, 문맥상 산소가 거의 없었다는 의미가 적절하므로 little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "oxygen",
+     "산소"
+    ],
+    [
+     "bug",
+     "벌레"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The lazy student showed {} interest in math, so he failed the test.",
+   "options": [
+    "little",
+    "a little"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "interest(관심)은 셀 수 없는 명사이고, 뒤의 so he failed the test(시험에 떨어졌어요)로 보아 '거의 없다'(부정)는 뜻이에요. 그래서 little(거의 없는) 형태를 써요.",
+    "관사 a가 붙은 쪽이 '더 적다'는 뜻이라고 보고 a little(약간의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 게으른 학생은 수학에 관심을 거의 보이지 않아서, 시험에 떨어졌다.",
+   "source_rule": "불가산명사 interest 앞에서, 문맥상 수학에 대한 관심을 거의 보이지 않았다는 의미가 적절하므로 little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "lazy",
+     "게으른"
+    ],
+    [
+     "interest",
+     "관심"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "I need {} apples to make the pie.",
+   "options": [
+    "a few",
+    "a little"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "apples(사과들)은 셀 수 있는 명사예요. 그래서 셀 수 있는 명사 앞에 쓰는 a few(몇 개의) 형태를 써요.",
+    "apples(사과들)을 덩어리로 보고 셀 수 없는 명사라고 생각해서, 셀 수 없는 명사 앞에 쓰는 a little(약간의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 파이를 만들기 위해 사과 몇 개가 필요하다.",
+   "source_rule": "가산 복수명사(apples) 앞이므로, a few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "pie",
+     "파이"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "The museum has {} gold from the past.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "gold(금)을 하나, 둘 셀 수 있다고 보고, 셀 수 있는 명사 앞에 쓰는 many(많은) 형태가 답이라고 생각해요.",
+    "gold(금)은 셀 수 없는 명사예요. 그래서 셀 수 없는 명사 앞에 쓰는 much(많은) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 박물관은 과거로부터 온 많은 금을 가지고 있다.",
+   "source_rule": "불가산명사(gold) 앞이므로, much가 어법상 적절하다.",
+   "vocab": [
+    [
+     "museum",
+     "박물관"
+    ],
+    [
+     "gold",
+     "금"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "{} player wears a red uniform.",
+   "options": [
+    "All",
+    "Every"
+   ],
+   "answer": 1,
+   "concept": "Every + 단수명사",
+   "reasons": [
+    "All(모든)도 '모든'이라는 뜻이라서 단수명사 앞에도 쓸 수 있다고 보고 All(모든) 형태가 답이라고 생각해요.",
+    "뒤에 단수명사 player(선수)와 단수 동사 wears(원형 wear: 입다)가 이어져요. Every(모든)는 단수명사와 함께 쓰는 말이라서 Every(모든) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "모든 선수는 빨간 유니폼을 입는다.",
+   "source_rule": "뒤에 가산 단수명사(player)와 단수동사(wears)가 이어지므로, Every가 어법상 적절하다.",
+   "vocab": [
+    [
+     "uniform",
+     "유니폼"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "{} poem in this book is beautiful.",
+   "options": [
+    "All",
+    "Every"
+   ],
+   "answer": 1,
+   "concept": "Every + 단수명사",
+   "reasons": [
+    "All(모든)도 '모든'이라는 뜻이라서 단수명사 앞에도 쓸 수 있다고 보고 All(모든) 형태가 답이라고 생각해요.",
+    "뒤에 단수명사 poem(시)와 단수 동사 is(원형 be: ~이다)가 이어져요. Every(모든)는 단수명사와 함께 쓰는 말이라서 Every(모든) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 책에 있는 모든 시는 아름답다.",
+   "source_rule": "뒤에 가산 단수명사(poem)와 단수동사(is)가 이어지므로, Every가 어법상 적절하다.",
+   "vocab": [
+    [
+     "poem",
+     "시"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "The computer has {} useful programs, so I cannot use it well.",
+   "options": [
+    "few",
+    "a few"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "programs(프로그램들)은 셀 수 있는 명사이고, 뒤의 so I cannot use it well(그것을 잘 쓸 수 없어요)로 보아 '거의 없다'(부정)는 뜻이에요. 그래서 few(거의 없는) 형태를 써요.",
+    "관사 a가 붙은 쪽이 '더 적다'는 뜻이라고 보고 a few(몇 개의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 컴퓨터는 유용한 프로그램이 거의 없어서, 나는 그것을 잘 사용할 수 없다.",
+   "source_rule": "가산 복수명사 programs 앞에서, 문맥상 유용한 프로그램이 거의 없었다는 의미가 적절하므로 few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "useful",
+     "유용한"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "{} citizens follow the laws.",
+   "options": [
+    "All",
+    "Every"
+   ],
+   "answer": 0,
+   "concept": "All + 복수명사",
+   "reasons": [
+    "뒤에 복수명사 citizens(시민들)과 복수 동사 follow(원형 follow: 따르다)가 이어져요. All(모든)은 복수명사와 함께 쓰는 말이라서 All(모든) 형태를 써요.",
+    "Every(모든)도 '모든'이라는 뜻이라서 복수명사와 함께 써도 된다고 보고 Every(모든) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "모든 시민들은 법을 따른다.",
+   "source_rule": "뒤에 복수명사(citizens)와 복수동사(follow)가 이어지므로, All이 어법상 적절하다.",
+   "vocab": [
+    [
+     "citizen",
+     "시민"
+    ],
+    [
+     "follow",
+     "따르다"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "The king had {} gold coins, so he could buy the horse.",
+   "options": [
+    "few",
+    "a few"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "관사 a가 없는 쪽이 '조금 있다'는 뜻이라고 보고 few(거의 없는) 형태가 답이라고 생각해요.",
+    "gold coins(금화들)은 셀 수 있는 명사이고, 뒤의 so he could buy the horse(말을 살 수 있었어요)로 보아 '약간 있다'(긍정)는 뜻이에요. 그래서 a few(몇 개의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "왕은 약간의 금화를 가지고 있어서, 그 말을 살 수 있었다.",
+   "source_rule": "가산 복수명사 gold coins 앞에서, 문맥상 금화가 약간 있었다는 의미가 적절하므로 a few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "gold coin",
+     "금화"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "{} people want to be happy.",
+   "options": [
+    "All",
+    "Every"
+   ],
+   "answer": 0,
+   "concept": "All + 복수명사",
+   "reasons": [
+    "뒤에 복수명사 people(사람들)과 복수 동사 want(원형 want: 원하다)가 이어져요. All(모든)은 복수명사와 함께 쓰는 말이라서 All(모든) 형태를 써요.",
+    "Every(모든)도 '모든'이라는 뜻이라서 복수명사와 함께 써도 된다고 보고 Every(모든) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "모든 사람들은 행복해지기를 원한다.",
+   "source_rule": "뒤에 복수명사(people)와 복수동사(want)가 이어지므로, All이 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 23,
+   "sentence": "We save {} energy by turning off the lights.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "energy(에너지)를 하나, 둘 셀 수 있다고 보고, 셀 수 있는 명사 앞에 쓰는 many(많은) 형태가 답이라고 생각해요.",
+    "energy(에너지)는 셀 수 없는 명사예요. 그래서 셀 수 없는 명사 앞에 쓰는 much(많은) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 불을 끔으로써 많은 에너지를 절약한다.",
+   "source_rule": "불가산명사(energy) 앞이므로, much가 어법상 적절하다.",
+   "vocab": [
+    [
+     "save",
+     "절약하다"
+    ],
+    [
+     "energy",
+     "에너지"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The writer sold {} books, so he did not have money.",
+   "options": [
+    "few",
+    "a few"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "books(책들)은 셀 수 있는 명사이고, 뒤의 so he did not have money(돈이 없었어요)로 보아 '거의 없다'(부정)는 뜻이에요. 그래서 few(거의 없는) 형태를 써요.",
+    "관사 a가 붙은 쪽이 '더 적다'는 뜻이라고 보고 a few(몇 개의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 작가는 책을 거의 팔지 못해서, 돈이 없었다.",
+   "source_rule": "가산 복수명사 books 앞에서, 문맥상 책을 거의 팔지 못했다는 의미가 적절하므로 few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "writer",
+     "작가"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The village has {} money, so it can repair the old well.",
+   "options": [
+    "little",
+    "a little"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "관사 a가 없는 쪽이 '조금 있다'는 뜻이라고 보고 little(거의 없는) 형태가 답이라고 생각해요.",
+    "money(돈)은 셀 수 없는 명사이고, 뒤의 so it can repair the old well(오래된 우물을 수리할 수 있어요)로 보아 '약간 있다'(긍정)는 뜻이에요. 그래서 a little(약간의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 마을은 약간의 돈이 있어서, 오래된 우물을 수리할 수 있다.",
+   "source_rule": "불가산명사 money 앞에서, 문맥상 돈이 약간 있었다는 의미가 적절하므로 a little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "repair",
+     "수리하다"
+    ],
+    [
+     "well",
+     "우물"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "I learned {} new words today.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "words(단어들)은 셀 수 있는 명사예요. 그래서 셀 수 있는 명사 앞에 쓰는 many(많은) 형태를 써요.",
+    "words(단어들)을 덩어리로 보고 셀 수 없는 명사라고 생각해서, 셀 수 없는 명사 앞에 쓰는 much(많은) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 오늘 많은 새 단어들을 배웠다.",
+   "source_rule": "가산 복수명사(words) 앞이므로, many가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 27,
+   "sentence": "The scientist found {} bugs, so he could study them.",
+   "options": [
+    "few",
+    "a few"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "관사 a가 없는 쪽이 '조금 있다'는 뜻이라고 보고 few(거의 없는) 형태가 답이라고 생각해요.",
+    "bugs(벌레들)은 셀 수 있는 명사이고, 뒤의 so he could study them(그것들을 연구할 수 있었어요)로 보아 '약간 있다'(긍정)는 뜻이에요. 그래서 a few(몇 개의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "과학자는 약간의 벌레들을 찾아서, 그것들을 연구할 수 있었다.",
+   "source_rule": "가산 복수명사 bugs 앞에서, 문맥상 벌레를 몇 마리 찾았다는 의미가 적절하므로 a few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "scientist",
+     "과학자"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "We poured {} dirty water into the cup.",
+   "options": [
+    "a little",
+    "a few"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "water(물)은 셀 수 없는 명사예요. 그래서 셀 수 없는 명사 앞에 쓰는 a little(약간의) 형태를 써요.",
+    "water(물)을 하나, 둘 셀 수 있다고 보고, 셀 수 있는 명사 앞에 쓰는 a few(몇 개의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 컵에 약간의 더러운 물을 부었다.",
+   "source_rule": "불가산명사(dirty water) 앞이므로, a little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "pour",
+     "붓다"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "There are {} websites about the game.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "websites(웹사이트들)은 셀 수 있는 명사예요. 그래서 셀 수 있는 명사 앞에 쓰는 many(많은) 형태를 써요.",
+    "websites(웹사이트들)을 덩어리로 보고 셀 수 없는 명사라고 생각해서, 셀 수 없는 명사 앞에 쓰는 much(많은) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 게임에 대한 많은 웹사이트들이 있다.",
+   "source_rule": "가산 복수명사(websites) 앞이므로, many가 어법상 적절하다.",
+   "vocab": [
+    [
+     "website",
+     "웹사이트"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The president spent {} money on the new project.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "money(돈)을 하나, 둘 셀 수 있다고 보고, 셀 수 있는 명사 앞에 쓰는 many(많은) 형태가 답이라고 생각해요.",
+    "money(돈)은 셀 수 없는 명사예요. 그래서 셀 수 없는 명사 앞에 쓰는 much(많은) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "대통령은 새 프로젝트에 많은 돈을 썼다.",
+   "source_rule": "불가산명사(money) 앞이므로, much가 어법상 적절하다.",
+   "vocab": [
+    [
+     "president",
+     "대통령"
+    ],
+    [
+     "project",
+     "프로젝트"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The singer got {} attention, so she was very sad.",
+   "options": [
+    "little",
+    "a little"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "attention(관심)은 셀 수 없는 명사이고, 뒤의 so she was very sad(매우 슬펐어요)로 보아 '거의 없다'(부정)는 뜻이에요. 그래서 little(거의 없는) 형태를 써요.",
+    "관사 a가 붙은 쪽이 '더 적다'는 뜻이라고 보고 a little(약간의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 가수는 관심을 거의 받지 못해서, 매우 슬펐다.",
+   "source_rule": "불가산명사 attention 앞에서, 문맥상 관심을 거의 받지 못했다는 의미가 적절하므로 little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "attention",
+     "관심"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "I have {} baseballs, so we can play the game.",
+   "options": [
+    "few",
+    "a few"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "관사 a가 없는 쪽이 '조금 있다'는 뜻이라고 보고 few(거의 없는) 형태가 답이라고 생각해요.",
+    "baseballs(야구공들)은 셀 수 있는 명사이고, 뒤의 so we can play the game(게임을 할 수 있어요)로 보아 '약간 있다'(긍정)는 뜻이에요. 그래서 a few(몇 개의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 야구공 몇 개를 가지고 있어서, 우리는 게임을 할 수 있다.",
+   "source_rule": "가산 복수명사 baseballs 앞에서, 문맥상 야구공이 몇 개 있었다는 의미가 적절하므로 a few가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 33,
+   "sentence": "We planted {} trees, so the park looks better now.",
+   "options": [
+    "few",
+    "a few"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "관사 a가 없는 쪽이 '조금 있다'는 뜻이라고 보고 few(거의 없는) 형태가 답이라고 생각해요.",
+    "trees(나무들)은 셀 수 있는 명사이고, 뒤의 so the park looks better now(공원이 지금 더 좋아 보여요)로 보아 '약간 있다'(긍정)는 뜻이에요. 그래서 a few(몇 개의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 나무 몇 그루를 심어서, 공원이 지금 더 좋아 보인다.",
+   "source_rule": "가산 복수명사 trees 앞에서, 문맥상 나무를 몇 그루 심었다는 의미가 적절하므로 a few가 어법상 적절하다.",
+   "vocab": [
+    [
+     "plant",
+     "심다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "{} job requires hard work.",
+   "options": [
+    "All",
+    "Every"
+   ],
+   "answer": 1,
+   "concept": "Every + 단수명사",
+   "reasons": [
+    "All(모든)도 '모든'이라는 뜻이라서 단수명사 앞에도 쓸 수 있다고 보고 All(모든) 형태가 답이라고 생각해요.",
+    "뒤에 단수명사 job(직업)과 단수 동사 requires(원형 require: 필요로 하다)가 이어져요. Every(모든)는 단수명사와 함께 쓰는 말이라서 Every(모든) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "모든 직업은 힘든 노력을 필요로 한다.",
+   "source_rule": "뒤에 가산 단수명사(job)와 단수동사(requires)가 이어지므로, Every가 어법상 적절하다.",
+   "vocab": [
+    [
+     "require",
+     "필요로 하다"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The popular teacher received {} letters from students.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "letters(편지들)은 셀 수 있는 명사예요. 그래서 셀 수 있는 명사 앞에 쓰는 many(많은) 형태를 써요.",
+    "letters(편지들)을 덩어리로 보고 셀 수 없는 명사라고 생각해서, 셀 수 없는 명사 앞에 쓰는 much(많은) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 인기 있는 선생님은 학생들로부터 많은 편지를 받았다.",
+   "source_rule": "가산 복수명사(letters) 앞이므로, many가 어법상 적절하다.",
+   "vocab": [
+    [
+     "popular",
+     "인기 있는"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "We have {} sunlight today, so we can dry the clothes.",
+   "options": [
+    "little",
+    "a little"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 거의 없는 vs 약간 있는",
+   "reasons": [
+    "관사 a가 없는 쪽이 '조금 있다'는 뜻이라고 보고 little(거의 없는) 형태가 답이라고 생각해요.",
+    "sunlight(햇빛)은 셀 수 없는 명사이고, 뒤의 so we can dry the clothes(옷을 말릴 수 있어요)로 보아 '약간 있다'(긍정)는 뜻이에요. 그래서 a little(약간의) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 오늘 약간의 햇빛이 있어서, 옷을 말릴 수 있다.",
+   "source_rule": "불가산명사 sunlight 앞에서, 문맥상 햇빛이 약간 있었다는 의미가 적절하므로 a little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "sunlight",
+     "햇빛"
+    ],
+    [
+     "dry",
+     "말리다"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The boy has {} secrets in his mind.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "secrets(비밀들)은 셀 수 있는 명사예요. 그래서 셀 수 있는 명사 앞에 쓰는 many(많은) 형태를 써요.",
+    "secrets(비밀들)을 덩어리로 보고 셀 수 없는 명사라고 생각해서, 셀 수 없는 명사 앞에 쓰는 much(많은) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 소년은 마음속에 많은 비밀들을 가지고 있다.",
+   "source_rule": "가산 복수명사(secrets) 앞이므로, many가 어법상 적절하다.",
+   "vocab": [
+    [
+     "secret",
+     "비밀"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "There are {} cars on the street today.",
+   "options": [
+    "few",
+    "little"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "cars(자동차들)은 셀 수 있는 명사예요. 그래서 셀 수 있는 명사 앞에 쓰는 few(거의 없는) 형태를 써요.",
+    "cars(자동차들)을 덩어리로 보고 셀 수 없는 명사라고 생각해서, 셀 수 없는 명사 앞에 쓰는 little(거의 없는) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "오늘 거리에 차가 거의 없다.",
+   "source_rule": "가산 복수명사(cars) 앞이므로, few가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 39,
+   "sentence": "I added {} sugar to my coffee.",
+   "options": [
+    "a little",
+    "a few"
+   ],
+   "answer": 0,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "sugar(설탕)은 셀 수 없는 명사예요. 그래서 셀 수 없는 명사 앞에 쓰는 a little(약간의) 형태를 써요.",
+    "sugar(설탕)을 하나, 둘 셀 수 있다고 보고, 셀 수 있는 명사 앞에 쓰는 a few(몇 개의) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 내 커피에 약간의 설탕을 추가했다.",
+   "source_rule": "불가산명사(sugar) 앞이므로, a little이 어법상 적절하다.",
+   "vocab": [
+    [
+     "sugar",
+     "설탕"
+    ],
+    [
+     "add",
+     "추가하다"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "You should drink {} water every day.",
+   "options": [
+    "many",
+    "much"
+   ],
+   "answer": 1,
+   "concept": "수량형용사 — 셀 수 있는/없는 명사",
+   "reasons": [
+    "water(물)을 하나, 둘 셀 수 있다고 보고, 셀 수 있는 명사 앞에 쓰는 many(많은) 형태가 답이라고 생각해요.",
+    "water(물)은 셀 수 없는 명사예요. 그래서 셀 수 없는 명사 앞에 쓰는 much(많은) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "당신은 매일 많은 물을 마셔야 한다.",
+   "source_rule": "불가산명사(water) 앞이므로, much가 어법상 적절하다.",
+   "vocab": [
+    [
+     "drink",
+     "마시다"
+    ]
+   ]
+  }
+ ]
+}

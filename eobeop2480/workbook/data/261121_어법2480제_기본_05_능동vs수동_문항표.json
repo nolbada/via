@@ -1,0 +1,1074 @@
+{
+ "topic": "능동태 vs 수동태",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The warm memory {} in my mind.",
+   "options": [
+    "remained",
+    "was remained"
+   ],
+   "answer": 0,
+   "concept": "자동사 — 수동태 불가",
+   "reasons": [
+    "‘remain(남아 있다)’은 목적어 없이 쓰는 자동사라서 수동태(be + 과거분사)로 쓸 수 없어요. 그래서 능동태 remained(원형 remain: 남아 있다)를 써요.",
+    "The warm memory(따뜻한 기억)은 사물이라서 스스로 할 수 없고 당하는 쪽이니 수동태를 써야 한다고 생각해요. 그래서 was remained(원형 remain: 남아 있다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "따뜻한 기억이 내 마음에 남아있었다.",
+   "source_rule": "remain은 수동태로 쓸 수 없는 자동사이므로, 능동태인 remained가 어법상 적절하다.",
+   "vocab": [
+    [
+     "memory",
+     "기억"
+    ],
+    [
+     "remain",
+     "남아 있다"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The big accident {} near the city hall.",
+   "options": [
+    "happened",
+    "was happened"
+   ],
+   "answer": 0,
+   "concept": "자동사 — 수동태 불가",
+   "reasons": [
+    "‘happen(일어나다)’은 목적어 없이 쓰는 자동사라서 수동태(be + 과거분사)로 쓸 수 없어요. 그래서 능동태 happened(원형 happen: 일어나다)를 써요.",
+    "사고는 누군가 일으킨 것이라서 당하는 입장이니 수동태를 써야 한다고 생각해요. 그래서 was happened(원형 happen: 일어나다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시청 근처에서 큰 사고가 일어났다.",
+   "source_rule": "happen은 수동태로 쓸 수 없는 자동사이므로, 능동태인 happened가 어법상 적절하다.",
+   "vocab": [
+    [
+     "accident",
+     "사고"
+    ],
+    [
+     "city hall",
+     "시청"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "The missing island {} on the old map.",
+   "options": [
+    "appeared",
+    "was appeared"
+   ],
+   "answer": 0,
+   "concept": "자동사 — 수동태 불가",
+   "reasons": [
+    "‘appear(나타나다)’은 목적어 없이 쓰는 자동사라서 수동태(be + 과거분사)로 쓸 수 없어요. 그래서 능동태 appeared(원형 appear: 나타나다)를 써요.",
+    "섬이 지도 위에 ‘나타나게 된’ 것이라서 수동태를 써야 한다고 생각해요. 그래서 was appeared(원형 appear: 나타나다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "사라진 섬이 오래된 지도 위에 나타났다.",
+   "source_rule": "appear는 수동태로 쓸 수 없는 자동사이므로, 능동태인 appeared가 어법상 적절하다.",
+   "vocab": [
+    [
+     "missing",
+     "사라진"
+    ],
+    [
+     "island",
+     "섬"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The young hacker {} the secret files.",
+   "options": [
+    "stole",
+    "was stolen"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 The young hacker(젊은 해커)가 직접 동작을 하는 행위자이고, 뒤에 목적어 the secret files(비밀 파일들)이 있어요. 그래서 능동태 stole(원형 steal: 훔치다)를 써요.",
+    "훔치는 일을 당한 쪽은 비밀 파일들이니까 수동태를 써야 한다고 생각해요. 그래서 was stolen(원형 steal: 훔치다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "젊은 해커가 비밀 파일들을 훔쳤다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 stole이 어법상 적절하다.",
+   "vocab": [
+    [
+     "hacker",
+     "해커"
+    ],
+    [
+     "steal",
+     "훔치다"
+    ],
+    [
+     "secret",
+     "비밀"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "The heavy stone can {} by the machine.",
+   "options": [
+    "lift",
+    "be lifted"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "can 뒤에는 동사원형만 쓰고 be는 붙이지 않는다고 생각해요. 그래서 lift(원형 lift: 들어 올리다)가 답이라고 생각해요.",
+    "주어 The heavy stone(무거운 돌)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 조동사 can(~할 수 있다) 뒤라서 ‘be + 과거분사’ 꼴인 be lifted(원형 lift: 들어 올리다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 무거운 돌은 기계에 의해 들어 올려질 수 있다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be lifted가 어법상 적절하다.",
+   "vocab": [
+    [
+     "lift",
+     "들어 올리다"
+    ],
+    [
+     "machine",
+     "기계"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The red spots {} on his arm.",
+   "options": [
+    "appeared",
+    "were appeared"
+   ],
+   "answer": 0,
+   "concept": "자동사 — 수동태 불가",
+   "reasons": [
+    "‘appear(나타나다)’은 목적어 없이 쓰는 자동사라서 수동태(be + 과거분사)로 쓸 수 없어요. 그래서 능동태 appeared(원형 appear: 나타나다)를 써요.",
+    "반점은 사물이라서 스스로 나타날 수 없고 나타내지는 것이니 수동태를 써야 한다고 생각해요. 그래서 were appeared(원형 appear: 나타나다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "붉은 반점들이 그의 팔에 나타났다.",
+   "source_rule": "appear는 수동태로 쓸 수 없는 자동사이므로, 능동태인 appeared가 어법상 적절하다.",
+   "vocab": [
+    [
+     "spot",
+     "반점"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "We must {} plastic trash.",
+   "options": [
+    "reduce",
+    "be reduced"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 We(우리)가 직접 동작을 하는 행위자이고, 뒤에 목적어 plastic trash(플라스틱 쓰레기)가 있어요. 조동사 must(~해야 한다) 뒤에는 동사원형이라서 reduce(원형 reduce: 줄이다)를 써요.",
+    "must 뒤에는 항상 be + 과거분사를 써야 한다고 생각해요. 그래서 be reduced(원형 reduce: 줄이다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 플라스틱 쓰레기를 줄여야 한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 reduce가 어법상 적절하다.",
+   "vocab": [
+    [
+     "reduce",
+     "줄이다"
+    ],
+    [
+     "trash",
+     "쓰레기"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "The new problem {} in the math class.",
+   "options": [
+    "occurred",
+    "was occurred"
+   ],
+   "answer": 0,
+   "concept": "자동사 — 수동태 불가",
+   "reasons": [
+    "‘occur(발생하다)’은 목적어 없이 쓰는 자동사라서 수동태(be + 과거분사)로 쓸 수 없어요. 그래서 능동태 occurred(원형 occur: 발생하다)를 써요.",
+    "문제는 누군가 만든 것이라서 수동태를 써야 한다고 생각해요. 그래서 was occurred(원형 occur: 발생하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "수학 시간에 새로운 문제가 발생했다.",
+   "source_rule": "occur는 수동태로 쓸 수 없는 자동사이므로, 능동태인 occurred가 어법상 적절하다.",
+   "vocab": [
+    [
+     "occur",
+     "발생하다"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The winner {} the gold trophy by the referee.",
+   "options": [
+    "showed",
+    "was shown"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태",
+   "reasons": [
+    "동사 뒤에 the gold trophy(금빛 트로피)라는 목적어가 있으니 무조건 능동태를 써야 한다고 생각해요. 그래서 showed(원형 show: 보여 주다)가 답이라고 생각해요.",
+    "주어 The winner(우승자)는 받는 쪽이에요. 수여동사(‘~에게 …을’ 두 개를 받는 동사)는 한 개가 주어로 올라가도 직접목적어 the gold trophy(금빛 트로피)가 뒤에 남아요. 그래서 수동태 was shown(원형 show: 보여 주다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우승자는 심판에 의해 금빛 트로피를 보게 되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수동태인 was shown이 어법상 적절하다.",
+   "vocab": [
+    [
+     "referee",
+     "심판"
+    ],
+    [
+     "trophy",
+     "트로피"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The new rule {} rare animals.",
+   "options": [
+    "rescues",
+    "is rescued"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 The new rule(새로운 규칙)이 직접 동작을 하는 행위자이고, 뒤에 목적어 rare animals(희귀 동물들)이 있어요. 그래서 능동태 rescues(원형 rescue: 구하다)를 써요.",
+    "규칙은 사물이라서 스스로 구할 수 없고 당하는 쪽이니 수동태를 써야 한다고 생각해요. 그래서 is rescued(원형 rescue: 구하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 새로운 규칙은 희귀 동물들을 구한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 rescues가 어법상 적절하다.",
+   "vocab": [
+    [
+     "rescue",
+     "구하다"
+    ],
+    [
+     "rare",
+     "희귀한"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "The old myth can {} back to ancient Greece.",
+   "options": [
+    "trace",
+    "be traced"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "can 뒤에는 be를 붙이지 않고 동사 하나만 써야 한다고 생각해요. 그래서 trace(원형 trace: 거슬러 올라가다)가 답이라고 생각해요.",
+    "주어 The old myth(오래된 신화)는 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 조동사 can(~할 수 있다) 뒤라서 ‘be + 과거분사’ 꼴인 be traced(원형 trace: 거슬러 올라가다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 오래된 신화는 고대 그리스까지 거슬러 올라갈 수 있다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be traced가 어법상 적절하다.",
+   "vocab": [
+    [
+     "myth",
+     "신화"
+    ],
+    [
+     "trace back to",
+     "~까지 거슬러 올라가다"
+    ],
+    [
+     "ancient",
+     "고대의"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The surprising ending {} in the novel.",
+   "options": [
+    "appeared",
+    "was appeared"
+   ],
+   "answer": 0,
+   "concept": "자동사 — 수동태 불가",
+   "reasons": [
+    "‘appear(나타나다)’은 목적어 없이 쓰는 자동사라서 수동태(be + 과거분사)로 쓸 수 없어요. 그래서 능동태 appeared(원형 appear: 나타나다)를 써요.",
+    "결말은 작가가 쓴 것이라서 수동태를 써야 한다고 생각해요. 그래서 was appeared(원형 appear: 나타나다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "놀라운 결말이 소설에 나타났다.",
+   "source_rule": "appear는 수동태로 쓸 수 없는 자동사이므로, 능동태인 appeared가 어법상 적절하다.",
+   "vocab": [
+    [
+     "surprising",
+     "놀라운"
+    ],
+    [
+     "ending",
+     "결말"
+    ],
+    [
+     "novel",
+     "소설"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The English test will {} next Monday.",
+   "options": [
+    "take",
+    "be taken"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "‘시험을 치르다’는 take니까 will 뒤에 take를 그대로 써야 한다고 생각해요. 그래서 take(원형 take: 치르다)가 답이라고 생각해요.",
+    "주어 The English test(영어 시험)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 조동사 will(~할 것이다) 뒤라서 ‘be + 과거분사’ 꼴인 be taken(원형 take: 치르다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "영어 시험은 다음 주 월요일에 치러질 것이다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be taken이 어법상 적절하다.",
+   "vocab": [
+    [
+     "take a test",
+     "시험을 치르다"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The poor town {} much money by the mayor.",
+   "options": [
+    "gave",
+    "was given"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태",
+   "reasons": [
+    "동사 뒤에 much money(많은 돈)이 있으니 목적어가 있으면 수동태를 쓸 수 없다고 생각해요. 그래서 gave(원형 give: 주다)가 답이라고 생각해요.",
+    "주어 The poor town(가난한 마을)은 받는 쪽이에요. 수여동사(‘~에게 …을’ 두 개를 받는 동사)는 한 개가 주어로 올라가도 직접목적어 much money(많은 돈)이 뒤에 남아요. 그래서 수동태 was given(원형 give: 주다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "가난한 마을은 시장에 의해 많은 돈을 받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was given이 어법상 적절하다.",
+   "vocab": [
+    [
+     "poor",
+     "가난한"
+    ],
+    [
+     "mayor",
+     "시장"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "The sick boy {} a warm soup by the nurse.",
+   "options": [
+    "offered",
+    "was offered"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태",
+   "reasons": [
+    "동사 뒤에 a warm soup(따뜻한 수프)라는 목적어가 있으니 능동태를 써야 한다고 생각해요. 그래서 offered(원형 offer: 제공하다)가 답이라고 생각해요.",
+    "주어 The sick boy(아픈 소년)은 받는 쪽이에요. 수여동사(‘~에게 …을’ 두 개를 받는 동사)는 한 개가 주어로 올라가도 직접목적어 a warm soup(따뜻한 수프)가 뒤에 남아요. 그래서 수동태 was offered(원형 offer: 제공하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "아픈 소년은 간호사에 의해 따뜻한 수프를 제공받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was offered가 어법상 적절하다.",
+   "vocab": [
+    [
+     "offer",
+     "제공하다"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "The teacher {} the quiet boy.",
+   "options": [
+    "praised",
+    "was praised"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 The teacher(선생님)이 직접 동작을 하는 행위자이고, 뒤에 목적어 the quiet boy(그 조용한 소년)이 있어요. 그래서 능동태 praised(원형 praise: 칭찬하다)를 써요.",
+    "칭찬을 받는 쪽은 조용한 소년이니까 수동태를 써야 한다고 생각해요. 그래서 was praised(원형 praise: 칭찬하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "선생님은 그 조용한 소년을 칭찬했다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 praised가 어법상 적절하다.",
+   "vocab": [
+    [
+     "praise",
+     "칭찬하다"
+    ],
+    [
+     "quiet",
+     "조용한"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "The small cell {} many parts.",
+   "options": [
+    "consists of",
+    "is consisted of"
+   ],
+   "answer": 0,
+   "concept": "자동사 — 수동태 불가",
+   "reasons": [
+    "‘consist of(~로 이루어지다)’은 목적어 없이 쓰는 자동사라서 수동태(be + 과거분사)로 쓸 수 없어요. 그래서 능동태 consists of(원형 consist of: ~로 이루어지다)를 써요.",
+    "세포는 사물이라서 구성되는 쪽이니 수동태를 써야 한다고 생각해요. 그래서 is consisted of(원형 consist of: ~로 이루어지다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 작은 세포는 많은 부분으로 구성되어 있다.",
+   "source_rule": "consist of는 수동태로 쓸 수 없는 자동사구이므로, 능동태인 consists of가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cell",
+     "세포"
+    ],
+    [
+     "consist of",
+     "~로 이루어지다"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "You should {} enough water every day.",
+   "options": [
+    "drink",
+    "be drunk"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 You(너)가 직접 동작을 하는 행위자이고, 뒤에 목적어 enough water(충분한 물)이 있어요. 조동사 should(~해야 한다) 뒤에는 동사원형이라서 drink(원형 drink: 마시다)를 써요.",
+    "should 뒤에는 be + 과거분사를 써야 한다고 생각해요. 그래서 be drunk(원형 drink: 마시다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너는 매일 충분한 물을 마셔야 한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 drink가 어법상 적절하다.",
+   "vocab": [
+    [
+     "enough",
+     "충분한"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "The concert ticket must {} in advance.",
+   "options": [
+    "buy",
+    "be bought"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "표를 사는 사람이 따로 있으니 동사는 buy 그대로 써야 한다고 생각해요. 그래서 buy(원형 buy: 사다)가 답이라고 생각해요.",
+    "주어 The concert ticket(콘서트 티켓)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 조동사 must(~해야 한다) 뒤라서 ‘be + 과거분사’ 꼴인 be bought(원형 buy: 사다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "콘서트 티켓은 미리 구매되어야 한다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be bought가 어법상 적절하다.",
+   "vocab": [
+    [
+     "in advance",
+     "미리"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The heavy backpack {} to the camp.",
+   "options": [
+    "carried",
+    "was carried"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "문장에 by가 없으니까 능동태를 써야 한다고 생각해요. 그래서 carried(원형 carry: 나르다)가 답이라고 생각해요.",
+    "주어 The heavy backpack(무거운 배낭)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 그래서 수동태 was carried(원형 carry: 나르다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "무거운 배낭은 캠프로 운반되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was carried가 어법상 적절하다.",
+   "vocab": [
+    [
+     "backpack",
+     "배낭"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "You should {} your friend's mistake.",
+   "options": [
+    "forgive",
+    "be forgiven"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 You(너)가 직접 동작을 하는 행위자이고, 뒤에 목적어 your friend's mistake(친구의 실수)가 있어요. 조동사 should(~해야 한다) 뒤에는 동사원형이라서 forgive(원형 forgive: 용서하다)를 써요.",
+    "친구의 실수는 용서받아야 하는 쪽이라서 수동태를 써야 한다고 생각해요. 그래서 be forgiven(원형 forgive: 용서하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너는 친구의 실수를 용서해야 한다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 forgive가 어법상 적절하다.",
+   "vocab": [
+    [
+     "forgive",
+     "용서하다"
+    ],
+    [
+     "mistake",
+     "실수"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "The green club {} special seeds by the farmer.",
+   "options": [
+    "sent",
+    "was sent"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태",
+   "reasons": [
+    "동사 뒤에 special seeds(특별한 씨앗들)이 있으면 능동태만 쓸 수 있다고 생각해요. 그래서 sent(원형 send: 보내다)가 답이라고 생각해요.",
+    "주어 The green club(친환경 동아리)는 받는 쪽이에요. 수여동사(‘~에게 …을’ 두 개를 받는 동사)는 한 개가 주어로 올라가도 직접목적어 special seeds(특별한 씨앗들)이 뒤에 남아요. 그래서 수동태 was sent(원형 send: 보내다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 친환경 동아리는 농부에 의해 특별한 씨앗들을 받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수동태인 was sent가 어법상 적절하다.",
+   "vocab": [
+    [
+     "seed",
+     "씨앗"
+    ],
+    [
+     "farmer",
+     "농부"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The system error {} again.",
+   "options": [
+    "happened",
+    "was happened"
+   ],
+   "answer": 0,
+   "concept": "자동사 — 수동태 불가",
+   "reasons": [
+    "‘happen(일어나다)’은 목적어 없이 쓰는 자동사라서 수동태(be + 과거분사)로 쓸 수 없어요. 그래서 능동태 happened(원형 happen: 일어나다)를 써요.",
+    "오류는 사람이 낸 것이라서 수동태를 써야 한다고 생각해요. 그래서 was happened(원형 happen: 일어나다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시스템 오류가 다시 발생했다.",
+   "source_rule": "happen은 수동태로 쓸 수 없는 자동사이므로, 능동태인 happened가 어법상 적절하다.",
+   "vocab": [
+    [
+     "system",
+     "시스템"
+    ],
+    [
+     "error",
+     "오류"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "The smart student {} a scholarship by the school.",
+   "options": [
+    "awarded",
+    "was awarded"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태",
+   "reasons": [
+    "동사 뒤에 a scholarship(장학금)이 있으니 능동태를 써야 한다고 생각해요. 그래서 awarded(원형 award: 수여하다)가 답이라고 생각해요.",
+    "주어 The smart student(똑똑한 학생)은 받는 쪽이에요. 수여동사(‘~에게 …을’ 두 개를 받는 동사)는 한 개가 주어로 올라가도 직접목적어 a scholarship(장학금)이 뒤에 남아요. 그래서 수동태 was awarded(원형 award: 수여하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 똑똑한 학생은 학교에 의해 장학금을 수여받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was awarded가 어법상 적절하다.",
+   "vocab": [
+    [
+     "award",
+     "수여하다"
+    ],
+    [
+     "scholarship",
+     "장학금"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The user {} a warning message by the server.",
+   "options": [
+    "sent",
+    "was sent"
+   ],
+   "answer": 1,
+   "concept": "수여동사의 수동태",
+   "reasons": [
+    "동사 뒤에 a warning message(경고 메시지)가 있으면 수동태를 쓸 수 없다고 생각해요. 그래서 sent(원형 send: 보내다)가 답이라고 생각해요.",
+    "주어 The user(사용자)는 받는 쪽이에요. 수여동사(‘~에게 …을’ 두 개를 받는 동사)는 한 개가 주어로 올라가도 직접목적어 a warning message(경고 메시지)가 뒤에 남아요. 그래서 수동태 was sent(원형 send: 보내다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "사용자는 서버에 의해 경고 메시지를 받았다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 두 개의 목적어를 취하는 수여동사 뒤에 직접목적어만 있으므로, 수여동사의 수동태인 was sent가 어법상 적절하다.",
+   "vocab": [
+    [
+     "warning",
+     "경고"
+    ],
+    [
+     "server",
+     "서버"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "The new tax will {} next year.",
+   "options": [
+    "introduce",
+    "be introduced"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "will 뒤에는 be를 붙이지 않고 동사 하나만 써야 한다고 생각해요. 그래서 introduce(원형 introduce: 도입하다)가 답이라고 생각해요.",
+    "주어 The new tax(새로운 세금)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 조동사 will(~할 것이다) 뒤라서 ‘be + 과거분사’ 꼴인 be introduced(원형 introduce: 도입하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새로운 세금이 내년에 도입될 것이다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be introduced가 어법상 적절하다.",
+   "vocab": [
+    [
+     "tax",
+     "세금"
+    ],
+    [
+     "introduce",
+     "도입하다"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "The deep secret {} for many years.",
+   "options": [
+    "kept",
+    "was kept"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "by가 없으면 수동태를 쓸 수 없다고 생각해요. 그래서 kept(원형 keep: 유지하다)가 답이라고 생각해요.",
+    "주어 The deep secret(깊은 비밀)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 그래서 수동태 was kept(원형 keep: 유지하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 깊은 비밀은 여러 해 동안 유지되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was kept가 어법상 적절하다.",
+   "vocab": [
+    [
+     "secret",
+     "비밀"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "The famous poem {} by her.",
+   "options": [
+    "wrote",
+    "was written"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "과거의 일이니까 동사의 과거형 wrote를 써야 한다고 생각해요. 그래서 wrote(원형 write: 쓰다)가 답이라고 생각해요.",
+    "주어 The famous poem(유명한 시)는 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 그래서 수동태 was written(원형 write: 쓰다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 유명한 시는 그녀에 의해 쓰였다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was written이 어법상 적절하다.",
+   "vocab": [
+    [
+     "poem",
+     "시"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The famous player {} the final goal.",
+   "options": [
+    "scored",
+    "was scored"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 The famous player(유명한 선수)가 직접 동작을 하는 행위자이고, 뒤에 목적어 the final goal(결승골)이 있어요. 그래서 능동태 scored(원형 score: 득점하다)를 써요.",
+    "골이 점수가 매겨지는 쪽이라서 수동태를 써야 한다고 생각해요. 그래서 was scored(원형 score: 득점하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 유명한 선수가 결승골을 득점했다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 scored가 어법상 적절하다.",
+   "vocab": [
+    [
+     "score",
+     "득점하다"
+    ],
+    [
+     "final goal",
+     "결승골(결정적인 마지막 골)"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "The healthy salad {} with fresh tomatoes.",
+   "options": [
+    "prepared",
+    "was prepared"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "with fresh tomatoes(신선한 토마토로)를 목적어로 보고 능동태를 써야 한다고 생각해요. 그래서 prepared(원형 prepare: 준비하다)가 답이라고 생각해요.",
+    "주어 The healthy salad(건강한 샐러드)는 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 그래서 수동태 was prepared(원형 prepare: 준비하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "건강한 샐러드는 신선한 토마토로 준비되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was prepared가 어법상 적절하다.",
+   "vocab": [
+    [
+     "prepare",
+     "준비하다"
+    ],
+    [
+     "salad",
+     "샐러드"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "The wrong email {} from the smartphone.",
+   "options": [
+    "deleted",
+    "was deleted"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "from the smartphone(스마트폰에서)를 목적어로 보고 능동태를 써야 한다고 생각해요. 그래서 deleted(원형 delete: 삭제하다)가 답이라고 생각해요.",
+    "주어 The wrong email(잘못된 이메일)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 그래서 수동태 was deleted(원형 delete: 삭제하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "잘못된 이메일은 스마트폰에서 삭제되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was deleted가 어법상 적절하다.",
+   "vocab": [
+    [
+     "delete",
+     "삭제하다"
+    ],
+    [
+     "wrong",
+     "잘못된"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The difficult words should {} clearly.",
+   "options": [
+    "explain",
+    "be explained"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "should 뒤에는 be 없이 동사 하나만 쓴다고 생각해요. 그래서 explain(원형 explain: 설명하다)가 답이라고 생각해요.",
+    "주어 The difficult words(어려운 단어들)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 조동사 should(~해야 한다) 뒤라서 ‘be + 과거분사’ 꼴인 be explained(원형 explain: 설명하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "어려운 단어들은 명확하게 설명되어야 한다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be explained가 어법상 적절하다.",
+   "vocab": [
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "clearly",
+     "명확하게"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "The new planet {} by the scientist.",
+   "options": [
+    "discovered",
+    "was discovered"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "뒤의 the scientist(과학자)를 목적어로 보고 능동태를 써야 한다고 생각해요. 그래서 discovered(원형 discover: 발견하다)가 답이라고 생각해요.",
+    "주어 The new planet(새로운 행성)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 그래서 수동태 was discovered(원형 discover: 발견하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "새로운 행성이 그 과학자에 의해 발견되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was discovered가 어법상 적절하다.",
+   "vocab": [
+    [
+     "planet",
+     "행성"
+    ],
+    [
+     "discover",
+     "발견하다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "The ancient coin {} in the sand.",
+   "options": [
+    "found",
+    "was found"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "in the sand(모래 속에서)의 sand를 목적어로 보고 능동태를 써야 한다고 생각해요. 그래서 found(원형 find: 발견하다)가 답이라고 생각해요.",
+    "주어 The ancient coin(고대 동전)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 그래서 수동태 was found(원형 find: 발견하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 고대 동전은 모래 속에서 발견되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was found가 어법상 적절하다.",
+   "vocab": [
+    [
+     "coin",
+     "동전"
+    ],
+    [
+     "sand",
+     "모래"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The police officer {} the dangerous thief.",
+   "options": [
+    "caught",
+    "was caught"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 The police officer(경찰관)이 직접 동작을 하는 행위자이고, 뒤에 목적어 the dangerous thief(위험한 도둑)이 있어요. 그래서 능동태 caught(원형 catch: 잡다)를 써요.",
+    "잡히는 쪽은 도둑이니까 수동태를 써야 한다고 생각해요. 그래서 was caught(원형 catch: 잡다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "경찰관이 그 위험한 도둑을 잡았다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 caught가 어법상 적절하다.",
+   "vocab": [
+    [
+     "police officer",
+     "경찰관"
+    ],
+    [
+     "thief",
+     "도둑"
+    ],
+    [
+     "dangerous",
+     "위험한"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The hot sun {} the wet clothes quickly.",
+   "options": [
+    "dries",
+    "is dried"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 The hot sun(뜨거운 태양)이 직접 동작을 하는 행위자이고, 뒤에 목적어 the wet clothes(젖은 옷)이 있어요. 그래서 능동태 dries(원형 dry: 말리다)를 써요.",
+    "태양은 사물이라서 당하는 쪽이니 수동태를 써야 한다고 생각해요. 그래서 is dried(원형 dry: 말리다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "뜨거운 태양은 젖은 옷을 빠르게 말린다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 dries가 어법상 적절하다.",
+   "vocab": [
+    [
+     "dry",
+     "말리다"
+    ],
+    [
+     "wet",
+     "젖은"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "The talented actor will {} the main role.",
+   "options": [
+    "perform",
+    "be performed"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 The talented actor(재능 있는 배우)가 직접 동작을 하는 행위자이고, 뒤에 목적어 the main role(주연)이 있어요. 조동사 will(~할 것이다) 뒤에는 동사원형이라서 perform(원형 perform: 연기하다)를 써요.",
+    "will 뒤에는 be + 과거분사를 붙이는 게 자연스럽다고 생각해요. 그래서 be performed(원형 perform: 연기하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "재능 있는 배우가 주연을 연기할 것이다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 조동사 + 동사원형 형태인 perform이 어법상 적절하다.",
+   "vocab": [
+    [
+     "talented",
+     "재능 있는"
+    ],
+    [
+     "perform",
+     "연기하다"
+    ],
+    [
+     "role",
+     "역할"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The bad habit can {} with practice.",
+   "options": [
+    "fix",
+    "be fixed"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "can 뒤에는 be를 붙이지 않고 동사 하나만 써야 한다고 생각해요. 그래서 fix(원형 fix: 고치다)가 답이라고 생각해요.",
+    "주어 The bad habit(나쁜 습관)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 조동사 can(~할 수 있다) 뒤라서 ‘be + 과거분사’ 꼴인 be fixed(원형 fix: 고치다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나쁜 습관은 연습으로 고쳐질 수 있다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 조동사 + be p.p. 형태인 be fixed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "habit",
+     "습관"
+    ],
+    [
+     "fix",
+     "고치다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "The dirty water {} at the factory.",
+   "options": [
+    "purified",
+    "was purified"
+   ],
+   "answer": 1,
+   "concept": "당하는 대상 — 수동태",
+   "reasons": [
+    "at the factory(공장에서)의 factory를 목적어로 보고 능동태를 써야 한다고 생각해요. 그래서 purified(원형 purify: 정화하다)가 답이라고 생각해요.",
+    "주어 The dirty water(더러운 물)은 동작을 당하는 대상이고, 뒤에 목적어가 없어요. 그래서 수동태 was purified(원형 purify: 정화하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 더러운 물은 공장에서 정화되었다.",
+   "source_rule": "주어가 동사의 동작을 당하는 대상이고 동사 뒤에 목적어가 없으므로, 수동태인 was purified가 어법상 적절하다.",
+   "vocab": [
+    [
+     "purify",
+     "정화하다"
+    ],
+    [
+     "factory",
+     "공장"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "The brave warrior {} his country.",
+   "options": [
+    "protected",
+    "was protected"
+   ],
+   "answer": 0,
+   "concept": "행위자 + 목적어 — 능동태",
+   "reasons": [
+    "주어 The brave warrior(용감한 전사)가 직접 동작을 하는 행위자이고, 뒤에 목적어 his country(자신의 나라)가 있어요. 그래서 능동태 protected(원형 protect: 보호하다)를 써요.",
+    "보호받는 쪽은 나라니까 수동태를 써야 한다고 생각해요. 그래서 was protected(원형 protect: 보호하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 용감한 전사는 자신의 나라를 보호했다.",
+   "source_rule": "주어가 동사의 동작을 하는 행위자이고 동사 뒤에 목적어가 있으므로, 능동태인 protected가 어법상 적절하다.",
+   "vocab": [
+    [
+     "brave",
+     "용감한"
+    ],
+    [
+     "warrior",
+     "전사"
+    ],
+    [
+     "protect",
+     "보호하다"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,970 @@
+{
+ "topic": "간접의문문",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "Scientists wonder {} water on Mars.",
+   "options": [
+    "whether there is",
+    "is there"
+   ],
+   "answer": 0,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 whether there is(화성에 물이 있는지: whether/if+주어+동사) 형태를 써요.",
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 is there(화성에 물이 있는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "과학자들은 화성에 물이 존재하는지 궁금해한다.",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, whether there is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "wonder",
+     "궁금해하다"
+    ],
+    [
+     "Mars",
+     "화성"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "I don't know {} the classroom window yesterday.",
+   "options": [
+    "who broke",
+    "who did break"
+   ],
+   "answer": 0,
+   "concept": "의문사가 주어인 간접의문문",
+   "reasons": [
+    "절의 주어는 의문사 who(누가)예요. 이때는 '의문사+동사' 순서로 쓰고 조동사 do(~하다)는 넣지 않아요. 그래서 who broke(누가 깼는지: 의문사+동사) 형태를 써요.",
+    "질문이니까 did(~했다)나 does(~한다) 같은 조동사를 꼭 넣어야 한다고 생각해요. 그래서 who did break(누가 깼는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 어제 누가 교실 창문을 깼는지 모른다.",
+   "source_rule": "간접의문문에서 의문사(who)가 절의 주어이므로 '의문사+동사'의 어순을 취하며 조동사 do를 쓰지 않으므로, who broke가 어법상 적절하다.",
+   "vocab": [
+    [
+     "break",
+     "깨다"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "I don't know {} this old computer.",
+   "options": [
+    "how I can fix",
+    "how can I fix"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 how I can fix(내가 어떻게 고칠 수 있는지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 how can I fix(내가 어떻게 고칠 수 있는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 이 오래된 컴퓨터를 어떻게 고칠 수 있는지 모른다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, how I can fix가 어법상 적절하다.",
+   "vocab": [
+    [
+     "fix",
+     "고치다"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "The citizens wonder {} the law.",
+   "options": [
+    "will the mayor change",
+    "whether the mayor will change"
+   ],
+   "answer": 1,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 will the mayor change(시장이 바꿀 것인지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 whether the mayor will change(시장이 바꿀 것인지: whether/if+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "시민들은 시장이 법을 바꿀 것인지 궁금해한다.",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, whether the mayor will change가 어법상 적절하다.",
+   "vocab": [
+    [
+     "citizen",
+     "시민"
+    ],
+    [
+     "mayor",
+     "시장"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "Mom, {} about my secret?",
+   "options": [
+    "how did you feel",
+    "how you felt"
+   ],
+   "answer": 0,
+   "concept": "직접의문문 — 부르는 말 Mom",
+   "reasons": [
+    "앞의 Mom(엄마)는 부르는 말일 뿐 주절이 아니에요. 문장 전체가 의문문이라서 '의문사+조동사+주어' 순서로 써요. 그래서 how did you feel(어떻게 느끼셨어요: 의문문 어순) 형태를 써요.",
+    "Mom(엄마)가 앞에 있으니 주절이 있다고 생각해요. 그래서 간접의문문 어순인 how you felt(어떻게 느끼셨어요: 평서문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "엄마, 제 비밀에 대해 어떻게 느끼셨어요?",
+   "source_rule": "앞의 Mom은 부르는 말일 뿐 주절이 아니며, 문장 전체가 의문문인 직접의문문이므로 '의문사+조동사+주어'의 어순을 취해야 한다. 따라서 how did you feel이 어법상 적절하다.",
+   "vocab": [
+    [
+     "secret",
+     "비밀"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The teacher asked {} my homework.",
+   "options": [
+    "if I finished",
+    "did I finish"
+   ],
+   "answer": 0,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 if I finished(내가 끝냈는지: whether/if+주어+동사) 형태를 써요.",
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 did I finish(내가 끝냈는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "선생님은 내가 숙제를 끝냈는지 물어보셨다.",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, if I finished가 어법상 적절하다.",
+   "vocab": [
+    [
+     "homework",
+     "숙제"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "{} so bitter is still a mystery to me.",
+   "options": [
+    "Why this medicine is",
+    "Why is this medicine"
+   ],
+   "answer": 0,
+   "concept": "문장의 주어가 되는 간접의문문",
+   "reasons": [
+    "이 절은 문장 전체의 주어 역할을 하는 명사절이고, 뒤에 문장의 동사 is(원형 be: ~이다)가 이어져요. 그래서 Why this medicine is(왜 이 약이 쓴지: 평서문 어순) 형태를 써요.",
+    "문장 맨 앞에 나오니까 의문문 어순으로 써야 한다고 생각해요. 그래서 Why is this medicine(왜 이 약이 쓴지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "왜 이 약이 이렇게 쓴지는 내게 여전히 수수께끼다.",
+   "source_rule": "간접의문문이 문장의 주어 역할을 하는 명사절이므로 '의문사+주어+동사'의 어순을 취해야 한다. 뒤에 문장의 동사 is가 이어지는 것이 단서이다. 따라서 Why this medicine is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "medicine",
+     "약"
+    ],
+    [
+     "mystery",
+     "수수께끼"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "I don't know {} good friends.",
+   "options": [
+    "are they",
+    "whether they are"
+   ],
+   "answer": 1,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 are they(그들이 좋은 친구인지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 whether they are(그들이 좋은 친구인지: whether/if+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 그들이 좋은 친구 사이인지 모른다.",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, whether they are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "friend",
+     "친구"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "Do you know {} the last piece of cake?",
+   "options": [
+    "who ate",
+    "who did eat"
+   ],
+   "answer": 0,
+   "concept": "의문사가 주어인 간접의문문",
+   "reasons": [
+    "절의 주어는 의문사 who(누가)예요. 이때는 '의문사+동사' 순서로 쓰고 조동사 do(~하다)는 넣지 않아요. 그래서 who ate(누가 먹었는지: 의문사+동사) 형태를 써요.",
+    "질문이니까 did(~했다)나 does(~한다) 같은 조동사를 꼭 넣어야 한다고 생각해요. 그래서 who did eat(누가 먹었는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너는 누가 마지막 케이크 조각을 먹었는지 아니?",
+   "source_rule": "간접의문문에서 의문사(who)가 절의 주어이므로 '의문사+동사'의 어순을 취하며 조동사 do를 쓰지 않으므로, who ate가 어법상 적절하다.",
+   "vocab": [
+    [
+     "last piece",
+     "마지막 조각"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "I wonder {} English well.",
+   "options": [
+    "does he speak",
+    "whether he speaks"
+   ],
+   "answer": 1,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 does he speak(그가 영어를 잘하는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 whether he speaks(그가 영어를 잘하는지: whether/if+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 그가 영어를 잘하는지 궁금하다.",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, whether he speaks가 어법상 적절하다.",
+   "vocab": [
+    [
+     "wonder",
+     "궁금해하다"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "{} the train is late today?",
+   "options": [
+    "Why do you think",
+    "Do you think why"
+   ],
+   "answer": 0,
+   "concept": "think/believe가 있는 의문문 — 의문사는 맨 앞",
+   "reasons": [
+    "think(원형 think: 생각하다)가 있는 의문문에서는 의문사가 문장 맨 앞으로 나가요. 그래서 Why do you think(왜 늦는다고 생각하니: 의문사가 맨 앞) 형태를 써요.",
+    "간접의문문이니까 의문사를 뒤에 두고 평서문 순서로 쓴다고 생각해요. 그래서 Do you think why(왜 늦는다고 생각하니: 의문사가 뒤) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너는 오늘 기차가 왜 늦는다고 생각하니?",
+   "source_rule": "간접의문문이 동사 think의 목적어 역할을 하는 명사절이지만, 생각을 나타내는 동사(think, believe 등)의 의문문에서는 의문사가 문장 맨 앞으로 나가므로, Why do you think가 어법상 적절하다.",
+   "vocab": [
+    [
+     "late",
+     "늦은"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "Can you tell me {} the novel?",
+   "options": [
+    "when did the writer publish",
+    "when the writer published"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 when did the writer publish(작가가 언제 출판했는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 when the writer published(작가가 언제 출판했는지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 작가가 언제 그 소설을 출판했는지 내게 말해줄 수 있니?",
+   "source_rule": "의문문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, when the writer published가 어법상 적절하다.",
+   "vocab": [
+    [
+     "publish",
+     "출판하다"
+    ],
+    [
+     "novel",
+     "소설"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "He asked {} breakfast this morning.",
+   "options": [
+    "did I eat",
+    "if I ate"
+   ],
+   "answer": 1,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 did I eat(내가 먹었는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 if I ate(내가 먹었는지: whether/if+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 내가 오늘 아침에 아침 식사를 했는지 물었다.",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, if I ate가 어법상 적절하다.",
+   "vocab": [
+    [
+     "breakfast",
+     "아침 식사"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "The nurse doesn't know {} the patient's chart.",
+   "options": [
+    "where she put",
+    "where did she put"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 where she put(그녀가 어디에 두었는지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 where did she put(그녀가 어디에 두었는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "간호사는 자신이 환자의 차트를 어디에 두었는지 모른다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, where she put이 어법상 적절하다.",
+   "vocab": [
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "chart",
+     "차트"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "Can you tell me {} safe for children?",
+   "options": [
+    "is the society",
+    "if the society is"
+   ],
+   "answer": 1,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 is the society(사회가 안전한지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 if the society is(사회가 안전한지: whether/if+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리 사회가 아이들에게 안전한지 내게 말해줄 수 있니?",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, if the society is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "society",
+     "사회"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "Do you know {} the sick boy?",
+   "options": [
+    "how the doctor cured",
+    "how did the doctor cure"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 how the doctor cured(의사가 어떻게 치료했는지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 how did the doctor cure(의사가 어떻게 치료했는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너는 의사가 어떻게 그 아픈 소년을 치료했는지 아니?",
+   "source_rule": "의문문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, how the doctor cured가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cure",
+     "치료하다"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "She explained {} the Spanish word.",
+   "options": [
+    "why she chose",
+    "why did she choose"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 why she chose(그녀가 왜 골랐는지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 why did she choose(그녀가 왜 골랐는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 자신이 왜 그 스페인어 단어를 선택했는지 설명했다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, why she chose가 어법상 적절하다.",
+   "vocab": [
+    [
+     "explain",
+     "설명하다"
+    ],
+    [
+     "choose",
+     "고르다"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "Do you know {}?",
+   "options": [
+    "when do the new rules start",
+    "when the new rules start"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 when do the new rules start(새 규칙이 언제 시작하는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 when the new rules start(새 규칙이 언제 시작하는지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "너는 새 규칙들이 언제 시작되는지 아니?",
+   "source_rule": "의문문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, when the new rules start가 어법상 적절하다.",
+   "vocab": [
+    [
+     "rule",
+     "규칙"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "People don't know {} to the old temple long ago.",
+   "options": [
+    "what happened",
+    "what did happen"
+   ],
+   "answer": 0,
+   "concept": "의문사가 주어인 간접의문문",
+   "reasons": [
+    "절의 주어는 의문사 what(무엇이)예요. 이때는 '의문사+동사' 순서로 쓰고 조동사 do(~하다)는 넣지 않아요. 그래서 what happened(무슨 일이 일어났는지: 의문사+동사) 형태를 써요.",
+    "질문이니까 did(~했다)나 does(~한다) 같은 조동사를 꼭 넣어야 한다고 생각해요. 그래서 what did happen(무슨 일이 일어났는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "사람들은 오래전에 그 옛 사원에 무슨 일이 일어났는지 모른다.",
+   "source_rule": "간접의문문에서 의문사(what)가 절의 주어이므로 '의문사+동사'의 어순을 취하며 조동사 do를 쓰지 않으므로, what happened가 어법상 적절하다.",
+   "vocab": [
+    [
+     "temple",
+     "사원"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "Can you tell me {} more water?",
+   "options": [
+    "how we can save",
+    "how can we save"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 how we can save(우리가 어떻게 절약할 수 있는지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 how can we save(우리가 어떻게 절약할 수 있는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리가 어떻게 물을 더 절약할 수 있는지 내게 말해줄 수 있니?",
+   "source_rule": "의문문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, how we can save가 어법상 적절하다.",
+   "vocab": [
+    [
+     "save",
+     "절약하다"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "{} this picture is still unclear.",
+   "options": [
+    "Whether the artist painted",
+    "Did the artist paint"
+   ],
+   "answer": 0,
+   "concept": "문장의 주어가 되는 간접의문문",
+   "reasons": [
+    "이 절은 문장 전체의 주어 역할을 하는 명사절이고, 뒤에 문장의 동사 is(원형 be: ~이다)가 이어져요. 그래서 Whether the artist painted(화가가 그렸는지: 평서문 어순) 형태를 써요.",
+    "문장 맨 앞에 나오니까 의문문 어순으로 써야 한다고 생각해요. 그래서 Did the artist paint(화가가 그렸는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 예술가가 이 그림을 그렸는지는 여전히 불분명하다.",
+   "source_rule": "간접의문문이 문장의 주어 역할을 하는 명사절이므로 'whether+주어+동사'의 어순을 취해야 한다. 뒤에 문장의 동사 is가 이어지는 것이 단서이다. 따라서 Whether the artist painted가 어법상 적절하다.",
+   "vocab": [
+    [
+     "artist",
+     "예술가"
+    ],
+    [
+     "unclear",
+     "불분명한"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "{} we should throw this plastic bag?",
+   "options": [
+    "Where do you think",
+    "Do you think where"
+   ],
+   "answer": 0,
+   "concept": "think/believe가 있는 의문문 — 의문사는 맨 앞",
+   "reasons": [
+    "think(원형 think: 생각하다)가 있는 의문문에서는 의문사가 문장 맨 앞으로 나가요. 그래서 Where do you think(어디에 버려야 한다고 생각하니: 의문사가 맨 앞) 형태를 써요.",
+    "간접의문문이니까 의문사를 뒤에 두고 평서문 순서로 쓴다고 생각해요. 그래서 Do you think where(어디에 버려야 한다고 생각하니: 의문사가 뒤) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너는 우리가 이 비닐봉지를 어디에 버려야 한다고 생각하니?",
+   "source_rule": "간접의문문이 동사 think의 목적어 역할을 하는 명사절이지만, 생각을 나타내는 동사(think, believe 등)의 의문문에서는 의문사가 문장 맨 앞으로 나가므로, Where do you think가 어법상 적절하다.",
+   "vocab": [
+    [
+     "throw",
+     "버리다"
+    ],
+    [
+     "plastic bag",
+     "비닐봉지"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "{} the new year in the past?",
+   "options": [
+    "Did people celebrate",
+    "Whether people celebrated"
+   ],
+   "answer": 0,
+   "concept": "주절 없는 직접의문문",
+   "reasons": [
+    "앞에 주절이 없고 문장 전체가 의문문이에요. whether(~인지)나 if(~인지) 없이 '조동사+주어+동사' 순서로 써요. 그래서 Did people celebrate(사람들이 기념했니: 의문문 어순) 형태를 써요.",
+    "질문이니까 whether(~인지)나 if(~인지)를 붙여 간접의문문으로 쓴다고 생각해요. 그래서 Whether people celebrated(사람들이 기념했니: 간접의문문) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "옛날 사람들도 새해를 기념했니?",
+   "source_rule": "앞에 주절 없이 문장 전체가 의문문인 직접의문문이므로, whether(if) 없이 '조동사+주어+동사'의 어순을 취해야 한다. 따라서 Did people celebrate가 어법상 적절하다.",
+   "vocab": [
+    [
+     "celebrate",
+     "기념하다"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "Can you tell me {} new friends?",
+   "options": [
+    "where can I meet",
+    "where I can meet"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 where can I meet(내가 어디서 만날 수 있는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 where I can meet(내가 어디서 만날 수 있는지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "내가 어디서 새 친구들을 만날 수 있는지 내게 말해줄 수 있니?",
+   "source_rule": "의문문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, where I can meet가 어법상 적절하다.",
+   "vocab": [
+    [
+     "meet",
+     "만나다"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "I wonder {} in the future.",
+   "options": [
+    "what job does he want",
+    "what job he wants"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 what job does he want(그가 어떤 직업을 원하는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 what job he wants(그가 어떤 직업을 원하는지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 그가 미래에 어떤 직업을 원하는지 궁금하다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, what job he wants가 어법상 적절하다.",
+   "vocab": [
+    [
+     "job",
+     "직업"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "{} the war ended?",
+   "options": [
+    "When do you believe",
+    "Do you believe when"
+   ],
+   "answer": 0,
+   "concept": "think/believe가 있는 의문문 — 의문사는 맨 앞",
+   "reasons": [
+    "believe(원형 believe: 믿다)가 있는 의문문에서는 의문사가 문장 맨 앞으로 나가요. 그래서 When do you believe(언제 끝났다고 믿니: 의문사가 맨 앞) 형태를 써요.",
+    "간접의문문이니까 의문사를 뒤에 두고 평서문 순서로 쓴다고 생각해요. 그래서 Do you believe when(언제 끝났다고 믿니: 의문사가 뒤) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너는 그 전쟁이 언제 끝났다고 믿니?",
+   "source_rule": "간접의문문이 동사 believe의 목적어 역할을 하는 명사절이지만, 생각을 나타내는 동사(think, believe 등)의 의문문에서는 의문사가 문장 맨 앞으로 나가므로, When do you believe가 어법상 적절하다.",
+   "vocab": [
+    [
+     "war",
+     "전쟁"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "Can you tell me {} for math tests?",
+   "options": [
+    "how do you study",
+    "how you study"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 how do you study(네가 어떻게 공부하는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 how you study(네가 어떻게 공부하는지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "너는 수학 시험을 위해 어떻게 공부하는지 내게 말해줄 수 있니?",
+   "source_rule": "의문문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, how you study가 어법상 적절하다.",
+   "vocab": [
+    [
+     "study",
+     "공부하다"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "Do you know {}?",
+   "options": [
+    "where the new library is",
+    "where is the new library"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 where the new library is(새 도서관이 어디에 있는지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 where is the new library(새 도서관이 어디에 있는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "너는 새 도서관이 어디에 있는지 아니?",
+   "source_rule": "의문문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, where the new library is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "library",
+     "도서관"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "Do you know by any chance {} this Saturday afternoon?",
+   "options": [
+    "when the baseball game starts",
+    "when does the baseball game start"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 when the baseball game starts(야구 경기가 언제 시작하는지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 when does the baseball game start(야구 경기가 언제 시작하는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "혹시 이번 주 토요일 오후에 야구 경기가 언제 시작하는지 아니?",
+   "source_rule": "동사 know의 목적어 역할을 하는 간접의문문 자리이므로 '의문사+주어+동사'의 어순을 취해야 한다. 따라서 when the baseball game starts가 어법상 적절하다.",
+   "vocab": [
+    [
+     "by any chance",
+     "혹시"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "{} glass bottles?",
+   "options": [
+    "Does the city recycle",
+    "If the city recycles"
+   ],
+   "answer": 0,
+   "concept": "주절 없는 직접의문문",
+   "reasons": [
+    "앞에 주절이 없고 문장 전체가 의문문이에요. whether(~인지)나 if(~인지) 없이 '조동사+주어+동사' 순서로 써요. 그래서 Does the city recycle(그 도시가 재활용하니: 의문문 어순) 형태를 써요.",
+    "질문이니까 whether(~인지)나 if(~인지)를 붙여 간접의문문으로 쓴다고 생각해요. 그래서 If the city recycles(그 도시가 재활용하니: 간접의문문) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 도시는 유리병을 재활용하니?",
+   "source_rule": "앞에 주절 없이 문장 전체가 의문문인 직접의문문이므로, whether(if) 없이 '조동사+주어+동사'의 어순을 취해야 한다. 따라서 Does the city recycle이 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycle",
+     "재활용하다"
+    ],
+    [
+     "glass",
+     "유리"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "I don't know {} their food.",
+   "options": [
+    "how do plants make",
+    "how plants make"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 how do plants make(식물이 어떻게 만드는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 how plants make(식물이 어떻게 만드는지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 식물들이 그들의 양분을 어떻게 만드는지 모른다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, how plants make가 어법상 적절하다.",
+   "vocab": [
+    [
+     "plant",
+     "식물"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "Can you tell me {} here?",
+   "options": [
+    "if the internet is fast",
+    "is the internet fast"
+   ],
+   "answer": 0,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 if the internet is fast(인터넷이 빠른지: whether/if+주어+동사) 형태를 써요.",
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 is the internet fast(인터넷이 빠른지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이곳의 인터넷이 빠른지 내게 말해줄 수 있니?",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, if the internet is fast가 어법상 적절하다.",
+   "vocab": [
+    [
+     "fast",
+     "빠른"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "I want to know {} with water.",
+   "options": [
+    "if the chemical reacts",
+    "does the chemical react"
+   ],
+   "answer": 0,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 if the chemical reacts(화학 물질이 반응하는지: whether/if+주어+동사) 형태를 써요.",
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 does the chemical react(화학 물질이 반응하는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 그 화학물질이 물과 반응하는지 알고 싶다.",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, if the chemical reacts가 어법상 적절하다.",
+   "vocab": [
+    [
+     "chemical",
+     "화학 물질"
+    ],
+    [
+     "react",
+     "반응하다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "We must learn {}.",
+   "options": [
+    "why does global warming happen",
+    "why global warming happens"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 why does global warming happen(왜 지구 온난화가 일어나는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 why global warming happens(왜 지구 온난화가 일어나는지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 왜 지구 온난화가 발생하는지 배워야 한다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, why global warming happens가 어법상 적절하다.",
+   "vocab": [
+    [
+     "global warming",
+     "지구 온난화"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "Can you tell the new students who just moved here {} blue?",
+   "options": [
+    "why the sky is",
+    "why is the sky"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 why the sky is(하늘이 왜 파란지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 why is the sky(하늘이 왜 파란지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이곳으로 막 이사 온 새 학생들에게 하늘이 왜 파란색인지 말해줄 수 있니?",
+   "source_rule": "동사 tell의 직접목적어 역할을 하는 간접의문문 자리이므로 '의문사+주어+동사'의 어순을 취해야 한다. 따라서 why the sky is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "sky",
+     "하늘"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "He didn't tell me {} last summer.",
+   "options": [
+    "where did he travel",
+    "where he traveled"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 where did he travel(그가 어디로 여행 갔는지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 where he traveled(그가 어디로 여행 갔는지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 작년 여름에 그가 어디로 여행을 갔는지 나에게 말해주지 않았다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, where he traveled가 어법상 적절하다.",
+   "vocab": [
+    [
+     "travel",
+     "여행하다"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "She wonders {} the tennis match.",
+   "options": [
+    "will she win",
+    "if she will win"
+   ],
+   "answer": 1,
+   "concept": "의문사 없는 간접의문문 — whether/if + 주어 + 동사",
+   "reasons": [
+    "의문사가 없어도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 will she win(그녀가 이길지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "의문사가 없는 간접의문문은 whether(~인지) 또는 if(~인지) 뒤에 '주어+동사' 순서로 써요. 그래서 if she will win(그녀가 이길지: whether/if+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 자신이 테니스 경기에서 이길지 궁금해한다.",
+   "source_rule": "의문사가 없는 간접의문문(명사절)은 'whether(if)+주어+동사'의 어순을 취해야 하므로, if she will win이 어법상 적절하다.",
+   "vocab": [
+    [
+     "win",
+     "이기다"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "I wonder {}.",
+   "options": [
+    "how the ancient people stored their food",
+    "how did the ancient people store their food"
+   ],
+   "answer": 0,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 how the ancient people stored their food(고대 사람들이 어떻게 보관했는지: 의문사+주어+동사) 형태를 써요.",
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 how did the ancient people store their food(고대 사람들이 어떻게 보관했는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 고대 사람들이 음식을 어떻게 보관했는지 궁금하다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, how the ancient people stored their food가 어법상 적절하다.",
+   "vocab": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "store",
+     "보관하다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "Can you tell me {} in that big house on the hill?",
+   "options": [
+    "who lives",
+    "who does live"
+   ],
+   "answer": 0,
+   "concept": "의문사가 주어인 간접의문문",
+   "reasons": [
+    "절의 주어는 의문사 who(누가)예요. 이때는 '의문사+동사' 순서로 쓰고 조동사 do(~하다)는 넣지 않아요. 그래서 who lives(누가 사는지: 의문사+동사) 형태를 써요.",
+    "질문이니까 did(~했다)나 does(~한다) 같은 조동사를 꼭 넣어야 한다고 생각해요. 그래서 who does live(누가 사는지: 의문문 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "언덕 위 저 큰 집에 누가 사는지 내게 말해줄 수 있니?",
+   "source_rule": "간접의문문에서 의문사(who)가 절의 주어이므로 '의문사+동사'의 어순을 취하며 조동사 do를 쓰지 않으므로, who lives가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hill",
+     "언덕"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "She wonders {}.",
+   "options": [
+    "when will the bus arrive",
+    "when the bus will arrive"
+   ],
+   "answer": 1,
+   "concept": "간접의문문 — 의문사 + 주어 + 동사",
+   "reasons": [
+    "간접의문문도 질문이니까 의문문 어순을 그대로 쓴다고 생각해요. 그래서 when will the bus arrive(버스가 언제 도착할지: 의문문 어순) 형태가 답이라고 생각해요.",
+    "다른 문장 안에 들어간 간접의문문은 의문사 뒤에 '주어+동사' 순서로 써요. 그래서 when the bus will arrive(버스가 언제 도착할지: 의문사+주어+동사) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 버스가 언제 도착할지 궁금해한다.",
+   "source_rule": "평서문 주절 뒤에 오는 간접의문문은 '의문사+주어+동사'의 어순을 취해야 하므로, when the bus will arrive가 어법상 적절하다.",
+   "vocab": [
+    [
+     "arrive",
+     "도착하다"
+    ]
+   ]
+  }
+ ]
+}

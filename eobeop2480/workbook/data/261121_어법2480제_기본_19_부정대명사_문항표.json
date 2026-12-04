@@ -1,0 +1,967 @@
+{
+ "topic": "부정대명사 one·another·other",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "My current computer is much faster than my previous {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 0,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "앞에 나온 computer(컴퓨터)가 단수 명사예요. 이 명사를 대신하는 단수 대명사 one(하나) 형태를 써요.",
+    "비교하는 문장에서는 늘 복수 형태를 쓴다고 생각해요. 그래서 ones(여러 개) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "내 현재 컴퓨터는 이전의 컴퓨터보다 훨씬 빠르다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'computer'가 단수이므로, 단수형 대명사 one이 어법상 적절하다.",
+   "vocab": [
+    [
+     "previous",
+     "이전의"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "All the volunteers are busy. Some sort paper, and {} crush cans.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 1,
+   "concept": "the others — 전체에서 일부를 뺀 나머지",
+   "reasons": [
+    "Some(일부)와 짝을 이루는 말은 늘 the 없는 형태라고 생각해요. 그래서 others(다른 일부) 형태가 답이라고 생각해요.",
+    "앞의 All(모든)으로 전체가 정해져 있어요. Some(일부)를 빼고 남은 것 전부를 말하니까 the others(나머지 전부) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "모든 자원봉사자들이 바쁜데, 일부는 종이를 분류하고 나머지 사람들은 캔을 찌그러뜨린다.",
+   "source_rule": "앞의 All로 전체가 한정되어 있고, Some(일부)을 제외한 나머지 전부를 가리키므로, 정관사 the가 붙은 the others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ],
+    [
+     "crush",
+     "찌그러뜨리다"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "We need four trees for this park. One is an oak tree, and {} is a pine tree.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 0,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "문장에 four(넷)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요.",
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 이 공원을 위해 네 그루의 나무가 필요한데, 하나는 참나무이고 또 다른 하나는 소나무이다.",
+   "source_rule": "문장에 'four'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": [
+    [
+     "oak",
+     "참나무"
+    ],
+    [
+     "pine",
+     "소나무"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "All the actors are on stage. Some are dancing, and {} are singing.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 1,
+   "concept": "the others — 전체에서 일부를 뺀 나머지",
+   "reasons": [
+    "Some(일부)와 짝을 이루는 말은 늘 the 없는 형태라고 생각해요. 그래서 others(다른 일부) 형태가 답이라고 생각해요.",
+    "앞의 All(모든)으로 전체가 정해져 있어요. Some(일부)를 빼고 남은 것 전부를 말하니까 the others(나머지 전부) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "모든 배우들이 무대 위에 있는데, 일부는 춤을 추고 있고 나머지 사람들은 노래를 부르고 있다.",
+   "source_rule": "앞의 All로 전체가 한정되어 있고, Some(일부)을 제외한 나머지 전부를 가리키므로, 정관사 the가 붙은 the others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "actor",
+     "배우"
+    ],
+    [
+     "stage",
+     "무대"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "There are three buses at the station. One goes to Seoul, and {} goes to Busan.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 1,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요.",
+    "문장에 three(셋)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "정류장에는 세 대의 버스가 있는데, 하나는 서울로 가고 또 다른 하나는 부산으로 간다.",
+   "source_rule": "문장에 'three'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": [
+    [
+     "station",
+     "정류장"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "The town has three big markets. One sells fruits, and {} sells clothes.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 1,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요.",
+    "문장에 three(셋)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 마을에는 세 개의 큰 시장이 있는데, 하나는 과일을 팔고 또 다른 하나는 옷을 판다.",
+   "source_rule": "문장에 'three'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": [
+    [
+     "market",
+     "시장"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The red apple is sweeter than the green {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 0,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "앞에 나온 apple(사과)가 단수 명사예요. 이 명사를 대신하는 단수 대명사 one(하나) 형태를 써요.",
+    "비교하는 문장에서는 늘 복수 형태를 쓴다고 생각해요. 그래서 ones(여러 개) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 빨간 사과는 초록색 사과보다 더 달다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'apple'이 단수이므로, 단수형 대명사 one이 어법상 적절하다.",
+   "vocab": [
+    [
+     "sweet",
+     "달콤한"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "We will visit four schools. One is a high school, and {} is a middle school.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 1,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요.",
+    "문장에 four(넷)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 네 개의 학교를 방문할 것인데, 하나는 고등학교이고 또 다른 하나는 중학교이다.",
+   "source_rule": "문장에 'four'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 9,
+   "sentence": "Those English words are easier than these Spanish {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 1,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "대명사 one(하나)은 '하나'라는 뜻이라서 늘 단수 형태를 쓴다고 생각해요. 그래서 one(하나) 형태가 답이라고 생각해요.",
+    "앞에 나온 words(단어들)이 복수 명사예요. 이 명사를 대신하는 복수 대명사 ones(여러 개) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "저 영어 단어들은 이 스페인어 단어들보다 더 쉽다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'words'가 복수이므로, 복수형 대명사 ones가 어법상 적절하다.",
+   "vocab": [
+    [
+     "easy",
+     "쉬운"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "I have three baseballs. One is worn out, and {} is shiny.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 0,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "문장에 three(셋)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요.",
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 세 개의 야구공을 가지고 있다. 하나는 닳았고, 또 다른 하나는 반짝거린다.",
+   "source_rule": "문장에 'three'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": [
+    [
+     "worn out",
+     "닳은"
+    ],
+    [
+     "shiny",
+     "반짝이는"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "There are two candidates for mayor. One is a man, and {} is a woman.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 0,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요.",
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "두 명의 시장 후보가 있는데, 한 명은 남자이고 나머지 한 명은 여자이다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": [
+    [
+     "candidate",
+     "후보"
+    ],
+    [
+     "mayor",
+     "시장"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "These running shoes are lighter than my heavy {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 1,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "대명사 one(하나)은 '하나'라는 뜻이라서 늘 단수 형태를 쓴다고 생각해요. 그래서 one(하나) 형태가 답이라고 생각해요.",
+    "앞에 나온 shoes(신발)이 복수 명사예요. 이 명사를 대신하는 복수 대명사 ones(여러 개) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 러닝화들은 나의 무거운 러닝화들보다 더 가볍다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'shoes'가 복수이므로, 복수형 대명사 ones가 어법상 적절하다.",
+   "vocab": [
+    [
+     "light",
+     "가벼운"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "The museum has two ancient statues; one is from Greece, and {} is from Rome.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 1,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요.",
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 박물관에는 두 개의 고대 조각상이 있는데, 하나는 그리스에서 왔고 나머지 하나는 로마에서 왔다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "statue",
+     "조각상"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "All the nurses are busy right now. Some are checking patients, and {} are preparing medicine.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 1,
+   "concept": "the others — 전체에서 일부를 뺀 나머지",
+   "reasons": [
+    "Some(일부)와 짝을 이루는 말은 늘 the 없는 형태라고 생각해요. 그래서 others(다른 일부) 형태가 답이라고 생각해요.",
+    "앞의 All(모든)으로 전체가 정해져 있어요. Some(일부)를 빼고 남은 것 전부를 말하니까 the others(나머지 전부) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "모든 간호사들이 지금 바쁘다. 일부는 환자들을 확인하고 있고, 나머지 사람들은 약을 준비하고 있다.",
+   "source_rule": "문장 앞의 All을 통해 간호사 전체를 나타내고 있으며, Some(일부)을 제외한 '나머지 간호사들 전부'를 가리키므로 정관사 the가 붙은 복수형 the others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "nurse",
+     "간호사"
+    ],
+    [
+     "prepare",
+     "준비하다"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "We have four different vitamins. One is Vitamin A, and {} is Vitamin C.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 0,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "문장에 four(넷)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요.",
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 네 가지 다른 비타민을 가지고 있는데, 하나는 비타민 A이고 또 다른 하나는 비타민 C이다.",
+   "source_rule": "문장에 'four'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": [
+    [
+     "vitamin",
+     "비타민"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "There are two teams in this game. One is blue, and {} is red.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 0,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요.",
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 경기에는 두 팀이 있는데, 하나는 파란 팀이고 나머지 하나는 빨간 팀이다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 17,
+   "sentence": "I bought two apples. One is red, and {} is green.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 1,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요.",
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 두 개의 사과를 샀는데, 하나는 빨갛고 나머지 하나는 초록색이다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 18,
+   "sentence": "I have two smartphones. One is for work, and {} is for personal use.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 1,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요.",
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 두 대의 스마트폰을 가지고 있는데, 하나는 업무용이고 나머지 하나는 개인용이다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": [
+    [
+     "personal",
+     "개인의"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "All my friends share their worries. Some talk to their parents, and {} talk to me.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 1,
+   "concept": "the others — 전체에서 일부를 뺀 나머지",
+   "reasons": [
+    "Some(일부)와 짝을 이루는 말은 늘 the 없는 형태라고 생각해요. 그래서 others(다른 일부) 형태가 답이라고 생각해요.",
+    "앞의 All(모든)으로 전체가 정해져 있어요. Some(일부)를 빼고 남은 것 전부를 말하니까 the others(나머지 전부) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "내 모든 친구들은 고민을 나누는데, 일부는 부모님께 이야기하고 나머지 친구들은 내게 이야기한다.",
+   "source_rule": "앞의 All로 전체가 한정되어 있고, Some(일부)을 제외한 나머지 전부를 가리키므로, 정관사 the가 붙은 the others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "worry",
+     "고민"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "Fresh vegetables are healthier than frozen {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 1,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "대명사 one(하나)은 '하나'라는 뜻이라서 늘 단수 형태를 쓴다고 생각해요. 그래서 one(하나) 형태가 답이라고 생각해요.",
+    "앞에 나온 vegetables(채소들)이 복수 명사예요. 이 명사를 대신하는 복수 대명사 ones(여러 개) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "신선한 채소들은 냉동된 채소들보다 건강에 더 좋다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'vegetables'가 복수이므로, 복수형 대명사 ones가 어법상 적절하다.",
+   "vocab": [
+    [
+     "frozen",
+     "냉동된"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "That red star is brighter than this blue {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 0,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "앞에 나온 star(별)이 단수 명사예요. 이 명사를 대신하는 단수 대명사 one(하나) 형태를 써요.",
+    "비교하는 문장에서는 늘 복수 형태를 쓴다고 생각해요. 그래서 ones(여러 개) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "저 붉은 별은 이 푸른 별보다 더 밝다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'star'가 단수이므로, 단수형 대명사 one이 어법상 적절하다.",
+   "vocab": [
+    [
+     "bright",
+     "밝은"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "I have two recycling bins; one is for paper, and {} is for glass.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 0,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요.",
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 두 개의 재활용 쓰레기통을 가지고 있는데, 하나는 종이용이고 나머지 하나는 유리용이다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycling bin",
+     "재활용 쓰레기통"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "I read two poems. One was sad, and {} was happy.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 0,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요.",
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 두 편의 시를 읽었는데, 하나는 슬펐고 나머지 하나는 행복했다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": [
+    [
+     "poem",
+     "시"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "Some students study in the library, while {} study at home.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 0,
+   "concept": "others — 전체가 정해지지 않은 다른 일부",
+   "reasons": [
+    "All(모든) 같은 전체를 정해 주는 말이 없어요. 그래서 Some(일부) 말고 '다른 일부'를 가리키는 others(다른 일부) 형태를 써요.",
+    "Some(일부) 뒤에는 늘 the가 붙은 형태를 쓴다고 생각해요. 그래서 the others(나머지 전부) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "어떤 학생들은 도서관에서 공부하는 반면, 다른 학생들은 집에서 공부한다.",
+   "source_rule": "앞에 All처럼 전체를 한정하는 말이 없어 Some(일부) 외의 '나머지'가 정해지지 않은 불특정 다수를 가리키므로, others가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 25,
+   "sentence": "The gallery displays five paintings. One is a landscape, and {} is a portrait.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 0,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "문장에 five(다섯)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요.",
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 화랑은 다섯 점의 그림을 전시하고 있는데, 하나는 풍경화이고 또 다른 하나는 초상화이다.",
+   "source_rule": "문장에 'five'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": [
+    [
+     "gallery",
+     "화랑"
+    ],
+    [
+     "landscape",
+     "풍경화"
+    ],
+    [
+     "portrait",
+     "초상화"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "Some people like Greek history, and {} prefer Egyptian history.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 0,
+   "concept": "others — 전체가 정해지지 않은 다른 일부",
+   "reasons": [
+    "All(모든) 같은 전체를 정해 주는 말이 없어요. 그래서 Some(일부) 말고 '다른 일부'를 가리키는 others(다른 일부) 형태를 써요.",
+    "Some(일부) 뒤에는 늘 the가 붙은 형태를 쓴다고 생각해요. 그래서 the others(나머지 전부) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "어떤 사람들은 그리스 역사를 좋아하고, 다른 사람들은 이집트 역사를 선호한다.",
+   "source_rule": "앞에 All처럼 전체를 한정하는 말이 없어 Some(일부) 외의 '나머지'가 정해지지 않은 불특정 다수를 가리키므로, others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "Greek",
+     "그리스의"
+    ],
+    [
+     "Egyptian",
+     "이집트의"
+    ],
+    [
+     "prefer",
+     "선호하다"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "I have two best friends. One is very shy, and {} is very outgoing.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 1,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요.",
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나에게는 두 명의 가장 친한 친구가 있는데, 한 명은 매우 수줍음이 많고 나머지 한 명은 매우 외향적이다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": [
+    [
+     "shy",
+     "수줍음이 많은"
+    ],
+    [
+     "outgoing",
+     "외향적인"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "All the players are in the field. Some are running, and {} are stretching.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 1,
+   "concept": "the others — 전체에서 일부를 뺀 나머지",
+   "reasons": [
+    "Some(일부)와 짝을 이루는 말은 늘 the 없는 형태라고 생각해요. 그래서 others(다른 일부) 형태가 답이라고 생각해요.",
+    "앞의 All(모든)으로 전체가 정해져 있어요. Some(일부)를 빼고 남은 것 전부를 말하니까 the others(나머지 전부) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "모든 선수들이 운동장에 있는데, 일부는 달리고 있고 나머지 사람들은 스트레칭을 하고 있다.",
+   "source_rule": "앞의 All로 전체가 한정되어 있고, Some(일부)을 제외한 나머지 전부를 가리키므로, 정관사 the가 붙은 the others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "field",
+     "운동장"
+    ],
+    [
+     "stretch",
+     "스트레칭하다"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "These paper cups are better than those plastic {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 1,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "대명사 one(하나)은 '하나'라는 뜻이라서 늘 단수 형태를 쓴다고 생각해요. 그래서 one(하나) 형태가 답이라고 생각해요.",
+    "앞에 나온 cups(컵들)이 복수 명사예요. 이 명사를 대신하는 복수 대명사 ones(여러 개) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 종이컵들이 저 플라스틱 컵들보다 더 낫다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'cups'가 복수이므로, 복수형 대명사 ones가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 30,
+   "sentence": "Supportive friends are better than selfish {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 1,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "대명사 one(하나)은 '하나'라는 뜻이라서 늘 단수 형태를 쓴다고 생각해요. 그래서 one(하나) 형태가 답이라고 생각해요.",
+    "앞에 나온 friends(친구들)이 복수 명사예요. 이 명사를 대신하는 복수 대명사 ones(여러 개) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "힘이 되어 주는 친구들은 이기적인 친구들보다 더 낫다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'friends'가 복수이므로, 복수형 대명사 ones가 어법상 적절하다.",
+   "vocab": [
+    [
+     "supportive",
+     "힘이 되어 주는"
+    ],
+    [
+     "selfish",
+     "이기적인"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "Some websites are very useful, but {} are not safe.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 0,
+   "concept": "others — 전체가 정해지지 않은 다른 일부",
+   "reasons": [
+    "All(모든) 같은 전체를 정해 주는 말이 없어요. 그래서 Some(일부) 말고 '다른 일부'를 가리키는 others(다른 일부) 형태를 써요.",
+    "Some(일부) 뒤에는 늘 the가 붙은 형태를 쓴다고 생각해요. 그래서 the others(나머지 전부) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "어떤 웹사이트들은 매우 유용하지만, 다른 웹사이트들은 안전하지 않다.",
+   "source_rule": "앞에 All처럼 전체를 한정하는 말이 없어 Some(일부) 외의 '나머지'가 정해지지 않은 불특정 다수를 가리키므로, others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "useful",
+     "유용한"
+    ],
+    [
+     "safe",
+     "안전한"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "This math problem is harder than the last {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 0,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "앞에 나온 problem(문제)가 단수 명사예요. 이 명사를 대신하는 단수 대명사 one(하나) 형태를 써요.",
+    "비교하는 문장에서는 늘 복수 형태를 쓴다고 생각해요. 그래서 ones(여러 개) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 수학 문제는 지난번 문제보다 더 어렵다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'problem'이 단수이므로, 단수형 대명사 one이 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 33,
+   "sentence": "This traffic law is stricter than the earlier {}.",
+   "options": [
+    "one",
+    "ones"
+   ],
+   "answer": 0,
+   "concept": "one / ones — 앞 명사 대신",
+   "reasons": [
+    "앞에 나온 law(법)이 단수 명사예요. 이 명사를 대신하는 단수 대명사 one(하나) 형태를 써요.",
+    "비교하는 문장에서는 늘 복수 형태를 쓴다고 생각해요. 그래서 ones(여러 개) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 교통 법규는 이전의 법규보다 더 엄격하다.",
+   "source_rule": "앞에 나온 형태가 셀 수 있는 명사 'law'가 단수이므로, 단수형 대명사 one이 어법상 적절하다.",
+   "vocab": [
+    [
+     "strict",
+     "엄격한"
+    ],
+    [
+     "traffic",
+     "교통"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "She has two dreams. One is to be a teacher, and {} is to be a writer.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 1,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요.",
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 두 가지 꿈을 가지고 있는데, 하나는 선생님이 되는 것이고 나머지 하나는 작가가 되는 것이다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": [
+    [
+     "dream",
+     "꿈"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "We need three volunteers. One will talk to children, and {} will listen to them.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 0,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "문장에 three(셋)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요.",
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 세 명의 자원봉사자가 필요한데, 한 명은 아이들에게 말을 걸 것이고 또 다른 한 명은 그들의 이야기를 들어줄 것이다.",
+   "source_rule": "문장에 'three'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": []
+  },
+  {
+   "no": 36,
+   "sentence": "I have two magnets. One is strong, and {} is weak.",
+   "options": [
+    "another",
+    "the other"
+   ],
+   "answer": 1,
+   "concept": "the other — 전체가 둘",
+   "reasons": [
+    "'또 다른 하나'라는 뜻이 어울린다고 생각해요. 그래서 another(또 다른 하나) 형태가 답이라고 생각해요.",
+    "문장에 two(둘)이라고 나와서 전체가 두 개로 정해져 있어요. 하나를 말하고 나면 남는 것은 딱 하나라서 the other(나머지 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 두 개의 자석을 가지고 있는데, 하나는 강하고 나머지 하나는 약하다.",
+   "source_rule": "문장에 'two'라고 총 두 개로 이루어진 집합임이 명시되어 그중 나머지 하나를 가리키므로, the other가 어법상 적절하다.",
+   "vocab": [
+    [
+     "magnet",
+     "자석"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "We have three test tubes. One has water, and {} has oil.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 1,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요.",
+    "문장에 three(셋)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 세 개의 시험관을 가지고 있는데, 하나는 물이 들어있고 또 다른 하나는 기름이 들어있다.",
+   "source_rule": "문장에 'three'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": [
+    [
+     "test tube",
+     "시험관"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "Some animals sleep during the day, while {} hunt at night.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 0,
+   "concept": "others — 전체가 정해지지 않은 다른 일부",
+   "reasons": [
+    "All(모든) 같은 전체를 정해 주는 말이 없어요. 그래서 Some(일부) 말고 '다른 일부'를 가리키는 others(다른 일부) 형태를 써요.",
+    "Some(일부) 뒤에는 늘 the가 붙은 형태를 쓴다고 생각해요. 그래서 the others(나머지 전부) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "어떤 동물들은 낮 동안 잠을 자는 반면, 다른 동물들은 밤에 사냥한다.",
+   "source_rule": "앞에 All처럼 전체를 한정하는 말이 없어 Some(일부) 외의 '나머지'가 정해지지 않은 불특정 다수를 가리키므로, others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hunt",
+     "사냥하다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "Some citizens vote early, while {} wait until election day.",
+   "options": [
+    "others",
+    "the others"
+   ],
+   "answer": 0,
+   "concept": "others — 전체가 정해지지 않은 다른 일부",
+   "reasons": [
+    "All(모든) 같은 전체를 정해 주는 말이 없어요. 그래서 Some(일부) 말고 '다른 일부'를 가리키는 others(다른 일부) 형태를 써요.",
+    "Some(일부) 뒤에는 늘 the가 붙은 형태를 쓴다고 생각해요. 그래서 the others(나머지 전부) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "어떤 시민들은 사전투표를 하는 반면, 다른 시민들은 선거일까지 기다린다.",
+   "source_rule": "앞에 All처럼 전체를 한정하는 말이 없어 Some(일부) 외의 '나머지'가 정해지지 않은 불특정 다수를 가리키므로, others가 어법상 적절하다.",
+   "vocab": [
+    [
+     "citizen",
+     "시민"
+    ],
+    [
+     "vote",
+     "투표하다"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "There are three historic sites here. One is a temple, and {} is a palace.",
+   "options": [
+    "the other",
+    "another"
+   ],
+   "answer": 1,
+   "concept": "another — 전체가 셋 이상",
+   "reasons": [
+    "뒤에 말하는 하나니까 '나머지'라는 뜻이 맞다고 생각해요. 그래서 the other(나머지 하나) 형태가 답이라고 생각해요.",
+    "문장에 three(셋)이라고 나와서 전체가 셋 이상이에요. 아직 정해지지 않은 '또 다른 하나'를 말할 때는 another(또 다른 하나) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "여기에는 세 개의 유적지가 있는데, 하나는 사원이고 또 다른 하나는 궁전이다.",
+   "source_rule": "문장에 'three'로 전체가 셋 이상임이 명시되어 있다. 셋 이상 중 '또 다른 하나'는 another로 나타내고, the other는 전체가 둘일 때 나머지 하나를 가리키므로, another가 어법상 적절하다.",
+   "vocab": [
+    [
+     "historic",
+     "역사적인"
+    ],
+    [
+     "temple",
+     "사원"
+    ],
+    [
+     "palace",
+     "궁전"
+    ]
+   ]
+  }
+ ]
+}

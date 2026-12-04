@@ -1,0 +1,954 @@
+{
+ "topic": "도치 구문",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "On the big leaf {} a green frog.",
+   "options": [
+    "rest",
+    "rests"
+   ],
+   "answer": 1,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "장소 표현이 문장 맨 앞에 나오면 동사는 늘 복수형을 쓴다고 생각해요. 그래서 rest(원형 rest: 쉬다, 복수형) 형태가 답이라고 생각해요.",
+    "문장이 장소 표현 On the big leaf(커다란 잎 위에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 a green frog(초록색 개구리)예요. 이 주어가 단수라서 rests(원형 rest: 쉬다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "커다란 잎 위에 초록색 개구리가 쉬고 있다.",
+   "source_rule": "문두에 장소 부사구(On the big leaf)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'a green frog'가 단수이므로, 단수형 동사 rests가 어법상 적절하다.",
+   "vocab": [
+    [
+     "frog",
+     "개구리"
+    ],
+    [
+     "rest",
+     "쉬다"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "There {} a science lab on the second floor.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 뒤에 오는 a science lab(과학실)은 진짜 주어예요. 이 주어가 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 are(원형 be: ~이다, 복수형) 형태를 쓴다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "2층에 과학실이 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(a science lab)가 주어이며 단수명사이므로, 단수형 동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "lab",
+     "실험실"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "There {} a beautiful painting on the wall.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 뒤에 오는 a beautiful painting(아름다운 그림)은 진짜 주어예요. 이 주어가 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 are(원형 be: ~이다, 복수형) 형태를 쓴다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "벽에 아름다운 그림이 한 점 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(a beautiful painting)가 주어이며 단수명사이므로, 단수형 동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "painting",
+     "그림"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "Near the river {} a traditional house.",
+   "options": [
+    "stand",
+    "stands"
+   ],
+   "answer": 1,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "장소 표현이 문장 맨 앞에 나오면 동사는 늘 복수형을 쓴다고 생각해요. 그래서 stand(원형 stand: 서 있다, 복수형) 형태가 답이라고 생각해요.",
+    "문장이 장소 표현 Near the river(강 근처에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 a traditional house(전통 가옥)이에요. 이 주어가 단수라서 stands(원형 stand: 서 있다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "강 근처에 전통 가옥이 한 채 서 있다.",
+   "source_rule": "문두에 장소 부사구(Near the river)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'a traditional house'가 단수이므로, 단수형 동사 stands가 어법상 적절하다.",
+   "vocab": [
+    [
+     "traditional",
+     "전통의"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "Never {} hear such an interesting story.",
+   "options": [
+    "did I",
+    "I did"
+   ],
+   "answer": 0,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "문장 맨 앞에 부정어구 Never(결코 ~않다)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 did I(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 I did(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 그렇게 흥미로운 이야기를 들어본 적이 결코 없다.",
+   "source_rule": "문두에 부정어구(Never)가 있어 주어와 동사 간 도치가 이루어졌으며 일반동사는 조동사 'do'를 활용해 도치가 이루어지므로, did I가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hear",
+     "듣다"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "In front of the building {} a brave police officer.",
+   "options": [
+    "stand",
+    "stands"
+   ],
+   "answer": 1,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "장소 표현이 문장 맨 앞에 나오면 동사는 늘 복수형을 쓴다고 생각해요. 그래서 stand(원형 stand: 서 있다, 복수형) 형태가 답이라고 생각해요.",
+    "문장이 장소 표현 In front of the building(그 건물 앞에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 a brave police officer(용감한 경찰관)이에요. 이 주어가 단수라서 stands(원형 stand: 서 있다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 건물 앞에 용감한 경찰관이 서 있다.",
+   "source_rule": "문두에 장소 부사구(In front of the building)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'a brave police officer'가 단수이므로, 단수형 동사 stands가 어법상 적절하다.",
+   "vocab": [
+    [
+     "brave",
+     "용감한"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "There {} a deep secret in her heart.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 뒤에 오는 a deep secret(깊은 비밀)은 진짜 주어예요. 이 주어가 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 are(원형 be: ~이다, 복수형) 형태를 쓴다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀의 마음속에는 깊은 비밀이 하나 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(a deep secret)가 주어이며 단수명사이므로, 단수형 동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "secret",
+     "비밀"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "Never {} forget the teacher's advice.",
+   "options": [
+    "the student will",
+    "will the student"
+   ],
+   "answer": 1,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 the student will(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "문장 맨 앞에 부정어구 Never(결코 ~않다)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 will the student(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 학생은 선생님의 조언을 결코 잊지 않을 것이다.",
+   "source_rule": "문두에 부정어구(Never)가 있어 주어와 동사 간 도치가 이루어지므로, will the student가 어법상 적절하다.",
+   "vocab": [
+    [
+     "advice",
+     "조언"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "There {} much sugar in this sweet drink.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 뒤에 오는 much sugar(많은 설탕)은 진짜 주어예요. 설탕은 셀 수 없는 명사라서 단수로 봐요. 이 주어가 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 are(원형 be: ~이다, 복수형) 형태를 쓴다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "이 단 음료에는 설탕이 많이 들어 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(much sugar)가 주어이며 불가산 명사이므로, 단수형 동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "sugar",
+     "설탕"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "He didn't forgive the man, and neither {}.",
+   "options": [
+    "his son did",
+    "did his son"
+   ],
+   "answer": 1,
+   "concept": "neither 도치",
+   "reasons": [
+    "neither(~도 ~않다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 his son did(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "앞 문장이 부정이고, neither(~도 ~않다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 did his son(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 그 남자를 용서하지 않았고, 그의 아들도 그랬다.",
+   "source_rule": "앞 절의 내용에 부정으로 동의하는 neither 구문에서는 주어와 동사 간 도치가 되므로, did his son이 어법상 적절하다.",
+   "vocab": [
+    [
+     "forgive",
+     "용서하다"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "The doctor doesn't eat fast food, and neither {}.",
+   "options": [
+    "the nurse does",
+    "does the nurse"
+   ],
+   "answer": 1,
+   "concept": "neither 도치",
+   "reasons": [
+    "neither(~도 ~않다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 the nurse does(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "앞 문장이 부정이고, neither(~도 ~않다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 does the nurse(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "의사는 패스트푸드를 먹지 않으며, 간호사도 그렇다.",
+   "source_rule": "앞 절의 내용에 부정으로 동의하는 neither 구문에서는 주어와 동사 간 도치가 되므로, does the nurse가 어법상 적절하다.",
+   "vocab": [
+    [
+     "fast food",
+     "패스트푸드"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "He doesn't waste water, and neither {}.",
+   "options": [
+    "does his brother",
+    "his brother does"
+   ],
+   "answer": 0,
+   "concept": "neither 도치",
+   "reasons": [
+    "앞 문장이 부정이고, neither(~도 ~않다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 does his brother(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "neither(~도 ~않다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 his brother does(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 물을 낭비하지 않으며, 그의 남동생도 그렇다.",
+   "source_rule": "앞 절의 내용에 부정으로 동의하는 neither 구문에서는 주어와 동사 간 도치가 되므로, does his brother가 어법상 적절하다.",
+   "vocab": [
+    [
+     "waste",
+     "낭비하다"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "Not only {} change color, but it also became hot.",
+   "options": [
+    "did the chemical",
+    "the chemical did"
+   ],
+   "answer": 0,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "문장 맨 앞에 부정어구 Not only(~뿐만 아니라)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 did the chemical(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 the chemical did(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 화학 물질은 색깔이 변했을 뿐만 아니라 뜨거워지기도 했다.",
+   "source_rule": "문두에 부정어구(Not only)가 있어 주어와 동사 간 도치가 이루어졌으며 일반동사는 조동사 'do'를 활용해 도치가 이루어지므로, did the chemical이 어법상 적절하다.",
+   "vocab": [
+    [
+     "chemical",
+     "화학 물질"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "There {} strict rules in this city.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 is(원형 be: ~이다, 단수형) 형태를 쓴다고 생각해요.",
+    "There 뒤에 오는 strict rules(엄격한 규칙들)은 진짜 주어예요. 이 주어가 복수라서 are(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "이 도시에는 엄격한 규칙들이 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(strict rules)가 주어이며 복수명사이므로, 복수형 동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "strict",
+     "엄격한"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "Never {} break the important law.",
+   "options": [
+    "will the mayor",
+    "the mayor will"
+   ],
+   "answer": 0,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "문장 맨 앞에 부정어구 Never(결코 ~않다)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 will the mayor(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 the mayor will(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "시장은 그 중요한 법을 결코 어기지 않을 것이다.",
+   "source_rule": "문두에 부정어구(Never)가 있어 주어와 동사 간 도치가 이루어지므로, will the mayor가 어법상 적절하다.",
+   "vocab": [
+    [
+     "mayor",
+     "시장"
+    ],
+    [
+     "break",
+     "어기다"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "There {} many plastic bottles in the recycling bin.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 is(원형 be: ~이다, 단수형) 형태를 쓴다고 생각해요.",
+    "There 뒤에 오는 many plastic bottles(많은 플라스틱 병들)은 진짜 주어예요. 이 주어가 복수라서 are(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "재활용 쓰레기통 안에 많은 플라스틱 병들이 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(many plastic bottles)가 주어이며 복수명사이므로, 복수형 동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "bottle",
+     "병"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "Little {} know about the importance of clean air.",
+   "options": [
+    "people do",
+    "do people"
+   ],
+   "answer": 1,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 people do(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "문장 맨 앞에 부정어구 Little(거의 ~않다)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 do people(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "사람들은 깨끗한 공기의 중요성에 대해 거의 알지 못한다.",
+   "source_rule": "문두에 부정어구(Little)가 있어 주어와 동사 간 도치가 이루어졌으며 일반동사는 조동사 'do'를 활용해 도치가 이루어지므로, do people이 어법상 적절하다.",
+   "vocab": [
+    [
+     "importance",
+     "중요성"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "I liked the dance, and so {}.",
+   "options": [
+    "my friend did",
+    "did my friend"
+   ],
+   "answer": 1,
+   "concept": "so 도치",
+   "reasons": [
+    "so(~도 그렇다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 my friend did(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "앞 문장이 긍정이고, so(~도 그렇다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 did my friend(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 그 춤이 좋았고, 내 친구도 그랬다.",
+   "source_rule": "앞 절의 내용에 긍정으로 동의하는 so 구문에서는 주어와 동사 간 도치가 되므로, did my friend가 어법상 적절하다.",
+   "vocab": [
+    [
+     "dance",
+     "춤"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "On the stage {} the famous actors.",
+   "options": [
+    "sing",
+    "sings"
+   ],
+   "answer": 0,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "문장이 장소 표현 On the stage(무대 위에서)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 the famous actors(그 유명한 배우들)이에요. 이 주어가 복수라서 sing(원형 sing: 노래하다, 복수형) 형태를 써요.",
+    "동사는 문장 맨 앞의 장소 표현에 맞추면 된다고 생각해요. 그래서 sings(원형 sing: 노래하다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "무대 위에서 그 유명한 배우들이 노래한다.",
+   "source_rule": "문두에 장소 부사구(On the stage)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'the famous actors'가 복수이므로, 복수형 동사 sing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "actor",
+     "배우"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "Never {} play tennis on rainy days.",
+   "options": [
+    "does he",
+    "he does"
+   ],
+   "answer": 0,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "문장 맨 앞에 부정어구 Never(결코 ~않다)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 does he(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 he does(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 비 오는 날에는 테니스를 절대 치지 않는다.",
+   "source_rule": "문두에 부정어구(Never)가 있어 주어와 동사 간 도치가 이루어졌으며 일반동사는 조동사 'do'를 활용해 도치가 이루어지므로, does he가 어법상 적절하다.",
+   "vocab": [
+    [
+     "rainy",
+     "비 오는"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "I enjoyed the trip to Paris, and so {}.",
+   "options": [
+    "my sister did",
+    "did my sister"
+   ],
+   "answer": 1,
+   "concept": "so 도치",
+   "reasons": [
+    "so(~도 그렇다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 my sister did(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "앞 문장이 긍정이고, so(~도 그렇다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 did my sister(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 파리 여행을 즐겼고, 내 여동생도 그랬다.",
+   "source_rule": "앞 절의 내용에 긍정으로 동의하는 so 구문에서는 주어와 동사 간 도치가 되므로, did my sister가 어법상 적절하다.",
+   "vocab": [
+    [
+     "trip",
+     "여행"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "Behind the warm smile {} sad feelings.",
+   "options": [
+    "hide",
+    "hides"
+   ],
+   "answer": 0,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "문장이 장소 표현 Behind the warm smile(따뜻한 미소 뒤에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 sad feelings(슬픈 감정들)이에요. 이 주어가 복수라서 hide(원형 hide: 숨다, 복수형) 형태를 써요.",
+    "동사는 문장 맨 앞의 장소 표현에 맞추면 된다고 생각해요. 그래서 hides(원형 hide: 숨다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "따뜻한 미소 뒤에는 슬픈 감정들이 숨어 있다.",
+   "source_rule": "문두에 장소 부사구(Behind the warm smile)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'sad feelings'가 복수이므로, 복수형 동사 hide가 어법상 적절하다.",
+   "vocab": [
+    [
+     "hide",
+     "숨다"
+    ],
+    [
+     "feeling",
+     "감정"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "Little {} suspect each other's motives.",
+   "options": [
+    "do friends",
+    "friends do"
+   ],
+   "answer": 0,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "문장 맨 앞에 부정어구 Little(거의 ~않다)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 do friends(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 friends do(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "친구들은 서로의 동기를 거의 의심하지 않는다.",
+   "source_rule": "문두에 부정어구(Little)가 있어 주어와 동사 간 도치가 이루어졌으며 일반동사는 조동사 'do'를 활용해 도치가 이루어지므로, do friends가 어법상 적절하다.",
+   "vocab": [
+    [
+     "suspect",
+     "의심하다"
+    ],
+    [
+     "motive",
+     "동기"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "There {} a strong player on the field.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 뒤에 오는 a strong player(힘이 센 선수)는 진짜 주어예요. 이 주어가 단수라서 is(원형 be: ~이다, 단수형) 형태를 써요.",
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 are(원형 be: ~이다, 복수형) 형태를 쓴다고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "경기장에 힘이 센 선수가 한 명 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(a strong player)가 주어이며 단수명사이므로, 단수형 동사 is가 어법상 적절하다.",
+   "vocab": [
+    [
+     "field",
+     "경기장"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The citizens paid more taxes, and so {}.",
+   "options": [
+    "the king did",
+    "did the king"
+   ],
+   "answer": 1,
+   "concept": "so 도치",
+   "reasons": [
+    "so(~도 그렇다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 the king did(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "앞 문장이 긍정이고, so(~도 그렇다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 did the king(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "시민들은 세금을 더 냈고, 왕도 그랬다.",
+   "source_rule": "앞 절의 내용에 긍정으로 동의하는 so 구문에서는 주어와 동사 간 도치가 되므로, did the king이 어법상 적절하다.",
+   "vocab": [
+    [
+     "citizen",
+     "시민"
+    ],
+    [
+     "tax",
+     "세금"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "The moon moves around the earth, and so {}.",
+   "options": [
+    "the satellite does",
+    "does the satellite"
+   ],
+   "answer": 1,
+   "concept": "so 도치",
+   "reasons": [
+    "so(~도 그렇다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 the satellite does(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "앞 문장이 긍정이고, so(~도 그렇다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 does the satellite(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "달은 지구 주위를 돌고, 그 위성도 그렇다.",
+   "source_rule": "앞 절의 내용에 긍정으로 동의하는 so 구문에서는 주어와 동사 간 도치가 되므로, does the satellite가 어법상 적절하다.",
+   "vocab": [
+    [
+     "satellite",
+     "위성"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "Little {} expect the huge success of his novel.",
+   "options": [
+    "the writer did",
+    "did the writer"
+   ],
+   "answer": 1,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 the writer did(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "문장 맨 앞에 부정어구 Little(거의 ~않다)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 did the writer(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 작가는 자신의 소설이 거둘 큰 성공을 거의 예상하지 못했다.",
+   "source_rule": "문두에 부정어구(Little)가 있어 주어와 동사 간 도치가 이루어졌으며 일반동사는 조동사 'do'를 활용해 도치가 이루어지므로, did the writer가 어법상 적절하다.",
+   "vocab": [
+    [
+     "expect",
+     "예상하다"
+    ],
+    [
+     "novel",
+     "소설"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "There {} bright stars in the night sky.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 is(원형 be: ~이다, 단수형) 형태를 쓴다고 생각해요.",
+    "There 뒤에 오는 bright stars(밝은 별들)은 진짜 주어예요. 이 주어가 복수라서 are(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "밤하늘에 밝은 별들이 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(bright stars)가 주어이며 복수명사이므로, 복수형 동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "bright",
+     "밝은"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "The fast train left on time, and so {}.",
+   "options": [
+    "did the bus",
+    "the bus did"
+   ],
+   "answer": 0,
+   "concept": "so 도치",
+   "reasons": [
+    "앞 문장이 긍정이고, so(~도 그렇다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 did the bus(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "so(~도 그렇다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 the bus did(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 빠른 기차는 정시에 떠났고, 그 버스도 그랬다.",
+   "source_rule": "앞 절의 내용에 긍정으로 동의하는 so 구문에서는 주어와 동사 간 도치가 되므로, did the bus가 어법상 적절하다.",
+   "vocab": [
+    [
+     "leave",
+     "떠나다"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "Little {} care about his health.",
+   "options": [
+    "does the boy",
+    "the boy does"
+   ],
+   "answer": 0,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "문장 맨 앞에 부정어구 Little(거의 ~않다)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 does the boy(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 the boy does(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 소년은 자신의 건강에 대해 거의 신경 쓰지 않는다.",
+   "source_rule": "문두에 부정어구(Little)가 있어 주어와 동사 간 도치가 이루어졌으며 일반동사는 조동사 'do'를 활용해 도치가 이루어지므로, does the boy가 어법상 적절하다.",
+   "vocab": [
+    [
+     "care about",
+     "신경 쓰다"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "There {} many useful books in the school library.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 is(원형 be: ~이다, 단수형) 형태를 쓴다고 생각해요.",
+    "There 뒤에 오는 many useful books(유용한 책 여러 권)은 진짜 주어예요. 이 주어가 복수라서 are(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "학교 도서관에는 유용한 책이 많이 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(many useful books)가 주어이며 복수명사이므로, 복수형 동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "useful",
+     "유용한"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "At the bus stop {} a young boy.",
+   "options": [
+    "wait",
+    "waits"
+   ],
+   "answer": 1,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "장소 표현이 문장 맨 앞에 나오면 동사는 늘 복수형을 쓴다고 생각해요. 그래서 wait(원형 wait: 기다리다, 복수형) 형태가 답이라고 생각해요.",
+    "문장이 장소 표현 At the bus stop(버스 정류장에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 a young boy(어린 소년)이에요. 이 주어가 단수라서 waits(원형 wait: 기다리다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "버스 정류장에 어린 소년이 기다리고 있다.",
+   "source_rule": "문두에 장소 부사구(At the bus stop)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'a young boy'가 단수이므로, 단수형 동사 waits가 어법상 적절하다.",
+   "vocab": [
+    [
+     "wait",
+     "기다리다"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "Not only {} show the news, but it also plays videos.",
+   "options": [
+    "the app does",
+    "does the app"
+   ],
+   "answer": 1,
+   "concept": "부정어구 도치",
+   "reasons": [
+    "부정어구가 앞에 있어도 주어가 먼저 나오는 평소 어순을 그대로 쓴다고 생각해요. 그래서 the app does(주어가 앞: 평소 어순) 형태가 답이라고 생각해요.",
+    "문장 맨 앞에 부정어구 Not only(~뿐만 아니라)가 나오면 조동사가 주어 앞으로 가서 '조동사+주어' 어순이 돼요. 그래서 does the app(조동사가 주어 앞: 도치 어순) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 앱은 뉴스를 보여줄 뿐만 아니라 비디오도 재생한다.",
+   "source_rule": "문두에 부정어구(Not only)가 있어 주어와 동사 간 도치가 이루어졌으며 일반동사는 조동사 'do'를 활용해 도치가 이루어지므로, does the app이 어법상 적절하다.",
+   "vocab": [
+    [
+     "show",
+     "보여 주다"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "She wants to be a doctor, and so {}.",
+   "options": [
+    "does her friend",
+    "her friend does"
+   ],
+   "answer": 0,
+   "concept": "so 도치",
+   "reasons": [
+    "앞 문장이 긍정이고, so(~도 그렇다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 does her friend(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "so(~도 그렇다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 her friend does(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 의사가 되기를 원하고, 그녀의 친구도 그렇다.",
+   "source_rule": "앞 절의 내용에 긍정으로 동의하는 so 구문에서는 주어와 동사 간 도치가 되므로, does her friend가 어법상 적절하다.",
+   "vocab": [
+    [
+     "doctor",
+     "의사"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "On the table {} fresh apples.",
+   "options": [
+    "lie",
+    "lies"
+   ],
+   "answer": 0,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "문장이 장소 표현 On the table(탁자 위에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 fresh apples(신선한 사과들)이에요. 이 주어가 복수라서 lie(원형 lie: 놓여 있다, 복수형) 형태를 써요.",
+    "동사는 문장 맨 앞의 장소 표현에 맞추면 된다고 생각해요. 그래서 lies(원형 lie: 놓여 있다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "탁자 위에 신선한 사과들이 놓여 있다.",
+   "source_rule": "문두에 장소 부사구(On the table)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'fresh apples'가 복수이므로, 복수형 동사 lie가 어법상 적절하다.",
+   "vocab": [
+    [
+     "lie",
+     "놓여 있다"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "There {} new computers in the lab.",
+   "options": [
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "concept": "There + be동사 — 뒤의 명사에 일치",
+   "reasons": [
+    "There 문장에서는 뒤에 오는 말과 상관없이 늘 is(원형 be: ~이다, 단수형) 형태를 쓴다고 생각해요.",
+    "There 뒤에 오는 new computers(새 컴퓨터들)은 진짜 주어예요. 이 주어가 복수라서 are(원형 be: ~이다, 복수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "실험실에 새 컴퓨터들이 있다.",
+   "source_rule": "'There+be동사' 구문은 be동사 뒤에 오는 명사(new computers)가 주어이며 복수명사이므로, 복수형 동사 are가 어법상 적절하다.",
+   "vocab": [
+    [
+     "computer",
+     "컴퓨터"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "Next to the classroom {} a strict teacher.",
+   "options": [
+    "sit",
+    "sits"
+   ],
+   "answer": 1,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "장소 표현이 문장 맨 앞에 나오면 동사는 늘 복수형을 쓴다고 생각해요. 그래서 sit(원형 sit: 앉아 있다, 복수형) 형태가 답이라고 생각해요.",
+    "문장이 장소 표현 Next to the classroom(교실 옆에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 a strict teacher(엄격한 선생님)이에요. 이 주어가 단수라서 sits(원형 sit: 앉아 있다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "교실 옆에 엄격한 선생님이 앉아 계신다.",
+   "source_rule": "문두에 장소 부사구(Next to the classroom)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'a strict teacher'가 단수이므로, 단수형 동사 sits가 어법상 적절하다.",
+   "vocab": [
+    [
+     "strict",
+     "엄격한"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "The boy doesn't speak Spanish, and neither {}.",
+   "options": [
+    "does the girl",
+    "the girl does"
+   ],
+   "answer": 0,
+   "concept": "neither 도치",
+   "reasons": [
+    "앞 문장이 부정이고, neither(~도 ~않다)가 앞에 나오면 '조동사+주어' 어순으로 도치돼요. 그래서 does the girl(조동사가 주어 앞: 도치 어순) 형태를 써요.",
+    "neither(~도 ~않다) 뒤에도 평소처럼 주어가 먼저 나온다고 생각해요. 그래서 the girl does(주어가 앞: 평소 어순) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 소년은 스페인어를 하지 못하고, 그 소녀도 그렇다.",
+   "source_rule": "앞 절의 내용에 부정으로 동의하는 neither 구문에서는 주어와 동사 간 도치가 되므로, does the girl이 어법상 적절하다.",
+   "vocab": [
+    [
+     "Spanish",
+     "스페인어"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "In the middle of the field {} the tall players.",
+   "options": [
+    "stand",
+    "stands"
+   ],
+   "answer": 0,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "문장이 장소 표현 In the middle of the field(경기장 한가운데에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 the tall players(그 키 큰 선수들)이에요. 이 주어가 복수라서 stand(원형 stand: 서 있다, 복수형) 형태를 써요.",
+    "동사는 문장 맨 앞의 장소 표현에 맞추면 된다고 생각해요. 그래서 stands(원형 stand: 서 있다, 단수형) 형태가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "경기장 한가운데에 그 키 큰 선수들이 서 있다.",
+   "source_rule": "문두에 장소 부사구(In the middle of the field)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'the tall players'가 복수이므로, 복수형 동사 stand가 어법상 적절하다.",
+   "vocab": [
+    [
+     "tall",
+     "키 큰"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "Under the ground {} a broken pipe.",
+   "options": [
+    "lie",
+    "lies"
+   ],
+   "answer": 1,
+   "concept": "장소 부사구 도치 — 주어 수 일치",
+   "reasons": [
+    "장소 표현이 문장 맨 앞에 나오면 동사는 늘 복수형을 쓴다고 생각해요. 그래서 lie(원형 lie: 놓여 있다, 복수형) 형태가 답이라고 생각해요.",
+    "문장이 장소 표현 Under the ground(땅 아래에)로 시작해서 주어와 동사의 자리가 바뀌었어요. 진짜 주어는 뒤에 있는 a broken pipe(부서진 파이프)예요. 이 주어가 단수라서 lies(원형 lie: 놓여 있다, 단수형) 형태를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "땅 아래에 부서진 파이프가 놓여 있다.",
+   "source_rule": "문두에 장소 부사구(Under the ground)가 있어 주어와 동사 간 도치가 이루어졌으며 주어 'a broken pipe'가 단수이므로, 단수형 동사 lies가 어법상 적절하다.",
+   "vocab": [
+    [
+     "pipe",
+     "파이프"
+    ],
+    [
+     "lie",
+     "놓여 있다"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1070 @@
+{
+ "topic": "목적격보어 — 능동 vs 수동",
+ "level": "기본",
+ "items": [
+  {
+   "no": 1,
+   "sentence": "The doctor left the sick monkey {} in the cage.",
+   "options": [
+    "cried",
+    "crying"
+   ],
+   "answer": 1,
+   "concept": "능동 관계 — 현재분사",
+   "reasons": [
+    "울었다는 건 이미 끝난 일이라서 보어에도 과거형을 써야 한다고 생각해요. 그래서 cried(원형 cry: 울다)가 답이라고 생각해요.",
+    "목적어 the sick monkey(아픈 원숭이)가 보어의 동작을 직접 하는 쪽이고, 보어 뒤에 목적어가 없어요(자동사). 능동 관계라서 현재분사 -ing crying(원형 cry: 울다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "의사는 아픈 원숭이가 우리 안에서 울고 있도록 내버려 두었다.",
+   "source_rule": "목적어(the sick monkey)가 보어의 행위자이며 보어로 자동사가 쓰였으므로, 능동을 나타내는 현재분사인 crying이 어법상 적절하다.",
+   "vocab": [
+    [
+     "monkey",
+     "원숭이"
+    ],
+    [
+     "cage",
+     "우리"
+    ]
+   ]
+  },
+  {
+   "no": 2,
+   "sentence": "The school had the English test {} today.",
+   "options": [
+    "cancel",
+    "cancelled"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "have(~하게 하다)는 사역동사니까 목적어 뒤에는 늘 동사원형을 써야 한다고 생각해요. 그래서 cancel(원형 cancel: 취소하다)가 답이라고 생각해요.",
+    "목적어 the English test(영어 시험)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 cancelled(원형 cancel: 취소하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "학교는 오늘 영어 시험이 취소되게 했다.",
+   "source_rule": "목적어(the English test)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 cancelled가 어법상 적절하다.",
+   "vocab": [
+    [
+     "cancel",
+     "취소하다"
+    ]
+   ]
+  },
+  {
+   "no": 3,
+   "sentence": "We saw the smart robot {} the chemical liquid.",
+   "options": [
+    "examine",
+    "examined"
+   ],
+   "answer": 0,
+   "concept": "지각동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the smart robot(스마트 로봇)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the chemical liquid(화학 액체)가 있어요. saw(원형 see: 보다)는 지각동사라서 동사원형 examine(원형 examine: 검사하다)를 써요.",
+    "로봇은 사물이라서 당하는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 examined(원형 examine: 검사하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 스마트 로봇이 화학 액체를 검사하는 것을 보았다.",
+   "source_rule": "목적어(the smart robot)가 보어의 행위자이며 보어 뒤에 목적어(the chemical liquid)가 있으므로, 지각동사의 능동형 목적격보어인 동사원형 examine이 어법상 적절하다.",
+   "vocab": [
+    [
+     "examine",
+     "검사하다"
+    ],
+    [
+     "chemical",
+     "화학의"
+    ],
+    [
+     "liquid",
+     "액체"
+    ]
+   ]
+  },
+  {
+   "no": 4,
+   "sentence": "I saw the artist {} a beautiful picture.",
+   "options": [
+    "paint",
+    "painted"
+   ],
+   "answer": 0,
+   "concept": "지각동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the artist(화가)가 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 a beautiful picture(아름다운 그림)이 있어요. saw(원형 see: 보다)는 지각동사라서 동사원형 paint(원형 paint: 그리다)를 써요.",
+    "그려지는 쪽은 그림이니까 과거분사를 써야 한다고 생각해요. 그래서 painted(원형 paint: 그리다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 화가가 아름다운 그림을 그리는 것을 보았다.",
+   "source_rule": "목적어(the artist)가 보어의 행위자이며 보어 뒤에 목적어(a beautiful picture)가 있으므로, 지각동사의 능동형 목적격보어인 동사원형 paint가 어법상 적절하다.",
+   "vocab": [
+    [
+     "artist",
+     "화가"
+    ]
+   ]
+  },
+  {
+   "no": 5,
+   "sentence": "We watched the escaping suspect {} by the police.",
+   "options": [
+    "catch",
+    "caught"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "watch(지켜보다) 뒤에는 무조건 동사원형을 써야 한다고 생각해요. 그래서 catch(원형 catch: 잡다)가 답이라고 생각해요.",
+    "목적어 the escaping suspect(탈옥한 피의자)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 caught(원형 catch: 잡다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "우리는 탈옥한 피의자가 경찰에 의해 잡히는 것을 지켜보았다.",
+   "source_rule": "목적어(the escaping suspect)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 caught가 어법상 적절하다.",
+   "vocab": [
+    [
+     "escape",
+     "탈출하다"
+    ],
+    [
+     "suspect",
+     "피의자"
+    ]
+   ]
+  },
+  {
+   "no": 6,
+   "sentence": "He had his friends {} the new boy to the party.",
+   "options": [
+    "invite",
+    "invited"
+   ],
+   "answer": 0,
+   "concept": "사역동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 his friends(그의 친구들)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the new boy(새 소년)이 있어요. had(원형 have: ~하게 시키다)는 사역동사라서 동사원형 invite(원형 invite: 초대하다)를 써요.",
+    "초대받는 쪽은 새 소년이니까 과거분사를 써야 한다고 생각해요. 그래서 invited(원형 invite: 초대하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 친구들이 새 소년을 파티에 초대하게 시켰다.",
+   "source_rule": "목적어(his friends)가 보어의 행위자이며 보어 뒤에 목적어(the new boy)가 있으므로, 사역동사의 능동형 목적격보어인 동사원형 invite가 어법상 적절하다.",
+   "vocab": [
+    [
+     "invite",
+     "초대하다"
+    ]
+   ]
+  },
+  {
+   "no": 7,
+   "sentence": "The principal kept the tired student {} in the hall.",
+   "options": [
+    "waited",
+    "waiting"
+   ],
+   "answer": 1,
+   "concept": "능동 관계 — 현재분사",
+   "reasons": [
+    "기다린 일은 이미 끝났으니까 보어에도 과거형을 써야 한다고 생각해요. 그래서 waited(원형 wait: 기다리다)가 답이라고 생각해요.",
+    "목적어 the tired student(지친 학생)이 보어의 동작을 직접 하는 쪽이고, 보어 뒤에 목적어가 없어요(자동사). 능동 관계라서 현재분사 -ing waiting(원형 wait: 기다리다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "교장 선생님은 지친 학생이 복도에서 계속 기다리게 했다.",
+   "source_rule": "목적어(the tired student)가 보어의 행위자이며 보어로 자동사가 쓰였으므로, 능동을 나타내는 현재분사인 waiting이 어법상 적절하다.",
+   "vocab": [
+    [
+     "principal",
+     "교장 선생님"
+    ],
+    [
+     "hall",
+     "복도"
+    ]
+   ]
+  },
+  {
+   "no": 8,
+   "sentence": "The town had the recycling bins {} every morning.",
+   "options": [
+    "wash",
+    "washed"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "had(~하게 했다)는 사역동사니까 목적어 뒤에는 늘 동사원형을 써야 한다고 생각해요. 그래서 wash(원형 wash: 씻다)가 답이라고 생각해요.",
+    "목적어 the recycling bins(재활용 쓰레기통)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 washed(원형 wash: 씻다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 마을은 재활용 쓰레기통이 매일 아침 세척되게 했다.",
+   "source_rule": "목적어(the recycling bins)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 washed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "recycling bin",
+     "재활용 쓰레기통"
+    ],
+    [
+     "wash",
+     "씻다"
+    ]
+   ]
+  },
+  {
+   "no": 9,
+   "sentence": "The police found the stolen money {} in the box.",
+   "options": [
+    "stored",
+    "storing"
+   ],
+   "answer": 0,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "목적어 the stolen money(훔친 돈)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 stored(원형 store: 보관하다)를 써요.",
+    "돈이 상자 안에 보관되는 중이니까 진행을 뜻하는 -ing를 써야 한다고 생각해요. 그래서 storing(원형 store: 보관하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "경찰은 훔친 돈이 상자 안에 보관되어 있는 것을 발견했다.",
+   "source_rule": "목적어(the stolen money)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 stored가 어법상 적절하다.",
+   "vocab": [
+    [
+     "steal",
+     "훔치다"
+    ],
+    [
+     "store",
+     "보관하다"
+    ]
+   ]
+  },
+  {
+   "no": 10,
+   "sentence": "The scary dream kept the boy {} all night.",
+   "options": [
+    "trembling",
+    "trembled"
+   ],
+   "answer": 0,
+   "concept": "능동 관계 — 현재분사",
+   "reasons": [
+    "목적어 the boy(소년)이 보어의 동작을 직접 하는 쪽이고, 보어 뒤에 목적어가 없어요(자동사). 능동 관계라서 현재분사 -ing trembling(원형 tremble: 떨다)를 써요.",
+    "떨었다는 건 지난밤의 일이라서 보어에도 과거형을 써야 한다고 생각해요. 그래서 trembled(원형 tremble: 떨다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "무서운 꿈은 소년이 밤새도록 떨게 만들었다.",
+   "source_rule": "목적어(the boy)가 보어의 행위자이며 보어로 자동사가 쓰였으므로, 능동을 나타내는 현재분사인 trembling이 어법상 적절하다.",
+   "vocab": [
+    [
+     "scary",
+     "무서운"
+    ],
+    [
+     "tremble",
+     "떨다"
+    ],
+    [
+     "all night",
+     "밤새도록"
+    ]
+   ]
+  },
+  {
+   "no": 11,
+   "sentence": "We heard the politician {} the rumor.",
+   "options": [
+    "deny",
+    "denied"
+   ],
+   "answer": 0,
+   "concept": "지각동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the politician(정치인)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the rumor(소문)이 있어요. heard(원형 hear: 듣다)는 지각동사라서 동사원형 deny(원형 deny: 부인하다)를 써요.",
+    "소문이 부인되는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 denied(원형 deny: 부인하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 정치인이 그 소문을 부인하는 것을 들었다.",
+   "source_rule": "목적어(the politician)가 보어의 행위자이며 보어 뒤에 목적어(the rumor)가 있으므로, 지각동사의 능동형 목적격보어인 동사원형 deny가 어법상 적절하다.",
+   "vocab": [
+    [
+     "politician",
+     "정치인"
+    ],
+    [
+     "deny",
+     "부인하다"
+    ],
+    [
+     "rumor",
+     "소문"
+    ]
+   ]
+  },
+  {
+   "no": 12,
+   "sentence": "The funny story left the little kids {} loudly.",
+   "options": [
+    "laughed",
+    "laughing"
+   ],
+   "answer": 1,
+   "concept": "능동 관계 — 현재분사",
+   "reasons": [
+    "웃은 일은 이미 끝났으니까 보어에도 과거형을 써야 한다고 생각해요. 그래서 laughed(원형 laugh: 웃다)가 답이라고 생각해요.",
+    "목적어 the little kids(어린아이들)이 보어의 동작을 직접 하는 쪽이고, 보어 뒤에 목적어가 없어요(자동사). 능동 관계라서 현재분사 -ing laughing(원형 laugh: 웃다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 재미있는 이야기는 어린아이들이 큰 소리로 웃게 만들었다.",
+   "source_rule": "목적어(the little kids)가 보어의 행위자이며 보어로 자동사가 쓰였으므로, 능동을 나타내는 현재분사인 laughing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "laugh",
+     "웃다"
+    ]
+   ]
+  },
+  {
+   "no": 13,
+   "sentence": "We heard the fans {} the team song loudly.",
+   "options": [
+    "chant",
+    "chanted"
+   ],
+   "answer": 0,
+   "concept": "지각동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the fans(팬들)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the team song(팀 응원가)가 있어요. heard(원형 hear: 듣다)는 지각동사라서 동사원형 chant(원형 chant: 외치다)를 써요.",
+    "응원가가 외쳐지는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 chanted(원형 chant: 외치다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 팬들이 팀 응원가를 큰 소리로 외치는 것을 들었다.",
+   "source_rule": "목적어(the fans)가 보어의 행위자이며 보어 뒤에 목적어(the team song)가 있으므로, 지각동사의 능동형 목적격보어인 동사원형 chant가 어법상 적절하다.",
+   "vocab": [
+    [
+     "fan",
+     "팬"
+    ],
+    [
+     "chant",
+     "외치다"
+    ]
+   ]
+  },
+  {
+   "no": 14,
+   "sentence": "He felt his arm {} by the doctor.",
+   "options": [
+    "touch",
+    "touched"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "feel(느끼다) 뒤에는 무조건 동사원형을 써야 한다고 생각해요. 그래서 touch(원형 touch: 만지다)가 답이라고 생각해요.",
+    "목적어 his arm(그의 팔)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 touched(원형 touch: 만지다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 자신의 팔이 의사에 의해 만져지는 것을 느꼈다.",
+   "source_rule": "목적어(his arm)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 touched가 어법상 적절하다.",
+   "vocab": [
+    [
+     "arm",
+     "팔"
+    ]
+   ]
+  },
+  {
+   "no": 15,
+   "sentence": "The teacher found the math homework {} on the desk.",
+   "options": [
+    "finished",
+    "finishing"
+   ],
+   "answer": 0,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "목적어 the math homework(수학 숙제)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 finished(원형 finish: 끝마치다)를 써요.",
+    "숙제가 끝나는 중이니까 진행을 뜻하는 -ing를 써야 한다고 생각해요. 그래서 finishing(원형 finish: 끝마치다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "선생님은 책상 위에서 수학 숙제가 끝마쳐진 것을 발견했다.",
+   "source_rule": "목적어(the math homework)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 finished가 어법상 적절하다.",
+   "vocab": [
+    [
+     "homework",
+     "숙제"
+    ]
+   ]
+  },
+  {
+   "no": 16,
+   "sentence": "I watched the gold medal {} by the winner.",
+   "options": [
+    "bite",
+    "bitten"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "watch(지켜보다) 뒤에는 무조건 동사원형을 써야 한다고 생각해요. 그래서 bite(원형 bite: 깨물다)가 답이라고 생각해요.",
+    "목적어 the gold medal(금메달)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 bitten(원형 bite: 깨물다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 금메달이 우승자에 의해 깨물어지는 것을 지켜보았다.",
+   "source_rule": "목적어(the gold medal)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 bitten이 어법상 적절하다.",
+   "vocab": [
+    [
+     "bite",
+     "깨물다"
+    ],
+    [
+     "gold medal",
+     "금메달"
+    ]
+   ]
+  },
+  {
+   "no": 17,
+   "sentence": "My dad let me {} his new smartphone.",
+   "options": [
+    "use",
+    "used"
+   ],
+   "answer": 0,
+   "concept": "사역동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 me(나)가 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 his new smartphone(그의 새 스마트폰)이 있어요. let(원형 let: ~하게 해 주다)는 사역동사라서 동사원형 use(원형 use: 사용하다)를 써요.",
+    "스마트폰이 사용되는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 used(원형 use: 사용하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "아빠는 내가 그의 새 스마트폰을 사용하도록 허락하셨다.",
+   "source_rule": "목적어(me)가 보어의 행위자이며 보어 뒤에 목적어(his new smartphone)가 있으므로, 사역동사의 능동형 목적격보어인 동사원형 use가 어법상 적절하다.",
+   "vocab": [
+    [
+     "let",
+     "~하게 해 주다"
+    ]
+   ]
+  },
+  {
+   "no": 18,
+   "sentence": "The scientist heard the new planet {} on TV.",
+   "options": [
+    "discuss",
+    "discussed"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "heard(들었다) 뒤에는 무조건 동사원형을 써야 한다고 생각해요. 그래서 discuss(원형 discuss: 논의하다)가 답이라고 생각해요.",
+    "목적어 the new planet(새로운 행성)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 discussed(원형 discuss: 논의하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 과학자는 새로운 행성이 TV에서 논의되는 것을 들었다.",
+   "source_rule": "목적어(the new planet)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 discussed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "planet",
+     "행성"
+    ],
+    [
+     "discuss",
+     "논의하다"
+    ]
+   ]
+  },
+  {
+   "no": 19,
+   "sentence": "The doctor had the tooth {} out.",
+   "options": [
+    "pull",
+    "pulled"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "had(~하게 했다)는 사역동사니까 목적어 뒤에는 늘 동사원형을 써야 한다고 생각해요. 그래서 pull(원형 pull: 뽑다)가 답이라고 생각해요.",
+    "목적어 the tooth(치아)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 pulled(원형 pull: 뽑다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "의사는 치아가 뽑히게 했다.",
+   "source_rule": "목적어(the tooth)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 pulled가 어법상 적절하다.",
+   "vocab": [
+    [
+     "tooth",
+     "치아"
+    ],
+    [
+     "pull out",
+     "뽑다"
+    ]
+   ]
+  },
+  {
+   "no": 20,
+   "sentence": "The people saw the bad law {} finally.",
+   "options": [
+    "abolish",
+    "abolished"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "saw(보았다) 뒤에는 무조건 동사원형을 써야 한다고 생각해요. 그래서 abolish(원형 abolish: 폐지하다)가 답이라고 생각해요.",
+    "목적어 the bad law(나쁜 법)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 abolished(원형 abolish: 폐지하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "사람들은 나쁜 법이 마침내 폐지되는 것을 보았다.",
+   "source_rule": "목적어(the bad law)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 abolished가 어법상 적절하다.",
+   "vocab": [
+    [
+     "abolish",
+     "폐지하다"
+    ],
+    [
+     "law",
+     "법"
+    ]
+   ]
+  },
+  {
+   "no": 21,
+   "sentence": "The teacher made the students {} the new words.",
+   "options": [
+    "memorize",
+    "memorized"
+   ],
+   "answer": 0,
+   "concept": "사역동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the students(학생들)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the new words(새 단어들)이 있어요. made(원형 make: ~하게 만들다)는 사역동사라서 동사원형 memorize(원형 memorize: 암기하다)를 써요.",
+    "단어들이 암기되는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 memorized(원형 memorize: 암기하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "선생님은 학생들이 새 단어들을 암기하게 했다.",
+   "source_rule": "목적어(the students)가 보어의 행위자이며 보어 뒤에 목적어(the new words)가 있으므로, 사역동사의 능동형 목적격보어인 동사원형 memorize가 어법상 적절하다.",
+   "vocab": [
+    [
+     "memorize",
+     "암기하다"
+    ]
+   ]
+  },
+  {
+   "no": 22,
+   "sentence": "I heard the driver {} the traffic jam.",
+   "options": [
+    "blame",
+    "blamed"
+   ],
+   "answer": 0,
+   "concept": "지각동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the driver(운전자)가 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the traffic jam(교통 체증)이 있어요. heard(원형 hear: 듣다)는 지각동사라서 동사원형 blame(원형 blame: 탓하다)를 써요.",
+    "교통 체증이 탓해지는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 blamed(원형 blame: 탓하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "나는 운전자가 교통 체증을 탓하는 것을 들었다.",
+   "source_rule": "목적어(the driver)가 보어의 행위자이며 보어 뒤에 목적어(the traffic jam)가 있으므로, 지각동사의 능동형 목적격보어인 동사원형 blame이 어법상 적절하다.",
+   "vocab": [
+    [
+     "blame",
+     "탓하다"
+    ],
+    [
+     "traffic jam",
+     "교통 체증"
+    ]
+   ]
+  },
+  {
+   "no": 23,
+   "sentence": "The Protestant pastor let the children {} religious songs.",
+   "options": [
+    "sing",
+    "sung"
+   ],
+   "answer": 0,
+   "concept": "사역동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the children(아이들)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 religious songs(종교적인 노래)가 있어요. let(원형 let: ~하게 해 주다)는 사역동사라서 동사원형 sing(원형 sing: 부르다)를 써요.",
+    "과거의 일이니까 sing의 과거분사 sung을 써야 한다고 생각해요. 그래서 sung(원형 sing: 부르다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그 개신교 목사는 아이들이 종교적인 노래를 부르게 했다.",
+   "source_rule": "목적어(the children)가 보어의 행위자이며 보어 뒤에 목적어(religious songs)가 있으므로, 사역동사의 능동형 목적격보어인 동사원형 sing이 어법상 적절하다.",
+   "vocab": [
+    [
+     "Protestant",
+     "개신교의"
+    ],
+    [
+     "pastor",
+     "목사"
+    ],
+    [
+     "religious",
+     "종교적인"
+    ]
+   ]
+  },
+  {
+   "no": 24,
+   "sentence": "She made her true feelings {} to everyone.",
+   "options": [
+    "know",
+    "known"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "make(~하게 만들다) 뒤에는 무조건 동사원형을 써야 한다고 생각해요. 그래서 know(원형 know: 알다)가 답이라고 생각해요.",
+    "목적어 her true feelings(그녀의 진심)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 known(원형 know: 알다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 자신의 진심이 모두에게 알려지게 했다.",
+   "source_rule": "목적어(her true feelings)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 known이 어법상 적절하다.",
+   "vocab": [
+    [
+     "feeling",
+     "감정"
+    ]
+   ]
+  },
+  {
+   "no": 25,
+   "sentence": "The nurse let the patient {} the medicine.",
+   "options": [
+    "take",
+    "taken"
+   ],
+   "answer": 0,
+   "concept": "사역동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the patient(환자)가 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the medicine(약)이 있어요. let(원형 let: ~하게 해 주다)는 사역동사라서 동사원형 take(원형 take: 복용하다)를 써요.",
+    "약이 복용되는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 taken(원형 take: 복용하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "간호사는 환자가 약을 복용하게 허락했다.",
+   "source_rule": "목적어(the patient)가 보어의 행위자이며 보어 뒤에 목적어(the medicine)가 있으므로, 사역동사의 능동형 목적격보어인 동사원형 take가 어법상 적절하다.",
+   "vocab": [
+    [
+     "patient",
+     "환자"
+    ],
+    [
+     "medicine",
+     "약"
+    ]
+   ]
+  },
+  {
+   "no": 26,
+   "sentence": "She heard her famous poem {} by the actor.",
+   "options": [
+    "recite",
+    "recited"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "heard(들었다) 뒤에는 무조건 동사원형을 써야 한다고 생각해요. 그래서 recite(원형 recite: 낭송하다)가 답이라고 생각해요.",
+    "목적어 her famous poem(그녀의 유명한 시)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 recited(원형 recite: 낭송하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그녀는 자신의 유명한 시가 배우에 의해 낭송되는 것을 들었다.",
+   "source_rule": "목적어(her famous poem)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 recited가 어법상 적절하다.",
+   "vocab": [
+    [
+     "recite",
+     "낭송하다"
+    ],
+    [
+     "poem",
+     "시"
+    ]
+   ]
+  },
+  {
+   "no": 27,
+   "sentence": "She left the old bicycle {} in the yard.",
+   "options": [
+    "abandoned",
+    "abandoning"
+   ],
+   "answer": 0,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "목적어 the old bicycle(낡은 자전거)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 abandoned(원형 abandon: 버리다)를 써요.",
+    "자전거가 지금 버려지고 있는 중이니까 -ing를 써야 한다고 생각해요. 그래서 abandoning(원형 abandon: 버리다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 낡은 자전거를 마당에 버려둔 채로 두었다.",
+   "source_rule": "목적어(the old bicycle)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 abandoned가 어법상 적절하다.",
+   "vocab": [
+    [
+     "abandon",
+     "버리다"
+    ],
+    [
+     "bicycle",
+     "자전거"
+    ],
+    [
+     "yard",
+     "마당"
+    ]
+   ]
+  },
+  {
+   "no": 28,
+   "sentence": "The coach had the soccer uniforms {} after the game.",
+   "options": [
+    "wash",
+    "washed"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "had(~하게 했다)는 사역동사니까 목적어 뒤에는 늘 동사원형을 써야 한다고 생각해요. 그래서 wash(원형 wash: 세탁하다)가 답이라고 생각해요.",
+    "목적어 the soccer uniforms(축구 유니폼)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 washed(원형 wash: 세탁하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "코치는 경기 후에 축구 유니폼이 세탁되게 했다.",
+   "source_rule": "목적어(the soccer uniforms)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 washed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "uniform",
+     "유니폼"
+    ]
+   ]
+  },
+  {
+   "no": 29,
+   "sentence": "I saw the ancient Buddhist temple {} by the fire.",
+   "options": [
+    "destroy",
+    "destroyed"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "saw(보았다) 뒤에는 무조건 동사원형을 써야 한다고 생각해요. 그래서 destroy(원형 destroy: 파괴하다)가 답이라고 생각해요.",
+    "목적어 the ancient Buddhist temple(고대 불교 사원)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 destroyed(원형 destroy: 파괴하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "나는 고대 불교 사원이 불에 의해 파괴되는 것을 보았다.",
+   "source_rule": "목적어(the ancient Buddhist temple)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 destroyed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "ancient",
+     "고대의"
+    ],
+    [
+     "Buddhist",
+     "불교의"
+    ],
+    [
+     "temple",
+     "사원"
+    ],
+    [
+     "destroy",
+     "파괴하다"
+    ]
+   ]
+  },
+  {
+   "no": 30,
+   "sentence": "We watched the volunteers {} the dirty beach.",
+   "options": [
+    "clean",
+    "cleaned"
+   ],
+   "answer": 0,
+   "concept": "지각동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the volunteers(자원봉사자들)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the dirty beach(더러운 해변)이 있어요. watched(원형 watch: 지켜보다)는 지각동사라서 동사원형 clean(원형 clean: 청소하다)를 써요.",
+    "해변이 청소되는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 cleaned(원형 clean: 청소하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 자원봉사자들이 더러운 해변을 청소하는 것을 지켜보았다.",
+   "source_rule": "목적어(the volunteers)가 보어의 행위자이며 보어 뒤에 목적어(the dirty beach)가 있으므로, 지각동사의 능동형 목적격보어인 동사원형 clean이 어법상 적절하다.",
+   "vocab": [
+    [
+     "volunteer",
+     "자원봉사자"
+    ]
+   ]
+  },
+  {
+   "no": 31,
+   "sentence": "She made her brother {} empty bottles.",
+   "options": [
+    "collect",
+    "collected"
+   ],
+   "answer": 0,
+   "concept": "사역동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 her brother(남동생)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 empty bottles(빈 병들)이 있어요. made(원형 make: ~하게 만들다)는 사역동사라서 동사원형 collect(원형 collect: 모으다)를 써요.",
+    "빈 병들이 모이는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 collected(원형 collect: 모으다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그녀는 남동생이 빈 병들을 모으게 했다.",
+   "source_rule": "목적어(her brother)가 보어의 행위자이며 보어 뒤에 목적어(empty bottles)가 있으므로, 사역동사의 능동형 목적격보어인 동사원형 collect가 어법상 적절하다.",
+   "vocab": [
+    [
+     "collect",
+     "모으다"
+    ]
+   ]
+  },
+  {
+   "no": 32,
+   "sentence": "The historian found the baby {} in the old ruin.",
+   "options": [
+    "slept",
+    "sleeping"
+   ],
+   "answer": 1,
+   "concept": "능동 관계 — 현재분사",
+   "reasons": [
+    "자던 아기는 지난 일이라서 보어에도 과거형을 써야 한다고 생각해요. 그래서 slept(원형 sleep: 자다)가 답이라고 생각해요.",
+    "목적어 the baby(아기)가 보어의 동작을 직접 하는 쪽이고, 보어 뒤에 목적어가 없어요(자동사). 능동 관계라서 현재분사 -ing sleeping(원형 sleep: 자다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그 역사가는 아기가 오래된 유적에서 자고 있는 것을 발견했다.",
+   "source_rule": "목적어(the baby)가 보어의 행위자이며 보어로 자동사가 쓰였으므로, 능동을 나타내는 현재분사인 sleeping이 어법상 적절하다.",
+   "vocab": [
+    [
+     "historian",
+     "역사가"
+    ],
+    [
+     "ruin",
+     "유적"
+    ]
+   ]
+  },
+  {
+   "no": 33,
+   "sentence": "We watched the dentist {} the teeth.",
+   "options": [
+    "examine",
+    "examined"
+   ],
+   "answer": 0,
+   "concept": "지각동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the dentist(치과의사)가 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the teeth(치아)가 있어요. watched(원형 watch: 지켜보다)는 지각동사라서 동사원형 examine(원형 examine: 검사하다)를 써요.",
+    "치아가 검사되는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 examined(원형 examine: 검사하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "우리는 치과의사가 치아를 검사하는 것을 지켜보았다.",
+   "source_rule": "목적어(the dentist)가 보어의 행위자이며 보어 뒤에 목적어(the teeth)가 있으므로, 지각동사의 능동형 목적격보어인 동사원형 examine이 어법상 적절하다.",
+   "vocab": [
+    [
+     "dentist",
+     "치과의사"
+    ],
+    [
+     "teeth",
+     "치아"
+    ]
+   ]
+  },
+  {
+   "no": 34,
+   "sentence": "He left the old letter {} in the envelope.",
+   "options": [
+    "sealed",
+    "sealing"
+   ],
+   "answer": 0,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "목적어 the old letter(오래된 편지)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 sealed(원형 seal: 봉하다)를 써요.",
+    "봉하는 동작이 진행 중이니까 -ing를 써야 한다고 생각해요. 그래서 sealing(원형 seal: 봉하다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "그는 오래된 편지를 봉투 속에 봉해진 채로 두었다.",
+   "source_rule": "목적어(the old letter)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 sealed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "seal",
+     "봉하다"
+    ],
+    [
+     "envelope",
+     "봉투"
+    ]
+   ]
+  },
+  {
+   "no": 35,
+   "sentence": "The guide let the tourists {} the horses.",
+   "options": [
+    "ride",
+    "ridden"
+   ],
+   "answer": 0,
+   "concept": "사역동사 + 능동 — 동사원형",
+   "reasons": [
+    "목적어 the tourists(관광객들)이 보어의 동작을 하는 행위자이고 보어 뒤에 목적어 the horses(말)이 있어요. let(원형 let: ~하게 해 주다)는 사역동사라서 동사원형 ride(원형 ride: 타다)를 써요.",
+    "말이 타지는 쪽이니까 과거분사를 써야 한다고 생각해요. 그래서 ridden(원형 ride: 타다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "가이드는 관광객들이 말을 타도록 허락했다.",
+   "source_rule": "목적어(the tourists)가 보어의 행위자이며 보어 뒤에 목적어(the horses)가 있으므로, 사역동사의 능동형 목적격보어인 동사원형 ride가 어법상 적절하다.",
+   "vocab": [
+    [
+     "guide",
+     "가이드"
+    ],
+    [
+     "ride",
+     "타다"
+    ]
+   ]
+  },
+  {
+   "no": 36,
+   "sentence": "The science teacher kept the heavy machine {} safely.",
+   "options": [
+    "locked",
+    "locking"
+   ],
+   "answer": 0,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "목적어 the heavy machine(무거운 기계)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 locked(원형 lock: 잠그다)를 써요.",
+    "기계가 스스로 잠그고 있다고 보고 -ing를 써야 한다고 생각해요. 그래서 locking(원형 lock: 잠그다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "과학 선생님은 무거운 기계가 안전하게 잠겨 있도록 유지했다.",
+   "source_rule": "목적어(the heavy machine)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 locked가 어법상 적절하다.",
+   "vocab": [
+    [
+     "lock",
+     "잠그다"
+    ],
+    [
+     "safely",
+     "안전하게"
+    ]
+   ]
+  },
+  {
+   "no": 37,
+   "sentence": "He had his broken computer {} yesterday.",
+   "options": [
+    "fix",
+    "fixed"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "had(~하게 했다)는 사역동사니까 목적어 뒤에는 늘 동사원형을 써야 한다고 생각해요. 그래서 fix(원형 fix: 고치다)가 답이라고 생각해요.",
+    "목적어 his broken computer(고장 난 컴퓨터)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 fixed(원형 fix: 고치다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "그는 어제 고장 난 컴퓨터가 수리되게 했다.",
+   "source_rule": "목적어(his broken computer)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 fixed가 어법상 적절하다.",
+   "vocab": [
+    [
+     "break",
+     "고장 나다"
+    ],
+    [
+     "fix",
+     "고치다"
+    ]
+   ]
+  },
+  {
+   "no": 38,
+   "sentence": "A rich donor had the old church roof {}.",
+   "options": [
+    "repair",
+    "repaired"
+   ],
+   "answer": 1,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "had(~하게 했다)는 사역동사니까 목적어 뒤에는 늘 동사원형을 써야 한다고 생각해요. 그래서 repair(원형 repair: 수리하다)가 답이라고 생각해요.",
+    "목적어 the old church roof(오래된 교회 지붕)은 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 repaired(원형 repair: 수리하다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "한 부유한 기부자가 오래된 교회 지붕을 수리하게 했다.",
+   "source_rule": "목적어(the old church roof)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 repaired가 어법상 적절하다.",
+   "vocab": [
+    [
+     "donor",
+     "기부자"
+    ],
+    [
+     "roof",
+     "지붕"
+    ],
+    [
+     "repair",
+     "수리하다"
+    ]
+   ]
+  },
+  {
+   "no": 39,
+   "sentence": "The cold weather left the poor man {} on the street.",
+   "options": [
+    "slept",
+    "sleeping"
+   ],
+   "answer": 1,
+   "concept": "능동 관계 — 현재분사",
+   "reasons": [
+    "잤다는 건 지난 일이라서 보어에도 과거형을 써야 한다고 생각해요. 그래서 slept(원형 sleep: 자다)가 답이라고 생각해요.",
+    "목적어 the poor man(가난한 남자)가 보어의 동작을 직접 하는 쪽이고, 보어 뒤에 목적어가 없어요(자동사). 능동 관계라서 현재분사 -ing sleeping(원형 sleep: 자다)를 써요."
+   ],
+   "right_reason_index": 1,
+   "translation": "추운 날씨는 가난한 남자가 거리에서 자게 내버려 두었다.",
+   "source_rule": "목적어(the poor man)가 보어의 행위자이며 보어로 자동사가 쓰였으므로, 능동을 나타내는 현재분사인 sleeping이 어법상 적절하다.",
+   "vocab": [
+    [
+     "poor",
+     "가난한"
+    ],
+    [
+     "on the street",
+     "거리에서"
+    ]
+   ]
+  },
+  {
+   "no": 40,
+   "sentence": "The boy left the plastic waste {} in the sand.",
+   "options": [
+    "buried",
+    "burying"
+   ],
+   "answer": 0,
+   "concept": "수동 관계 — 과거분사",
+   "reasons": [
+    "목적어 the plastic waste(플라스틱 쓰레기)는 보어의 동작을 당하는 쪽이고, 보어 뒤에 목적어가 없어요. 수동 관계라서 과거분사 buried(원형 bury: 파묻다)를 써요.",
+    "쓰레기를 파묻는 동작이니까 -ing를 써야 한다고 생각해요. 그래서 burying(원형 bury: 파묻다)가 답이라고 생각해요."
+   ],
+   "right_reason_index": 0,
+   "translation": "소년은 플라스틱 쓰레기를 모래에 파묻힌 채로 두었다.",
+   "source_rule": "목적어(the plastic waste)가 보어의 동작을 당하는 쪽이며 보어 뒤에 목적어가 없으므로, 수동을 나타내는 과거분사인 buried가 어법상 적절하다.",
+   "vocab": [
+    [
+     "waste",
+     "쓰레기"
+    ],
+    [
+     "bury",
+     "파묻다"
+    ]
+   ]
+  }
+ ]
+}
