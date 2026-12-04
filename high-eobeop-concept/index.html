@@ -5,27 +5,33 @@
 <title>고등 어법 개념</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif;background:#f3f5f9;color:#1d2433;font-size:16px;line-height:1.6}
-.en,.e{font-family:'Times New Roman',Georgia,serif;font-size:1.08em}
-#app{max-width:560px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
-header{background:#1f3a5f;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none}
+body{font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif;background:#f3f5f9;color:#1d2433;font-size:16px;line-height:1.6}
+.en,.e{font-family:'Times New Roman',Georgia,serif}
+#app{max-width:640px;margin:0 auto;height:100dvh;height:100vh;display:flex;flex-direction:column}
+@supports(height:100dvh){#app{height:100dvh}}
+header{background:#1f3a5f;color:#fff;padding:10px 14px;display:flex;align-items:center;gap:10px}
 header .t{flex:1;font-weight:700;font-size:16px}
-header button{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:8px;padding:6px 10px;font-size:14px;font-family:inherit}
-.bar{height:4px;background:#d9e0ec}.bar i{display:block;height:100%;background:#2e7d5b;width:0;transition:width .25s}
-main{flex:1;padding:14px 14px 90px}
+header .c{font-size:13px;opacity:.85}
+header button{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:8px;padding:5px 10px;font-size:14px;font-family:inherit}
+.bar{height:4px;background:#d9e0ec;flex:none}.bar i{display:block;height:100%;background:#2e7d5b;width:0;transition:width .25s}
+#list{flex:1;overflow-y:auto;padding:14px}
+#track{flex:1;display:none;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;width:100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;padding:14px 14px 56px;display:inline-block;vertical-align:top;white-space:normal}
+#track{white-space:nowrap}
 .card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 1px 4px rgba(20,40,80,.08)}
 h2{margin:0 0 8px;font-size:18px;line-height:1.4}
 .tag{display:inline-block;background:#1f3a5f;color:#fff;border-radius:6px;padding:1px 8px;font-size:13px;margin-right:6px}
+.tag.adv{background:#fff;color:#1f3a5f;border:1.5px solid #1f3a5f}
 .key{background:#eaf3ee;border-left:4px solid #2e7d5b}
-.toggle{display:flex;gap:8px;margin:10px 0}
-.toggle button{flex:1;padding:10px;border-radius:10px;border:2px solid #c9d2e3;background:#fff;font-size:15px;font-family:inherit;font-weight:700;color:#4a5878}
-.toggle button.on{background:#1f3a5f;border-color:#1f3a5f;color:#fff}
+.cover{text-align:center;padding:34px 16px}.cover .no{font-size:46px;font-weight:700;color:#7d93c4;line-height:1}.cover h1{margin:6px 0 4px;font-size:28px;color:#1f3a5f}
+.hint{text-align:center;color:#6b7790;font-size:14px;margin:10px 0}.hint b{display:inline-block;animation:nudge 1.2s infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}
 .ul{list-style:none;padding:0;margin:0}
 .ul li{display:flex;align-items:center;gap:10px;padding:13px 14px;background:#fff;border-radius:12px;margin-bottom:8px;box-shadow:0 1px 3px rgba(20,40,80,.07);font-size:16px}
-.ul li .n{font-weight:700;color:#1f3a5f;width:26px}
-.ul li.off{opacity:.45}
-.ul li .s{margin-left:auto;font-size:13px;color:#7a869c}
-.ul li.done .s{color:#2e7d5b;font-weight:700}
+.ul li .n{font-weight:700;color:#1f3a5f;width:26px}.ul li.off{opacity:.45}
+.ul li .s{margin-left:auto;font-size:13px;color:#7a869c}.ul li.done .s{color:#2e7d5b;font-weight:700}
 table{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}
 th,td{border:1px solid #cfd6e4;padding:7px 8px;text-align:left;vertical-align:top}
 th{background:#eef2f9}td.h{background:#f6f8fc;font-weight:700}
@@ -35,16 +41,12 @@ u.s{text-decoration:none;border-bottom:2.5px solid #1f3a5f;font-weight:700}
 b.v{color:#c0392b;border:1.5px solid #c0392b;border-radius:4px;padding:0 4px;font-weight:700}
 .x{text-decoration:line-through;color:#c0392b}
 .ex{background:#f7f9fd;border-radius:10px;padding:12px;margin:10px 0}
-.ex .en{font-size:17.5px;line-height:1.7}
-.ex .ko{color:#4a5878;font-size:14.5px;margin-top:2px}
-.ex .vn{font-size:13.5px;color:#2e7d5b;margin-top:4px}
-.trap{margin-top:8px;background:#fdecea;border-left:4px solid #c0392b;padding:7px 10px;border-radius:6px;font-size:13.5px;color:#7a2a22}
-.trap b{color:#c0392b}
-.cmp{background:#fff8e6;border:1px solid #f0d58a;border-radius:10px;padding:10px 12px;margin-top:10px}
-.cmp p{margin:6px 0}
+.ex .en{font-size:19px;line-height:1.7}.ex .ko{color:#4a5878;font-size:14.5px;margin-top:2px}.ex .vn{font-size:13.5px;color:#2e7d5b;margin-top:4px}
+.trap{margin-top:8px;background:#fdecea;border-left:4px solid #c0392b;padding:7px 10px;border-radius:6px;font-size:13.5px;color:#7a2a22}.trap b{color:#c0392b}
+.cmp{background:#fff8e6;border:1px solid #f0d58a;border-radius:10px;padding:10px 12px;margin-top:10px}.cmp p{margin:6px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips span{background:#eef2f9;border-radius:16px;padding:4px 10px;font-size:14px}.chips i{color:#6b7790;font-style:normal;font-size:12.5px;margin-left:3px}
-.steps{counter-reset:s}.steps>div{display:flex;gap:10px;margin:8px 0}.steps>div>div{flex:1}.steps b.c{flex:none;width:26px;height:26px;border-radius:50%;background:#1f3a5f;color:#fff;text-align:center;line-height:26px;font-size:14px}
-.q .en{font-size:19px;line-height:1.8;margin:6px 0}
+.steps>div{display:flex;gap:10px;margin:8px 0}.steps>div>div{flex:1}.steps b.c{flex:none;width:26px;height:26px;border-radius:50%;background:#1f3a5f;color:#fff;text-align:center;line-height:26px;font-size:14px}
+.q .en{font-size:20px;line-height:1.8;margin:6px 0}
 .blank{display:inline-block;min-width:58px;border-bottom:2.5px solid #1f3a5f;text-align:center;color:#2e7d5b;font-weight:700}
 .opt{position:relative;display:block;width:100%;text-align:left;border:2px solid #c9d2e3;background:#fff;border-radius:12px;padding:12px 14px;margin:10px 0;font-family:inherit;font-size:16px}
 .opt .w{font-weight:700;font-size:18px}.opt .g{color:#7a869c;font-size:13.5px;margin-left:6px}
@@ -54,101 +56,127 @@ b.v{color:#c0392b;border:1.5px solid #c0392b;border-radius:4px;padding:0 4px;fon
 .opt.ok{background:linear-gradient(135deg,#e3f6ea,#c4ecd2);border-color:#2e7d5b}.opt.ok .bd{display:block;background:#2e7d5b}.opt.ok .r{display:block}
 .opt.no{background:linear-gradient(135deg,#fdeaea,#f8c9c9);border-color:#c0392b}.opt.no .bd{display:block;background:#c0392b}.opt.no .r{display:block}
 .ko2{display:none;color:#4a5878;font-size:14.5px;margin-top:6px}.done .ko2{display:block}
-footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #d9e0ec;padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;max-width:560px;margin:0 auto}
-footer button{flex:1;padding:13px;border-radius:12px;border:0;font-size:16px;font-weight:700;font-family:inherit}
-#prev{background:#e8edf6;color:#33405a;flex:0 0 28%}#next{background:#1f3a5f;color:#fff}#next:disabled{background:#b9c3d6}
+.next{display:none;text-align:center;color:#2e7d5b;font-weight:700;margin-top:6px}.done .next{display:block}.next b{display:inline-block;animation:nudge 1.2s infinite}
 .score{font-size:40px;font-weight:700;color:#1f3a5f;text-align:center;margin:8px 0}
 .wr{padding:8px 10px;border-radius:8px;background:#fdeaea;margin:6px 0;font-size:14px}
+.btns{display:flex;gap:8px;margin:10px 0}.btns button{flex:1;padding:12px;border-radius:10px;border:2px solid #1f3a5f;background:#fff;font-size:15px;font-family:inherit;font-weight:700;color:#1f3a5f}
+.dots{position:fixed;bottom:0;left:0;right:0;text-align:center;padding:6px 0 calc(8px + env(safe-area-inset-bottom));font-size:12px;color:#7a869c;pointer-events:none;background:linear-gradient(transparent,#f3f5f9 55%)}
 </style></head><body>
 <div id="app">
-<header><button id="home" style="display:none">목록</button><div class="t" id="ttl">고등 어법 개념</div></header>
+<header><button id="home" style="display:none">목록</button><div class="t" id="ttl">고등 어법 개념</div><div class="c" id="cnt"></div></header>
 <div class="bar"><i id="pb"></i></div>
-<main id="main"></main>
-<footer id="ft" style="display:none"><button id="prev">이전</button><button id="next">다음</button></footer>
+<div id="list"></div>
+<div id="track"></div>
+<div class="dots" id="dots"></div>
 </div>
 <script>
 const DATA={"units": {"01": {"id": "01", "title": "수일치", "sub": "주어와 동사의 수 일치", "levels": {"basic": {"key": "동사는 ‘진짜 주어’의 수(단수/복수)에 맞춘다", "intro": "<table><tr><th></th><th>단수 주어</th><th>복수 주어</th></tr>\n<tr><td class=\"h\">be동사</td><td>is / was</td><td>are / were</td></tr>\n<tr><td class=\"h\">have</td><td>has</td><td>have</td></tr>\n<tr><td class=\"h\">일반동사</td><td>works (-s 붙음)</td><td>work (원형)</td></tr></table>\n<p class=\"note\">명사는 -s가 붙으면 복수(boys), 동사는 -s가 붙으면 단수(works)예요. 서로 반대예요.</p>", "flow": [["동사 찾기", "문장에서 동사(is/are, has/have, -s 동사 등)에 먼저 ○를 쳐요."], ["진짜 주어 찾기", "동사 앞의 설명하는 말을 [ ]로 묶어 지우고, 남은 핵심 명사를 찾아요."], ["단수? 복수?", "핵심 주어가 하나인지 여럿인지 판단해서 동사 모양을 골라요."]], "points": [{"n": 1, "title": "동사 바로 앞 말에 낚이지 말고, 진짜 주어를 찾아요", "rule": "주어 뒤에는 설명을 덧붙이는 말(수식어구)이 자주 붙어요. 동사는 수식어구가 아니라 <b>진짜 주어(핵심 명사)</b>에 맞춰요. 특히 <b>전치사 + 명사</b>(in my class, to those boxes)는 통째로 [ ]로 묶어 지우고 생각해요.", "ex": [{"en": "<u class=\"s\">The key</u> <span class=\"m\">[to those boxes]</span> <b class=\"v\">is</b> missing.", "ko": "그 상자들의 열쇠가 없어졌다.", "vn": "is(원형 be: ~이다) ― 핵심 주어 key가 하나(단수)예요.", "trap": "바로 앞 boxes(상자들)는 수식어구 안의 말이에요. <span class=\"x\">are</span>는 틀려요."}, {"en": "<u class=\"s\">The students</u> <span class=\"m\">[in my class]</span> <b class=\"v\">are</b> kind.", "ko": "우리 반 학생들은 친절하다.", "vn": "are(원형 be: ~이다) ― 핵심 주어 students가 여럿(복수)예요.", "trap": "바로 앞 class(반)는 수식어구 안의 말이에요. <span class=\"x\">is</span>는 틀려요."}]}, {"n": 2, "title": "‘~하는 것’은 한 가지 일이라서 단수예요", "rule": "<b>동명사구</b>(-ing ~), <b>to부정사구</b>(to + 동사원형 ~), <b>명사절</b>(that, whether 등으로 시작)이 주어이면 아무리 길어도 ‘한 가지 일’로 봐서 <b>단수 동사</b>를 써요. 해석이 <b>‘~하는 것은’</b>으로 끝나면 단수 신호예요.", "ex": [{"en": "<u class=\"s\">Learning new words</u> <b class=\"v\">takes</b> time.", "ko": "새 단어를 배우는 것은 시간이 걸린다.", "vn": "takes(원형 take: (시간이) 걸리다) ― ‘배우는 것’ 한 가지 일이에요.", "trap": "words(단어들)가 복수라서 <span class=\"x\">take</span>를 쓰고 싶지만, 주어는 ‘배우는 것’ 전체예요."}, {"en": "<u class=\"s\">To finish all the tasks by noon</u> <b class=\"v\">is</b> impossible.", "ko": "정오까지 모든 과제를 끝내는 것은 불가능하다.", "vn": "is(원형 be: ~이다) ― ‘끝내는 것’ 한 가지 일이에요.", "trap": null}]}, {"n": 3, "title": "항상 단수 동사로 받는 말", "rule": "아래 표현이 주어의 핵심이면 <b>언제나 단수 동사</b>예요. of 뒤에 복수 명사가 와도 단수예요.", "html": "<table><tr><th style=\"width:30%\">표현</th><th>기억 포인트</th></tr>\n<tr><td class=\"h\">each / every<br>+ 단수 명사</td><td>하나하나 따로 보니까 단수. 명사도 <b>단수형</b>이에요. (every <b>window</b> ○)</td></tr>\n<tr><td class=\"h\">each of<br>+ 복수 명사</td><td>주인공은 <b>each</b>(하나씩)예요. of 뒤 복수 명사에 낚이지 마세요.</td></tr>\n<tr><td class=\"h\">one of<br>+ 복수 명사</td><td>주인공은 <b>one</b>이고, of 뒤에는 <b>복수 명사</b>가 와요. (one of my <b>friends</b> ○)</td></tr>\n<tr><td class=\"h\">the number of<br>+ 복수 명사</td><td>‘~의 <b>수</b>’ 주인공은 ‘수(number)’ 하나예요.</td></tr>\n<tr><td class=\"h\">셀 수 없는 명사</td><td>information(정보) advice(조언) furniture(가구) homework(숙제) news(소식) money(돈) water(물)</td></tr></table>", "ex": [{"en": "<u class=\"s\">Every window</u> <span class=\"m\">[in the room]</span> <b class=\"v\">is</b> open.", "ko": "방의 모든 창문이 열려 있다.", "vn": "is(원형 be: ~이다)", "trap": null}, {"en": "<u class=\"s\">Each</u> <span class=\"m\">[of the rooms]</span> <b class=\"v\">has</b> a view of the sea.", "ko": "각 방에는 바다 전망이 있다.", "vn": "has(원형 have: 가지다)", "trap": null}, {"en": "<u class=\"s\">One</u> <span class=\"m\">[of my friends]</span> <b class=\"v\">lives</b> in Busan.", "ko": "내 친구들 중 한 명은 부산에 산다.", "vn": "lives(원형 live: 살다)", "trap": null}, {"en": "<u class=\"s\">The number</u> <span class=\"m\">[of visitors]</span> <b class=\"v\">is</b> growing.", "ko": "방문객의 수가 늘고 있다.", "vn": "is growing(원형 be: ~이다 + grow: 늘어나다) ― ‘수’ 하나가 주어예요.", "trap": null}, {"en": "<u class=\"s\">The advice</u> <span class=\"m\">[from my teachers]</span> <b class=\"v\">was</b> helpful.", "ko": "선생님들의 조언은 도움이 되었다.", "vn": "was(원형 be: ~이다) ― advice(조언)는 셀 수 없어서 단수예요.", "trap": "teachers(선생님들)에 낚여서 <span class=\"x\">were</span>를 고르기 쉬워요."}]}, {"n": 4, "title": "항상 복수 동사로 받는 말", "rule": "<b>both A and B</b>(A와 B 둘 다), <b>both of + 복수 명사</b>(~ 둘 다), <b>a number of + 복수 명사</b>(많은 ~)는 <b>복수 동사</b>예요. A, B가 각각 하나여도 둘을 합치면 복수예요.", "ex": [{"en": "<u class=\"s\">Both my uncle and my aunt</u> <b class=\"v\">are</b> doctors.", "ko": "삼촌과 고모 두 분 다 의사이다.", "vn": "are(원형 be: ~이다)", "trap": null}, {"en": "<u class=\"s\">Both</u> <span class=\"m\">[of my parents]</span> <b class=\"v\">work</b> at a hospital.", "ko": "우리 부모님은 두 분 다 병원에서 일하신다.", "vn": "work(원형 work: 일하다)", "trap": null}, {"en": "<u class=\"s\">A number</u> <span class=\"m\">[of people]</span> <b class=\"v\">were</b> waiting outside.", "ko": "많은 사람들이 밖에서 기다리고 있었다.", "vn": "were waiting(원형 be: ~이다 + wait: 기다리다) ― ‘많은 사람들’이라서 복수예요.", "trap": null}], "html2": "<div class=\"cmp\"><b>a number of vs. the number of</b>\n<p><span class=\"e\">A number of students <b>are</b> late.</span><br><span class=\"small\">많은 학생들이 늦었다. ― ‘많은’은 꾸미는 말, 주인공은 students(복수)</span></p>\n<p><span class=\"e\">The number of students <b>is</b> small.</span><br><span class=\"small\">학생 수가 적다. ― 주인공은 ‘수(number)’ 하나(단수)</span></p>\n<p class=\"small\">외우는 법: <b>a</b>는 ‘많은’(복수), <b>the</b>는 ‘그 숫자 하나’(단수)</p></div>"}, {"n": 5, "title": "either A or B / neither A nor B ― 동사와 가까운 B에 맞춰요", "rule": "<b>either A or B</b>(A나 B 둘 중 하나), <b>neither A nor B</b>(A도 B도 아닌)는 <b>동사에 가까운 B</b>의 수에 동사를 맞춰요. (POINT 1에서는 가까운 말에 낚이면 안 됐지만, 여기서는 규칙 자체가 ‘가까운 B’예요.) both A and B는 합쳐서 항상 복수, either / neither는 B 하나만 봐요.", "ex": [{"en": "Neither the students nor <u class=\"s\">the teacher</u> <b class=\"v\">knows</b> the answer.", "ko": "학생들도 선생님도 그 답을 모른다.", "vn": "knows(원형 know: 알다) ― B가 the teacher(단수)예요.", "trap": null}, {"en": "Neither Mia nor <u class=\"s\">her friends</u> <b class=\"v\">were</b> at home.", "ko": "미아도 그녀의 친구들도 집에 없었다.", "vn": "were(원형 be: ~이다) ― B가 her friends(복수)예요.", "trap": null}]}], "summary": [["1", "주어 + [전치사 + 명사]", "진짜 주어에 맞춤", "The key [to those boxes] <b>is</b> missing.", "그 상자들의 열쇠가 없어졌다."], ["2", "동명사구 / to부정사구 / 명사절", "단수", "Learning new words <b>takes</b> time.", "새 단어를 배우는 것은 시간이 걸린다."], ["3", "each, every + 단수 명사 / each of, one of, the number of + 복수 명사 / 셀 수 없는 명사", "단수", "One of my friends <b>lives</b> in Busan.", "내 친구들 중 한 명은 부산에 산다."], ["4", "both A and B / both of / a number of + 복수 명사", "복수", "A number of people <b>were</b> waiting.", "많은 사람들이 기다리고 있었다."], ["5", "either A or B / neither A nor B", "가까운 B에 맞춤", "Neither Mia nor her friends <b>were</b> at home.", "미아도 그녀의 친구들도 집에 없었다."]], "top3": ["<b>바로 앞 명사에 낚임</b> ― 수식어구 안의 명사를 주어로 착각해요. (POINT 1)", "<b>of 뒤 복수 명사에 낚임</b> ― one of, each of, the number of 뒤의 복수 명사를 주어로 착각해요. (POINT 3)", "<b>뜻에 낚임</b> ― ‘많은’, ‘둘 다’ 느낌만 보고 정해요. a number of와 the number of를 꼭 구별해요. (POINT 3, 4)"], "quiz": [{"en": "The boys in the next room ___ making a lot of noise.", "ko": "옆방의 소년들이 아주 시끄럽게 하고 있다.", "opts": [["is", "(원형 be: ~이다)"], ["are", "(원형 be: ~이다)"]], "ans": 1, "why": ["바로 앞 room(단수)에 맞춘 거예요. 진짜 주어는 boys(복수)예요.", "진짜 주어 boys가 복수라서 are가 맞아요."]}, {"en": "Collecting old coins ___ my father’s hobby.", "ko": "오래된 동전을 모으는 것은 우리 아버지의 취미이다.", "opts": [["is", "(원형 be: ~이다)"], ["are", "(원형 be: ~이다)"]], "ans": 0, "why": ["‘모으는 것’ 한 가지 일(동명사구)이라 단수 is가 맞아요.", "coins(복수)에 낚였어요. 주어는 ‘동전들’이 아니라 ‘모으는 것’이에요."]}, {"en": "Every flower in the garden ___ water.", "ko": "정원의 모든 꽃은 물이 필요하다.", "opts": [["need", "(원형 need: 필요하다)"], ["needs", "(원형 need: 필요하다)"]], "ans": 1, "why": ["every + 단수 명사는 단수예요. 단수 주어이므로 동사에 -s가 붙은 needs가 맞아요.", "every flower는 단수예요. 원형 need는 복수 주어일 때 써요."]}, {"en": "One of my cousins ___ in Canada.", "ko": "내 사촌들 중 한 명은 캐나다에 산다.", "opts": [["live", "(원형 live: 살다)"], ["lives", "(원형 live: 살다)"]], "ans": 1, "why": ["cousins(복수)에 낚였어요. 주어는 One(하나)이에요.", "주어 One이 단수라서 동사에 -s가 붙은 lives가 맞아요."]}, {"en": "A number of tourists ___ waiting at the gate.", "ko": "많은 관광객들이 문 앞에서 기다리고 있었다.", "opts": [["was", "(원형 be: ~이다)"], ["were", "(원형 be: ~이다)"]], "ans": 1, "why": ["a number of는 ‘많은’이라는 뜻이라 복수로 받아요. was는 단수예요.", "a number of + 복수 명사는 복수 취급이라 were가 맞아요."]}, {"en": "The number of cars in this city ___ doubled.", "ko": "이 도시의 자동차 수가 두 배가 되었다.", "opts": [["has", "(원형 have: 가지다)"], ["have", "(원형 have: 가지다)"]], "ans": 0, "why": ["the number of는 ‘~의 수’ 하나라 단수예요. has가 맞아요.", "cars(복수)에 낚였어요. 주어는 ‘수(number)’예요."]}, {"en": "Neither my sister nor my parents ___ at home.", "ko": "내 여동생도 부모님도 집에 없었다.", "opts": [["was", "(원형 be: ~이다)"], ["were", "(원형 be: ~이다)"]], "ans": 1, "why": ["동사에 가까운 B(my parents)가 복수라서 was(단수)는 틀려요.", "neither A nor B는 가까운 B에 맞춰요. B가 복수라 were가 맞아요."]}, {"en": "Both Jisu and Minho ___ good at math.", "ko": "지수와 민호 둘 다 수학을 잘한다.", "opts": [["is", "(원형 be: ~이다)"], ["are", "(원형 be: ~이다)"]], "ans": 1, "why": ["both A and B는 A와 B를 합쳐 복수예요. is는 단수라 틀려요.", "both A and B는 항상 복수라서 are가 맞아요."]}, {"en": "The homework from my English teachers ___ due tomorrow.", "ko": "영어 선생님들이 내주신 숙제는 내일까지이다.", "opts": [["is", "(원형 be: ~이다)"], ["are", "(원형 be: ~이다)"]], "ans": 0, "why": ["homework는 셀 수 없는 명사라 단수예요. is가 맞아요.", "teachers(복수)에 낚였어요. 주어는 homework예요."]}, {"en": "Each of the students ___ a laptop.", "ko": "학생들 각자는 노트북을 가지고 있다.", "opts": [["has", "(원형 have: 가지다)"], ["have", "(원형 have: 가지다)"]], "ans": 0, "why": ["주어 Each가 단수라서 has가 맞아요.", "students(복수)에 낚였어요. 주어는 Each(하나씩)예요."]}]}, "adv": {"key": "긴 문장에서도 ‘진짜 주어’ 하나만 찾아 그 수에 맞춘다", "intro": null, "recap": "<table><tr><th style=\"width:40%\">주어</th><th>동사</th></tr>\n<tr><td>동명사구 · to부정사구 · 명사절</td><td>단수</td></tr>\n<tr><td>each / every / each of / one of / the number of / 셀 수 없는 명사</td><td>단수</td></tr>\n<tr><td>both A and B / both of / a number of</td><td>복수</td></tr>\n<tr><td>either A or B / neither A nor B</td><td>가까운 B</td></tr></table>", "flow": [["동사 찾기", "문장에서 동사(is/are, has/have, -s 동사 등)에 먼저 ○를 쳐요."], ["진짜 주어 찾기", "동사 앞의 설명하는 말을 [ ]로 묶어 지우고, 남은 핵심 명사를 찾아요."], ["단수? 복수?", "핵심 주어가 하나인지 여럿인지 판단해서 동사 모양을 골라요."]], "points": [{"n": 6, "title": "수식어구가 길고 겹쳐도 핵심 주어는 하나예요", "rule": "주어 뒤 수식어구는 <b>전치사구</b>뿐 아니라 <b>분사구</b>(-ing / p.p. ~), <b>to부정사구</b>, <b>관계절</b>(that, who ~), 콤마(,)로 끼어든 <b>삽입구</b>도 있어요. 동사에서 거꾸로 올라가며 수식어구를 [ ]로 하나씩 지우면 핵심 주어만 남아요.", "ex": [{"en": "<u class=\"s\">The letter</u> <span class=\"m\">[written by my grandparents]</span> <b class=\"v\">was</b> kept in a box.", "ko": "조부모님이 쓰신 편지는 상자에 보관되어 있었다.", "vn": "was kept(원형 be: ~이다 + keep: 보관하다) ― 핵심 주어 letter는 하나예요.", "trap": "grandparents(조부모님)는 수식어구 안의 말이에요. <span class=\"x\">were</span>는 틀려요."}, {"en": "<u class=\"s\">The children</u> <span class=\"m\">[playing near the lake]</span> <b class=\"v\">are</b> my cousins.", "ko": "호수 근처에서 놀고 있는 아이들은 내 사촌들이다.", "vn": "are(원형 be: ~이다) ― 핵심 주어 children은 복수예요. lake에 낚이면 안 돼요.", "trap": null}, {"en": "<u class=\"s\">The new rules</u> <span class=\"m\">[for students]</span> <span class=\"m\">[to follow]</span> <span class=\"m\">[in the library]</span> <b class=\"v\">are</b> posted on the door.", "ko": "학생들이 도서관에서 따라야 할 새 규칙들이 문에 붙어 있다.", "vn": "are posted(원형 be: ~이다 + post: 게시하다) ― 수식어구가 3개 겹쳐도 핵심 주어는 rules예요.", "trap": null}, {"en": "<u class=\"s\">The book</u> <span class=\"m\">[that I borrowed from my friends]</span> <b class=\"v\">is</b> interesting.", "ko": "내가 친구들에게 빌린 책은 재미있다.", "vn": "is(원형 be: ~이다) ― 관계절 안의 friends는 지워요.", "trap": null}, {"en": "<u class=\"s\">My uncle</u>, <span class=\"m\">[together with his two sons]</span>, <b class=\"v\">was</b> at the party.", "ko": "삼촌은 두 아들과 함께 파티에 왔다.", "vn": "was(원형 be: ~이다) ― 콤마 사이의 삽입구를 지우면 주어는 My uncle이에요.", "trap": null}]}, {"n": 7, "title": "-ing·that절 주어는 안에 복수 명사가 있어도 단수예요", "rule": "<b>동명사구</b>, <b>that / whether / what 등의 명사절</b>이 주어이면 안에 복수 명사가 있어도 <b>단수 동사</b>예요. 단, <b>‘-ing + 복수 명사’가 “~하는 ○○들”</b>이라는 뜻이면 복수 명사가 주어이니 복수 동사예요.", "ex": [{"en": "<u class=\"s\">Reading books about animals</u> <b class=\"v\">helps</b> children understand nature.", "ko": "동물에 관한 책을 읽는 것은 아이들이 자연을 이해하도록 돕는다.", "vn": "helps(원형 help: 돕다) ― ‘읽는 것’ 한 가지 일이에요.", "trap": "books(책들)에 낚여서 <span class=\"x\">help</span>를 고르면 틀려요."}, {"en": "<u class=\"s\">That the prices keep rising</u> <b class=\"v\">worries</b> many people.", "ko": "물가가 계속 오르는 것은 많은 사람들을 걱정시킨다.", "vn": "worries(원형 worry: 걱정시키다) ― that절 전체가 한 덩어리예요.", "trap": null}, {"en": "<u class=\"s\">What matters most</u> <b class=\"v\">is</b> your effort.", "ko": "가장 중요한 것은 너의 노력이다.", "vn": "is(원형 be: ~이다) ― What이 이끄는 명사절은 단수 취급해요.", "trap": null}, {"en": "<span class=\"m\">[Living]</span> <u class=\"s\">conditions</u> <span class=\"m\">[in the camp]</span> <b class=\"v\">were</b> poor.", "ko": "수용소의 생활 환경은 열악했다.", "vn": "were(원형 be: ~이다) ― Living은 conditions를 꾸며 주는 말이라 주어는 conditions(복수)예요.", "trap": "‘~하는 것은’으로 해석되면 단수, ‘~하는 ○○들’이면 복수 명사가 주어예요."}]}, {"n": 8, "title": "the + 형용사 = ~한 사람들 (복수)", "rule": "‘<b>the + 형용사</b>’가 <b>‘~한 사람들’</b>이라는 뜻일 때는 복수 취급해요. 형용사 앞에 the가 붙었다고 단수로 생각하면 안 돼요.", "html": "<div class=\"chips\"><span>the rich <i>부자들</i></span><span>the poor <i>가난한 사람들</i></span><span>the young <i>젊은이들</i></span><span>the elderly <i>노인들</i></span><span>the sick <i>아픈 사람들</i></span><span>the injured <i>부상자들</i></span><span>the homeless <i>노숙자들</i></span></div>", "ex": [{"en": "<u class=\"s\">The elderly</u> <span class=\"m\">[in this town]</span> <b class=\"v\">need</b> more care.", "ko": "이 마을의 노인들은 더 많은 돌봄이 필요하다.", "vn": "need(원형 need: 필요하다) ― the elderly = 노인들(복수)이에요.", "trap": "town(마을)이 단수라서 <span class=\"x\">needs</span>를 고르기 쉬워요."}]}, {"n": 9, "title": "not only A but also B / A as well as B", "rule": "<b>not only A but also B</b>(A뿐 아니라 B도)는 동사와 가까운 <b>B</b>에 맞춰요. 반대로 <b>A as well as B</b>(B뿐 아니라 A도)는 <b>앞에 있는 A</b>가 주인공이라 A에 맞춰요.", "ex": [{"en": "Not only the teacher but also <u class=\"s\">the students</u> <b class=\"v\">are</b> excited about the trip.", "ko": "선생님뿐만 아니라 학생들도 여행에 들떠 있다.", "vn": "are(원형 be: ~이다) ― B가 the students(복수)예요.", "trap": null}, {"en": "<u class=\"s\">The teacher</u> as well as <span class=\"m\">[the students]</span> <b class=\"v\">is</b> excited about the trip.", "ko": "학생들뿐만 아니라 선생님도 여행에 들떠 있다.", "vn": "is(원형 be: ~이다) ― 앞의 The teacher가 주인공(단수)이에요.", "trap": "바로 앞 students(복수)에 낚여서 <span class=\"x\">are</span>를 고르면 틀려요."}]}, {"n": 10, "title": "-s로 끝나도 단수, -s가 없어도 단수", "rule": "<b>모양이 아니라 뜻으로</b> 판단해요. 아래 말들은 <b>단수 동사</b>로 받아요.", "html": "<table><tr><th style=\"width:30%\">종류</th><th>예</th></tr>\n<tr><td class=\"h\">-s로 끝나는 학문·나라 이름</td><td>mathematics(수학) economics(경제학) physics(물리학) politics(정치학) the United States(미국)</td></tr>\n<tr><td class=\"h\">셀 수 없는 명사</td><td>information(정보) advice(조언) furniture(가구) equipment(장비) luggage(짐) homework(숙제) evidence(증거) damage(피해) progress(진전)</td></tr></table>", "ex": [{"en": "<u class=\"s\">Physics</u> <b class=\"v\">is</b> my favorite subject.", "ko": "물리학은 내가 가장 좋아하는 과목이다.", "vn": "is(원형 be: ~이다) ― 학문 이름은 -s로 끝나도 단수예요.", "trap": null}, {"en": "<u class=\"s\">The furniture</u> <span class=\"m\">[in the living room]</span> <b class=\"v\">is</b> brand new.", "ko": "거실의 가구는 새것이다.", "vn": "is(원형 be: ~이다) ― furniture는 셀 수 없는 명사예요.", "trap": null}]}], "summary": [["6", "수식어구가 길고 겹침 (전치사구·분사구·to부정사구·관계절·삽입구)", "핵심 주어에 맞춤", "The letter [written by my grandparents] <b>was</b> kept in a box.", "조부모님이 쓰신 편지는 상자에 보관되어 있었다."], ["7", "-ing 구 · that/whether/what절 주어 (‘-ing + 복수 명사’ = ~하는 ○○들은 복수)", "단수", "Reading books about animals <b>helps</b> children.", "동물에 관한 책을 읽는 것은 아이들에게 도움이 된다."], ["8", "the + 형용사", "복수", "The elderly in this town <b>need</b> more care.", "이 마을의 노인들은 더 많은 돌봄이 필요하다."], ["9", "not only A but also B / A as well as B", "B에 맞춤 / A에 맞춤", "The teacher as well as the students <b>is</b> excited.", "학생들뿐 아니라 선생님도 들떠 있다."], ["10", "-s로 끝나는 학문 이름 · 셀 수 없는 명사", "단수", "Physics <b>is</b> my favorite subject.", "물리학은 내가 가장 좋아하는 과목이다."]], "top3": ["<b>바로 앞 명사에 낚임</b> ― 분사구·관계절·삽입구 안의 명사를 주어로 착각해요. (POINT 6)", "<b>구·절 안의 복수 명사에 낚임</b> ― Reading books…, That the prices…처럼 안쪽 명사에 맞추면 틀려요. (POINT 7)", "<b>모양에 낚임</b> ― the elderly, physics, furniture는 모양만 보면 헷갈려요. 뜻으로 정해요. (POINT 8, 10)"], "quiz": [{"en": "The photographs taken by my father in the old studio ___ printed in a magazine.", "ko": "우리 아버지가 오래된 스튜디오에서 찍은 사진들이 잡지에 실렸다.", "opts": [["was", "(원형 be: ~이다)"], ["were", "(원형 be: ~이다)"]], "ans": 1, "why": ["studio(단수)에 낚였어요. 핵심 주어는 photographs(복수)예요.", "핵심 주어 photographs가 복수라서 were가 맞아요."]}, {"en": "The man living next to the twin sisters ___ a famous pianist.", "ko": "쌍둥이 자매 옆에 사는 남자는 유명한 피아니스트이다.", "opts": [["is", "(원형 be: ~이다)"], ["are", "(원형 be: ~이다)"]], "ans": 0, "why": ["핵심 주어 man이 단수라서 is가 맞아요.", "sisters(복수)에 낚였어요. 수식어구 안의 말이에요."]}, {"en": "Watching old movies with my brothers ___ me happy.", "ko": "내 형제들과 함께 옛날 영화를 보는 것은 나를 행복하게 한다.", "opts": [["make", "(원형 make: ~하게 만들다)"], ["makes", "(원형 make: ~하게 만들다)"]], "ans": 1, "why": ["brothers(복수)에 낚였어요. ‘보는 것’ 한 가지 일이라 단수예요.", "동명사구는 단수라서 동사에 -s가 붙은 makes가 맞아요."]}, {"en": "Whether the plans will change ___ not important.", "ko": "계획이 바뀌는지 여부는 중요하지 않다.", "opts": [["is", "(원형 be: ~이다)"], ["are", "(원형 be: ~이다)"]], "ans": 0, "why": ["whether절 전체가 한 덩어리라 단수 is가 맞아요.", "plans(복수)에 낚였어요. 명사절 안의 말은 무시해요."]}, {"en": "The young in this country ___ more chances.", "ko": "이 나라의 젊은이들은 더 많은 기회를 원한다.", "opts": [["want", "(원형 want: 원하다)"], ["wants", "(원형 want: 원하다)"]], "ans": 0, "why": ["the young = 젊은이들(복수)이라 원형 want가 맞아요.", "the young은 복수라서 -s가 붙은 wants는 틀려요. country(단수)에 낚이지 마세요."]}, {"en": "The progress made by the students ___ remarkable.", "ko": "학생들이 이룬 진전은 놀랍다.", "opts": [["is", "(원형 be: ~이다)"], ["are", "(원형 be: ~이다)"]], "ans": 0, "why": ["progress는 셀 수 없는 명사라 단수 is가 맞아요.", "students(복수)에 낚였어요. 핵심 주어는 progress예요."]}, {"en": "Neither the manager nor the employees ___ aware of the problem.", "ko": "관리자도 직원들도 그 문제를 알지 못했다.", "opts": [["was", "(원형 be: ~이다)"], ["were", "(원형 be: ~이다)"]], "ans": 1, "why": ["가까운 B(the employees)가 복수라서 was는 틀려요.", "neither A nor B는 가까운 B에 맞춰요. B가 복수라 were가 맞아요."]}, {"en": "Not only the players but also the coach ___ nervous before the game.", "ko": "선수들뿐만 아니라 코치도 경기 전에 긴장했다.", "opts": [["was", "(원형 be: ~이다)"], ["were", "(원형 be: ~이다)"]], "ans": 0, "why": ["B(the coach)가 단수라서 was가 맞아요.", "players(복수)에 낚였어요. not only A but also B는 B에 맞춰요."]}, {"en": "Each of the proposals ___ its own risks.", "ko": "각 제안에는 저마다의 위험이 있다.", "opts": [["has", "(원형 have: 가지다)"], ["have", "(원형 have: 가지다)"]], "ans": 0, "why": ["주어 Each가 단수라서 has가 맞아요.", "proposals(복수)에 낚였어요. 주어는 Each예요."]}, {"en": "A number of experiments ___ conducted last year.", "ko": "작년에 많은 실험이 실시되었다.", "opts": [["was", "(원형 be: ~이다)"], ["were", "(원형 be: ~이다)"]], "ans": 1, "why": ["a number of는 ‘많은’이라 복수예요. was는 단수라 틀려요.", "a number of + 복수 명사는 복수 취급이라 were가 맞아요."]}]}}}}, "list": [["01", "수일치"], ["02", "부분표현"], ["03", "관계절 동사"], ["04", "과거 vs 현재완료"], ["05", "능동 vs 수동"], ["06", "준동사의 수동태"], ["07", "목적격보어"], ["08", "목적격보어 능동/수동"], ["09", "분사 수식"], ["10", "감정분사"], ["11", "분사구문"], ["12", "정동사 vs 준동사"], ["13", "대명사"], ["14", "재귀대명사"], ["15", "형용사·부사"], ["16", "수량형용사"], ["17", "비교표현"], ["18", "대동사"], ["19", "부정대명사"], ["20", "관계대명사"], ["21", "what · that"], ["22", "관계사 뒤의 절"], ["23", "전치사 vs 접속사"], ["24", "도치구문"], ["25", "간접의문문"], ["26", "직설법 vs 가정법 과거"], ["27", "가정법 과거 vs 과거완료"], ["28", "병렬구조"], ["29", "동명사 vs to부정사"], ["30", "to부정사 vs 전치사 to"], ["31", "so·such · 구동사 어순"]]};
 const $=s=>document.querySelector(s);
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const qs=new URLSearchParams(location.search);
-let level=(qs.get('l')==='adv')?'adv':(qs.get('l')==='basic'?'basic':LS.get('level','basic'));
-let unit=null,pages=[],idx=0,answers={};
-function setLevel(l){level=l;LS.set('level',l)}
+let unit=null,cards=[],answers={},shown=0,cur=0;
 function home(){
-  unit=null;$('#ft').style.display='none';$('#home').style.display='none';$('#ttl').textContent='고등 어법 개념';$('#pb').style.width='0';
+  unit=null;$('#track').style.display='none';$('#dots').style.display='none';$('#list').style.display='block';
+  $('#home').style.display='none';$('#ttl').textContent='고등 어법 개념';$('#cnt').textContent='';$('#pb').style.width='0';
   const st=LS.get('done',{});
-  let h='<div class="toggle"><button data-l="basic" class="'+(level==='basic'?'on':'')+'">기본</button><button data-l="adv" class="'+(level==='adv'?'on':'')+'">심화</button></div><ul class="ul">';
-  DATA.list.forEach(([id,name])=>{
-    const on=!!DATA.units[id],d=st[id+level];
-    h+='<li class="'+(on?'':'off')+(d?' done':'')+'" '+(on?'data-u="'+id+'"':'')+'><span class="n">'+id+'</span><span>'+name+'</span><span class="s">'+(on?(d?'완료':(LS.get('p_'+id+level,0)>0?'이어서':'')):'준비 중')+'</span></li>';});
-  $('#main').innerHTML=h+'</ul>';
-  $('#main').querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{setLevel(b.dataset.l);home()});
-  $('#main').querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>openUnit(b.dataset.u));
+  let h='<ul class="ul">';
+  DATA.list.forEach(([id,name])=>{const on=!!DATA.units[id],d=st[id];
+    h+='<li class="'+(on?'':'off')+(d?' done':'')+'" '+(on?'data-u="'+id+'"':'')+'><span class="n">'+id+'</span><span>'+name+'</span><span class="s">'+(on?(d?'완료':(LS.get('p_'+id,0)>0?'이어서':'')):'준비 중')+'</span></li>';});
+  $('#list').innerHTML=h+'</ul>';
+  $('#list').querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>openUnit(b.dataset.u));
   history.replaceState(null,'',location.pathname);
 }
-function pointCard(p){
-  let h='<div class="card"><h2><span class="tag">POINT '+p.n+'</span>'+p.title+'</h2><div>'+p.rule+'</div>';
-  if(p.html)h+=p.html;
-  p.ex.forEach(e=>{h+='<div class="ex"><div class="en">'+e.en+'</div><div class="ko">'+e.ko+'</div><div class="vn">'+e.vn+'</div>'+(e.trap?'<div class="trap"><b>함정</b> '+e.trap+'</div>':'')+'</div>'});
-  if(p.html2)h+=p.html2;
-  return h+'</div>';
+function pointCards(p,adv){
+  const t='<span class="tag'+(adv?' adv':'')+'">'+(adv?'심화 ':'')+'POINT '+p.n+'</span>';
+  let a='<div class="card"><h2>'+t+p.title+'</h2><div>'+p.rule+'</div>'+(p.html||'')+'</div>';
+  let b='<div class="card"><h2>'+t+'예문</h2>';
+  p.ex.forEach(e=>{b+='<div class="ex"><div class="en">'+e.en+'</div><div class="ko">'+e.ko+'</div><div class="vn">'+e.vn+'</div>'+(e.trap?'<div class="trap"><b>함정</b> '+e.trap+'</div>':'')+'</div>'});
+  b+=(p.html2||'')+'</div>';
+  if(!(p.ex.length>=4||(p.html&&p.ex.length>=2))){
+    let m='<div class="card"><h2>'+t+p.title+'</h2><div>'+p.rule+'</div>'+(p.html||'');
+    p.ex.forEach(e=>{m+='<div class="ex"><div class="en">'+e.en+'</div><div class="ko">'+e.ko+'</div><div class="vn">'+e.vn+'</div>'+(e.trap?'<div class="trap"><b>함정</b> '+e.trap+'</div>':'')+'</div>'});
+    return [{h:m+(p.html2||'')+'</div>'}];}
+  return [{h:a},{h:b}];
 }
-function build(u,l){
-  const L=u.levels[l],P=[];
-  P.push('<div class="card key"><h2>'+u.id+' '+u.title+' <span class="small">'+(l==='basic'?'기본':'심화')+'</span></h2><div><b>핵심</b> '+L.key+'</div></div>'+
-    '<div class="card"><h2>풀이 순서</h2><div class="steps">'+L.flow.map((f,i)=>'<div><b class="c">'+(i+1)+'</b><div><b>'+f[0]+'</b><br><span class="small">'+f[1]+'</span></div></div>').join('')+'</div></div>'+
-    (L.intro?'<div class="card"><h2>동사 모양 한눈에</h2>'+L.intro+'</div>':'')+
-    (L.recap?'<div class="card"><h2>기본 복습</h2>'+L.recap+'</div>':''));
-  L.points.forEach(p=>P.push(pointCard(p)));
-  P.push('<div class="card"><h2>한눈에 정리</h2><table><tr><th>POINT</th><th>주어</th><th>동사</th></tr>'+L.summary.map(s=>'<tr><td>'+s[0]+'</td><td>'+s[1]+'<div class="e small">'+s[3]+'</div><div class="small">'+s[4]+'</div></td><td><b>'+s[2]+'</b></td></tr>').join('')+'</table></div>'+
-    '<div class="card"><h2>자주 틀리는 함정 TOP 3</h2>'+L.top3.map((t,i)=>'<p><span class="tag">'+(i+1)+'</span>'+t+'</p>').join('')+'</div>');
-  L.quiz.forEach((q,i)=>P.push({q:q,i:i}));
-  P.push({result:1});
-  return P;
+function sumCard(L,title){
+  return {h:'<div class="card"><h2>'+title+'</h2><table><tr><th>POINT</th><th>주어</th><th>동사</th></tr>'+L.summary.map(s=>'<tr><td>'+s[0]+'</td><td>'+s[1]+'<div class="e small">'+s[3]+'</div><div class="small">'+s[4]+'</div></td><td><b>'+s[2]+'</b></td></tr>').join('')+'</table></div>'+
+   '<div class="card"><h2>자주 틀리는 함정 TOP 3</h2>'+L.top3.map((t,i)=>'<p><span class="tag">'+(i+1)+'</span>'+t+'</p>').join('')+'</div>'};
 }
-function openUnit(id,resume){
-  unit=DATA.units[id];pages=build(unit,level);
-  answers=LS.get('a_'+id+level,{});
-  idx=Math.min(LS.get('p_'+id+level,0),pages.length-1);
-  if(!resume&&idx>=pages.length-1)idx=0;
-  $('#home').style.display='';$('#ft').style.display='flex';
-  $('#ttl').textContent=id+' '+unit.title+' · '+(level==='basic'?'기본':'심화');
-  history.replaceState(null,'','?u='+id+'&l='+level);
-  show();
+function build(u){
+  const B=u.levels.basic,A=u.levels.adv,C=[];
+  C.push({h:'<div class="card cover"><div class="no">'+u.id+'</div><h1>'+u.title+'</h1><div class="small">'+u.sub+'</div></div><div class="card key"><h2>핵심</h2><div>'+B.key+'</div></div><div class="hint">옆으로 밀어서 넘기세요 <b>&rarr;</b></div>'});
+  C.push({h:'<div class="card"><h2>풀이 순서</h2><div class="steps">'+B.flow.map((f,i)=>'<div><b class="c">'+(i+1)+'</b><div><b>'+f[0]+'</b><br><span class="small">'+f[1]+'</span></div></div>').join('')+'</div></div><div class="card"><h2>동사 모양 한눈에</h2>'+B.intro+'</div>'});
+  B.points.forEach(p=>pointCards(p,false).forEach(c=>C.push(c)));
+  C.push(sumCard(B,'기본 한눈에 정리'));
+  C.push({h:'<div class="card key"><h2><span class="tag adv">심화</span>여기서부터 심화</h2><div>'+A.key+'</div></div><div class="card"><h2>기본 복습</h2>'+A.recap+'</div>'});
+  A.points.forEach(p=>pointCards(p,true).forEach(c=>C.push(c)));
+  C.push(sumCard(A,'심화 한눈에 정리'));
+  B.quiz.forEach((q,i)=>C.push({q:q,id:'b'+i,lab:'기본 Check Up '+(i+1)+' / '+B.quiz.length}));
+  A.quiz.forEach((q,i)=>C.push({q:q,id:'a'+i,lab:'심화 Check Up '+(i+1)+' / '+A.quiz.length,adv:1}));
+  C.push({result:1});
+  return C;
 }
-function show(){
-  const pg=pages[idx],id=unit.id;
-  LS.set('p_'+id+level,idx);
-  $('#pb').style.width=((idx+1)/pages.length*100)+'%';
-  $('#prev').style.visibility=idx?'visible':'hidden';
-  const nx=$('#next');nx.disabled=false;nx.textContent='다음';
-  let h;
-  if(typeof pg==='string')h=pg;
-  else if(pg.q){
-    const q=pg.q,a=answers[pg.i],done=a!=null;
+function slideHTML(c){
+  if(c.h)return c.h;
+  if(c.q){
+    const q=c.q,a=answers[c.id],done=a!=null;
     const sen=q.en.replace('___','<span class="blank">'+(done?q.opts[a][0]:'&nbsp;&nbsp;&nbsp;')+'</span>');
-    h='<div class="card q '+(done?'done':'')+'"><div class="small"><span class="tag">Check Up</span>'+(pg.i+1)+' / '+pages.filter(p=>p.q).length+'</div><div class="en">'+sen+'</div><div class="ko2">'+q.ko+'</div>';
-    q.opts.forEach((o,k)=>{
-      let c='';if(done){if(k===q.ans)c='ok';else if(k===a)c='no'}
-      h+='<button class="opt '+c+'" data-k="'+k+'"><span class="bd">'+(c==='ok'?'정답':'내가 고름')+'</span><span class="w en">'+o[0]+'</span><span class="g">'+o[1]+'</span><div class="r">'+q.why[k]+'</div></button>';});
-    h+='</div>';
-    if(!done){nx.disabled=true}
-    if(idx===pages.length-2&&done)nx.textContent='결과 보기';
-  }else{
-    const qs_=pages.filter(p=>p.q);let sc=0,wr='';
-    qs_.forEach(p=>{if(answers[p.i]===p.q.ans)sc++;else wr+='<div class="wr"><div class="en">'+p.q.en.replace('___','<b>'+p.q.opts[p.q.ans][0]+'</b>')+'</div><div class="small">'+p.q.ko+'</div></div>'});
-    h='<div class="card"><h2>결과</h2><div class="score">'+sc+' / '+qs_.length+'</div>'+(wr?'<h2>틀린 문제</h2>'+wr:'<p style="text-align:center">모두 맞혔어요.</p>')+
-      '<div class="toggle"><button id="again">다시 풀기</button><button id="tolist">목록으로</button></div></div>';
-    const d=LS.get('done',{});d[id+level]=1;LS.set('done',d);
-    nx.textContent='목록으로';
+    let h='<div class="card q '+(done?'done':'')+'"><div class="small"><span class="tag'+(c.adv?' adv':'')+'">Check Up</span>'+c.lab+'</div><div class="en">'+sen+'</div><div class="ko2">'+q.ko+'</div>';
+    q.opts.forEach((o,k)=>{let cl='';if(done){if(k===q.ans)cl='ok';else if(k===a)cl='no'}
+      h+='<button class="opt '+cl+'" data-k="'+k+'"><span class="bd">'+(cl==='ok'?'정답':'내가 고름')+'</span><span class="w en">'+o[0]+'</span><span class="g">'+o[1]+'</span><div class="r">'+q.why[k]+'</div></button>'});
+    return h+'<div class="next">옆으로 밀어서 다음 <b>&rarr;</b></div></div>';
   }
-  $('#main').innerHTML=h;window.scrollTo(0,0);
-  $('#main').querySelectorAll('.opt').forEach(b=>b.onclick=()=>{answers[pg.i]=+b.dataset.k;LS.set('a_'+id+level,answers);show();window.scrollTo(0,0)});
-  const ag=$('#again');if(ag){ag.onclick=()=>{answers={};LS.set('a_'+id+level,{});idx=pages.findIndex(p=>p.q);show()};$('#tolist').onclick=home}
+  const grp=(p)=>{const L=cards.filter(x=>x.q&&x.id[0]===p);let s=0,w='';L.forEach(x=>{if(answers[x.id]===x.q.ans)s++;else w+='<div class="wr"><div class="en">'+x.q.en.replace('___','<b>'+x.q.opts[x.q.ans][0]+'</b>')+'</div><div class="small">'+x.q.ko+'</div></div>'});return [s,L.length,w]};
+  const b=grp('b'),a=grp('a');
+  return '<div class="card"><h2>결과</h2><div class="small">기본</div><div class="score">'+b[0]+' / '+b[1]+'</div><div class="small">심화</div><div class="score">'+a[0]+' / '+a[1]+'</div>'+((b[2]+a[2])?'<h2>틀린 문제</h2>'+b[2]+a[2]:'<p style="text-align:center">모두 맞혔어요.</p>')+'<div class="btns"><button id="again">다시 풀기</button><button id="tolist">목록으로</button></div></div>';
 }
-$('#next').onclick=()=>{if(idx<pages.length-1){idx++;show()}else home()};
-$('#prev').onclick=()=>{if(idx>0){idx--;show()}};
+function limit(){ // 마지막으로 보여줄 카드 index: 처음 안 푼 문제 카드까지
+  for(let i=0;i<cards.length;i++){if(cards[i].q&&answers[cards[i].id]==null)return i}
+  return cards.length-1;
+}
+function mk(i){const d=document.createElement('div');d.className='slide';d.dataset.i=i;d.innerHTML=slideHTML(cards[i]);return d}
+function bind(d){
+  const c=cards[+d.dataset.i];
+  d.querySelectorAll('.opt').forEach(b=>b.onclick=()=>pick(c,d,+b.dataset.k));
+  const ag=d.querySelector('#again');if(ag){ag.onclick=()=>{answers={};LS.set('a_'+unit.id,{});LS.set('done',Object.assign(LS.get('done',{}),{[unit.id]:0}));render(cards.findIndex(x=>x.q))};d.querySelector('#tolist').onclick=home}
+}
+function pick(c,d,k){
+  answers[c.id]=k;LS.set('a_'+unit.id,answers);
+  const t=$('#track'),i=+d.dataset.i;
+  d.innerHTML=slideHTML(c);bind(d);
+  const lim=limit();
+  while(shown<=lim){const s=mk(shown);t.appendChild(s);bind(s);shown++}
+  if(cards[i+1]&&cards[i+1].result){const r=t.querySelector('[data-i="'+(i+1)+'"]');if(r){r.innerHTML=slideHTML(cards[i+1]);bind(r)}
+    const dn=LS.get('done',{});dn[unit.id]=1;LS.set('done',dn)}
+  upd();
+}
+function upd(){
+  const n=cards.length;$('#cnt').textContent=(cur+1)+' / '+n;$('#pb').style.width=((cur+1)/n*100)+'%';
+  LS.set('p_'+unit.id,cur);
+}
+function render(goto){
+  const t=$('#track');t.innerHTML='';shown=0;
+  const lim=limit();
+  while(shown<=lim){const s=mk(shown);t.appendChild(s);bind(s);shown++}
+  // 결과 카드가 이미 열려 있는 경우 최신화
+  const rs=cards.findIndex(x=>x.result);if(rs>=0&&rs<shown){const r=t.querySelector('[data-i="'+rs+'"]');r.innerHTML=slideHTML(cards[rs]);bind(r)}
+  requestAnimationFrame(()=>{const g=Math.max(0,Math.min(goto==null?0:goto,shown-1));t.scrollTo({left:g*t.clientWidth,behavior:'auto'});cur=g;upd()});
+}
+function go(d){const t=$('#track'),n=cur+d;if(n<0||n>=shown)return;t.scrollTo({left:n*t.clientWidth,behavior:'smooth'})}
+function openUnit(id){
+  unit=DATA.units[id];cards=build(unit);answers=LS.get('a_'+id,{});
+  $('#list').style.display='none';$('#track').style.display='block';$('#dots').style.display='block';
+  $('#home').style.display='';$('#ttl').textContent=id+' '+unit.title;
+  history.replaceState(null,'','?u='+id);
+  render(Math.min(LS.get('p_'+id,0),limit()));
+}
+$('#track').addEventListener('scroll',()=>{const t=$('#track');const i=Math.round(t.scrollLeft/t.clientWidth);if(i!==cur&&unit){cur=i;upd()}},{passive:true});
+$('#track').addEventListener('click',e=>{
+  if(e.target.closest('button,.opt,table,a'))return;
+  const r=$('#track').getBoundingClientRect(),x=e.clientX-r.left;
+  if(x<r.width*.15)go(-1);else if(x>r.width*.85)go(1);
+});
+document.addEventListener('keydown',e=>{if(!unit)return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
 $('#home').onclick=home;
-const u0=qs.get('u');
-if(u0&&DATA.units[u0])openUnit(u0,true);else home();
+const u0=new URLSearchParams(location.search).get('u');
+if(u0&&DATA.units[u0])openUnit(u0);else home();
 </script></body></html>
