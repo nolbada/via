@@ -107,9 +107,20 @@ EXTRA='''
 '''
 JS='''
 (function(){
-var M=__META__,S=__SETS__,G="__G__",K="eobeop-gichul-app-g"+G,ST={a:{},g:{}};
+var M=__META__,S=__SETS__,G="__G__",K="eobeop-gichul-app-g"+G,ST={a:{},g:{},t:{}};
 try{ST=JSON.parse(localStorage.getItem(K)||"null")||ST}catch(e){}
-function save(){try{localStorage.setItem(K,JSON.stringify(ST))}catch(e){}}
+if(!ST.t)ST.t={};
+function save(k){try{localStorage.setItem(K,JSON.stringify(ST))}catch(e){}if(k>=0&&k!=null){ST.t[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(ST))}catch(e){}push(k)}}
+var RID="",QUE={},BUSY=0;
+function who(){try{var u=window.__egUser;var m=/^n([0-9a-f]+)@vita[.]local$/.exec(u&&u.email||"");if(!m)return "";var h=m[1],b=[];for(var i=0;i<h.length;i+=2)b.push(parseInt(h.substr(i,2),16));return new TextDecoder().decode(new Uint8Array(b)).split(" ").join("").toLowerCase()}catch(e){return ""}}
+function pack(k){var a={};S[k].idx.forEach(function(i){if(ST.a[M[i].n])a[M[i].n]=ST.a[M[i].n]});return {a:a,g:ST.g[k]?1:0}}
+function push(k){if(!RID)return;QUE[k]=1;if(BUSY)return;BUSY=1;var d={};Object.keys(QUE).forEach(function(q){d["eg"+G+".s"+q]={v:pack(+q),t:ST.t[q]||Date.now()}});QUE={};EGFS.write(RID,d).then(function(ok){BUSY=0;if(!ok){Object.keys(d).forEach(function(x){QUE[x.split(".s")[1]]=1})}if(Object.keys(QUE).length)setTimeout(function(){BUSY=0;var q=Object.keys(QUE)[0];push(+q)},ok?0:8000)})}
+function pull(){var n=who();if(!n)return;RID="VIA|"+n;EGFS.read(RID).then(function(r){if(!r)return;var ch=0;
+ for(var k=0;k<S.length;k++){var e=r["eg"+G+".s"+k];if(e&&e.t>(ST.t[k]||0)){S[k].idx.forEach(function(i){delete ST.a[M[i].n]});for(var q in e.v.a)ST.a[q]=e.v.a[q];if(e.v.g)ST.g[k]=1;else delete ST.g[k];ST.t[k]=e.t;ch=1}
+  else if(ST.t[k]&&(!e||ST.t[k]>e.t)){QUE[k]=1}}
+ if(ch){try{localStorage.setItem(K,JSON.stringify(ST))}catch(e){}route()}
+ var ks=Object.keys(QUE);if(ks.length){var q=ks[0];delete QUE[q];push(+q);ks.slice(1).forEach(function(x){QUE[x]=1})}})}
+function boot(){if(!window.__egUser){import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js").then(function(F){return import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js").then(function(A){var au=A.getAuth(F.getApp());return au.authStateReady?au.authStateReady().then(function(){return au.currentUser}):au.currentUser})}).then(function(u){window.__egUser=u;pull()}).catch(function(){})}else pull()}
 var $=function(i){return document.getElementById(i)},CN="①②③④⑤";
 function idxOf(n){for(var i=0;i<M.length;i++)if(M[i].n===n)return i;return -1}
 function setOf(n){for(var k=0;k<S.length;k++)if(S[k].idx.indexOf(idxOf(n))>=0)return k;return -1}
@@ -153,9 +164,9 @@ function item(n){var i=idxOf(n),k=setOf(n);if(i<0||k<0)return home();if(!ST.g[k]
 function route(){var h=location.hash||"";if(/^#s\\d+$/.test(h)){var k=+h.slice(2);if(S[k])return setv(k)}else if(/^#p\\d+$/.test(h))return item(+h.slice(2));home()}
 document.addEventListener("click",function(ev){var t=ev.target,x;
  if(!t.closest)return;
- if(x=t.closest(".nb a")){var n=+x.getAttribute("data-n");ST.a[n]=+x.getAttribute("data-c");save();var k=setOf(n);setv(k);return}
- if(x=t.closest("[data-go]")){var k2=+x.getAttribute("data-go");ST.g[k2]=1;save();setv(k2);return}
- if(x=t.closest("[data-re]")){var k3=+x.getAttribute("data-re");S[k3].idx.forEach(function(i){delete ST.a[M[i].n]});delete ST.g[k3];save();setv(k3);return}
+ if(x=t.closest(".nb a")){var n=+x.getAttribute("data-n");ST.a[n]=+x.getAttribute("data-c");save(setOf(n));var k=setOf(n);setv(k);return}
+ if(x=t.closest("[data-go]")){var k2=+x.getAttribute("data-go");ST.g[k2]=1;save(k2);setv(k2);return}
+ if(x=t.closest("[data-re]")){var k3=+x.getAttribute("data-re");S[k3].idx.forEach(function(i){delete ST.a[M[i].n]});delete ST.g[k3];save(k3);setv(k3);return}
  if(x=t.closest(".rr")){location.hash="#p"+x.getAttribute("data-p");return}
  var c=t.closest(".op,.tp.ul,.tg");if(!c)return;var sec=c.closest("section.it");
  if(c.classList.contains("tg")){var d=c.getAttribute("data-t"),el=sec.querySelector(d==="tr"?".ptr":".full");el.hidden=!el.hidden;c.textContent=d==="tr"?(el.hidden?"해석 보기":"해석 닫기"):(el.hidden?"전체 해설 보기":"해설 닫기");return}
@@ -165,13 +176,14 @@ document.addEventListener("click",function(ev){var t=ev.target,x;
  else{var kk=c.getAttribute("data-g"),cw=sec.querySelector('.cdw[data-k="'+kk+'"]'),on2=c.classList.contains("ok")||c.classList.contains("bad");
   c.classList.remove("ok","bad");if(on2){cw.hidden=true}else{c.classList.add(c.getAttribute("data-w")==="1"?"ok":"bad");cw.hidden=false}}
 });
-window.addEventListener("hashchange",route);route()
+window.addEventListener("hashchange",route);route();boot()
 })();
 '''
+LIB=open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'egfs','egfs.js'),encoding='utf8').read()
 JS=JS.replace('__META__',json.dumps(META,ensure_ascii=False)).replace('__SETS__',json.dumps(sets)).replace('__G__',G)
 page=f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><style>{css_all}{EXTRA}</style></head><body>
 <div id="bar"><div class="tt"></div><div class="bt"><a class="b1" href="#">세트로</a><a class="b2 pv" href="#">‹ 이전</a><a class="b3 nx" href="#">다음 ›</a></div></div>
 <div class="w"><div id="home" class="home"><h1>{title}</h1><div class="sub">종이로 푼 답을 입력하면 채점하고 해설을 보여 줘요</div><div id="hl"></div></div><div id="setv"></div>{secs_html}</div>
-<script>{JS}</script></body></html>'''
+<script>{LIB}</script><script>{JS}</script></body></html>'''
 open(out,'w',encoding='utf8').write(page)
 print(out,len(items),len(sets),len(page))
