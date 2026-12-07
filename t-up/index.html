@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko" translate="no"><head><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>회차 올리기</title>
+<style>
+body{margin:0;background:#f4f5fa;font-family:'Noto Sans KR',system-ui,sans-serif;color:#1f2433}
+#w{max-width:560px;margin:0 auto;padding:22px 16px 80px}
+h1{font-size:20px;margin:6px 0 14px}
+.box{background:#fff;border:1px solid #e1e4ee;border-radius:14px;padding:14px 16px;margin-bottom:12px;font-size:15px;line-height:1.7}
+button{width:100%;padding:15px;margin-top:10px;border:0;border-radius:12px;background:#3b4cca;color:#fff;font-size:16px;font-weight:700;font-family:inherit}
+button.s{background:#fff;color:#3b4cca;border:1px solid #3b4cca}
+button[disabled]{background:#c9cde0;color:#fff;border-color:#c9cde0}
+#log{white-space:pre-wrap;font-size:14px;line-height:1.7}
+.ok{color:#1f7a45}.er{color:#c4264a;font-weight:700}
+</style></head><body><div id="w">
+<h1>회차 올리기</h1>
+<div class="box" id="st">확인 중</div>
+<div class="box">파일 선택 (chunk0~, key.json, plan.json)<br><input type="file" id="fi" multiple></div>
+<button id="chk" class="s" disabled>검사만 하기</button>
+<button id="go" disabled>올리기</button>
+<div class="box" id="log" style="margin-top:12px"></div>
+</div>
+<script type="module">
+var F=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
+var A=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
+var S=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js");
+var APP;try{APP=F.getApp()}catch(e){APP=F.initializeApp({apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.github.io",projectId:"h-roadmap",appId:"1:575520405083:web:b9f40b64cb0ae3d1a9317e"})}
+var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}catch(e){}
+await au.authStateReady();
+var db=S.getFirestore(APP);
+var $=function(i){return document.getElementById(i)};
+var LOG=$('log');function lg(t,c){var d=document.createElement('div');if(c)d.className=c;d.textContent=t;LOG.appendChild(d)}
+var files={};
+if(!au.currentUser){$('st').innerHTML='로그인이 필요합니다. <a href="/via/t-login/">선생님 로그인</a>'}
+else{$('st').textContent='로그인 확인됨';}
+$('fi').onchange=async function(){files={};for(var f of this.files){files[f.name]=await f.text()}
+ var n=Object.keys(files).sort();LOG.innerHTML='';lg('선택한 파일 '+n.length+'개: '+n.join(', '));
+ $('chk').disabled=!au.currentUser||!n.length;$('go').disabled=true}
+function rd(id){return S.getDoc(S.doc(db,'bk',id)).then(function(s){return s.exists()?s.data().j:null})}
+function wr(id,j){return S.setDoc(S.doc(db,'bk',id),{j:j},{merge:true})}
+async function prep(){
+ var P=JSON.parse(files['plan.json']||'null');if(!P||!P.c||!P.n||!P.g||!P.r||!P.name)throw '계획 파일(plan.json)이 맞지 않습니다';
+ var K=JSON.parse(files['key.json']||'null');
+ if(!K||K.ans.length!==45||K.pts.length!==45||K.pts.reduce(function(a,b){return a+b},0)!==100||K.name!==P.name)throw '정답 키가 맞지 않습니다';
+ if(K.ans.some(function(x){return !(x>=1&&x<=5)}))throw '정답 번호가 1~5가 아닌 곳이 있습니다';
+ var ch=[];for(var i=0;i<P.n;i++){var t=files['chunk'+i+'.txt'];if(!t)throw 'chunk'+i+'.txt 가 없습니다';ch.push(t)}
+ if(ch[0].split('/*@WN*/').length!==2)throw '연결 자리표시가 chunk0에 하나여야 합니다';
+ lg('1) 단어장 연결 코드를 가져오는 중');
+ var src='';for(var i=0;i<4;i++){var p=await rd('dv-h__p_'+i);if(!p)throw '연결 코드 원본을 읽지 못했습니다';src+=p}
+ var a=src.indexOf('/* 통합 오답노트 연결 스크립트'),b=src.indexOf('})(window);',a);
+ if(a<0||b<0)throw '연결 코드를 찾지 못했습니다';
+ var mod=src.slice(a,b+11);
+ if(mod.indexOf('W.WN=')<0||mod.indexOf('add:function')<0||mod.length>20000)throw '연결 코드 모양이 다릅니다';
+ mod+="\ntry{if(window.WN&&!window.WN.tap)window.WN.tap=function(i){return window.WN.add((i||[]).map(function(x){x.ask=false;return x}))}}catch(e){}";
+ ch[0]=ch[0].replace('/*@WN*/',function(){return mod});
+ ch.forEach(function(c,i){if(new TextEncoder().encode(c).length>900000)throw 'chunk'+i+' 가 너무 큽니다'});
+ lg('연결 코드 포함 완료 ('+mod.length+'자)','ok');
+ lg('2) 허브 현재 상태 확인');
+ var hub=await rd('app-mogo-real__0');if(!hub)throw '허브를 읽지 못했습니다';
+ var old="{c:'"+P.c+"',g:"+P.g+",r:"+P.r+",p:1}";
+ if(hub.split(old).length!==2)throw '허브 목록에서 '+old+' 를 하나 찾지 못했습니다(이미 올렸을 수 있음)';
+ var op=await rd('mogo-open');var OPEN=op?JSON.parse(op):[];
+ lg('허브 목록 항목 확인: '+P.name+' (고'+P.g+' '+P.r+'회)','ok');
+ return {P:P,K:K,ch:ch,hub:hub,old:old,OPEN:OPEN}
+}
+$('chk').onclick=async function(){this.disabled=true;LOG.innerHTML='';try{var X=await prep();lg('검사 통과. 올려도 됩니다.','ok');$('go').disabled=false;window.__X=X}catch(e){lg(String(e&&e.message||e),'er')}this.disabled=false};
+$('go').onclick=async function(){this.disabled=true;$('chk').disabled=true;var X=window.__X;if(!X){lg('먼저 검사를 하세요','er');return}
+ try{var P=X.P,K=X.K;
+  var tag=new Date(Date.now()+324e5).toISOString().slice(2,10).replace(/-/g,'')+'_'+Date.now().toString(36);
+  lg('3) 허브 백업 저장');await wr('app-mogo-real__bak'+tag+'_0',X.hub);
+  var bk=await rd('app-mogo-real__bak'+tag+'_0');if(bk!==X.hub)throw '백업이 원본과 다릅니다';lg('백업 완료: app-mogo-real__bak'+tag+'_0','ok');
+  lg('4) 해설서 저장');
+  for(var i=0;i<P.n;i++){await wr('mgr-'+P.c+'__'+i,X.ch[i]);var b2=await rd('mgr-'+P.c+'__'+i);if(b2!==X.ch[i])throw 'mgr-'+P.c+'__'+i+' 저장 확인 실패';lg('  조각 '+(i+1)+'/'+P.n+' 저장 확인','ok')}
+  lg('5) 정답 키 저장');
+  var r=new Uint8Array(6);crypto.getRandomValues(r);var kd='mgk-'+Array.from(r,function(x){return x.toString(36).padStart(2,'0')}).join('').slice(0,12);
+  var kj=JSON.stringify(K);await wr(kd,kj);if((await rd(kd))!==kj)throw '키 저장 확인 실패';lg('  키 저장 확인','ok');
+  lg('6) 허브 목록 수정');
+  var cur=await rd('app-mogo-real__0');if(cur!==X.hub)throw '허브가 그 사이 바뀌었습니다. 다시 검사해 주세요';
+  var nw="{c:'"+P.c+"',kd:'"+kd+"',cd:'mgr-"+P.c+"',n:"+P.n+",g:"+P.g+",r:"+P.r+",p:1}";
+  var nh=cur.replace(X.old,function(){return nw});await wr('app-mogo-real__0',nh);
+  if((await rd('app-mogo-real__0'))!==nh)throw '허브 수정 확인 실패';lg('  허브 목록에 등록','ok');
+  lg('7) 열기');var OP=(JSON.parse(await rd('mogo-open')||'[]'));if(OP.indexOf(P.c)<0)OP.push(P.c);
+  await wr('mogo-open',JSON.stringify(OP));lg('  '+P.name+' 열림','ok');
+  lg('끝났습니다. 허브: /via/mogo/real/ (선생님 모드 ?t=1)','ok');
+ }catch(e){lg('중단: '+String(e&&e.message||e),'er');lg('허브 목록은 6)단계 전에는 바뀌지 않습니다.')}
+};
+</script></body></html>
