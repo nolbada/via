@@ -55,7 +55,7 @@ async function prep(){
  ch.forEach(function(c,i){if(new TextEncoder().encode(c).length>900000)throw 'chunk'+i+' 가 너무 큽니다'});
  lg('연결 코드 포함 완료 ('+mod.length+'자)','ok');
  lg('2) 허브 현재 상태 확인');
- var hub=await rd('app-mogo-real__0');if(!hub)throw '허브를 읽지 못했습니다';
+ var hub=await rd(('app-mogo-real__g'+P.g+'__0'));if(!hub)throw '허브를 읽지 못했습니다';
  var old="{c:'"+P.c+"',g:"+P.g+",r:"+P.r+",p:1}";
  if(hub.split(old).length!==2)throw '허브 목록에서 '+old+' 를 하나 찾지 못했습니다(이미 올렸을 수 있음)';
  var op=await rd('mogo-open');var OPEN=op?JSON.parse(op):[];
@@ -66,21 +66,21 @@ $('chk').onclick=async function(){this.disabled=true;LOG.innerHTML='';try{var X=
 $('go').onclick=async function(){this.disabled=true;$('chk').disabled=true;var X=window.__X;if(!X){lg('먼저 검사를 하세요','er');return}
  try{var P=X.P,K=X.K;
   var tag=new Date(Date.now()+324e5).toISOString().slice(2,10).replace(/-/g,'')+'_'+Date.now().toString(36);
-  lg('3) 허브 백업 저장');await wr('app-mogo-real__bak'+tag+'_0',X.hub);
-  var bk=await rd('app-mogo-real__bak'+tag+'_0');if(bk!==X.hub)throw '백업이 원본과 다릅니다';lg('백업 완료: app-mogo-real__bak'+tag+'_0','ok');
+  lg('3) 허브 백업 저장');await wr('app-mogo-real__bak'+tag+'g'+P.g+'_0',X.hub);
+  var bk=await rd('app-mogo-real__bak'+tag+'g'+P.g+'_0');if(bk!==X.hub)throw '백업이 원본과 다릅니다';lg('백업 완료: app-mogo-real__bak'+tag+'_0','ok');
   lg('4) 해설서 저장');
   for(var i=0;i<P.n;i++){await wr('mgr-'+P.c+'__'+i,X.ch[i]);var b2=await rd('mgr-'+P.c+'__'+i);if(b2!==X.ch[i])throw 'mgr-'+P.c+'__'+i+' 저장 확인 실패';lg('  조각 '+(i+1)+'/'+P.n+' 저장 확인','ok')}
   lg('5) 정답 키 저장');
   var r=new Uint8Array(6);crypto.getRandomValues(r);var kd='mgk-'+Array.from(r,function(x){return x.toString(36).padStart(2,'0')}).join('').slice(0,12);
   var kj=JSON.stringify(K);await wr(kd,kj);if((await rd(kd))!==kj)throw '키 저장 확인 실패';lg('  키 저장 확인','ok');
   lg('6) 허브 목록 수정');
-  var cur=await rd('app-mogo-real__0');if(cur!==X.hub)throw '허브가 그 사이 바뀌었습니다. 다시 검사해 주세요';
+  var cur=await rd(('app-mogo-real__g'+P.g+'__0'));if(cur!==X.hub)throw '허브가 그 사이 바뀌었습니다. 다시 검사해 주세요';
   var nw="{c:'"+P.c+"',kd:'"+kd+"',cd:'mgr-"+P.c+"',n:"+P.n+",g:"+P.g+",r:"+P.r+",p:1}";
-  var nh=cur.replace(X.old,function(){return nw});await wr('app-mogo-real__0',nh);
-  if((await rd('app-mogo-real__0'))!==nh)throw '허브 수정 확인 실패';lg('  허브 목록에 등록','ok');
+  var nh=cur.replace(X.old,function(){return nw});await wr(('app-mogo-real__g'+P.g+'__0'),nh);
+  if((await rd(('app-mogo-real__g'+P.g+'__0')))!==nh)throw '허브 수정 확인 실패';lg('  허브 목록에 등록','ok');
   lg('7) 열기');var OP=(JSON.parse(await rd('mogo-open')||'[]'));if(OP.indexOf(P.c)<0)OP.push(P.c);
   await wr('mogo-open',JSON.stringify(OP));lg('  '+P.name+' 열림','ok');
-  lg('끝났습니다. 허브: /via/mogo/real/ (선생님 모드 ?t=1)','ok');
+  lg('끝났습니다. 허브: /via/mogo/real/g'+P.g+'/ (선생님 모드 ?t=1)','ok');
  }catch(e){lg('중단: '+String(e&&e.message||e),'er');lg('허브 목록은 6)단계 전에는 바뀌지 않습니다.')}
 };
 </script></body></html>
