@@ -28,7 +28,7 @@ var parts=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(
 var html=parts.join("");
 var BTN='<a id="ej-list-btn" href="index.html" style="position:fixed;top:8px;left:8px;z-index:2147483647;background:rgba(15,118,110,.92);color:#fff;font:700 14px/1 system-ui,sans-serif;padding:9px 13px;border-radius:18px;text-decoration:none;box-shadow:0 1px 4px rgba(0,0,0,.3)">목록</a>';
 if(html.indexOf("ej-list-btn")<0&&!/>\s*목록\s*</.test(html)){if(/<body[^>]*>/i.test(html))html=html.replace(/<body[^>]*>/i,function(m){return m+BTN});else html=BTN+html;}
-document.open();document.write(html);document.close();
+document.open();document.write(html);document.close();try{if(!document.getElementById("ej-list-btn")){var d0=document.createElement("div");d0.innerHTML=BTN;document.documentElement.appendChild(d0.firstChild)}}catch(e){}
 }catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}
 })();
 </script></body></html>
