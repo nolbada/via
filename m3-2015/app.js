@@ -112,3 +112,5 @@ function renderResult(){
   if(document.getElementById('pp')){document.getElementById('pp').onclick=function(){if(rpi>0){rpi--;render();scrollTo(0,0)}};document.getElementById('pn').onclick=function(){if(rpi<ws.length-1){rpi++;render();scrollTo(0,0)}}}
 }
 render();
+
+;(function(){var s=document.createElement('script');s.src='https://nolbada.github.io/vita/sync.js';document.head.appendChild(s)})();
