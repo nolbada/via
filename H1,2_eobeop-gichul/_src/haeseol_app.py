@@ -91,6 +91,9 @@ secs_html=''.join(f'<section class="it" id="p{it["n"]}">{it["body"]}<div class="
 css_all=open('nav/g1.html',encoding='utf8').read()
 css_all=re.search(r'<style>(.*?)</style>',css_all,re.S).group(1)
 EXTRA='''
+body,button,input,summary,.ex .k,.ex .l,.st,.st .t,.st .rule,.pt,.cd .ko,.cd .rs,.cd .nt,.cd .bg,.rvb a,.qi,.ptr,.full{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif}
+.ex .k{font-size:inherit;color:#444}
+
 .home h1{font-size:22px;color:#1f2d5c;margin:16px 0 4px}.home .sub{color:#556;font-size:15px;margin-bottom:6px}
 .sets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}.sets a{padding:11px 14px;border-radius:12px;background:#fff;border:1px solid #cfd8ff;font-weight:800;color:#2b3a8c;font-size:15px;text-decoration:none;cursor:pointer}
 .sets a.done{background:#eaf7ec;border-color:#9fd6a6;color:#2e7d32}.sets a small{font-weight:700;margin-left:6px;opacity:.85}
