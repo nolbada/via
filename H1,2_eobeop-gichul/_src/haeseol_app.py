@@ -93,6 +93,7 @@ css_all=re.search(r'<style>(.*?)</style>',css_all,re.S).group(1)
 EXTRA='''
 body,button,input,summary,.ex .k,.ex .l,.st,.st .t,.st .rule,.pt,.cd .ko,.cd .rs,.cd .nt,.cd .bg,.rvb a,.qi,.ptr,.full{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif}
 .ex .k{font-size:inherit;color:#444}
+.sets a.lk{opacity:.55;background:#eceff4;border-color:#d5dae3;color:#7a8499;cursor:default}.sets a.lk small{display:block;font-size:12px;font-weight:400}
 
 .home h1{font-size:22px;color:#1f2d5c;margin:16px 0 4px}.home .sub{color:#556;font-size:15px;margin-bottom:6px}
 .sets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}.sets a{padding:11px 14px;border-radius:12px;background:#fff;border:1px solid #cfd8ff;font-weight:800;color:#2b3a8c;font-size:15px;text-decoration:none;cursor:pointer}
@@ -131,8 +132,8 @@ function rng(k){var a=S[k].idx;return "문항 "+M[a[0]].n+(a.length>1?"~"+M[a[a.
 function hideAll(){$("home").style.display="none";$("setv").style.display="none";$("bar").style.display="none";var s=document.querySelectorAll("section.it");for(var i=0;i<s.length;i++)s[i].className="it"}
 function home(){hideAll();$("home").style.display="block";var h="",y="";
  for(var k=0;k<S.length;k++){var yy=M[S[k].idx[0]].y;if(yy!==y){if(y)h+="</div>";h+='<div class="yr">'+yy+'년</div><div class="sets">';y=yy}
-  var sc=ST.g[k]?score(k):null;h+='<a href="#s'+k+'" class="'+(sc?"done":"")+'">'+rng(k)+(sc?"<small>"+sc+"/"+S[k].idx.length+"</small>":"")+"</a>"}
- $("hl").innerHTML=h+"</div>";window.scrollTo(0,0)}
+  var sc=ST.g[k]?score(k):null;if(!isOpen(k)){h+='<a class="lk" data-lock="1">'+rng(k)+"<small>잠김</small></a>";continue}h+='<a href="#s'+k+'" class="'+(sc?"done":"")+'">'+rng(k)+(sc?"<small>"+sc+"/"+S[k].idx.length+"</small>":"")+"</a>"}
+ var anyOpen=false;for(var q9=0;q9<S.length;q9++)if(isOpen(q9))anyOpen=true;$("hl").innerHTML=(anyOpen?"":'<div class="sub" style="margin:14px 0">선생님이 열어 주는 문항부터 풀 수 있어요</div>')+h+"</div>";window.scrollTo(0,0)}
 function score(k){var c=0;S[k].idx.forEach(function(i){if(ST.a[M[i].n]===M[i].ans)c++});return c}
 function setv(k){hideAll();var v=$("setv");v.style.display="block";var a=S[k].idx,h='<div class="sv"><a href="#" class="rt" style="text-align:left;margin:10px 0 0">‹ 목록</a><h2>'+M[a[0]].y+"년 · "+rng(k)+"</h2>";
  if(!ST.g[k]){h+='<div class="sub">종이로 푼 답을 눌러 주세요</div>';
@@ -164,7 +165,10 @@ function item(n){var i=idxOf(n),k=setOf(n);if(i<0||k<0)return home();if(!ST.g[k]
  for(q2=0;q2<N.length;q2++){N[q2].href=nx||"#p"+n;N[q2].className="b3 nx"+(nx?"":" off");N[q2].textContent=nx?"다음 ›":"마지막"}
  for(q2=0;q2<O.length;q2++)O[q2].href="#s"+k;
  window.scrollTo(0,0)}
-function route(){var h=location.hash||"";if(/^#s\\d+$/.test(h)){var k=+h.slice(2);if(S[k])return setv(k)}else if(/^#p\\d+$/.test(h))return item(+h.slice(2));home()}
+var OPEN=null,CK=K+".ctl";try{OPEN=JSON.parse(localStorage.getItem(CK)||"null")}catch(e){OPEN=null}
+function isOpen(k){return !!OPEN&&OPEN.indexOf(k)>=0}
+function loadCtl(){EGFS.read("VIA|어법뽀개기|ctl").then(function(r){if(!r)return;var e=r["open.g"+G],o=(e&&e.v&&e.v.o)||[];if(JSON.stringify(o)===JSON.stringify(OPEN||[])&&OPEN!==null)return;OPEN=o;try{localStorage.setItem(CK,JSON.stringify(o))}catch(x){}route()})}
+function route(){var h=location.hash||"";if(/^#s\\d+$/.test(h)){var k=+h.slice(2);if(S[k]){if(!isOpen(k))return home();return setv(k)}}else if(/^#p\\d+$/.test(h)){var k4=setOf(+h.slice(2));if(k4>=0&&!isOpen(k4))return home();return item(+h.slice(2))}home()}
 document.addEventListener("click",function(ev){var t=ev.target,x;
  if(!t.closest)return;
  if(x=t.closest(".nb a")){var n=+x.getAttribute("data-n");ST.a[n]=+x.getAttribute("data-c");save(setOf(n));var k=setOf(n);setv(k);return}
@@ -179,7 +183,7 @@ document.addEventListener("click",function(ev){var t=ev.target,x;
  else{var kk=c.getAttribute("data-g"),cw=sec.querySelector('.cdw[data-k="'+kk+'"]'),on2=c.classList.contains("ok")||c.classList.contains("bad");
   c.classList.remove("ok","bad");if(on2){cw.hidden=true}else{c.classList.add(c.getAttribute("data-w")==="1"?"ok":"bad");cw.hidden=false}}
 });
-window.addEventListener("hashchange",route);route();boot()
+window.addEventListener("hashchange",route);route();loadCtl();setInterval(loadCtl,30000);document.addEventListener("visibilitychange",function(){if(!document.hidden)loadCtl()});boot()
 })();
 '''
 LIB=open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'egfs','egfs.js'),encoding='utf8').read()

@@ -9,8 +9,8 @@ lib=open('egfs/egfs.js',encoding='utf8').read()
 html='''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>어법 뽀개기 학생 결과 (선생님용)</title>
 <style>body{font-family:system-ui,"Malgun Gothic",sans-serif;background:#f3f4f8;margin:0;padding:14px;color:#222}.w{max-width:860px;margin:0 auto}h1{font-size:20px;margin:4px 0 10px}button,select{font-size:15px;padding:8px 14px;border-radius:8px;border:1px solid #2b5cab;background:#2b5cab;color:#fff;cursor:pointer}button.s{background:#fff;color:#2b5cab}
 .c{background:#fff;border-radius:12px;padding:12px 14px;margin:8px 0;box-shadow:0 1px 3px #0001}.nm{font-weight:800;cursor:pointer}.nm small{color:#778;font-weight:400;margin-left:6px}.bad{color:#c62828;font-weight:700}.ok{color:#2e7d32}.sm{color:#667;font-size:13px}
-table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left}.tag{display:inline-block;background:#fdecea;color:#b71c1c;border-radius:10px;padding:1px 8px;margin:2px 3px 2px 0;font-size:13px}#msg{color:#667;margin:8px 0}</style></head><body><div class="w">
-<h1>어법 뽀개기 학생 결과</h1><div id="top"></div><div id="msg">준비 중...</div><div id="list"></div></div>
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #eee;padding:5px 6px;text-align:left}.cg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}.cg button{min-width:0;padding:7px 11px;font-size:14px;border:1px solid #c8d0e8;background:#fff;color:#556;border-radius:9px}.cg button.on{background:#2e7d32;border-color:#2e7d32;color:#fff;font-weight:700}.yl{font-weight:800;color:#1f2d5c;margin-top:8px}.tabs button{margin-right:6px}.tabs button.sel{background:#1f2d5c;color:#fff}.tag{display:inline-block;background:#fdecea;color:#b71c1c;border-radius:10px;padding:1px 8px;margin:2px 3px 2px 0;font-size:13px}#msg{color:#667;margin:8px 0}</style></head><body><div class="w">
+<h1>어법 뽀개기 학생 결과</h1><div id="top"></div><div id="ctl"></div><div id="msg">준비 중...</div><div id="list"></div></div>
 <script>__LIB__</script>
 <script type="module">
 import {initializeApp,getApps,getApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
@@ -20,6 +20,17 @@ const cfg={apiKey:"AIzaSyC88G-OjMJOqVqnIVqunzh7fvk91wtKKnA",authDomain:"nolbada.
 const au=getAuth(getApps().length?getApp():initializeApp(cfg));
 const D=__DATA__,CN="①②③④⑤",$=i=>document.getElementById(i);
 let ROS=[],CACHE={},tok="";
+const CID="VIA|어법뽀개기|ctl";let CT={"1":[],"2":[]},CG="1",CMSG="";
+function rngS(g,k){const d=D[g],a=d.S[k];return "문항 "+d.M[a[0]].n+(a.length>1?"~"+d.M[a[a.length-1]].n:"")}
+function drawCtl(){const d=D[CG];let h='<div class="c"><b>학생 화면 열기/닫기</b> <span class="sm">(눌러서 열린 문항만 학생이 풀 수 있어요 · 학생 화면에는 30초 안에 반영)</span><div class="tabs" style="margin:8px 0">'+["1","2"].map(g=>'<button data-cg="'+g+'" class="'+(g===CG?"sel":"")+'">고'+g+' ('+CT[g].length+'/'+D[g].S.length+' 열림)</button>').join("")+'<button data-call="1">전체 열기</button><button data-call="0">전체 닫기</button></div>';
+ let y="";d.S.forEach((idx,k)=>{const yy=d.M[idx[0]].y;if(yy!==y){if(y)h+='</div>';h+='<div class="yl">'+yy+'년</div><div class="cg">';y=yy}h+='<button data-ck="'+k+'" class="'+(CT[CG].includes(k)?"on":"")+'">'+rngS(CG,k)+'</button>'});
+ h+='</div><div class="sm" id="cm">'+CMSG+'</div></div>';$("ctl").innerHTML=h}
+async function ctlInit(){CMSG="";try{const r=await EGFS.read(CID);if(r)["1","2"].forEach(g=>{const e=r["open."+"g"+g];CT[g]=(e&&e.v&&e.v.o)||[]});else CMSG="현재 상태를 불러오지 못했어요. 저장하면 지금 화면 기준으로 덮어써요."}catch(e){}drawCtl()}
+async function ctlSave(g){CMSG="저장 중...";drawCtl();const ok=await EGFS.write(CID,{["open.g"+g]:{v:{o:CT[g]},t:Date.now()}});CMSG=ok?"저장됨 ("+new Date().toLocaleTimeString("ko-KR")+")":"저장하지 못했어요. 다시 눌러 주세요.";drawCtl()}
+document.addEventListener("click",ev=>{const t=ev.target.closest&&ev.target.closest("[data-cg],[data-ck],[data-call]");if(!t)return;
+ if(t.dataset.cg){CG=t.dataset.cg;drawCtl();return}
+ if(t.dataset.call!==undefined){CT[CG]=t.dataset.call==="1"?D[CG].S.map((_,i)=>i):[];ctlSave(CG);return}
+ const k=+t.dataset.ck,a=CT[CG],p=a.indexOf(k);if(p>=0)a.splice(p,1);else{a.push(k);a.sort((x,y)=>x-y)}ctlSave(CG)});
 function say(t){$("msg").textContent=t}
 function esc(s){return String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
 async function roster(){const r=await fetch("https://firestore.googleapis.com/v1/projects/h-roadmap/databases/(default)/documents/ros?pageSize=50",{headers:{Authorization:"Bearer "+tok}});if(!r.ok)throw new Error("명단 "+r.status);const j=await r.json();const out=[];
@@ -42,7 +53,7 @@ function ui(u){$("top").innerHTML='<div class="c">'+esc(u.email)+' <button class
 onAuthStateChanged(au,async u=>{
  if(!u||!OK.includes((u.email||"").toLowerCase())||!u.emailVerified){$("list").innerHTML="";$("top").innerHTML='<button id="in">선생님 구글 계정으로 로그인</button>';say(u?"이 계정은 선생님 계정이 아닙니다 ("+u.email+")":"로그인해 주세요");
   $("in").onclick=async()=>{const p=new GoogleAuthProvider();p.setCustomParameters({prompt:"select_account"});try{await signInWithPopup(au,p)}catch(e){const c=e&&e.code||"";if(c==="auth/popup-blocked"||c==="auth/operation-not-supported-in-this-environment")signInWithRedirect(au,p);else say("로그인 실패: "+c)}};if(u&&!OK.includes((u.email||"").toLowerCase()))signOut(au);return}
- ui(u);tok=await u.getIdToken();try{ROS=await roster();await show()}catch(e){say("명단을 불러오지 못했어요: "+e.message)}});
+ ui(u);ctlInit();tok=await u.getIdToken();try{ROS=await roster();await show()}catch(e){say("명단을 불러오지 못했어요: "+e.message)}});
 </script></body></html>'''
 html=html.replace('__LIB__',lib).replace('__DATA__',json.dumps(D,ensure_ascii=False,separators=(',',':')))
 import os;os.makedirs('t',exist_ok=True);open('t/index.html','w',encoding='utf8').write(html);print(len(html))
