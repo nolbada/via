@@ -91,7 +91,7 @@ function topbar(r){return '<div class="top"><span><b>'+M.title+'</b></span><span
 function wire(){app.querySelectorAll('[data-go]').forEach(function(b){b.onclick=function(){cur=+b.dataset.go;render();window.scrollTo(0,0)}});app.querySelectorAll('.golist').forEach(function(b){b.onclick=function(){list()}});app.querySelectorAll('.gopages').forEach(function(b){b.onclick=function(){pages()}})}
 function dots(){return '<div class="dots">'+L.map(function(it,i){var s=stOf(it);return '<i data-go="'+i+'" class="'+(s&&s.rk!==undefined&&s.rk!==null?(s.ai===it.ans&&s.rk===it.ans?'ok':'no'):(i==cur?'on':''))+'"></i>'}).join('')+'</div>'}
 var view='pages';
-function pages(){view='pages';RS=null;mode='n';var anyOpen=OPEN&&OPEN.length,h=topbar('쪽 선택')+(anyOpen?'<div class="msg">책에 인쇄된 쪽 번호를 누르세요.</div>':'<div class="sub">선생님이 열어 주는 쪽부터 풀 수 있어요.</div>')+'<div class="pg">';
+function pages(){view='pages';RS=null;mode='n';var anyOpen=OPEN&&OPEN.length,h=topbar('쪽 선택')+(anyOpen?'<div class="msg">책에 푼 쪽을 누르고, 책에 적은 답을 그대로 눌러 채점과 해설을 확인하세요.</div>':'<div class="sub">선생님이 열어 주는 쪽부터 풀 수 있어요.</div>')+'<div class="pg">';
  for(var p=0;p<P.length;p++){var o=isOpen(p),c=!o?'lk':(pageDone(p)?'g':(pageHas(p)?'p':''));h+='<button data-p="'+p+'" class="'+c+'">'+(p+1)+'</button>'}
  app.innerHTML=h+'</div>';app.querySelectorAll('[data-p]').forEach(function(b){b.onclick=function(){var p=+b.dataset.p;if(!isOpen(p))return;pi=p;list()}});location.hash='';window.scrollTo(0,0)}
 function list(){view='list';RS=null;mode='n';L=P[pi];
