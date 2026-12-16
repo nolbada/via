@@ -1,0 +1,1127 @@
+[
+ {
+  "n": 1,
+  "chunks": [
+   [
+    "Scientists",
+    "과학자들은",
+    "S",
+    "S 복수 · 알고 싶어 하는 사람들",
+    0
+   ],
+   [
+    "wonder",
+    "궁금해한다",
+    "V",
+    "V 현재 · 원형 wonder 궁금해하다",
+    0
+   ],
+   [
+    "whether there is water on Mars.",
+    "화성에 물이 있는지",
+    "O",
+    "O 간접의문문 · whether 뒤는 주어+동사 · 원형 be 있다",
+    1
+   ]
+  ],
+  "wrong": "is there를 고르기 쉬운 이유: 물이 있는지 묻는 말이니까 질문 순서(is there)를 그대로 써야 한다고 생각해서",
+  "why": "궁금해하는 내용이 질문이어도, wonder(원형 wonder 궁금해하다) 뒤에 들어가면 문장의 한 부분이 되어서 '주어+동사' 순서로 바뀌어요. 그래서 is there가 아니라 whether there is(~인지, 원형 be 있다)로 써요.",
+  "easy": ""
+ },
+ {
+  "n": 2,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 단수 · 말하는 사람",
+    0
+   ],
+   [
+    "don&#x27;t know",
+    "모른다",
+    "V",
+    "V 현재 부정 · 원형 know 알다",
+    0
+   ],
+   [
+    "who broke the classroom window yesterday.",
+    "어제 누가 교실 창문을 깼는지",
+    "O",
+    "O 간접의문문 · who가 주어 · 원형 break 깨다",
+    1
+   ]
+  ],
+  "wrong": "who did break를 고르기 쉬운 이유: yesterday가 있어서 과거 질문이니 did를 넣어야 한다고 생각해서",
+  "why": "who(누가)는 질문 속에서 이미 주어 역할을 해요. 이럴 때는 did(~했다) 없이 과거형 broke(원형 break 깨다)만 바로 쓰면 돼요. 어제 일이라는 뜻은 broke가 이미 보여 주니까 did는 필요 없어요.",
+  "easy": ""
+ },
+ {
+  "n": 3,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 단수 · 말하는 사람",
+    0
+   ],
+   [
+    "don&#x27;t know",
+    "모른다",
+    "V",
+    "V 현재 부정 · 원형 know 알다",
+    0
+   ],
+   [
+    "how I can fix this old computer.",
+    "어떻게 내가 이 오래된 컴퓨터를 고칠 수 있는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+조동사+동사 · 원형 fix 고치다",
+    1
+   ]
+  ],
+  "wrong": "how can I fix를 고르기 쉬운 이유: can이 있으면 질문처럼 can을 주어 앞으로 보내야 한다고 생각해서",
+  "why": "don't know(원형 know 알다) 뒤의 질문은 문장 속에 들어간 말이라서 질문 순서가 아니라 '의문사+주어+동사'로 써요. can(~할 수 있다)이 있어도 마찬가지로 주어 I 뒤에 두어서 how I can fix(원형 fix 고치다)가 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 4,
+  "chunks": [
+   [
+    "The citizens",
+    "시민들은",
+    "S",
+    "S 복수 · 궁금해하는 사람들",
+    0
+   ],
+   [
+    "wonder",
+    "궁금해한다",
+    "V",
+    "V 현재 · 원형 wonder 궁금해하다",
+    0
+   ],
+   [
+    "whether the mayor will change the law.",
+    "시장이 법을 바꿀 것인지",
+    "O",
+    "O 간접의문문 · whether+주어+조동사+동사 · 원형 change 바꾸다",
+    1
+   ]
+  ],
+  "wrong": "will the mayor change를 고르기 쉬운 이유: 시장이 바꿀지를 묻는 말이라서 질문 순서 그대로 쓰면 된다고 생각해서",
+  "why": "wonder(원형 wonder 궁금해하다) 뒤에 오는 질문은 문장 속에 들어가서 '~인지'라는 뜻의 덩어리가 돼요. 이때는 whether(~인지)를 붙이고 '주어+동사' 순서로 써야 해서 whether the mayor will change(원형 change 바꾸다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 5,
+  "chunks": [
+   [
+    "Mom,",
+    "엄마,",
+    "",
+    "부르는 말 · 문장 속 주어가 아님",
+    0
+   ],
+   [
+    "how did you feel",
+    "어떻게 느끼셨어요",
+    "V",
+    "V 과거 질문 · 의문사+did+주어+동사 · 원형 feel 느끼다",
+    1
+   ],
+   [
+    "about my secret?",
+    "제 비밀에 대해",
+    "",
+    "전치사구 · 느낀 대상",
+    0
+   ]
+  ],
+  "wrong": "how you felt를 고르기 쉬운 이유: Mom 뒤에 이어지니까 문장 속에 들어간 간접의문문이라고 생각해서",
+  "why": "Mom(엄마)은 그냥 부르는 말이고, 앞에 'I wonder' 같은 주절이 없어요. 그러니 이 문장은 직접 묻는 질문이라서 의문사 뒤에 did you feel(원형 feel 느끼다)처럼 질문 순서를 써요.",
+  "easy": ""
+ },
+ {
+  "n": 6,
+  "chunks": [
+   [
+    "The teacher",
+    "선생님은",
+    "S",
+    "S 단수 · 묻는 사람",
+    0
+   ],
+   [
+    "asked",
+    "물어보셨다",
+    "V",
+    "V 과거 · 원형 ask 묻다",
+    0
+   ],
+   [
+    "if I finished my homework.",
+    "내가 숙제를 끝냈는지",
+    "O",
+    "O 간접의문문 · if+주어+동사 · 원형 finish 끝내다",
+    1
+   ]
+  ],
+  "wrong": "did I finish를 고르기 쉬운 이유: 선생님이 한 질문을 그대로 옮겨 쓴다고 생각해서",
+  "why": "asked(원형 ask 묻다) 뒤에서는 질문이 '~인지'라는 뜻의 한 덩어리가 돼요. 그래서 did를 쓰지 않고 if(~인지) 뒤에 '주어+동사'를 써서 if I finished(원형 finish 끝내다)로 말해요.",
+  "easy": ""
+ },
+ {
+  "n": 7,
+  "chunks": [
+   [
+    "Why this medicine is so bitter",
+    "왜 이 약이 이렇게 쓴지는",
+    "S",
+    "S 간접의문문 · 의문사+주어+동사 · 원형 be 이다",
+    1
+   ],
+   [
+    "is still a mystery to me.",
+    "여전히 내게 수수께끼이다",
+    "V",
+    "V 현재 단수 + C 보어 · 원형 be 이다",
+    0
+   ]
+  ],
+  "wrong": "Why is this medicine을 고르기 쉬운 이유: Why로 시작하니까 질문이라서 질문 순서(is this medicine)를 써야 한다고 생각해서",
+  "why": "Why로 시작해도 이 덩어리 전체가 문장의 주어 역할을 해요. 뒤에 is(원형 be 이다)라는 진짜 동사가 따로 있으니까요. 주어 자리의 질문은 '의문사+주어+동사' 순서라서 Why this medicine is가 맞아요.",
+  "easy": "이 문장의 뼈대는 '어떤 것이 수수께끼이다'예요. 그 어떤 것은 '왜 이 약이 이렇게 쓴지'라는 질문이에요. 그래서 '왜 이 약이 이렇게 쓴지는 나에게 아직도 수수께끼이다'라는 뜻이에요."
+ },
+ {
+  "n": 8,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 단수 · 말하는 사람",
+    0
+   ],
+   [
+    "don&#x27;t know",
+    "모른다",
+    "V",
+    "V 현재 부정 · 원형 know 알다",
+    0
+   ],
+   [
+    "whether they are good friends.",
+    "그들이 좋은 친구 사이인지",
+    "O",
+    "O 간접의문문 · whether+주어+be동사 · 원형 be 이다",
+    1
+   ]
+  ],
+  "wrong": "are they를 고르기 쉬운 이유: 의문사가 없으니 be동사를 주어 앞으로 보내는 질문 순서를 써야 한다고 생각해서",
+  "why": "의문사가 없는 질문이 don't know(원형 know 알다) 뒤에 오면 whether(~인지)나 if를 붙이고 '주어+동사' 순서로 써요. 그래서 질문 순서인 are they가 아니라 whether they are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 9,
+  "chunks": [
+   [
+    "Do you know",
+    "너는 아니",
+    "V",
+    "V 현재 질문 · 원형 know 알다",
+    0
+   ],
+   [
+    "who ate the last piece of cake?",
+    "누가 마지막 케이크 조각을 먹었는지",
+    "O",
+    "O 간접의문문 · who가 주어 · 원형 eat 먹다",
+    1
+   ]
+  ],
+  "wrong": "who did eat을 고르기 쉬운 이유: 과거에 먹은 일을 묻는 질문이라서 did가 있어야 한다고 생각해서",
+  "why": "who(누가)는 질문 속에서 주어 역할을 해서 did가 필요 없어요. 과거의 뜻은 ate(원형 eat 먹다)가 이미 나타내요. did를 쓰면 who did eat처럼 어색한 말이 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 10,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 단수 · 말하는 사람",
+    0
+   ],
+   [
+    "wonder",
+    "궁금하다",
+    "V",
+    "V 현재 · 원형 wonder 궁금해하다",
+    0
+   ],
+   [
+    "whether he speaks English well.",
+    "그가 영어를 잘 말하는지",
+    "O",
+    "O 간접의문문 · whether+주어+동사 · 원형 speak 말하다",
+    1
+   ]
+  ],
+  "wrong": "does he speak를 고르기 쉬운 이유: 일반동사 질문에는 does가 꼭 필요하다고 생각해서",
+  "why": "does he speak(원형 speak 말하다)는 직접 묻는 질문의 모양이에요. wonder(원형 wonder 궁금해하다) 뒤에서는 질문이 문장 속으로 들어가서 whether(~인지)를 붙이고 '주어+동사'로 쓰니까 whether he speaks가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 11,
+  "chunks": [
+   [
+    "Why",
+    "왜",
+    "",
+    "의문사 · 문장 맨 앞으로 이동",
+    1
+   ],
+   [
+    "do you think",
+    "너는 생각하니",
+    "V",
+    "V 현재 질문 · 원형 think 생각하다",
+    1
+   ],
+   [
+    "the train is late today?",
+    "오늘 기차가 늦는다고",
+    "O",
+    "O 간접의문문의 나머지 · 원형 be 이다",
+    0
+   ]
+  ],
+  "wrong": "Do you think why를 고르기 쉬운 이유: Do you know why처럼 의문사를 동사 뒤에 두면 된다고 생각해서",
+  "why": "think(원형 think 생각하다)나 believe(믿다)는 know(알다)와 달리 Yes나 No로 답하지 않아요. 이런 동사가 있으면 의문사를 문장 맨 앞으로 보내서 Why do you think가 돼요. 그래서 Do you think why는 틀려요.",
+  "easy": "이 문장은 '너는 생각하니?'와 '왜 기차가 오늘 늦는가?'가 합쳐진 거예요. 그래서 '너는 오늘 기차가 왜 늦는다고 생각하니?'라는 뜻이에요. 왜라는 말이 맨 앞으로 나가 있어요."
+ },
+ {
+  "n": 12,
+  "chunks": [
+   [
+    "Can you tell",
+    "말해줄 수 있니",
+    "V",
+    "V 현재 질문 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "me",
+    "내게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "when the writer published the novel?",
+    "언제 그 작가가 그 소설을 출판했는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 publish 출판하다",
+    1
+   ]
+  ],
+  "wrong": "when did the writer publish를 고르기 쉬운 이유: 문장이 물음표로 끝나니까 안의 질문도 질문 순서여야 한다고 생각해서",
+  "why": "물음표는 문장 전체가 질문이라는 표시일 뿐이에요. tell(원형 tell 말하다)의 목적어 자리에 들어간 질문은 '의문사+주어+동사' 순서로 써요. 과거의 뜻은 published(원형 publish 출판하다)가 나타내서 did는 필요 없어요.",
+  "easy": ""
+ },
+ {
+  "n": 13,
+  "chunks": [
+   [
+    "He",
+    "그는",
+    "S",
+    "S 단수 · 묻는 사람",
+    0
+   ],
+   [
+    "asked",
+    "물었다",
+    "V",
+    "V 과거 · 원형 ask 묻다",
+    0
+   ],
+   [
+    "if I ate breakfast this morning.",
+    "내가 오늘 아침에 아침 식사를 했는지",
+    "O",
+    "O 간접의문문 · if+주어+동사 · 원형 eat 먹다",
+    1
+   ]
+  ],
+  "wrong": "did I eat을 고르기 쉬운 이유: 그가 한 질문을 그대로 가져와서 did를 써야 한다고 생각해서",
+  "why": "asked(원형 ask 묻다) 뒤에서는 질문이 '~인지'라는 뜻의 덩어리로 바뀌어요. 이때는 질문처럼 did를 앞에 두지 않고 if I ate(원형 eat 먹다)처럼 '주어+동사' 순서로 써요.",
+  "easy": ""
+ },
+ {
+  "n": 14,
+  "chunks": [
+   [
+    "The nurse",
+    "간호사는",
+    "S",
+    "S 단수 · 모르는 사람",
+    0
+   ],
+   [
+    "doesn&#x27;t know",
+    "모른다",
+    "V",
+    "V 현재 단수 부정 · 원형 know 알다",
+    0
+   ],
+   [
+    "where she put the patient&#x27;s chart.",
+    "그녀가 환자의 차트를 어디에 두었는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 put 두다",
+    1
+   ]
+  ],
+  "wrong": "where did she put을 고르기 쉬운 이유: 과거에 둔 일이라서 did를 넣은 질문 순서를 써야 한다고 생각해서",
+  "why": "doesn't know(원형 know 알다) 뒤의 질문은 문장 속으로 들어간 말이에요. 그러니 did를 쓰지 않고 '의문사+주어+동사' 순서로 where she put(원형 put 두다)이라고 써요. 과거의 뜻은 put이 나타내요.",
+  "easy": ""
+ },
+ {
+  "n": 15,
+  "chunks": [
+   [
+    "Can you tell",
+    "말해줄 수 있니",
+    "V",
+    "V 현재 질문 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "me",
+    "내게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "if the society is safe for children?",
+    "우리 사회가 아이들에게 안전한지",
+    "O",
+    "O 간접의문문 · if+주어+동사 · 원형 be 이다",
+    1
+   ]
+  ],
+  "wrong": "is the society를 고르기 쉬운 이유: 의문문 안의 질문이니까 be동사를 주어 앞에 둬야 한다고 생각해서",
+  "why": "Can you tell me(원형 tell 말하다) 안에 들어간 질문은 문장의 일부예요. 의문사가 없으면 if(~인지)를 붙이고 '주어+동사' 순서로 써서 if the society is(원형 be 이다)가 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 16,
+  "chunks": [
+   [
+    "Do you know",
+    "너는 아니",
+    "V",
+    "V 현재 질문 · 원형 know 알다",
+    0
+   ],
+   [
+    "how the doctor cured the sick boy?",
+    "어떻게 의사가 그 아픈 소년을 치료했는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 cure 치료하다",
+    1
+   ]
+  ],
+  "wrong": "how did the doctor cure를 고르기 쉬운 이유: 문장 전체가 물음표로 끝나니까 안의 질문도 질문 순서여야 한다고 생각해서",
+  "why": "물음표는 Do you know(원형 know 알다) 전체에 붙은 거예요. 그 안의 how(어떻게) 질문은 know의 목적어라서 '의문사+주어+동사' 순서가 맞아요. 그래서 did 없이 how the doctor cured(원형 cure 치료하다)로 써요.",
+  "easy": ""
+ },
+ {
+  "n": 17,
+  "chunks": [
+   [
+    "She",
+    "그녀는",
+    "S",
+    "S 단수 · 설명한 사람",
+    0
+   ],
+   [
+    "explained",
+    "설명했다",
+    "V",
+    "V 과거 · 원형 explain 설명하다",
+    0
+   ],
+   [
+    "why she chose the Spanish word.",
+    "왜 자신이 그 스페인어 단어를 선택했는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 choose 선택하다",
+    1
+   ]
+  ],
+  "wrong": "why did she choose를 고르기 쉬운 이유: 이유를 묻는 말이고 과거 일이라서 did를 써야 한다고 생각해서",
+  "why": "explained(원형 explain 설명하다) 뒤에 온 why(왜) 질문은 문장 속에 들어간 목적어예요. 질문 순서가 아니라 '의문사+주어+동사'로 써서 why she chose(원형 choose 선택하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 18,
+  "chunks": [
+   [
+    "Do you know",
+    "너는 아니",
+    "V",
+    "V 현재 질문 · 원형 know 알다",
+    0
+   ],
+   [
+    "when the new rules start?",
+    "새 규칙들이 언제 시작하는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 start 시작하다",
+    1
+   ]
+  ],
+  "wrong": "when do the new rules start를 고르기 쉬운 이유: 일반동사 start가 있으면 do가 있어야 한다고 생각해서",
+  "why": "do는 직접 묻는 질문에서만 필요한 도우미예요. Do you know(원형 know 알다) 안에 들어간 질문은 '의문사+주어+동사' 순서라서 do 없이 when the new rules start(원형 start 시작하다)라고 써요.",
+  "easy": ""
+ },
+ {
+  "n": 19,
+  "chunks": [
+   [
+    "People",
+    "사람들은",
+    "S",
+    "S 복수 · 모르는 사람들",
+    0
+   ],
+   [
+    "don&#x27;t know",
+    "모른다",
+    "V",
+    "V 현재 부정 · 원형 know 알다",
+    0
+   ],
+   [
+    "what happened to the old temple long ago.",
+    "오래전에 그 옛 사원에 무슨 일이 일어났는지",
+    "O",
+    "O 간접의문문 · what이 주어 · 원형 happen 일어나다",
+    1
+   ]
+  ],
+  "wrong": "what did happen을 고르기 쉬운 이유: long ago가 있어서 과거 질문이니 did를 넣어야 한다고 생각해서",
+  "why": "what(무엇)이 질문 속에서 주어 역할을 하면 did를 쓰지 않아요. 과거의 뜻은 happened(원형 happen 일어나다)가 이미 보여 줘요. long ago(오래전에)는 시간 힌트일 뿐이라서 did를 넣을 이유가 아니에요.",
+  "easy": ""
+ },
+ {
+  "n": 20,
+  "chunks": [
+   [
+    "Can you tell",
+    "말해줄 수 있니",
+    "V",
+    "V 현재 질문 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "me",
+    "내게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "how we can save more water?",
+    "어떻게 우리가 물을 더 절약할 수 있는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+조동사+동사 · 원형 save 절약하다",
+    1
+   ]
+  ],
+  "wrong": "how can we save를 고르기 쉬운 이유: can이 있으면 질문처럼 can이 주어 앞에 나와야 한다고 생각해서",
+  "why": "Can you tell me(원형 tell 말하다)의 안쪽 질문은 문장 속에 들어간 말이에요. 그래서 can(~할 수 있다)도 주어 뒤에 두고 how we can save(원형 save 절약하다) 순서로 써요.",
+  "easy": ""
+ },
+ {
+  "n": 21,
+  "chunks": [
+   [
+    "Whether the artist painted this picture",
+    "그 예술가가 이 그림을 그렸는지는",
+    "S",
+    "S 간접의문문 · whether+주어+동사 · 원형 paint 그리다",
+    1
+   ],
+   [
+    "is still unclear.",
+    "여전히 불분명하다",
+    "V",
+    "V 현재 단수 + C 형용사 보어 · 원형 be 이다",
+    0
+   ]
+  ],
+  "wrong": "Did the artist paint를 고르기 쉬운 이유: 문장 맨 앞에 있는 질문이니까 질문 순서(Did ~)를 써야 한다고 생각해서",
+  "why": "맨 앞의 덩어리 뒤에 is(원형 be 이다)라는 동사가 또 있어요. 그러니 맨 앞 덩어리는 질문이 아니라 문장의 주어예요. 주어 자리에서는 whether(~인지)를 붙이고 '주어+동사'로 써서 Whether the artist painted(원형 paint 그리다)가 맞아요.",
+  "easy": "뼈대는 '어떤 것이 불분명하다'예요. 그 어떤 것은 '그 예술가가 이 그림을 그렸는지'라는 내용이에요. 그래서 '그 예술가가 이 그림을 그렸는지는 아직도 분명하지 않다'는 뜻이에요."
+ },
+ {
+  "n": 22,
+  "chunks": [
+   [
+    "Where",
+    "어디에",
+    "",
+    "의문사 · 문장 맨 앞으로 이동",
+    1
+   ],
+   [
+    "do you think",
+    "너는 생각하니",
+    "V",
+    "V 현재 질문 · 원형 think 생각하다",
+    1
+   ],
+   [
+    "we should throw this plastic bag?",
+    "우리가 이 비닐봉지를 버려야 한다고",
+    "O",
+    "O 간접의문문의 나머지 · 원형 throw 버리다",
+    0
+   ]
+  ],
+  "wrong": "Do you think where를 고르기 쉬운 이유: Do you know where처럼 의문사를 동사 뒤에 둬야 한다고 생각해서",
+  "why": "think(원형 think 생각하다)는 know(알다)와 달리 Yes나 No로 답하는 질문이 아니에요. 이런 동사가 있는 문장은 의문사를 맨 앞으로 보내서 Where do you think가 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 23,
+  "chunks": [
+   [
+    "Did people celebrate",
+    "사람들이 기념했니",
+    "V",
+    "V 과거 질문 · Did+주어(people)+동사원형 · 원형 celebrate 기념하다",
+    1
+   ],
+   [
+    "the new year",
+    "새해를",
+    "O",
+    "O 목적어",
+    0
+   ],
+   [
+    "in the past?",
+    "옛날에",
+    "",
+    "시간 부사구",
+    0
+   ]
+  ],
+  "wrong": "Whether people celebrated를 고르기 쉬운 이유: 했는지 안 했는지를 묻는 내용이니 whether를 쓴 간접의문문이어야 한다고 생각해서",
+  "why": "이 문장은 앞에 I wonder 같은 말이 없고 문장 전체가 직접 묻는 질문이에요. 그래서 Did(원형 do 하다)로 시작하는 질문 순서가 맞아요. Whether people celebrated는 문장 속에 들어갈 때만 써요.",
+  "easy": ""
+ },
+ {
+  "n": 24,
+  "chunks": [
+   [
+    "Can you tell",
+    "말해줄 수 있니",
+    "V",
+    "V 현재 질문 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "me",
+    "내게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "where I can meet new friends?",
+    "어디서 내가 새 친구들을 만날 수 있는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+조동사+동사 · 원형 meet 만나다",
+    1
+   ]
+  ],
+  "wrong": "where can I meet를 고르기 쉬운 이유: can이 있으니 질문처럼 can을 주어 앞에 둬야 한다고 생각해서",
+  "why": "tell(원형 tell 말하다) 뒤에 오는 질문은 문장 속에 들어간 말이라서 '의문사+주어+동사' 순서예요. can(~할 수 있다)도 I 뒤에 와서 where I can meet(원형 meet 만나다)가 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 25,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 단수 · 말하는 사람",
+    0
+   ],
+   [
+    "wonder",
+    "궁금하다",
+    "V",
+    "V 현재 · 원형 wonder 궁금해하다",
+    0
+   ],
+   [
+    "what job he wants in the future.",
+    "그가 미래에 어떤 직업을 원하는지",
+    "O",
+    "O 간접의문문 · what job+주어+동사 · 원형 want 원하다",
+    1
+   ]
+  ],
+  "wrong": "what job does he want를 고르기 쉬운 이유: what job으로 묻는 질문에는 does가 필요하다고 생각해서",
+  "why": "does he want(원형 want 원하다)는 직접 묻는 질문의 모양이에요. wonder(원형 wonder 궁금해하다) 뒤에서는 질문이 문장 속으로 들어가니까 'what job+주어+동사'로 써서 what job he wants가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 26,
+  "chunks": [
+   [
+    "When",
+    "언제",
+    "",
+    "의문사 · 문장 맨 앞으로 이동",
+    1
+   ],
+   [
+    "do you believe",
+    "너는 믿니",
+    "V",
+    "V 현재 질문 · 원형 believe 믿다",
+    1
+   ],
+   [
+    "the war ended?",
+    "그 전쟁이 끝났다고",
+    "O",
+    "O 간접의문문의 나머지 · 원형 end 끝나다",
+    0
+   ]
+  ],
+  "wrong": "Do you believe when을 고르기 쉬운 이유: Do you know when처럼 의문사를 동사 뒤에 두면 된다고 생각해서",
+  "why": "believe(원형 believe 믿다)는 think(생각하다)처럼 Yes나 No로 답하지 않는 동사예요. 그래서 의문사 when(언제)을 맨 앞으로 보내서 When do you believe라고 써요.",
+  "easy": ""
+ },
+ {
+  "n": 27,
+  "chunks": [
+   [
+    "Can you tell",
+    "말해줄 수 있니",
+    "V",
+    "V 현재 질문 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "me",
+    "내게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "how you study for math tests?",
+    "네가 수학 시험을 위해 어떻게 공부하는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 study 공부하다",
+    1
+   ]
+  ],
+  "wrong": "how do you study를 고르기 쉬운 이유: 일반동사 질문에는 do가 필요하다고 생각해서",
+  "why": "do는 직접 묻는 질문에서만 필요해요. tell(원형 tell 말하다) 뒤에 들어간 질문은 '의문사+주어+동사' 순서라서 do 없이 how you study(원형 study 공부하다)라고 써요.",
+  "easy": ""
+ },
+ {
+  "n": 28,
+  "chunks": [
+   [
+    "Do you know",
+    "너는 아니",
+    "V",
+    "V 현재 질문 · 원형 know 알다",
+    0
+   ],
+   [
+    "where the new library is?",
+    "새 도서관이 어디에 있는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+be동사 · 원형 be 있다",
+    1
+   ]
+  ],
+  "wrong": "where is the new library를 고르기 쉬운 이유: be동사 질문은 be동사가 주어 앞에 나와야 한다고 생각해서",
+  "why": "Do you know(원형 know 알다) 뒤의 질문은 문장 속으로 들어간 말이에요. 그래서 be동사도 주어 뒤로 가서 where the new library is(원형 be 있다)가 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 29,
+  "chunks": [
+   [
+    "Do you know",
+    "너는 아니",
+    "V",
+    "V 현재 질문 · 원형 know 알다",
+    0
+   ],
+   [
+    "by any chance",
+    "혹시",
+    "",
+    "삽입 부사구 · 정중하게 묻는 말",
+    0
+   ],
+   [
+    "when the baseball game starts this Saturday afternoon?",
+    "이번 주 토요일 오후에 야구 경기가 언제 시작하는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 start 시작하다",
+    1
+   ]
+  ],
+  "wrong": "when does the baseball game start를 고르기 쉬운 이유: 정중하게 묻는 질문이니까 안의 질문도 질문 순서여야 한다고 생각해서",
+  "why": "by any chance(혹시)는 공손하게 말하려고 덧붙인 말일 뿐이에요. 질문의 구조는 그대로 Do you know(원형 know 알다) 뒤에 간접의문문이 와서 when the baseball game starts(원형 start 시작하다)가 맞아요.",
+  "easy": "뼈대는 '너는 아니?'이고, 알고 싶은 내용이 뒤에 붙어요. 알고 싶은 내용은 '야구 경기가 언제 시작하는지'예요. 그래서 '혹시 이번 주 토요일 오후에 야구 경기가 언제 시작하는지 아니?'라는 뜻이에요."
+ },
+ {
+  "n": 30,
+  "chunks": [
+   [
+    "Does the city recycle",
+    "그 도시는 재활용하니",
+    "V",
+    "V 현재 질문 · Does+주어(the city)+동사원형 · 원형 recycle 재활용하다",
+    1
+   ],
+   [
+    "glass bottles?",
+    "유리병을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "If the city recycles를 고르기 쉬운 이유: 했는지 아닌지를 묻는 말이라서 if를 쓴 간접의문문이어야 한다고 생각해서",
+  "why": "앞에 I wonder 같은 말이 없어서 이 문장은 직접 묻는 질문이에요. 그래서 Does(원형 do 하다)로 시작하는 질문 순서가 맞아요. If the city recycles는 문장 속에 들어갈 때만 쓰는 모양이에요.",
+  "easy": ""
+ },
+ {
+  "n": 31,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 단수 · 말하는 사람",
+    0
+   ],
+   [
+    "don&#x27;t know",
+    "모른다",
+    "V",
+    "V 현재 부정 · 원형 know 알다",
+    0
+   ],
+   [
+    "how plants make their food.",
+    "식물들이 그들의 양분을 어떻게 만드는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 make 만들다",
+    1
+   ]
+  ],
+  "wrong": "how do plants make를 고르기 쉬운 이유: 일반동사가 있으니 do를 주어 앞에 둬야 한다고 생각해서",
+  "why": "don't know(원형 know 알다) 뒤의 질문은 문장 속에 들어간 말이에요. 그래서 do를 쓰지 않고 how plants make(원형 make 만들다)처럼 '의문사+주어+동사' 순서로 써요.",
+  "easy": ""
+ },
+ {
+  "n": 32,
+  "chunks": [
+   [
+    "Can you tell",
+    "말해줄 수 있니",
+    "V",
+    "V 현재 질문 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "me",
+    "내게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "if the internet is fast here?",
+    "이곳의 인터넷이 빠른지",
+    "O",
+    "O 간접의문문 · if+주어+동사 · 원형 be 이다",
+    1
+   ]
+  ],
+  "wrong": "is the internet fast를 고르기 쉬운 이유: 의문사가 없는 질문은 be동사를 주어 앞에 두어 질문 순서로 써야 한다고 생각해서",
+  "why": "tell(원형 tell 말하다) 뒤에 들어간 질문은 문장의 일부예요. 의문사가 없으면 if(~인지)를 붙이고 '주어+동사' 순서로 써서 if the internet is(원형 be 이다) fast가 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 33,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 단수 · 말하는 사람",
+    0
+   ],
+   [
+    "want to know",
+    "알고 싶다",
+    "V",
+    "V 현재 · 원형 want 원하다, 원형 know 알다",
+    0
+   ],
+   [
+    "if the chemical reacts with water.",
+    "그 화학물질이 물과 반응하는지",
+    "O",
+    "O 간접의문문 · if+주어+동사 · 원형 react 반응하다",
+    1
+   ]
+  ],
+  "wrong": "does the chemical react를 고르기 쉬운 이유: 일반동사 질문이니까 does를 주어 앞에 둬야 한다고 생각해서",
+  "why": "want to know(원형 know 알다) 뒤에 오는 질문은 문장 속으로 들어가요. 그래서 does를 쓰지 않고 if(~인지)를 붙여서 if the chemical reacts(원형 react 반응하다)로 써요.",
+  "easy": ""
+ },
+ {
+  "n": 34,
+  "chunks": [
+   [
+    "We",
+    "우리는",
+    "S",
+    "S 복수 · 배우는 사람들",
+    0
+   ],
+   [
+    "must learn",
+    "배워야 한다",
+    "V",
+    "V 현재 · 의무 · 원형 learn 배우다",
+    0
+   ],
+   [
+    "why global warming happens.",
+    "왜 지구 온난화가 일어나는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 happen 일어나다",
+    1
+   ]
+  ],
+  "wrong": "why does global warming happen을 고르기 쉬운 이유: 이유를 묻는 말이고 일반동사가 있으니 does를 써야 한다고 생각해서",
+  "why": "learn(원형 learn 배우다)의 목적어 자리에 들어간 질문은 '의문사+주어+동사' 순서예요. 그래서 does를 쓰지 않고 why global warming happens(원형 happen 일어나다)라고 써요.",
+  "easy": ""
+ },
+ {
+  "n": 35,
+  "chunks": [
+   [
+    "Can you tell",
+    "말해줄 수 있니",
+    "V",
+    "V 현재 질문 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "the new students",
+    "새 학생들에게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "who just moved here",
+    "막 이곳으로 이사 온",
+    "M",
+    "관계사절 수식어 (students 수식) · 원형 move 이사하다",
+    0
+   ],
+   [
+    "why the sky is blue?",
+    "하늘이 왜 파란지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 be 이다",
+    1
+   ]
+  ],
+  "wrong": "why is the sky를 고르기 쉬운 이유: who ~ here라는 긴 말 뒤에서 새 질문이 시작되니 질문 순서를 써야 한다고 생각해서",
+  "why": "who just moved here(원형 move 이사하다)는 새 학생들을 꾸미는 말일 뿐이에요. why 질문은 tell(원형 tell 말하다)의 목적어이니 '의문사+주어+동사'로 써서 why the sky is가 맞아요.",
+  "easy": "뼈대는 '새 학생들에게 말해줄 수 있니?'예요. 그 학생들은 '막 이곳으로 이사 온' 학생들이에요. 말해줄 내용은 '하늘이 왜 파란지'예요."
+ },
+ {
+  "n": 36,
+  "chunks": [
+   [
+    "He",
+    "그는",
+    "S",
+    "S 단수 · 말하지 않은 사람",
+    0
+   ],
+   [
+    "didn&#x27;t tell",
+    "말해주지 않았다",
+    "V",
+    "V 과거 부정 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "me",
+    "내게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "where he traveled last summer.",
+    "지난여름에 그가 어디로 여행했는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 travel 여행하다",
+    1
+   ]
+  ],
+  "wrong": "where did he travel을 고르기 쉬운 이유: 과거에 여행한 일이라서 did를 넣은 질문 순서를 써야 한다고 생각해서",
+  "why": "tell(원형 tell 말하다) 뒤에 들어간 질문은 문장 속의 말이에요. did는 직접 묻는 질문에서만 쓰기 때문에, 여기서는 where he traveled(원형 travel 여행하다)처럼 '의문사+주어+동사'로 써요.",
+  "easy": ""
+ },
+ {
+  "n": 37,
+  "chunks": [
+   [
+    "She",
+    "그녀는",
+    "S",
+    "S 단수 · 궁금해하는 사람",
+    0
+   ],
+   [
+    "wonders",
+    "궁금해한다",
+    "V",
+    "V 현재 단수 · 원형 wonder 궁금해하다",
+    0
+   ],
+   [
+    "if she will win the tennis match.",
+    "자신이 테니스 경기에서 이길지",
+    "O",
+    "O 간접의문문 · if+주어+조동사+동사 · 원형 win 이기다",
+    1
+   ]
+  ],
+  "wrong": "will she win을 고르기 쉬운 이유: 미래를 묻는 말이니 will을 주어 앞에 두는 질문 순서를 써야 한다고 생각해서",
+  "why": "wonders(원형 wonder 궁금해하다) 뒤의 질문은 문장 속에 들어가서 '~인지'라는 뜻이 돼요. 이때는 if(~인지)를 붙이고 will도 주어 뒤에 두어서 if she will win(원형 win 이기다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 38,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 단수 · 말하는 사람",
+    0
+   ],
+   [
+    "wonder",
+    "궁금하다",
+    "V",
+    "V 현재 · 원형 wonder 궁금해하다",
+    0
+   ],
+   [
+    "how the ancient people stored their food.",
+    "고대 사람들이 음식을 어떻게 보관했는지",
+    "O",
+    "O 간접의문문 · 의문사+주어+동사 · 원형 store 보관하다",
+    1
+   ]
+  ],
+  "wrong": "how did the ancient people store their food를 고르기 쉬운 이유: 과거에 한 일을 묻는 말이라서 did를 써야 한다고 생각해서",
+  "why": "wonder(원형 wonder 궁금해하다) 뒤에 오는 질문은 문장 속의 말이에요. did 없이 '의문사+주어+동사' 순서로 how the ancient people stored(원형 store 보관하다) their food라고 써요. 과거의 뜻은 stored가 나타내요.",
+  "easy": ""
+ },
+ {
+  "n": 39,
+  "chunks": [
+   [
+    "Can you tell",
+    "말해줄 수 있니",
+    "V",
+    "V 현재 질문 · 원형 tell 말하다",
+    0
+   ],
+   [
+    "me",
+    "내게",
+    "O",
+    "O 간접목적어",
+    0
+   ],
+   [
+    "who lives in that big house on the hill?",
+    "언덕 위 저 큰 집에 누가 사는지",
+    "O",
+    "O 간접의문문 · who가 주어 · 원형 live 살다",
+    1
+   ]
+  ],
+  "wrong": "who does live를 고르기 쉬운 이유: 일반동사가 쓰인 3인칭 주어라서 does를 넣어야 한다고 생각해서",
+  "why": "who(누가)는 질문 속에서 주어 역할을 해요. 이럴 때는 does를 쓰지 않고 who lives(원형 live 살다)처럼 동사만 바로 써요. 3인칭이라 live에 s가 붙은 것만 기억하면 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 40,
+  "chunks": [
+   [
+    "She",
+    "그녀는",
+    "S",
+    "S 단수 · 궁금해하는 사람",
+    0
+   ],
+   [
+    "wonders",
+    "궁금해한다",
+    "V",
+    "V 현재 단수 · 원형 wonder 궁금해하다",
+    0
+   ],
+   [
+    "when the bus will arrive.",
+    "버스가 언제 도착할지",
+    "O",
+    "O 간접의문문 · 의문사+주어+조동사+동사 · 원형 arrive 도착하다",
+    1
+   ]
+  ],
+  "wrong": "when will the bus arrive를 고르기 쉬운 이유: 미래를 묻는 말이니 will을 주어 앞에 둔 질문 순서를 써야 한다고 생각해서",
+  "why": "wonders(원형 wonder 궁금해하다) 뒤의 질문은 문장 속으로 들어간 말이에요. will(~할 것이다)도 주어 뒤에 두고 '의문사+주어+동사' 순서로 when the bus will arrive(원형 arrive 도착하다)라고 써요.",
+  "easy": ""
+ }
+]
