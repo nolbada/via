@@ -1,0 +1,1169 @@
+[
+ {
+  "n": 1,
+  "chunks": [
+   [
+    "Little",
+    "거의",
+    "",
+    "부정어 Little 문두 · 도치 신호",
+    1
+   ],
+   [
+    "did the physicist",
+    "그 물리학자는",
+    "S",
+    "S 단수 · 조동사 did + 주어 도치",
+    1
+   ],
+   [
+    "realize the enormous impact of his quantum theory.",
+    "자신의 양자 이론이 미칠 막대한 영향을 깨닫지 못했다",
+    "V",
+    "V 동사원형 · 원형 realize 깨닫다",
+    0
+   ]
+  ],
+  "wrong": "the physicist did를 고르기 쉬운 이유: Little을 '조금'이라는 평범한 부사로만 보고 어순을 안 바꿔도 된다고 생각해서",
+  "why": "Little이 '거의 ~않다'라는 부정의 뜻이라서 문장 맨 앞에 나오면 뒤가 의문문 순서로 바뀌어요. 조동사 did(원형 do 하다)를 주어 the physicist(물리학자) 앞으로 보내 did the physicist realize(원형 realize 깨닫다)가 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 2,
+  "chunks": [
+   [
+    "There is",
+    "있다",
+    "V",
+    "V 단수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "an unpredictable variable",
+    "예측할 수 없는 변수가",
+    "S",
+    "진짜 주어 · 단수",
+    1
+   ],
+   [
+    "in extreme mountaineering.",
+    "극한의 등반에는",
+    "",
+    "장소 전치사구 · 수식어",
+    0
+   ]
+  ],
+  "wrong": "are를 고르기 쉬운 이유: 극한 등반에 변수가 여러 개 있을 것 같다는 의미만 생각해서",
+  "why": "There 구문에서는 동사 뒤에 나오는 진짜 주어에 수를 맞춰요. 진짜 주어는 an unpredictable variable(예측할 수 없는 변수 하나)이라 단수예요. 뒤의 in extreme mountaineering(극한 등반에서)은 꾸미는 말이라서 단수동사 is예요.",
+  "easy": ""
+ },
+ {
+  "n": 3,
+  "chunks": [
+   [
+    "The introverted patient",
+    "내향적인 환자는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "didn&#x27;t express his anxiety,",
+    "자신의 불안감을 표현하지 않았고,",
+    "V",
+    "V 과거 부정 · 원형 express 표현하다",
+    0
+   ],
+   [
+    "and neither did his close friend.",
+    "그리고 그의 친한 친구도 그러지 않았다",
+    "V",
+    "neither + 조동사 did + 주어 · 도치 · 원형 do 하다",
+    1
+   ]
+  ],
+  "wrong": "his close friend did를 고르기 쉬운 이유: neither를 두 절을 이어 주는 접속사로만 보고 평범한 어순을 쓰려고 해서",
+  "why": "neither는 '~도 아니다'라는 부정의 뜻이라서 문장 앞쪽에 나오면 조동사와 주어가 자리를 바꿔요. 앞 절이 didn't express(원형 express 표현하다)로 부정이니 and neither did his close friend(그의 친한 친구)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 4,
+  "chunks": [
+   [
+    "Had the researchers backed up the experimental data,",
+    "연구원들이 실험 데이터를 백업해 두었더라면,",
+    "",
+    "If 생략 가정법 과거완료 · 도치 · 원형 back up 백업하다",
+    1
+   ],
+   [
+    "they",
+    "그들은",
+    "S",
+    "주절 S",
+    0
+   ],
+   [
+    "would not have repeated the entire study.",
+    "전체 연구를 반복하지 않았을 텐데",
+    "V",
+    "V 가정법 과거완료 주절 · 원형 repeat 반복하다",
+    1
+   ]
+  ],
+  "wrong": "The researchers had backed up을 고르기 쉬운 이유: 문장 맨 앞에 If가 없으니 그냥 평범한 문장이라고 생각해서",
+  "why": "주절이 would not have repeated(원형 repeat 반복하다)라서 '그때 ~했더라면'이라는 가정법이에요. 이때 If를 빼면 had가 주어 앞으로 나와 Had the researchers backed up(원형 back up 백업하다)이 돼요. If도 없고 도치도 없으면 가정이 아니라 그냥 사실 문장이 돼요.",
+  "easy": "뼈대는 '연구원들이 전체 연구를 반복하지 않았을 텐데'예요. 그 앞에 '연구원들이 실험 데이터를 백업해 두었더라면'이라는 조건이 붙어요. 실제로는 백업을 안 해서 연구를 반복했다는 뜻이에요."
+ },
+ {
+  "n": 5,
+  "chunks": [
+   [
+    "In the sterile operating room",
+    "무균 수술실 안에는",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "wait",
+    "기다리고 있다",
+    "V",
+    "V 복수 · 도치 · 원형 wait 기다리다",
+    1
+   ],
+   [
+    "highly trained medical specialists.",
+    "고도로 훈련된 의료 전문의들이",
+    "S",
+    "도치된 진짜 주어 · 복수",
+    1
+   ]
+  ],
+  "wrong": "waits를 고르기 쉬운 이유: 동사 바로 앞의 단수 명사 room에 동사를 맞추려고 해서",
+  "why": "문장 앞의 In the sterile operating room(무균 수술실에서)은 장소를 알려 주는 말일 뿐 주어가 아니에요. 진짜 주어는 동사 뒤의 specialists(전문의들)이고 복수라서 복수동사 wait(원형 wait 기다리다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 6,
+  "chunks": [
+   [
+    "Hardly had the clinical trial begun",
+    "그 임상 시험이 시작되자마자",
+    "",
+    "Hardly + had + 주어 + p.p. · 도치 · 원형 begin 시작하다",
+    1
+   ],
+   [
+    "when unexpected side effects",
+    "예상치 못한 부작용이",
+    "S",
+    "S 복수 · when 뒤 주어",
+    0
+   ],
+   [
+    "emerged.",
+    "나타났다",
+    "V",
+    "V 과거 · 원형 emerge 나타나다",
+    0
+   ]
+  ],
+  "wrong": "the clinical trial had를 고르기 쉬운 이유: Hardly를 '거의 ~않다'라는 평범한 부사로 보고 어순은 그대로라고 생각해서",
+  "why": "Hardly had ~ when은 '~하자마자 ...했다'를 뜻하는 짝꿍 표현이에요. 부정의 뜻인 Hardly가 문장 맨 앞에 오면 had가 주어 앞으로 나와서 Hardly had the clinical trial begun(원형 begin 시작하다)이 돼요.",
+  "easy": "뼈대는 '부작용이 나타났다'예요. 그런데 그게 임상 시험이 막 시작되자마자 일어난 일이라는 뜻이에요. 예상하지 못한 부작용이 시험을 시작하자마자 나타난 거예요."
+ },
+ {
+  "n": 7,
+  "chunks": [
+   [
+    "Not only does the rigorous curriculum",
+    "그 엄격한 교육과정은",
+    "S",
+    "S 단수 · Not only + 조동사 does + 주어 · 도치",
+    1
+   ],
+   [
+    "challenge students intellectually,",
+    "학생들을 지적으로 자극할 뿐만 아니라,",
+    "V",
+    "V 동사원형 · 원형 challenge 자극하다",
+    0
+   ],
+   [
+    "but it also fosters resilience.",
+    "그것은 또한 회복탄력성을 길러 주기도 한다",
+    "V",
+    "V 현재 단수 · 원형 foster 기르다",
+    0
+   ]
+  ],
+  "wrong": "the rigorous curriculum does를 고르기 쉬운 이유: Not only ~ but also가 두 절을 잇는 짝이라서 뒤에도 평범한 어순을 쓴다고 생각해서",
+  "why": "Not only는 '~뿐만 아니라'라는 부정의 뜻이라서 문장 맨 앞에 나오면 does가 주어 앞으로 나와요. 그래서 Not only does the rigorous curriculum challenge(원형 challenge 자극하다)가 맞아요. but also 쪽은 평범한 어순이에요.",
+  "easy": ""
+ },
+ {
+  "n": 8,
+  "chunks": [
+   [
+    "Behind the seamless user interface",
+    "매끄러운 사용자 인터페이스 이면에는",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "operates",
+    "작동한다",
+    "V",
+    "V 단수 · 도치 · 원형 operate 작동하다",
+    1
+   ],
+   [
+    "a highly complex neural network.",
+    "고도로 복잡한 신경망이",
+    "S",
+    "도치된 진짜 주어 · 단수",
+    1
+   ]
+  ],
+  "wrong": "operate를 고르기 쉬운 이유: neural network가 수많은 신경 단위의 모임이니 복수라고 생각해서",
+  "why": "도치된 문장의 주어는 동사 뒤에 있는 a highly complex neural network(고도로 복잡한 신경망)예요. 앞에 a가 붙은 하나의 신경망이라 단수이고, 안에 신경 단위가 많아도 단수예요. 그래서 operates(원형 operate 작동하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 9,
+  "chunks": [
+   [
+    "Had the factory installed proper filters decades ago,",
+    "수십 년 전에 그 공장이 제대로 된 여과 장치를 설치했더라면,",
+    "",
+    "If 생략 가정법 과거완료 · 도치 · 원형 install 설치하다",
+    1
+   ],
+   [
+    "the nearby river",
+    "인근 강이",
+    "S",
+    "주절 S",
+    0
+   ],
+   [
+    "would not have suffered such severe pollution.",
+    "그렇게 심각한 오염을 겪지 않았을 텐데",
+    "V",
+    "V 가정법 과거완료 주절 · 원형 suffer 겪다",
+    1
+   ]
+  ],
+  "wrong": "The factory had installed를 고르기 쉬운 이유: decades ago가 옛날 일이라 과거완료의 평범한 문장 순서를 쓰려고 해서",
+  "why": "주절이 would not have suffered(원형 suffer 겪다)로 '그때 ~했더라면 ...했을 텐데'라는 가정법이에요. 조건절의 If를 빼면 had가 주어 앞으로 나와서 Had the factory installed(원형 install 설치하다)가 돼요. decades ago(수십 년 전)는 시점일 뿐 도치와는 상관없어요.",
+  "easy": "뼈대는 '인근 강이 그렇게 심각한 오염을 겪지 않았을 텐데'예요. 그 조건은 수십 년 전에 공장이 제대로 된 여과 장치를 설치했더라면이에요. 실제로는 설치하지 않아서 오염이 생겼다는 뜻이에요."
+ },
+ {
+  "n": 10,
+  "chunks": [
+   [
+    "There is",
+    "있다",
+    "V",
+    "V 단수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "a subconscious defense mechanism",
+    "무의식적인 방어 기제가 하나",
+    "S",
+    "진짜 주어 · 단수",
+    1
+   ],
+   [
+    "at play during emotional distress.",
+    "감정적 고통을 겪는 동안 작동하는",
+    "M",
+    "형용사구 수식어 (mechanism 수식)",
+    0
+   ]
+  ],
+  "wrong": "are를 고르기 쉬운 이유: 방어 기제가 여러 심리 작용을 묶은 말이니 복수라고 생각해서",
+  "why": "There 뒤의 진짜 주어는 a subconscious defense mechanism(무의식적인 방어 기제 하나)이에요. a가 붙은 단수 명사이고, at play(작동 중인)는 꾸며 주는 말일 뿐이에요. 그래서 단수동사 is가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 11,
+  "chunks": [
+   [
+    "Beyond the vast desert",
+    "광활한 사막 너머에",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "lie",
+    "놓여 있다",
+    "V",
+    "V 복수 · 도치 · 원형 lie 놓여 있다",
+    1
+   ],
+   [
+    "the traces of a forgotten civilization.",
+    "잊혀진 문명의 흔적이",
+    "S",
+    "도치된 진짜 주어 · 복수 traces",
+    1
+   ]
+  ],
+  "wrong": "lies를 고르기 쉬운 이유: 문장 맨 끝 civilization이 단수라서 동사를 단수로 맞추려고 해서",
+  "why": "진짜 주어는 the traces of a forgotten civilization(잊혀진 문명의 흔적들)이에요. of 뒤의 civilization(문명)은 traces를 꾸미는 말이라서 동사의 수와 상관없어요. 중심 명사 traces가 복수라서 lie(원형 lie 놓여 있다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 12,
+  "chunks": [
+   [
+    "The chemical catalyst",
+    "화학 촉매가",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "accelerated the reaction,",
+    "반응을 가속화시켰고,",
+    "V",
+    "V 과거 · 원형 accelerate 가속화하다",
+    0
+   ],
+   [
+    "and so did the intense heat.",
+    "강렬한 열도 그랬다",
+    "V",
+    "so + 조동사 did + 주어 · 도치 · 원형 do 하다",
+    1
+   ]
+  ],
+  "wrong": "the intense heat did를 고르기 쉬운 이유: so를 '그래서'라는 결과의 접속사로 읽어서",
+  "why": "여기서 so는 '그래서'가 아니라 '~도 그렇다'라는 뜻이에요. 앞 문장 내용에 맞장구칠 때는 so 뒤에 조동사와 주어를 거꾸로 써서 so did the intense heat(강렬한 열)가 돼요. accelerated(원형 accelerate 가속화하다)를 did가 대신 받아요.",
+  "easy": ""
+ },
+ {
+  "n": 13,
+  "chunks": [
+   [
+    "Not only did the historian",
+    "그 역사학자는",
+    "S",
+    "S 단수 · Not only + 조동사 did + 주어 · 도치",
+    1
+   ],
+   [
+    "analyze the artifacts,",
+    "유물들을 분석했을 뿐만 아니라,",
+    "V",
+    "V 동사원형 · 원형 analyze 분석하다",
+    0
+   ],
+   [
+    "but she also deciphered the lost language.",
+    "그녀는 또한 잃어버린 언어를 해독하기도 했다",
+    "V",
+    "V 과거 · 원형 decipher 해독하다",
+    0
+   ]
+  ],
+  "wrong": "the historian did를 고르기 쉬운 이유: Not only ~ but also가 두 절을 대등하게 잇는 짝이라서 평범한 어순이라고 생각해서",
+  "why": "Not only가 문장 맨 앞에 나오면 의문문처럼 조동사가 주어 앞으로 와요. 그래서 Not only did the historian analyze(원형 analyze 분석하다)가 맞아요. 두 절을 잇는 짝이어도 이 규칙은 그대로예요.",
+  "easy": ""
+ },
+ {
+  "n": 14,
+  "chunks": [
+   [
+    "There are",
+    "있다",
+    "V",
+    "V 복수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "profound philosophical implications",
+    "심오한 철학적 함의들이",
+    "S",
+    "진짜 주어 · 복수",
+    1
+   ],
+   [
+    "in this ancient document.",
+    "이 고대 문서에는",
+    "",
+    "장소 전치사구 · 수식어",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: 문장 끝 명사 document가 단수라서 거기에 동사를 맞추려고 해서",
+  "why": "There 구문은 동사 뒤의 진짜 주어에 수를 맞춰요. 진짜 주어는 implications(함의들)이고 복수예요. document(문서)는 in this ancient document라는 꾸미는 말 안에 있어서 상관없어요. 그래서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 15,
+  "chunks": [
+   [
+    "Hardly had the environmentalists proposed the strict policy",
+    "환경보호론자들이 엄격한 정책을 제안하자마자",
+    "",
+    "Hardly + had + 주어 + p.p. · 도치 · 원형 propose 제안하다",
+    1
+   ],
+   [
+    "when the corporation",
+    "그 기업이",
+    "S",
+    "S 단수 · when 뒤 주어",
+    0
+   ],
+   [
+    "objected.",
+    "반대했다",
+    "V",
+    "V 과거 · 원형 object 반대하다",
+    0
+   ]
+  ],
+  "wrong": "the environmentalists had를 고르기 쉬운 이유: Hardly가 동사를 꾸미는 부사일 뿐이라 어순과 상관없다고 생각해서",
+  "why": "Hardly had ~ when은 '~하자마자 ...했다'를 뜻하는 표현이에요. Hardly처럼 부정의 뜻을 가진 말이 문장 맨 앞에 오면 had가 주어 앞으로 나와요. 그래서 had the environmentalists(환경보호론자들) proposed(원형 propose 제안하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 16,
+  "chunks": [
+   [
+    "At the core of the educational reform",
+    "교육 개혁의 핵심에는",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "lies",
+    "놓여 있다",
+    "V",
+    "V 단수 · 도치 · 원형 lie 놓여 있다",
+    1
+   ],
+   [
+    "a fundamental shift",
+    "근본적인 변화가",
+    "S",
+    "도치된 진짜 주어 · 단수",
+    1
+   ],
+   [
+    "in assessment methods.",
+    "평가 방식의",
+    "M",
+    "전치사구 수식어 (shift 수식)",
+    0
+   ]
+  ],
+  "wrong": "lie를 고르기 쉬운 이유: 문장 맨 끝의 methods가 복수라서 동사를 복수로 맞추려고 해서",
+  "why": "진짜 주어는 a fundamental shift(근본적인 변화 하나)예요. in assessment methods(평가 방식에서의)는 shift를 꾸며 주는 말이라서 methods는 동사와 수를 맞출 필요가 없어요. 중심 명사가 단수라서 lies(원형 lie 놓여 있다)가 맞아요.",
+  "easy": "뼈대는 '근본적인 변화가 놓여 있다'예요. 어디에 있는지는 '교육 개혁의 핵심에'라고 앞에 나와요. 그 변화는 평가 방식에 관한 변화예요."
+ },
+ {
+  "n": 17,
+  "chunks": [
+   [
+    "Along the steep mountain trail",
+    "가파른 산길을 따라",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "wait",
+    "기다리고 있다",
+    "V",
+    "V 복수 · 도치 · 원형 wait 기다리다",
+    1
+   ],
+   [
+    "numerous physical challenges.",
+    "수많은 육체적 난관들이",
+    "S",
+    "도치된 진짜 주어 · 복수",
+    1
+   ]
+  ],
+  "wrong": "waits를 고르기 쉬운 이유: 문장 맨 앞의 긴 명사구 the steep mountain trail을 주어로 착각해서",
+  "why": "문장 맨 앞의 Along the steep mountain trail(가파른 산길을 따라)은 장소를 알려 주는 부사구라서 주어가 아니에요. 진짜 주어는 동사 뒤의 numerous physical challenges(수많은 육체적 난관들)이고 복수라서 wait(원형 wait 기다리다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 18,
+  "chunks": [
+   [
+    "There is",
+    "있다",
+    "V",
+    "V 단수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "a severe consequence",
+    "심각한 결과가",
+    "S",
+    "진짜 주어 · 단수",
+    1
+   ],
+   [
+    "of unregulated industrial pollution.",
+    "규제되지 않은 산업 공해에는",
+    "",
+    "of 전치사구 · 수식어",
+    0
+   ]
+  ],
+  "wrong": "are를 고르기 쉬운 이유: 오염이 여러 결과를 낳으니 주어가 의미상 복수라고 생각해서",
+  "why": "There 뒤의 진짜 주어는 a severe consequence(심각한 결과 하나)예요. 앞의 a와 consequence가 단수 모양이라서 동사도 단수예요. 뜻으로 복수를 상상하지 말고 모양을 보세요. 그래서 is가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 19,
+  "chunks": [
+   [
+    "Beneath the melting glaciers",
+    "녹아내리는 빙하 아래에서",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "emerge",
+    "모습을 드러낸다",
+    "V",
+    "V 복수 · 도치 · 원형 emerge 드러나다",
+    1
+   ],
+   [
+    "newly discovered geological formations.",
+    "새롭게 발견된 지질 구조들이",
+    "S",
+    "도치된 진짜 주어 · 복수",
+    1
+   ]
+  ],
+  "wrong": "emerges를 고르기 쉬운 이유: 문장 맨 앞의 장소 표현이 하나의 장소라서 그것이 단수 주어라고 생각해서",
+  "why": "문장 맨 앞의 Beneath the melting glaciers(녹아내리는 빙하 아래에서)는 장소를 말하는 부사구라서 주어가 아니에요. 진짜 주어는 동사 뒤의 formations(구조들)이고 복수라서 emerge(원형 emerge 드러나다)가 맞아요.",
+  "easy": "뼈대는 '지질 구조들이 모습을 드러낸다'예요. 어디서냐면 녹아내리는 빙하 아래에서예요. 그 구조들은 새롭게 발견된 것들이에요."
+ },
+ {
+  "n": 20,
+  "chunks": [
+   [
+    "There are",
+    "있다",
+    "V",
+    "V 복수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "severe economic sanctions",
+    "강력한 경제 제재 조치들이",
+    "S",
+    "진짜 주어 · 복수",
+    1
+   ],
+   [
+    "imposed on the authoritarian regime.",
+    "그 독재 정권에 부과된",
+    "M",
+    "과거분사구 수식어 (sanctions 수식) · 원형 impose 부과하다",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: 문장 끝 명사 regime이 단수라서 그것이 진짜 주어라고 생각해서",
+  "why": "There 뒤의 진짜 주어는 severe economic sanctions(강력한 경제 제재 조치들)예요. imposed(원형 impose 부과하다) 이하는 sanctions를 꾸며 주는 분사구이고, 끝의 regime(정권)은 그 안에 있는 말이에요. 그래서 복수동사 are가 맞아요.",
+  "easy": "뼈대는 '강력한 경제 제재 조치들이 있다'예요. 그 제재들이 어디에 부과된 것이냐면 그 독재 정권이에요."
+ },
+ {
+  "n": 21,
+  "chunks": [
+   [
+    "Were the global supply chain less dependent on a single region,",
+    "세계 공급망이 한 지역에 덜 의존한다면,",
+    "",
+    "If 생략 가정법 과거 · 도치 · 원형 be ~이다 · 보어 less dependent 덜 의존하는",
+    1
+   ],
+   [
+    "sudden shortages",
+    "갑작스러운 물자 부족이",
+    "S",
+    "주절 S",
+    0
+   ],
+   [
+    "would occur far less often.",
+    "훨씬 덜 자주 일어날 텐데",
+    "V",
+    "V 가정법 과거 주절 · 원형 occur 일어나다",
+    1
+   ]
+  ],
+  "wrong": "The global supply chain were를 고르기 쉬운 이유: 조건절에도 평범한 문장 순서가 맞다고 생각해서",
+  "why": "주절이 would occur(원형 occur 일어나다)라서 '지금 ~라면 ...할 텐데'라는 가정법 과거예요. If를 빼면 were가 주어 앞으로 나와서 Were the global supply chain이 돼요. If 없이 평범한 순서로 쓰면 가정의 뜻이 사라져요.",
+  "easy": "뼈대는 '갑작스러운 물자 부족이 훨씬 덜 자주 일어날 텐데'예요. 그 조건은 세계 공급망이 한 지역에 덜 의존한다면이에요. 실제로는 많이 의존해서 부족이 자주 생긴다는 뜻이에요."
+ },
+ {
+  "n": 22,
+  "chunks": [
+   [
+    "At the center of the legislative debate",
+    "입법 논쟁의 중심에는",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "stands",
+    "있다",
+    "V",
+    "V 단수 · 도치 · 원형 stand 서 있다",
+    1
+   ],
+   [
+    "the controversial tax reform.",
+    "논란이 많은 세제 개혁안이",
+    "S",
+    "도치된 진짜 주어 · 단수",
+    1
+   ]
+  ],
+  "wrong": "stand를 고르기 쉬운 이유: 문장 앞 debate와 뒤의 tax reform을 합쳐서 복수 주어로 읽어서",
+  "why": "문장 맨 앞의 At the center of the legislative debate(입법 논쟁의 중심에서)는 장소를 알려 주는 부사구라서 주어와 합치면 안 돼요. 진짜 주어는 the controversial tax reform(논란이 많은 세제 개혁안) 하나라서 stands(원형 stand 서 있다)가 맞아요.",
+  "easy": "뼈대는 '세제 개혁안이 있다'예요. 그 개혁안은 논란이 많은 개혁안이에요. 어디에 있냐면 입법 논쟁의 한가운데에 있어요."
+ },
+ {
+  "n": 23,
+  "chunks": [
+   [
+    "Hardly had the playwright finished the tragedy",
+    "극작가가 비극을 완성하자마자",
+    "",
+    "Hardly + had + 주어 + p.p. · 도치 · 원형 finish 끝내다",
+    1
+   ],
+   [
+    "when the theater",
+    "극장이",
+    "S",
+    "S 단수 · when 뒤 주어",
+    0
+   ],
+   [
+    "requested a sequel.",
+    "속편을 요청했다",
+    "V",
+    "V 과거 · 원형 request 요청하다",
+    0
+   ]
+  ],
+  "wrong": "the playwright had를 고르기 쉬운 이유: 주어가 동사 finished 바로 앞에 와야 한다고 생각해서",
+  "why": "Hardly처럼 부정의 뜻을 가진 말이 문장 맨 앞에 오면 조동사 had가 주어 앞으로 나와요. 그래서 Hardly had the playwright(극작가) finished(원형 finish 끝내다)가 맞아요. 평범한 순서는 Hardly가 중간에 올 때예요.",
+  "easy": ""
+ },
+ {
+  "n": 24,
+  "chunks": [
+   [
+    "The autonomous vehicle",
+    "그 자율주행 차량은",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "effectively avoided the collision,",
+    "효과적으로 충돌을 피했고,",
+    "V",
+    "V 과거 · 원형 avoid 피하다",
+    0
+   ],
+   [
+    "and so did the conventional truck.",
+    "일반 트럭도 그랬다",
+    "V",
+    "so + 조동사 did + 주어 · 도치 · 원형 do 하다",
+    1
+   ]
+  ],
+  "wrong": "the conventional truck did를 고르기 쉬운 이유: so를 결과를 덧붙이는 접속사로 보고 새 절의 평범한 어순을 쓰려고 해서",
+  "why": "앞 문장이 긍정(avoided, 원형 avoid 피하다)일 때 '~도 그렇다'는 so + 조동사 + 주어로 써요. 그래서 and so did the conventional truck(일반 트럭)이 맞아요. 여기서 so는 '그래서'가 아니라 '~도'라는 뜻이에요.",
+  "easy": ""
+ },
+ {
+  "n": 25,
+  "chunks": [
+   [
+    "Never",
+    "결코",
+    "",
+    "부정어 Never 문두 · 도치 신호",
+    1
+   ],
+   [
+    "have the professional athletes",
+    "그 프로 선수들은",
+    "S",
+    "S 복수 · 조동사 have + 주어 도치",
+    1
+   ],
+   [
+    "faced such an overwhelming opponent.",
+    "그렇게 압도적인 상대를 마주해 본 적이 없다",
+    "V",
+    "V 현재완료 · 원형 face 마주하다",
+    0
+   ]
+  ],
+  "wrong": "the professional athletes have를 고르기 쉬운 이유: 주어가 동사 faced 바로 앞에 와야 한다고 생각해서",
+  "why": "Never는 '결코 ~않다'라는 부정의 뜻이라서 문장 맨 앞에 나오면 have가 주어 앞으로 나와요. 그래서 Never have the professional athletes faced(원형 face 마주하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 26,
+  "chunks": [
+   [
+    "Not only did the central bank",
+    "중앙은행은",
+    "S",
+    "S 단수 · Not only + 조동사 did + 주어 · 도치",
+    1
+   ],
+   [
+    "lower the interest rates,",
+    "금리를 내렸을 뿐만 아니라,",
+    "V",
+    "V 동사원형 · 원형 lower 내리다",
+    0
+   ],
+   [
+    "but it also injected massive capital.",
+    "그것은 또한 막대한 자본을 투입하기도 했다",
+    "V",
+    "V 과거 · 원형 inject 투입하다",
+    0
+   ]
+  ],
+  "wrong": "the central bank did를 고르기 쉬운 이유: 주어가 동사 lower 바로 앞에 와야 한다고 생각해서",
+  "why": "Not only는 부정의 뜻을 가진 말이라서 문장 맨 앞에 나오면 조동사 did가 주어 앞으로 나와요. 그래서 Not only did the central bank(중앙은행) lower(원형 lower 내리다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 27,
+  "chunks": [
+   [
+    "Within the traumatized mind",
+    "트라우마를 입은 마음 속에는",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "linger",
+    "남아 있다",
+    "V",
+    "V 복수 · 도치 · 원형 linger 남아 있다",
+    1
+   ],
+   [
+    "unresolved childhood conflicts.",
+    "해결되지 않은 어린 시절의 갈등들이",
+    "S",
+    "도치된 진짜 주어 · 복수",
+    1
+   ]
+  ],
+  "wrong": "lingers를 고르기 쉬운 이유: 문장 맨 앞의 단수 명사 mind에 동사를 맞추려고 해서",
+  "why": "Within the traumatized mind(트라우마를 입은 마음 속에서)는 장소를 말하는 부사구라서 주어가 아니에요. 진짜 주어는 동사 뒤의 conflicts(갈등들)이고 복수라서 linger(원형 linger 남아 있다)가 맞아요.",
+  "easy": "뼈대는 '갈등들이 남아 있다'예요. 그 갈등들은 해결되지 않은 어린 시절의 갈등이에요. 어디에 남아 있냐면 트라우마를 입은 마음 속이에요."
+ },
+ {
+  "n": 28,
+  "chunks": [
+   [
+    "The renewable energy sector",
+    "재생 에너지 부문은",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "hasn&#x27;t received enough funding,",
+    "충분한 자금 지원을 받지 못했고,",
+    "V",
+    "V 현재완료 부정 · 원형 receive 받다",
+    0
+   ],
+   [
+    "and neither has the recycling program.",
+    "재활용 프로그램도 그렇다",
+    "V",
+    "neither + 조동사 has + 주어 · 도치 · 원형 receive 받다 (has received를 대신함)",
+    1
+   ]
+  ],
+  "wrong": "the recycling program has를 고르기 쉬운 이유: neither 뒤에 새 절이 시작되니 평범한 어순을 쓴다고 생각해서",
+  "why": "앞 절이 hasn't received(원형 receive 받다)로 부정이라서 '~도 아니다'는 neither + 조동사 + 주어로 써요. 그래서 neither has the recycling program(재활용 프로그램)이 맞아요. neither가 부정의 뜻이라서 어순이 바뀌어요.",
+  "easy": ""
+ },
+ {
+  "n": 29,
+  "chunks": [
+   [
+    "Little",
+    "거의",
+    "",
+    "부정어 Little 문두 · 도치 신호",
+    1
+   ],
+   [
+    "do the casual users",
+    "일반 사용자들은",
+    "S",
+    "S 복수 · 조동사 do + 주어 도치",
+    1
+   ],
+   [
+    "understand the extent of data surveillance.",
+    "데이터 감시의 규모를 이해하지 못한다",
+    "V",
+    "V 동사원형 · 원형 understand 이해하다",
+    0
+   ]
+  ],
+  "wrong": "the casual users do를 고르기 쉬운 이유: understand가 일반동사라서 do가 앞으로 나올 필요가 없다고 생각해서",
+  "why": "Little은 '거의 ~않다'라는 부정의 뜻이라서 문장 맨 앞에 오면 조동사가 주어 앞으로 나와요. 일반동사 문장에서는 do(원형 do 하다)를 빌려 와서 Little do the casual users understand(원형 understand 이해하다)가 돼요.",
+  "easy": ""
+ },
+ {
+  "n": 30,
+  "chunks": [
+   [
+    "There are",
+    "있다",
+    "V",
+    "V 복수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "multiple genetic mutations",
+    "여러 유전적 돌연변이들이",
+    "S",
+    "진짜 주어 · 복수",
+    1
+   ],
+   [
+    "responsible for this rare disorder.",
+    "이 희귀 질환의 원인이 되는",
+    "M",
+    "형용사구 수식어 (mutations 수식)",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: 문장 끝 명사 disorder가 단수라서 거기에 동사를 맞추려고 해서",
+  "why": "There 뒤의 진짜 주어는 multiple genetic mutations(여러 유전적 돌연변이들)이고 복수예요. responsible for this rare disorder(이 희귀 질환에 책임이 있는)는 주어를 꾸미는 말이라서 disorder는 동사의 수와 상관없어요. 그래서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 31,
+  "chunks": [
+   [
+    "There are",
+    "있다",
+    "V",
+    "V 복수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "sophisticated encryption algorithms",
+    "정교한 암호화 알고리즘들이",
+    "S",
+    "진짜 주어 · 복수",
+    1
+   ],
+   [
+    "protecting the main server.",
+    "메인 서버를 보호하는",
+    "M",
+    "현재분사구 수식어 (algorithms 수식) · 원형 protect 보호하다",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: 문장 끝 명사 server가 단수라서 거기에 동사를 맞추려고 해서",
+  "why": "There 뒤의 진짜 주어는 sophisticated encryption algorithms(정교한 암호화 알고리즘들)이고 복수예요. protecting(원형 protect 보호하다) 이하는 주어를 꾸미는 분사구라서 server(서버)는 동사의 수와 상관없어요. 그래서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 32,
+  "chunks": [
+   [
+    "On the grand exhibition wall",
+    "웅장한 전시벽 위에는",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "hang",
+    "걸려 있다",
+    "V",
+    "V 복수 · 도치 · 원형 hang 걸려 있다",
+    1
+   ],
+   [
+    "the controversial abstract masterpieces.",
+    "논란의 여지가 있는 추상 명작들이",
+    "S",
+    "도치된 진짜 주어 · 복수",
+    1
+   ]
+  ],
+  "wrong": "hangs를 고르기 쉬운 이유: 문장 맨 앞의 단수 명사 wall에 동사를 맞추려고 해서",
+  "why": "On the grand exhibition wall(웅장한 전시벽 위에)은 장소를 말하는 부사구라서 주어가 아니에요. 진짜 주어는 동사 뒤의 masterpieces(명작들)이고 복수라서 hang(원형 hang 걸려 있다)이 맞아요.",
+  "easy": "뼈대는 '명작들이 걸려 있다'예요. 그 작품들은 논란의 여지가 있는 추상 명작들이에요. 어디에 걸려 있냐면 웅장한 전시벽 위예요."
+ },
+ {
+  "n": 33,
+  "chunks": [
+   [
+    "Never",
+    "결코",
+    "",
+    "부정어 Never 문두 · 도치 신호",
+    1
+   ],
+   [
+    "should individuals",
+    "사람들은",
+    "S",
+    "S 복수 · 조동사 should + 주어 도치",
+    1
+   ],
+   [
+    "underestimate the psychological impact of chronic isolation.",
+    "만성적인 고립의 심리적 영향을 과소평가해서는 안 된다",
+    "V",
+    "V 동사원형 · 원형 underestimate 과소평가하다",
+    0
+   ]
+  ],
+  "wrong": "individuals should를 고르기 쉬운 이유: Never가 앞에 와도 조동사는 주어 뒤에 그대로 남는다고 생각해서",
+  "why": "Never는 '결코 ~않다'라는 부정의 뜻이라서 문장 맨 앞에 오면 조동사 should가 주어 앞으로 나와요. 그래서 Never should individuals(사람들) underestimate(원형 underestimate 과소평가하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 34,
+  "chunks": [
+   [
+    "Should the negotiations fail next month,",
+    "다음 달 협상이 혹시 실패한다면,",
+    "",
+    "If 생략 조건절 · 도치 · 원형 fail 실패하다",
+    1
+   ],
+   [
+    "both companies",
+    "두 회사 모두",
+    "S",
+    "주절 S",
+    0
+   ],
+   [
+    "will lose enormous investments.",
+    "막대한 투자금을 잃을 것이다",
+    "V",
+    "V 미래 · 원형 lose 잃다",
+    0
+   ]
+  ],
+  "wrong": "The negotiations should fail을 고르기 쉬운 이유: next month가 미래라서 평범한 문장 순서에 should를 쓴다고 생각해서",
+  "why": "주절이 will lose(원형 lose 잃다)이고 조건절에 If가 없어요. If가 빠진 조건절은 should가 주어 앞으로 나와서 Should the negotiations fail(원형 fail 실패하다)이 돼요. 평범한 순서는 If가 있을 때예요.",
+  "easy": "뼈대는 '두 회사 모두 막대한 투자금을 잃을 것이다'예요. 그 조건은 다음 달 협상이 혹시 실패한다면이에요. 실패할 가능성이 낮아도 만약을 가정하는 말이에요."
+ },
+ {
+  "n": 35,
+  "chunks": [
+   [
+    "Inside the complex cellular structure",
+    "복잡한 세포 구조 내부에",
+    "",
+    "문두 장소 부사구 (주어 아님)",
+    0
+   ],
+   [
+    "resides",
+    "자리하고 있다",
+    "V",
+    "V 단수 · 도치 · 원형 reside 자리하다",
+    1
+   ],
+   [
+    "a tiny mitochondrion.",
+    "작은 미토콘드리아가",
+    "S",
+    "도치된 진짜 주어 · 단수",
+    1
+   ]
+  ],
+  "wrong": "reside를 고르기 쉬운 이유: -on으로 끝나는 mitochondrion을 복수형 단어라고 착각해서",
+  "why": "mitochondrion(미토콘드리아)은 단수예요. 앞에 a가 붙어 있는 것이 단서예요. 복수는 mitochondria라고 따로 써요. 진짜 주어가 단수라서 resides(원형 reside 자리하다)가 맞아요.",
+  "easy": "뼈대는 '작은 미토콘드리아가 자리하고 있다'예요. 어디에 있냐면 복잡한 세포 구조 안쪽이에요. 미토콘드리아는 하나이고 크기가 작다는 뜻이에요."
+ },
+ {
+  "n": 36,
+  "chunks": [
+   [
+    "There is",
+    "있다",
+    "V",
+    "V 단수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "a subtle linguistic nuance",
+    "미묘한 언어적 뉘앙스가 하나",
+    "S",
+    "진짜 주어 · 단수",
+    1
+   ],
+   [
+    "in the translated poem.",
+    "번역된 시에는",
+    "",
+    "장소 전치사구 · 수식어",
+    0
+   ]
+  ],
+  "wrong": "are를 고르기 쉬운 이유: 주어가 길고 여러 의미를 담고 있다고 느껴서 복수로 읽어서",
+  "why": "There 뒤의 진짜 주어는 a subtle linguistic nuance(미묘한 언어적 뉘앙스 하나)예요. 앞에 a가 붙은 단수 명사라서, 주어가 길어도 단수동사 is가 맞아요. 뒤의 in the translated poem(번역된 시에)은 꾸미는 말이에요.",
+  "easy": ""
+ },
+ {
+  "n": 37,
+  "chunks": [
+   [
+    "The novice diver",
+    "초보 다이버는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "couldn&#x27;t handle the strong current,",
+    "강한 해류를 감당할 수 없었고,",
+    "V",
+    "V 과거 부정 · 원형 handle 감당하다",
+    0
+   ],
+   [
+    "and neither could the experienced instructor.",
+    "숙련된 강사 역시 그랬다",
+    "V",
+    "neither + 조동사 could + 주어 · 도치 · 원형 can 할 수 있다",
+    1
+   ]
+  ],
+  "wrong": "the experienced instructor could를 고르기 쉬운 이유: neither를 뒤 주어를 꾸미는 말로만 보고 평범한 어순을 쓰려고 해서",
+  "why": "앞 절이 couldn't handle(원형 handle 감당하다)로 부정이라서 '~도 아니다'는 neither + 조동사 + 주어로 써요. 그래서 neither could the experienced instructor(숙련된 강사)가 맞아요. neither가 부정을 맡고 뒤는 도치돼요.",
+  "easy": ""
+ },
+ {
+  "n": 38,
+  "chunks": [
+   [
+    "There are",
+    "있다",
+    "V",
+    "V 복수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "various pedagogical approaches",
+    "다양한 교육적 접근법들이",
+    "S",
+    "진짜 주어 · 복수",
+    1
+   ],
+   [
+    "to enhance students&#x27; critical thinking.",
+    "학생들의 비판적 사고를 향상시키기 위한",
+    "M",
+    "to부정사구 수식어 · 원형 enhance 향상시키다",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: 맨 앞의 There를 주어로 보고 단수로 취급해서",
+  "why": "There는 '거기에'라는 자리만 채우는 말이라서 주어가 아니에요. 진짜 주어는 동사 뒤의 various pedagogical approaches(다양한 교육적 접근법들)이고 복수예요. 그래서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 39,
+  "chunks": [
+   [
+    "The synthetic dietary supplement",
+    "그 합성 건강보조식품은",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "doesn&#x27;t absorb well,",
+    "흡수가 잘 되지 않으며",
+    "V",
+    "V 현재 부정 · 원형 absorb 흡수되다",
+    0
+   ],
+   [
+    "and neither does the artificial vitamin.",
+    "인공 비타민 역시 그렇다",
+    "V",
+    "neither + 조동사 does + 주어 · 도치 · 원형 do 하다",
+    1
+   ]
+  ],
+  "wrong": "the artificial vitamin does를 고르기 쉬운 이유: neither가 이미 부정의 뜻이니 뒤는 그냥 평범한 어순이라고 생각해서",
+  "why": "neither는 부정의 뜻을 갖고 있어서 오히려 어순이 바뀌어요. neither 뒤에서는 조동사가 주어 앞으로 나와요. 앞 절이 doesn't absorb(원형 absorb 흡수되다)이므로 neither does the artificial vitamin(인공 비타민)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 40,
+  "chunks": [
+   [
+    "There is",
+    "있다",
+    "V",
+    "V 단수 · there 구문 · 원형 be 있다",
+    1
+   ],
+   [
+    "an innovative surgical procedure",
+    "혁신적인 외과 수술 절차가 하나",
+    "S",
+    "진짜 주어 · 단수",
+    1
+   ],
+   [
+    "for cardiovascular diseases.",
+    "심혈관계 질환을 위한",
+    "M",
+    "전치사구 수식어 (procedure 수식)",
+    0
+   ]
+  ],
+  "wrong": "are를 고르기 쉬운 이유: 문장 끝 명사 diseases가 복수라서 거기에 동사를 맞추려고 해서",
+  "why": "There 뒤의 진짜 주어는 an innovative surgical procedure(혁신적인 외과 수술 절차 하나)예요. for cardiovascular diseases(심혈관계 질환을 위한)는 꾸며 주는 말이라서 diseases는 동사의 수와 상관없어요. 그래서 is가 맞아요.",
+  "easy": ""
+ }
+]
