@@ -23,7 +23,7 @@ let ROS=[],CACHE={},tok="";
 const CID="VIA|어법뽀개기|ctl";let CT={"1":[],"2":[]},CG="1",CMSG="";
 function rngS(g,k){const d=D[g],a=d.S[k];return "문항 "+d.M[a[0]].n+(a.length>1?"~"+d.M[a[a.length-1]].n:"")}
 function drawCtl(){const d=D[CG];let h='<div class="c"><b>학생 화면 열기/닫기</b> <span class="sm">(눌러서 열린 문항만 학생이 풀 수 있어요 · 학생 화면에는 30초 안에 반영)</span><div class="tabs" style="margin:8px 0">'+["1","2"].map(g=>'<button data-cg="'+g+'" class="'+(g===CG?"sel":"")+'">고'+g+' ('+CT[g].length+'/'+D[g].S.length+' 열림)</button>').join("")+'<button data-call="1">전체 열기</button><button data-call="0">전체 닫기</button></div>';
- let y="";d.S.forEach((idx,k)=>{const yy=d.M[idx[0]].y;if(yy!==y){if(y)h+='</div>';h+='<div class="yl">'+yy+'년</div><div class="cg">';y=yy}h+='<button data-ck="'+k+'" class="'+(CT[CG].includes(k)?"on":"")+'">'+rngS(CG,k)+'</button>'});
+ h+='<div class="cg">';d.S.forEach((idx,k)=>{h+='<button data-ck="'+k+'" class="'+(CT[CG].includes(k)?"on":"")+'">'+rngS(CG,k)+'</button>'});
  h+='</div><div class="sm" id="cm">'+CMSG+'</div></div>';$("ctl").innerHTML=h}
 async function ctlInit(){CMSG="";try{const r=await EGFS.read(CID);if(r)["1","2"].forEach(g=>{const e=r["open."+"g"+g];CT[g]=(e&&e.v&&e.v.o)||[]});else CMSG="현재 상태를 불러오지 못했어요. 저장하면 지금 화면 기준으로 덮어써요."}catch(e){}drawCtl()}
 async function ctlSave(g){CMSG="저장 중...";drawCtl();const ok=await EGFS.write(CID,{["open.g"+g]:{v:{o:CT[g]},t:Date.now()}});CMSG=ok?"저장됨 ("+new Date().toLocaleTimeString("ko-KR")+")":"저장하지 못했어요. 다시 눌러 주세요.";drawCtl()}
@@ -37,7 +37,7 @@ async function roster(){const r=await fetch("https://firestore.googleapis.com/v1
  (j.documents||[]).forEach(d=>{try{const o=JSON.parse(d.fields.j.stringValue);(o.rows||[]).forEach(x=>{if(x[0])out.push({n:String(x[0]).replace(/\\s+/g,""),sc:x[1]||"",grp:d.name.split("/").pop()})})}catch(e){}});
  const seen={};return out.filter(x=>seen[x.n]?0:(seen[x.n]=1))}
 async function load(n){if(CACHE[n])return CACHE[n];const r=await EGFS.read("VIA|"+n.toLowerCase());CACHE[n]=r||{};return CACHE[n]}
-function summ(rec,g){const d=D[g],out={sets:0,done:0,right:0,wrong:[]};d.S.forEach((idx,k)=>{const e=rec["eg"+g+".s"+k];if(!e||!e.v||!e.v.g)return;out.done++;idx.forEach(i=>{const m=d.M[i],c=e.v.a[m.n];out.right+=(c===m.ans)?1:0;if(c!==m.ans)out.wrong.push({m,c})})});out.sets=d.S.length;return out}
+function summ(rec,g){const d=D[g],out={sets:0,done:0,right:0,wrong:[]};d.S.forEach((idx,k)=>{const e=rec["eg"+g+".q"+k];if(!e||!e.v||!e.v.g)return;out.done++;idx.forEach(i=>{const m=d.M[i],c=e.v.a[m.n];out.right+=(c===m.ans)?1:0;if(c!==m.ans)out.wrong.push({m,c})})});out.sets=d.S.length;return out}
 function detail(rec){let h="";["1","2"].forEach(g=>{const s=summ(rec,g);if(!s.done)return;const tot=s.right+s.wrong.length;
  h+='<div style="margin-top:8px"><b>고'+g+'</b> <span class="sm">'+s.done+'/'+s.sets+'세트 채점 · 정답 '+s.right+'/'+tot+'</span>';
  if(s.wrong.length){h+='<div>'+s.wrong.map(w=>'<span class="tag">'+w.m.y+' '+esc(w.m.lab)+' (문항 '+w.m.n+') 내 답 '+(w.c?CN[w.c-1]:"-")+' → 정답 '+CN[w.m.ans-1]+'</span>').join("")+'</div>'}else h+=' <span class="ok">틀린 문항 없음</span>';h+='</div>'});return h||'<span class="sm">아직 채점한 세트가 없어요</span>'}

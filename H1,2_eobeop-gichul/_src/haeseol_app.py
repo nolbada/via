@@ -79,13 +79,8 @@ for ix,it in enumerate(items):
         bl=[[x for x in b[1] if x[3]][0][0].lower() for b in e['blanks']]
         assert [c.lower() for c in d['ch'][d['ans']-1]]==bl,(it['n'],d['ch'][d['ans']-1],bl)
     it['body']=it['body'].replace('정답 번호 · 전체 해설','전체 해설 보기').replace('밑줄 친 번호를 눌러 틀린 것을 찾아보세요','다른 번호를 눌러도 해설이 열려요').replace('네모 안의 표현을 눌러 골라보세요','다른 표현을 눌러도 해설이 열려요')
-# 연도별로 4문항 이하의 세트로 균등하게 나눔
-sets=[];yi={}
-for i,it in enumerate(items): yi.setdefault(it['y'],[]).append(i)
-for y,ids in yi.items():
-    k=math.ceil(len(ids)/4); base,ex=divmod(len(ids),k); p=0
-    for j in range(k):
-        sz=base+(1 if j<ex else 0); sets.append(dict(y=y,idx=ids[p:p+sz])); p+=sz
+# 문항 순서대로 4문항씩 묶음 (마지막 세트만 남는 문항 수)
+sets=[dict(y=items[i]['y'],idx=list(range(i,min(i+4,len(items))))) for i in range(0,len(items),4)]
 META=[dict(n=int(it['n']),lab=f"{it['y']}년 {it['m']}월 · {it['q']}번",y=it['y'],kind=it['kind'],ans=it['ans'],ch=it['ch']) for it in items]
 secs_html=''.join(f'<section class="it" id="p{it["n"]}">{it["body"]}<div class="bt"><a class="b1" href="#">세트로</a><a class="b2 pv" href="#">‹ 이전</a><a class="b3 nx" href="#">다음 ›</a></div></section>' for it in items)
 css_all=open('nav/g1.html',encoding='utf8').read()
@@ -118,9 +113,9 @@ function save(k){try{localStorage.setItem(K,JSON.stringify(ST))}catch(e){}if(k>=
 var RID="",QUE={},BUSY=0;
 function who(){try{var u=window.__egUser;var m=/^n([0-9a-f]+)@vita[.]local$/.exec(u&&u.email||"");if(!m)return "";var h=m[1],b=[];for(var i=0;i<h.length;i+=2)b.push(parseInt(h.substr(i,2),16));return new TextDecoder().decode(new Uint8Array(b)).split(" ").join("").toLowerCase()}catch(e){return ""}}
 function pack(k){var a={};S[k].idx.forEach(function(i){if(ST.a[M[i].n])a[M[i].n]=ST.a[M[i].n]});return {a:a,g:ST.g[k]?1:0}}
-function push(k){if(!RID)return;QUE[k]=1;if(BUSY)return;BUSY=1;var d={};Object.keys(QUE).forEach(function(q){d["eg"+G+".s"+q]={v:pack(+q),t:ST.t[q]||Date.now()}});QUE={};EGFS.write(RID,d).then(function(ok){BUSY=0;if(!ok){Object.keys(d).forEach(function(x){QUE[x.split(".s")[1]]=1})}if(Object.keys(QUE).length)setTimeout(function(){BUSY=0;var q=Object.keys(QUE)[0];push(+q)},ok?0:8000)})}
+function push(k){if(!RID)return;QUE[k]=1;if(BUSY)return;BUSY=1;var d={};Object.keys(QUE).forEach(function(q){d["eg"+G+".q"+q]={v:pack(+q),t:ST.t[q]||Date.now()}});QUE={};EGFS.write(RID,d).then(function(ok){BUSY=0;if(!ok){Object.keys(d).forEach(function(x){QUE[x.split(".s")[1]]=1})}if(Object.keys(QUE).length)setTimeout(function(){BUSY=0;var q=Object.keys(QUE)[0];push(+q)},ok?0:8000)})}
 function pull(){var n=who();if(!n)return;RID="VIA|"+n;EGFS.read(RID).then(function(r){if(!r)return;var ch=0;
- for(var k=0;k<S.length;k++){var e=r["eg"+G+".s"+k];if(e&&e.t>(ST.t[k]||0)){S[k].idx.forEach(function(i){delete ST.a[M[i].n]});for(var q in e.v.a)ST.a[q]=e.v.a[q];if(e.v.g)ST.g[k]=1;else delete ST.g[k];ST.t[k]=e.t;ch=1}
+ for(var k=0;k<S.length;k++){var e=r["eg"+G+".q"+k];if(e&&e.t>(ST.t[k]||0)){S[k].idx.forEach(function(i){delete ST.a[M[i].n]});for(var q in e.v.a)ST.a[q]=e.v.a[q];if(e.v.g)ST.g[k]=1;else delete ST.g[k];ST.t[k]=e.t;ch=1}
   else if(ST.t[k]&&(!e||ST.t[k]>e.t)){QUE[k]=1}}
  if(ch){try{localStorage.setItem(K,JSON.stringify(ST))}catch(e){}route()}
  var ks=Object.keys(QUE);if(ks.length){var q=ks[0];delete QUE[q];push(+q);ks.slice(1).forEach(function(x){QUE[x]=1})}})}
@@ -131,11 +126,11 @@ function setOf(n){for(var k=0;k<S.length;k++)if(S[k].idx.indexOf(idxOf(n))>=0)re
 function rng(k){var a=S[k].idx;return "문항 "+M[a[0]].n+(a.length>1?"~"+M[a[a.length-1]].n:"")}
 function hideAll(){$("home").style.display="none";$("setv").style.display="none";$("bar").style.display="none";var s=document.querySelectorAll("section.it");for(var i=0;i<s.length;i++)s[i].className="it"}
 function home(){hideAll();$("home").style.display="block";var h="",y="";
- for(var k=0;k<S.length;k++){var yy=M[S[k].idx[0]].y;if(yy!==y){if(y)h+="</div>";h+='<div class="yr">'+yy+'년</div><div class="sets">';y=yy}
+ h='<div class="sets">';for(var k=0;k<S.length;k++){
   var sc=ST.g[k]?score(k):null;if(!isOpen(k)){h+='<a class="lk" data-lock="1">'+rng(k)+"<small>잠김</small></a>";continue}h+='<a href="#s'+k+'" class="'+(sc?"done":"")+'">'+rng(k)+(sc?"<small>"+sc+"/"+S[k].idx.length+"</small>":"")+"</a>"}
  var anyOpen=false;for(var q9=0;q9<S.length;q9++)if(isOpen(q9))anyOpen=true;$("hl").innerHTML=(anyOpen?"":'<div class="sub" style="margin:14px 0">선생님이 열어 주는 문항부터 풀 수 있어요</div>')+h+"</div>";window.scrollTo(0,0)}
 function score(k){var c=0;S[k].idx.forEach(function(i){if(ST.a[M[i].n]===M[i].ans)c++});return c}
-function setv(k){hideAll();var v=$("setv");v.style.display="block";var a=S[k].idx,h='<div class="sv"><a href="#" class="rt" style="text-align:left;margin:10px 0 0">‹ 목록</a><h2>'+M[a[0]].y+"년 · "+rng(k)+"</h2>";
+function setv(k){hideAll();var v=$("setv");v.style.display="block";var a=S[k].idx,h='<div class="sv"><a href="#" class="rt" style="text-align:left;margin:10px 0 0">‹ 목록</a><h2>'+rng(k)+"</h2>";
  if(!ST.g[k]){h+='<div class="sub">종이로 푼 답을 눌러 주세요</div>';
   a.forEach(function(i){var m=M[i];h+='<div class="ir"><div class="t">문항 '+m.n+'</div><div class="s">'+m.lab+'</div><div class="nb">';
    for(var c=1;c<=5;c++)h+='<a data-n="'+m.n+'" data-c="'+c+'" class="'+(ST.a[m.n]===c?"on":"")+'">'+CN[c-1]+"</a>";h+="</div></div>"});
