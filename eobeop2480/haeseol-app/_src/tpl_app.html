@@ -96,7 +96,7 @@ function pages(){view='pages';RS=null;mode='n';var anyOpen=OPEN&&OPEN.length,h=t
  app.innerHTML=h+'</div>';app.querySelectorAll('[data-p]').forEach(function(b){b.onclick=function(){var p=+b.dataset.p;if(!isOpen(p))return;pi=p;list()}});location.hash='';window.scrollTo(0,0)}
 function list(){view='list';RS=null;mode='n';L=P[pi];
  var h=topbar((pi+1)+'쪽 목록')+L.map(function(it,i){var s=ST.a[it.no],st='안 풀었어요',c='';if(done(it)){st=(s[0]===it.ans?'답 O':'답 X')+' · '+(s[1]===it.ans?'근거 O':'근거 X');c=ok(it)?'g':'r'}else if(s){st='풀던 중'}
-  return '<button class="li" data-go="'+i+'"><span class="nn">'+it.no+'</span><span class="tx"><b>단원 '+it.unit+' · '+e(it.unitTitle.split(' — ')[0])+'</b><span>'+e(it.pre+'____'+it.post)+'</span></span><span class="st '+c+'">'+st+'</span></button>'}).join('');
+  return '<button class="li" data-go="'+i+'"><span class="nn">'+it.no+'</span><span class="tx"><b>단원 '+it.unit+' · '+e(it.unitTitle.split(/ [―—] /)[0])+'</b><span>'+e(it.pre+'____'+it.post)+'</span></span><span class="st '+c+'">'+st+'</span></button>'}).join('');
  h+='<div class="btnrow"><button class="lst gopages">쪽 목록</button><button class="next" id="sm">'+(pi+1)+'쪽 결과</button></div>';
  app.innerHTML=h;wire();$('sm').onclick=function(){cur=L.length;render()};window.scrollTo(0,0)}
 function cn(it){var c=CNM[it.unit];return c?'<span class="cn">개념·암기 '+c+'쪽</span>':''}
@@ -146,7 +146,7 @@ function summary(early){view='sum';
  app.innerHTML=topbar(tit)+dots()+
  '<div class="card sum"><div>답 <span class="big">'+a+'</span> / '+src.length+' &nbsp;&nbsp; 근거 <span class="big">'+r+'</span> / '+src.length+'</div>'+
  (n<src.length?'<div class="msg">아직 안 푼 문항이 '+(src.length-n)+'개 있어요.</div>':'')+
- '<div class="sec">다시 볼 문항</div>'+(bad.length?bad.map(function(i){var it=src[i],s=stOf(it);return '<div class="rowu" data-go="'+i+'" style="cursor:pointer"><span>'+it.no+'번 · 단원 '+it.unit+' '+e(it.unitTitle.split(' — ')[0])+cn(it)+'</span><b>'+(!s||s.rk===undefined||s.rk===null?'안 풀었어요':((s.ai===it.ans?'':'답 ')+(s.rk===it.ans?'':'근거')))+'</b></div>'}).join(''):'<div style="font-size:14px;color:#2e9e6a">모두 맞혔습니다.</div>')+
+ '<div class="sec">다시 볼 문항</div>'+(bad.length?bad.map(function(i){var it=src[i],s=stOf(it);return '<div class="rowu" data-go="'+i+'" style="cursor:pointer"><span>'+it.no+'번 · 단원 '+it.unit+' '+e(it.unitTitle.split(/ [―—] /)[0])+cn(it)+'</span><b>'+(!s||s.rk===undefined||s.rk===null?'안 풀었어요':((s.ai===it.ans?'':'답 ')+(s.rk===it.ans?'':'근거')))+'</b></div>'}).join(''):'<div style="font-size:14px;color:#2e9e6a">모두 맞혔습니다.</div>')+
  (bad.length&&n==src.length?'<button class="next" id="rt" style="margin-top:14px">틀린 문항 다시 풀기 ('+bad.length+')</button>':'')+
  '<div class="btnrow"><button class="lst" id="ml">'+(RS?'문항 목록':'쪽 목록')+'</button><button class="next" id="np"'+(RS||!nx?'':'')+'>'+(RS?'쪽 목록':'다음 쪽')+'</button></div><div id="nm" class="msg hide" style="margin-top:10px"></div></div>';
  wire();

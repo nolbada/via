@@ -1,0 +1,1435 @@
+[
+ {
+  "n": 1,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "read",
+    "읽었다",
+    "V",
+    "V 과거 · 원형 read 읽다",
+    0
+   ],
+   [
+    "a new rule for the young citizens",
+    "젊은 시민들을 위한 새로운 규칙을",
+    "O",
+    "O 목적어 · 선행사는 a new rule",
+    1
+   ],
+   [
+    "that is very strict and clear.",
+    "매우 엄격하고 명확한",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ]
+  ],
+  "wrong": "are를 고르기 쉬운 이유: that 바로 앞의 citizens가 복수라서",
+  "why": "that이 꾸미는 말은 '규칙(a new rule)'이에요. 시민들(citizens) 앞에 for가 붙어 있어서 규칙을 꾸미는 말일 뿐이에요. 규칙은 하나라서 단수동사 is(원형 be 이다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 2,
+  "chunks": [
+   [
+    "The kind doctor",
+    "친절한 의사는",
+    "S",
+    "S 단수 · who의 선행사",
+    1
+   ],
+   [
+    "who works in this local hospital",
+    "이 지역 병원에서 일하는",
+    "M",
+    "관계사절 · who 뒤 동사 (원형 work 일하다)",
+    1
+   ],
+   [
+    "helps",
+    "돕는다",
+    "V",
+    "V 단수 · 원형 help 돕다",
+    0
+   ],
+   [
+    "many people.",
+    "많은 사람들을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "work를 고르기 쉬운 이유: 병원에서는 의사가 여러 명 일할 거라고 생각해서",
+  "why": "who 뒤의 동사는 who가 가리키는 '의사(doctor)'에 맞춰요. 병원에 의사가 여러 명 있을 것 같아도 문장에는 The kind doctor, 즉 한 명이라고 되어 있어요. 그래서 단수동사 works(원형 work 일하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 3,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "always like",
+    "항상 좋아한다",
+    "V",
+    "V 현재 · 원형 like 좋아하다",
+    0
+   ],
+   [
+    "the cheerful people",
+    "쾌활한 사람들을",
+    "O",
+    "O 복수 · who의 선행사",
+    1
+   ],
+   [
+    "who are smiling brightly",
+    "밝게 웃고 있는",
+    "M",
+    "관계사절 · 진행형 (원형 smile 웃다)",
+    1
+   ],
+   [
+    "in the morning.",
+    "아침에",
+    "",
+    "시간 부사구",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: 문장 끝 morning이 단수라서",
+  "why": "morning(아침)은 '아침에'라는 때를 말해 줄 뿐 동사와는 상관없어요. who는 앞의 people(사람들)을 가리키고, people은 여러 명이라 복수예요. 그래서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 4,
+  "chunks": [
+   [
+    "She",
+    "그녀는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "met",
+    "만났다",
+    "V",
+    "V 과거 · 원형 meet 만나다",
+    0
+   ],
+   [
+    "the famous writer of the funny books",
+    "재미있는 책들의 유명한 저자를",
+    "O",
+    "O 단수 writer · that의 선행사",
+    1
+   ],
+   [
+    "that was wearing a black hat.",
+    "검은 모자를 쓰고 있는",
+    "M",
+    "관계사절 · 과거진행 (원형 wear 착용하다, 쓰다)",
+    1
+   ]
+  ],
+  "wrong": "were를 고르기 쉬운 이유: that 바로 앞의 books가 복수라서",
+  "why": "모자를 쓰고 있는 건 책들이 아니라 '저자(writer)'예요. 뜻을 생각해 보면 that이 가리키는 말을 찾을 수 있어요. 저자는 한 명이라서 was가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 5,
+  "chunks": [
+   [
+    "The young boys with a big ball",
+    "큰 공을 가진 어린 소년들은",
+    "S",
+    "S 복수 boys · that의 선행사",
+    1
+   ],
+   [
+    "that run fast across the yard",
+    "마당을 가로질러 빠르게 달리는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 run 달리다)",
+    1
+   ],
+   [
+    "are",
+    "이다",
+    "V",
+    "V 복수 · 원형 be 이다",
+    0
+   ],
+   [
+    "my friends.",
+    "내 친구들",
+    "C",
+    "C 보어",
+    0
+   ]
+  ],
+  "wrong": "runs를 고르기 쉬운 이유: that 바로 앞의 a big ball이 단수라서",
+  "why": "마당을 달리는 건 공이 아니라 '소년들(boys)'이에요. 공은 with로 붙은 덤일 뿐이에요. 소년들은 여러 명이라 복수동사 run이 맞아요.",
+  "easy": "어린 소년들이 내 친구들이에요. 그 소년들은 큰 공을 가지고 있어요. 그리고 마당을 가로질러 빠르게 달려요."
+ },
+ {
+  "n": 6,
+  "chunks": [
+   [
+    "The workers in the green park",
+    "푸른 공원의 근로자들은",
+    "S",
+    "S 복수 workers · that의 선행사",
+    1
+   ],
+   [
+    "that clean the street every morning",
+    "매일 아침 거리를 청소하는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 clean 청소하다)",
+    1
+   ],
+   [
+    "are",
+    "이다",
+    "V",
+    "V 복수 · 원형 be 이다",
+    0
+   ],
+   [
+    "diligent.",
+    "부지런하다",
+    "C",
+    "C 형용사 보어",
+    0
+   ]
+  ],
+  "wrong": "cleans를 고르기 쉬운 이유: that과 가장 가까운 park가 단수라서",
+  "why": "that과 제일 가까운 말이 항상 선행사인 건 아니에요. 거리를 청소하는 건 공원이 아니라 '근로자들(workers)'이에요. 근로자들은 여러 명이라 복수동사 clean이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 7,
+  "chunks": [
+   [
+    "The pills for the sick patient",
+    "그 아픈 환자를 위한 알약은",
+    "S",
+    "S 복수 pills · that의 선행사",
+    1
+   ],
+   [
+    "that dissolve quickly in water",
+    "물에 빨리 녹는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 dissolve 녹다)",
+    1
+   ],
+   [
+    "can cure",
+    "치료할 수 있다",
+    "V",
+    "V 조동사 + 원형 cure 치료하다",
+    0
+   ],
+   [
+    "a bad cold.",
+    "심한 감기를",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "dissolves를 고르기 쉬운 이유: that 바로 앞의 patient가 단수라서",
+  "why": "물에 녹는 것은 환자가 아니라 '알약(pills)'이에요. 뜻을 읽어 보면 선행사가 금방 보여요. 알약은 여러 개라서 복수동사 dissolve가 맞아요.",
+  "easy": "알약이 심한 감기를 치료할 수 있어요. 그 알약은 아픈 환자를 위한 거예요. 그리고 물에 빨리 녹는 알약이에요."
+ },
+ {
+  "n": 8,
+  "chunks": [
+   [
+    "We",
+    "우리는",
+    "S",
+    "S 우리",
+    0
+   ],
+   [
+    "need",
+    "필요하다",
+    "V",
+    "V 현재 · 원형 need 필요하다",
+    0
+   ],
+   [
+    "a new recycling bin",
+    "새로운 재활용 쓰레기통이",
+    "O",
+    "O 단수 · which의 선행사",
+    1
+   ],
+   [
+    "which is large enough for these cans.",
+    "이 캔들을 넣기에 충분히 큰",
+    "M",
+    "관계사절 · which 뒤 동사 (원형 be 이다)",
+    1
+   ]
+  ],
+  "wrong": "are를 고르기 쉬운 이유: 끝에 있는 these cans가 복수라서",
+  "why": "which 뒤의 동사는 which가 가리키는 '쓰레기통(bin)'에 맞춰요. cans는 for 뒤에 나온 말이라 동사와 상관없어요. 쓰레기통은 하나이니 단수동사 is(원형 be 이다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 9,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "really like",
+    "정말 좋아한다",
+    "V",
+    "V 현재 · 원형 like 좋아하다",
+    0
+   ],
+   [
+    "the animal",
+    "그 동물을",
+    "O",
+    "O 단수 · which의 선행사",
+    1
+   ],
+   [
+    "which runs incredibly fast in the wild.",
+    "야생에서 믿을 수 없을 정도로 빠르게 달리는",
+    "M",
+    "관계사절 · which 뒤 동사 (원형 run 달리다)",
+    1
+   ]
+  ],
+  "wrong": "run을 고르기 쉬운 이유: 야생에는 같은 동물이 여러 마리 있을 거라고 생각해서",
+  "why": "야생에 동물이 많은지는 동사를 정하는 기준이 아니에요. which는 바로 앞의 the animal(그 동물), 즉 한 마리를 가리켜요. 그래서 단수동사 runs(원형 run 달리다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 10,
+  "chunks": [
+   [
+    "The plastic bottles",
+    "플라스틱 병들은",
+    "S",
+    "S 복수 · that의 선행사",
+    1
+   ],
+   [
+    "that are on the desk",
+    "책상 위에 있는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ],
+   [
+    "should be recycled.",
+    "재활용되어야 한다",
+    "V",
+    "V 조동사 · 수동 · 원형 recycle 재활용하다",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: 동사 바로 뒤의 the desk가 단수라서",
+  "why": "동사 뒤에 있는 말(the desk 책상)은 동사의 수를 정하지 않아요. that은 앞의 '병들(bottles)'을 가리켜요. 병들은 여러 개라서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 11,
+  "chunks": [
+   [
+    "She",
+    "그녀는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "picked up",
+    "주웠다",
+    "V",
+    "V 과거 · 원형 pick up 줍다",
+    0
+   ],
+   [
+    "the paper boxes from under the tree",
+    "나무 아래의 종이 상자들을",
+    "O",
+    "O 복수 boxes · that의 선행사",
+    1
+   ],
+   [
+    "that were full of old toys.",
+    "오래된 장난감으로 가득 찬",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ]
+  ],
+  "wrong": "was를 고르기 쉬운 이유: that 바로 앞의 the tree가 단수라서",
+  "why": "장난감으로 가득 찬 건 나무가 아니라 '상자들(boxes)'이에요. 나무는 상자들이 어디 있었는지 알려 주는 장소일 뿐이에요. 상자들은 여러 개라서 were가 맞아요.",
+  "easy": "그녀는 종이 상자들을 주웠어요. 그 상자들은 나무 아래에 있었어요. 그리고 오래된 장난감으로 가득 차 있었어요."
+ },
+ {
+  "n": 12,
+  "chunks": [
+   [
+    "The energetic players",
+    "활기찬 선수들이",
+    "S",
+    "S 복수 · who의 선행사",
+    1
+   ],
+   [
+    "who are playing soccer on the field",
+    "경기장에서 축구를 하고 있는",
+    "M",
+    "관계사절 · 진행형 (원형 play 하다)",
+    1
+   ],
+   [
+    "look",
+    "보인다",
+    "V",
+    "V 복수 · 원형 look ~해 보이다",
+    0
+   ],
+   [
+    "breathless.",
+    "숨이 차",
+    "C",
+    "C 형용사 보어",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: soccer가 하나의 경기라서 단수라고 생각해서",
+  "why": "soccer(축구)는 관계사절 안의 목적어일 뿐이라 동사의 수와 상관없어요. who는 앞의 '선수들(players)'을 가리켜요. 선수들은 여러 명이라 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 13,
+  "chunks": [
+   [
+    "The beautiful painting",
+    "아름다운 그림이",
+    "S",
+    "S 단수 · that의 선행사",
+    1
+   ],
+   [
+    "that shows a peaceful garden",
+    "평화로운 정원을 보여주는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 show 보여주다)",
+    1
+   ],
+   [
+    "is",
+    "있다",
+    "V",
+    "V 단수 · 원형 be 있다",
+    0
+   ],
+   [
+    "on the wall.",
+    "벽에",
+    "",
+    "장소 부사구",
+    0
+   ]
+  ],
+  "wrong": "show를 고르기 쉬운 이유: that 뒤에는 선행사와 상관없이 동사원형을 쓴다고 생각해서",
+  "why": "that 뒤의 동사도 선행사에 맞춰요. 선행사 painting(그림)은 하나라서 -s가 붙은 shows(원형 show 보여주다)가 맞아요. 'that 뒤는 그냥 원형'이라는 생각은 틀려요.",
+  "easy": ""
+ },
+ {
+  "n": 14,
+  "chunks": [
+   [
+    "She",
+    "그녀는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "met",
+    "만났다",
+    "V",
+    "V 과거 · 원형 meet 만나다",
+    0
+   ],
+   [
+    "the doctors in the large room",
+    "큰 방에 있던 의사들을",
+    "O",
+    "O 복수 doctors · that의 선행사",
+    1
+   ],
+   [
+    "that were wearing white uniforms.",
+    "하얀 유니폼을 입고 있는",
+    "M",
+    "관계사절 · 과거진행 (원형 wear 입다)",
+    1
+   ]
+  ],
+  "wrong": "was를 고르기 쉬운 이유: that 바로 앞의 the large room이 단수라서",
+  "why": "유니폼을 입고 있는 건 방이 아니라 '의사들(doctors)'이에요. 방은 의사들이 어디 있었는지 알려 주는 장소예요. 의사들은 여러 명이라 were가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 15,
+  "chunks": [
+   [
+    "The tests for the new student",
+    "신입생을 위한 시험들이",
+    "S",
+    "S 복수 tests · that의 선행사",
+    1
+   ],
+   [
+    "that are printed on blue paper",
+    "파란 종이에 인쇄된",
+    "M",
+    "관계사절 · 수동 (원형 print 인쇄하다)",
+    1
+   ],
+   [
+    "will start",
+    "시작될 것이다",
+    "V",
+    "V 미래 · 원형 start 시작하다",
+    0
+   ],
+   [
+    "this afternoon.",
+    "오늘 오후에",
+    "",
+    "시간 부사구",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: that 바로 앞의 student가 단수라서",
+  "why": "파란 종이에 인쇄된 것은 학생이 아니라 '시험들(tests)'이에요. 학생(student)은 for 뒤에 붙은 말일 뿐이에요. 시험들은 여러 개라서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 16,
+  "chunks": [
+   [
+    "The brilliant scientists",
+    "훌륭한 과학자들은",
+    "S",
+    "S 복수 · who의 선행사",
+    1
+   ],
+   [
+    "who study the stars",
+    "별을 연구하는",
+    "M",
+    "관계사절 · who 뒤 동사 (원형 study 연구하다)",
+    1
+   ],
+   [
+    "work",
+    "일한다",
+    "V",
+    "V 복수 · 원형 work 일하다",
+    0
+   ],
+   [
+    "at night.",
+    "밤에",
+    "",
+    "시간 부사구",
+    0
+   ]
+  ],
+  "wrong": "studies를 고르기 쉬운 이유: who는 누구라는 뜻이라 한 사람만 가리킨다고 생각해서",
+  "why": "who는 '누구'라는 뜻이 아니라 앞의 사람들을 이어 주는 말이에요. 여기서는 scientists(과학자들)를 가리켜요. 여러 명이라 복수동사 study가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 17,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "met",
+    "만났다",
+    "V",
+    "V 과거 · 원형 meet 만나다",
+    0
+   ],
+   [
+    "the girls in the quiet library",
+    "조용한 도서관에 있는 소녀들을",
+    "O",
+    "O 복수 girls · that의 선행사",
+    1
+   ],
+   [
+    "that want to study English together.",
+    "영어를 함께 공부하고 싶어 하는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 want 원하다)",
+    1
+   ]
+  ],
+  "wrong": "wants를 고르기 쉬운 이유: that 바로 앞의 library가 단수라서",
+  "why": "영어를 공부하고 싶은 건 도서관이 아니라 '소녀들(girls)'이에요. 도서관은 장소일 뿐이에요. 소녀들은 여러 명이라 복수동사 want가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 18,
+  "chunks": [
+   [
+    "The leaders of the small country",
+    "그 작은 나라의 지도자들이",
+    "S",
+    "S 복수 leaders · that의 선행사",
+    1
+   ],
+   [
+    "that want personal power",
+    "개인적인 권력을 원하는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 want 원하다)",
+    1
+   ],
+   [
+    "met",
+    "만났다",
+    "V",
+    "V 과거 · 원형 meet 만나다",
+    0
+   ],
+   [
+    "today.",
+    "오늘",
+    "",
+    "시간 부사",
+    0
+   ]
+  ],
+  "wrong": "wants를 고르기 쉬운 이유: that 바로 앞의 country가 단수라서",
+  "why": "권력을 원하는 건 나라가 아니라 '지도자들(leaders)'이에요. 나라는 어느 나라의 지도자인지 알려 주는 말이에요. 지도자들은 여러 명이라 want가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 19,
+  "chunks": [
+   [
+    "A true friend",
+    "진정한 친구는",
+    "S",
+    "S 단수 · who의 선행사",
+    1
+   ],
+   [
+    "who listens to your deep problems",
+    "당신의 깊은 고민을 들어주는",
+    "M",
+    "관계사절 · who 뒤 동사 (원형 listen 듣다)",
+    1
+   ],
+   [
+    "is",
+    "이다",
+    "V",
+    "V 단수 · 원형 be 이다",
+    0
+   ],
+   [
+    "highly precious.",
+    "매우 소중하다",
+    "C",
+    "C 형용사 보어",
+    0
+   ]
+  ],
+  "wrong": "listen을 고르기 쉬운 이유: 바로 뒤의 problems가 복수라서",
+  "why": "동사 뒤에 있는 problems(고민들)는 동사의 수를 정하지 않아요. who는 앞의 A true friend(친구 한 명)를 가리켜요. 그래서 단수동사 listens(원형 listen 듣다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 20,
+  "chunks": [
+   [
+    "They",
+    "그들은",
+    "S",
+    "S 복수",
+    0
+   ],
+   [
+    "recently visited",
+    "최근에 방문했다",
+    "V",
+    "V 과거 · 원형 visit 방문하다",
+    0
+   ],
+   [
+    "a traditional market",
+    "전통 시장을",
+    "O",
+    "O 단수 · which의 선행사",
+    1
+   ],
+   [
+    "which sells cheap and fresh things.",
+    "싸고 신선한 물건을 파는",
+    "M",
+    "관계사절 · which 뒤 동사 (원형 sell 팔다)",
+    1
+   ]
+  ],
+  "wrong": "sell을 고르기 쉬운 이유: 바로 뒤의 things가 복수라서",
+  "why": "뒤에 나온 things(물건들)가 많아도 동사는 상관없어요. which는 앞의 a traditional market(시장 하나)을 가리켜요. 그래서 단수동사 sells(원형 sell 팔다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 21,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "remember",
+    "기억한다",
+    "V",
+    "V 현재 · 원형 remember 기억하다",
+    0
+   ],
+   [
+    "the little boy among the tall trees",
+    "키 큰 나무들 사이의 어린 소년을",
+    "O",
+    "O 단수 boy · that의 선행사",
+    1
+   ],
+   [
+    "that was happily smiling at me.",
+    "나를 향해 행복하게 웃고 있던",
+    "M",
+    "관계사절 · 과거진행 (원형 smile 웃다)",
+    1
+   ]
+  ],
+  "wrong": "were를 고르기 쉬운 이유: that 바로 앞의 the tall trees가 복수라서",
+  "why": "웃고 있던 건 나무들이 아니라 '소년(boy)'이에요. 나무는 소년이 서 있던 곳을 알려 주는 말이에요. 소년은 한 명이라서 was가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 22,
+  "chunks": [
+   [
+    "The computers",
+    "컴퓨터들은",
+    "S",
+    "S 복수 · that의 선행사",
+    1
+   ],
+   [
+    "that are in this small room",
+    "이 작은 방에 있는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ],
+   [
+    "need to be fixed",
+    "수리되어야 한다",
+    "V",
+    "V 복수 · 수동 · 원형 need to ~해야 하다, fix 고치다",
+    0
+   ],
+   [
+    "soon.",
+    "곧",
+    "",
+    "부사",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: 동사 뒤의 this small room이 단수라서",
+  "why": "동사 뒤의 room(방)이 하나라도 동사의 수는 달라지지 않아요. that은 앞의 '컴퓨터들(computers)'을 가리켜요. 여러 대라서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 23,
+  "chunks": [
+   [
+    "The train for the big cities",
+    "대도시행 기차가",
+    "S",
+    "S 단수 train · that의 선행사",
+    1
+   ],
+   [
+    "that is very fast",
+    "매우 빠른",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ],
+   [
+    "is coming",
+    "들어오고 있다",
+    "V",
+    "V 단수 · 진행형 · 원형 come 오다",
+    0
+   ],
+   [
+    "to the station.",
+    "역으로",
+    "",
+    "방향 부사구",
+    0
+   ]
+  ],
+  "wrong": "are를 고르기 쉬운 이유: that 바로 앞의 the big cities가 복수라서",
+  "why": "매우 빠른 건 도시들이 아니라 '기차(train)'예요. 도시들은 기차가 어디로 가는지 알려 주는 말이에요. 기차는 하나라서 단수동사 is가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 24,
+  "chunks": [
+   [
+    "The old traditions",
+    "오래된 전통들은",
+    "S",
+    "S 복수 · that의 선행사",
+    1
+   ],
+   [
+    "that are famous in Korea",
+    "한국에서 유명한",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ],
+   [
+    "attract",
+    "끌어들인다",
+    "V",
+    "V 복수 · 원형 attract 끌어들이다",
+    0
+   ],
+   [
+    "many tourists.",
+    "많은 관광객들을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: Korea가 한 나라라서 단수라고 생각해서",
+  "why": "Korea(한국)는 어디서 유명한지를 말하는 말일 뿐이에요. that은 앞의 traditions(전통들)를 가리켜요. 전통들은 여러 개라서 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 25,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "saw",
+    "보았다",
+    "V",
+    "V 과거 · 원형 see 보다",
+    0
+   ],
+   [
+    "the tickets for the concert",
+    "콘서트 표들을",
+    "O",
+    "O 복수 tickets · that의 선행사",
+    1
+   ],
+   [
+    "that were lying on the kitchen table.",
+    "부엌 식탁 위에 놓여 있는",
+    "M",
+    "관계사절 · 과거진행 (원형 lie 놓여 있다)",
+    1
+   ]
+  ],
+  "wrong": "was를 고르기 쉬운 이유: that 바로 앞의 concert가 단수라서",
+  "why": "식탁 위에 놓여 있던 건 콘서트가 아니라 '표들(tickets)'이에요. 콘서트는 무슨 표인지 알려 주는 말이에요. 표들은 여러 장이라 were가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 26,
+  "chunks": [
+   [
+    "The planets far from the hot sun",
+    "뜨거운 태양에서 멀리 있는 행성들은",
+    "S",
+    "S 복수 planets · that의 선행사",
+    1
+   ],
+   [
+    "that are very cold",
+    "매우 차가운",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ],
+   [
+    "consist of ice.",
+    "얼음으로 이루어져 있다",
+    "V",
+    "V 복수 · 원형 consist of ~로 이루어지다",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: that 바로 앞의 the hot sun이 단수라서",
+  "why": "매우 차가운 건 뜨거운 태양일 수 없어요. 뜻을 생각하면 '행성들(planets)'이에요. 행성들은 여러 개라서 are가 맞아요.",
+  "easy": "행성들은 얼음으로 이루어져 있어요. 그 행성들은 뜨거운 태양에서 멀리 있어요. 그래서 매우 차가운 행성들이에요."
+ },
+ {
+  "n": 27,
+  "chunks": [
+   [
+    "The smart student",
+    "똑똑한 학생은",
+    "S",
+    "S 단수 · who의 선행사",
+    1
+   ],
+   [
+    "who wants to be a great doctor",
+    "훌륭한 의사가 되기를 원하는",
+    "M",
+    "관계사절 · who 뒤 동사 (원형 want 원하다)",
+    1
+   ],
+   [
+    "studies",
+    "공부한다",
+    "V",
+    "V 단수 · 원형 study 공부하다",
+    0
+   ],
+   [
+    "hard every day.",
+    "매일 열심히",
+    "",
+    "부사구",
+    0
+   ]
+  ],
+  "wrong": "want를 고르기 쉬운 이유: who는 누구라는 뜻이라 여러 사람을 가리킨다고 생각해서",
+  "why": "who는 '누구'라는 뜻이 아니라 앞의 The smart student(똑똑한 학생)를 이어 주는 말이에요. 학생은 한 명이라 단수동사 wants(원형 want 원하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 28,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "ate",
+    "먹었다",
+    "V",
+    "V 과거 · 원형 eat 먹다",
+    0
+   ],
+   [
+    "some red apples",
+    "빨간 사과 몇 개를",
+    "O",
+    "O 복수 · which의 선행사",
+    1
+   ],
+   [
+    "which were very sweet and delicious.",
+    "매우 달콤하고 맛있는",
+    "M",
+    "관계사절 · which 뒤 동사 (원형 be 이다)",
+    1
+   ]
+  ],
+  "wrong": "was를 고르기 쉬운 이유: 문장의 주어 I가 한 사람이라서",
+  "why": "which 뒤의 동사는 문장의 주어 I가 아니라 which가 가리키는 말에 맞춰요. 여기서는 some red apples(사과 몇 개)예요. 사과는 여러 개라서 were가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 29,
+  "chunks": [
+   [
+    "They",
+    "그들은",
+    "S",
+    "S 복수",
+    0
+   ],
+   [
+    "talked to",
+    "이야기를 나누었다",
+    "V",
+    "V 과거 · 원형 talk 이야기하다",
+    0
+   ],
+   [
+    "the designers of the new app",
+    "새 앱의 디자이너들과",
+    "O",
+    "O 복수 designers · that의 선행사",
+    1
+   ],
+   [
+    "that were very polite and cooperative.",
+    "매우 공손하고 협조적인",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ]
+  ],
+  "wrong": "was를 고르기 쉬운 이유: that 바로 앞의 the new app이 단수라서",
+  "why": "공손하고 협조적인 건 앱이 아니라 '디자이너들(designers)'이에요. 앱은 어떤 디자이너인지 알려 주는 말이에요. 디자이너들은 여러 명이라 were가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 30,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "have",
+    "가지고 있다",
+    "V",
+    "V 현재 · 원형 have 가지다",
+    0
+   ],
+   [
+    "a nice math teacher",
+    "좋은 수학 선생님을",
+    "O",
+    "O 단수 · who의 선행사",
+    1
+   ],
+   [
+    "who teaches the subject very clearly.",
+    "그 과목을 매우 명확하게 가르쳐 주시는",
+    "M",
+    "관계사절 · who 뒤 동사 (원형 teach 가르치다)",
+    1
+   ]
+  ],
+  "wrong": "teach를 고르기 쉬운 이유: who 뒤에는 -s를 붙이지 않는다고 생각해서",
+  "why": "who 뒤의 동사도 앞의 말에 맞춰 -s를 붙여요. 선생님(teacher)은 한 분이라서 teaches(원형 teach 가르치다)가 맞아요. '관계대명사 뒤는 -s가 없다'는 생각은 틀려요.",
+  "easy": ""
+ },
+ {
+  "n": 31,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "visited",
+    "방문했다",
+    "V",
+    "V 과거 · 원형 visit 방문하다",
+    0
+   ],
+   [
+    "a historic temple",
+    "역사적인 사찰을",
+    "O",
+    "O 단수 · which의 선행사",
+    1
+   ],
+   [
+    "which was built a thousand years ago.",
+    "천 년 전에 지어진",
+    "M",
+    "관계사절 · 수동 (원형 build 짓다)",
+    1
+   ]
+  ],
+  "wrong": "were를 고르기 쉬운 이유: 뒤의 a thousand years가 복수라서",
+  "why": "a thousand years ago(천 년 전에)는 '언제'를 말하는 말이라 동사의 수와 상관없어요. which는 a historic temple(사찰 하나)을 가리켜요. 그래서 was가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 32,
+  "chunks": [
+   [
+    "The storybooks about the young boy",
+    "어린 소년에 관한 동화책들은",
+    "S",
+    "S 복수 storybooks · that의 선행사",
+    1
+   ],
+   [
+    "that are printed in large letters",
+    "큰 글자로 인쇄된",
+    "M",
+    "관계사절 · 수동 (원형 print 인쇄하다)",
+    1
+   ],
+   [
+    "are",
+    "있다",
+    "V",
+    "V 복수 · 원형 be 있다",
+    0
+   ],
+   [
+    "on the top shelf.",
+    "맨 위 선반에",
+    "",
+    "장소 부사구",
+    0
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: that 바로 앞의 the young boy가 단수라서",
+  "why": "큰 글자로 인쇄된 건 소년이 아니라 '동화책들(storybooks)'이에요. 소년은 무슨 책인지 알려 주는 말이에요. 책들은 여러 권이라 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 33,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "read",
+    "읽었다",
+    "V",
+    "V 과거 · 원형 read 읽다",
+    0
+   ],
+   [
+    "some touching poems",
+    "감동적인 시 몇 편을",
+    "O",
+    "O 복수 · which의 선행사",
+    1
+   ],
+   [
+    "which are very sad but beautiful.",
+    "매우 슬프지만 아름다운",
+    "M",
+    "관계사절 · which 뒤 동사 (원형 be 이다)",
+    1
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: which는 어느 것이라는 뜻이라 하나만 가리킨다고 생각해서",
+  "why": "which는 '어느 것'이라는 질문이 아니라 앞의 말을 이어 주는 말이에요. 여기서는 some touching poems(시 몇 편)를 가리켜요. 여러 편이라 are가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 34,
+  "chunks": [
+   [
+    "I",
+    "나는",
+    "S",
+    "S 나",
+    0
+   ],
+   [
+    "saw",
+    "보았다",
+    "V",
+    "V 과거 · 원형 see 보다",
+    0
+   ],
+   [
+    "a yellow bird on the gray rocks",
+    "회색 바위 위의 노란 새를",
+    "O",
+    "O 단수 bird · that의 선행사",
+    1
+   ],
+   [
+    "that was singing a sweet song.",
+    "달콤한 노래를 부르고 있는",
+    "M",
+    "관계사절 · 과거진행 (원형 sing 노래하다)",
+    1
+   ]
+  ],
+  "wrong": "were를 고르기 쉬운 이유: that 바로 앞의 the gray rocks가 복수라서",
+  "why": "노래를 부르는 건 바위가 아니라 '새(bird)'예요. 바위는 새가 앉은 곳을 알려 주는 말이에요. 새는 한 마리라서 was가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 35,
+  "chunks": [
+   [
+    "The small babies in the warm room",
+    "따뜻한 방의 작은 아기들은",
+    "S",
+    "S 복수 babies · that의 선행사",
+    1
+   ],
+   [
+    "that sleep in tiny cribs",
+    "작은 아기 침대에서 자는",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 sleep 자다)",
+    1
+   ],
+   [
+    "are",
+    "이다",
+    "V",
+    "V 복수 · 원형 be 이다",
+    0
+   ],
+   [
+    "hungry now.",
+    "지금 배가 고프다",
+    "C",
+    "C 형용사 보어",
+    0
+   ]
+  ],
+  "wrong": "sleeps를 고르기 쉬운 이유: that과 가장 가까운 room이 단수라서",
+  "why": "아기 침대에서 자는 건 방이 아니라 '아기들(babies)'이에요. 방은 아기들이 있는 곳을 알려 주는 말이에요. 아기들은 여러 명이라 복수동사 sleep이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 36,
+  "chunks": [
+   [
+    "The social laws",
+    "사회적 법률은",
+    "S",
+    "S 복수 · which의 선행사",
+    1
+   ],
+   [
+    "which protect the weak",
+    "약자들을 보호하는",
+    "M",
+    "관계사절 · which 뒤 동사 (원형 protect 보호하다)",
+    1
+   ],
+   [
+    "are",
+    "이다",
+    "V",
+    "V 복수 · 원형 be 이다",
+    0
+   ],
+   [
+    "truly important.",
+    "참으로 중요하다",
+    "C",
+    "C 형용사 보어",
+    0
+   ]
+  ],
+  "wrong": "protects를 고르기 쉬운 이유: the weak에 -s가 없어서 단수라고 생각해서",
+  "why": "the weak(약자들)는 -s가 없어도 '약한 사람들'을 뜻해요. 그리고 동사는 뒤가 아니라 which가 가리키는 The social laws(법률들)에 맞춰요. 법률은 여러 개라서 protect가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 37,
+  "chunks": [
+   [
+    "He",
+    "그는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "finally bought",
+    "마침내 샀다",
+    "V",
+    "V 과거 · 원형 buy 사다",
+    0
+   ],
+   [
+    "a digital camera",
+    "디지털카메라를",
+    "O",
+    "O 단수 · which의 선행사",
+    1
+   ],
+   [
+    "which takes excellent pictures.",
+    "훌륭한 사진을 찍는",
+    "M",
+    "관계사절 · which 뒤 동사 (원형 take 찍다)",
+    1
+   ]
+  ],
+  "wrong": "take를 고르기 쉬운 이유: 바로 뒤의 pictures가 복수라서",
+  "why": "뒤에 나온 pictures(사진들)는 동사의 수와 상관없어요. which는 a digital camera(카메라 한 대)를 가리켜요. 그래서 단수동사 takes(원형 take 찍다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 38,
+  "chunks": [
+   [
+    "We",
+    "우리는",
+    "S",
+    "S 우리",
+    0
+   ],
+   [
+    "read",
+    "읽었다",
+    "V",
+    "V 과거 · 원형 read 읽다",
+    0
+   ],
+   [
+    "the heavy books about the ancient hero",
+    "고대 영웅에 관한 무거운 책들을",
+    "O",
+    "O 복수 books · that의 선행사",
+    1
+   ],
+   [
+    "that are very thick and long.",
+    "매우 두껍고 긴",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ]
+  ],
+  "wrong": "is를 고르기 쉬운 이유: that 바로 앞의 the ancient hero가 단수라서",
+  "why": "두껍고 긴 건 영웅이 아니라 '책들(books)'이에요. 영웅은 무슨 책인지 알려 주는 말이에요. 책들은 여러 권이라 are가 맞아요.",
+  "easy": "우리는 무거운 책들을 읽었어요. 그 책들은 고대 영웅에 관한 책이에요. 그리고 매우 두껍고 긴 책들이에요."
+ },
+ {
+  "n": 39,
+  "chunks": [
+   [
+    "He",
+    "그는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "uses",
+    "사용한다",
+    "V",
+    "V 현재 · 원형 use 사용하다",
+    0
+   ],
+   [
+    "a modern smartphone",
+    "최신 스마트폰을",
+    "O",
+    "O 단수 · which의 선행사",
+    1
+   ],
+   [
+    "which has a very large screen.",
+    "매우 큰 화면을 가진",
+    "M",
+    "관계사절 · which 뒤 동사 (원형 have 가지다)",
+    1
+   ]
+  ],
+  "wrong": "have를 고르기 쉬운 이유: which는 여러 개 중에서 고르는 말이라 복수라고 생각해서",
+  "why": "which가 질문일 때는 '어느 것'이라는 뜻이지만, 여기서는 앞의 a modern smartphone(스마트폰 하나)을 이어 주는 말이에요. 하나라서 단수동사 has(원형 have 가지다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 40,
+  "chunks": [
+   [
+    "The king of the old countries",
+    "옛 나라들의 왕은",
+    "S",
+    "S 단수 king · that의 선행사",
+    1
+   ],
+   [
+    "that was very brave",
+    "매우 용감했던",
+    "M",
+    "관계사절 · that 뒤 동사 (원형 be 이다)",
+    1
+   ],
+   [
+    "won",
+    "승리했다",
+    "V",
+    "V 과거 · 원형 win 이기다",
+    0
+   ],
+   [
+    "the great war.",
+    "그 큰 전쟁에서",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "were를 고르기 쉬운 이유: that 바로 앞의 the old countries가 복수라서",
+  "why": "용감했던 건 나라들이 아니라 '왕(king)'이에요. 나라들은 어느 나라의 왕인지 알려 주는 말이에요. 왕은 한 명이라서 was가 맞아요.",
+  "easy": ""
+ }
+]

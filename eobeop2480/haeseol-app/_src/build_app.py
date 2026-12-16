@@ -21,6 +21,10 @@ def un(x):
     if isinstance(x,dict): return {k:un(v) for k,v in x.items()}
     return x
 items=un(items)
+for it in items:
+    for c in it['chunks']:
+        c[1]=c[1].rstrip().rstrip('.')
+
 P=[items[k:k+PER] for k in range(0,len(items),PER)]
 M=dict(key=f'{LV}V{VOL}',title=f'어법 2480제 · {LV} Vol.{VOL}')
 lib=open('/tmp/via/H1,2_eobeop-gichul/_src/egfs/egfs.js',encoding='utf8').read()

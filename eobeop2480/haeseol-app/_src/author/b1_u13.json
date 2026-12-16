@@ -1,0 +1,1246 @@
+[
+ {
+  "n": 1,
+  "chunks": [
+   [
+    "The girls",
+    "소녀들은",
+    "S",
+    "S 복수 · 소녀들",
+    0
+   ],
+   [
+    "have a deep secret,",
+    "깊은 비밀을 가지고 있다,",
+    "V",
+    "V 현재 · 원형 have 가지다",
+    1
+   ],
+   [
+    "but they",
+    "하지만 그들은",
+    "S",
+    "접속사 + S they · 소녀들",
+    0
+   ],
+   [
+    "didn&#x27;t tell it",
+    "그것을 말하지 않았다",
+    "V",
+    "V 과거 부정 · 원형 tell 말하다 · O it = 비밀",
+    1
+   ],
+   [
+    "to anyone.",
+    "아무에게도.",
+    "",
+    "전치사구",
+    0
+   ]
+  ],
+  "wrong": "them을 고르기 쉬운 이유: 앞에 나온 주어 The girls가 복수라서 그 수를 따라가려는 생각",
+  "why": "them은 소녀들을 가리키는 말인데, 말하지 않은 건 소녀들이 아니라 비밀이에요. tell(원형 tell 말하다)의 목적어는 a deep secret(깊은 비밀) 하나를 받으니 단수 it이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 2,
+  "chunks": [
+   [
+    "The rules for recycling in this city",
+    "이 도시의 재활용 규칙들은",
+    "S",
+    "S 복수 · 진짜 주어 rules",
+    1
+   ],
+   [
+    "are stricter",
+    "더 엄격하다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than those in my town.",
+    "우리 동네의 그것들보다.",
+    "",
+    "비교 대상 · those = the rules",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: than 바로 앞에 있는 단수 명사 this city를 보고 맞추려는 생각",
+  "why": "than 뒤에서 비교하는 대상은 city(도시)가 아니라 규칙들이에요. 같은 말 the rules(규칙들)를 다시 쓰기 싫어서 대신 쓴 말이라 복수 those가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 3,
+  "chunks": [
+   [
+    "The old king",
+    "늙은 왕은",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "made it",
+    "그것을(가목적어) 삼았다",
+    "V",
+    "V 과거 · 원형 make 만들다 · 가목적어 it",
+    1
+   ],
+   [
+    "a rule",
+    "규칙으로",
+    "C",
+    "C 목적격보어",
+    0
+   ],
+   [
+    "to visit the castle.",
+    "그 성을 방문하는 것을.",
+    "O",
+    "진목적어 to부정사구 · 원형 visit 방문하다",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 뒤의 내용을 가리키는 말이니 that이라고 생각해서",
+  "why": "긴 목적어 to visit the castle을 뒤로 보내고, 목적어 자리는 it으로 잠깐 채워 둬요. 이 it을 가목적어라고 불러요. make + it + 보어 + to부정사 모양이면 it이에요.",
+  "easy": "뼈대는 '왕이 만들었다'예요. 무엇을 만들었냐면 '규칙'이에요. 그 규칙의 내용이 '그 성을 방문하는 것'이에요. 그래서 왕은 성을 찾아가는 것을 규칙으로 삼았다는 뜻이에요."
+ },
+ {
+  "n": 4,
+  "chunks": [
+   [
+    "The price of the expensive cars",
+    "비싼 자동차들의 가격은",
+    "S",
+    "S 단수 · 진짜 주어 price",
+    0
+   ],
+   [
+    "is higher",
+    "더 높다",
+    "V",
+    "V 단수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than that of the small house.",
+    "작은 집의 그것보다.",
+    "",
+    "비교 대상 · that = the price · of가 뒤에서 꾸밈",
+    1
+   ]
+  ],
+  "wrong": "it을 고르기 쉬운 이유: 앞에 나온 The price를 그대로 받으니 it이라고 생각해서",
+  "why": "it은 앞의 같은 가격을 그대로 가리켜요. 여기서는 자동차 가격과 다른 집의 가격을 비교하니까 '같은 종류의 다른 것'을 뜻하는 that이 필요해요. 뒤에 of the small house가 붙은 게 단서예요.",
+  "easy": ""
+ },
+ {
+  "n": 5,
+  "chunks": [
+   [
+    "The principal",
+    "교장 선생님은",
+    "S",
+    "S 단수 · 결정한 사람",
+    0
+   ],
+   [
+    "decided",
+    "결정했다",
+    "V",
+    "V 과거 · 원형 decide 결정하다",
+    0
+   ],
+   [
+    "that the school buses",
+    "학교 버스들이",
+    "S",
+    "접속사 that + 명사절 S 복수 · 소유격이 가리키는 말",
+    1
+   ],
+   [
+    "should change their colors.",
+    "색깔을 바꿔야 한다고.",
+    "V",
+    "V should + 원형 change 바꾸다 · O their colors (their = buses)",
+    1
+   ]
+  ],
+  "wrong": "its를 고르기 쉬운 이유: 문장 맨 앞 주어 The principal이 단수라서 그걸 따라가려는 생각",
+  "why": "색깔을 바꾸는 건 교장 선생님이 아니라 버스들이에요. 소유격은 that절 안에서 change(원형 change 바꾸다)의 주어인 buses(버스들)를 가리켜요. 복수니까 their가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 6,
+  "chunks": [
+   [
+    "The students",
+    "학생들은",
+    "S",
+    "S 복수",
+    0
+   ],
+   [
+    "studied the bright moon",
+    "밝은 달을 연구했다",
+    "V",
+    "V 과거 · 원형 study 연구하다 · O the bright moon",
+    0
+   ],
+   [
+    "and drew a picture",
+    "그리고 그림을 그렸다",
+    "V",
+    "V 과거 · 원형 draw 그리다",
+    0
+   ],
+   [
+    "of it.",
+    "그것의.",
+    "",
+    "전치사구 · it = the bright moon",
+    1
+   ]
+  ],
+  "wrong": "them을 고르기 쉬운 이유: 주어가 학생들이라 복수 them이라고 생각해서",
+  "why": "of 뒤의 대명사는 학생들이 아니라 그림의 대상을 가리켜요. 그림으로 그린 건 the bright moon(밝은 달) 하나라서 단수 it이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 7,
+  "chunks": [
+   [
+    "The speed of these computers",
+    "이 컴퓨터들의 속도는",
+    "S",
+    "S 단수 · 진짜 주어 speed",
+    0
+   ],
+   [
+    "is higher",
+    "더 높다",
+    "V",
+    "V 단수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than that of the old one.",
+    "낡은 것의 그것보다.",
+    "",
+    "비교 대상 · that = the speed",
+    1
+   ]
+  ],
+  "wrong": "those를 고르기 쉬운 이유: than 앞에 복수 명사 these computers가 있어서",
+  "why": "비교하는 건 컴퓨터들이 아니라 속도예요. 같은 말 The speed(속도)는 단수이니 단수 that이 맞아요. 바로 앞 명사에 끌려서 those를 고르면 틀려요.",
+  "easy": ""
+ },
+ {
+  "n": 8,
+  "chunks": [
+   [
+    "The artist was sad",
+    "화가는 슬펐다",
+    "S",
+    "S 단수 + V 과거 · 원형 be ~이다",
+    0
+   ],
+   [
+    "because the old paintings",
+    "오래된 그림들이",
+    "S",
+    "부사절 접속사 + S 복수 · 소유격이 가리키는 말",
+    1
+   ],
+   [
+    "lost their bright colors.",
+    "밝은 색채를 잃었기 때문에.",
+    "V",
+    "V 과거 · 원형 lose 잃다 · O their bright colors (their = paintings)",
+    1
+   ]
+  ],
+  "wrong": "its를 고르기 쉬운 이유: 문장 맨 앞 주어 The artist가 단수라서 그걸 가리킨다고 생각해서",
+  "why": "색채를 잃은 건 화가가 아니라 그림들이에요. 소유격은 lost(원형 lose 잃다)의 주어 paintings(그림들)를 가리키니 복수 their가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 9,
+  "chunks": [
+   [
+    "The students in Class A",
+    "A반 학생들은",
+    "S",
+    "S 복수 · 진짜 주어 students",
+    0
+   ],
+   [
+    "are taller",
+    "더 크다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than those in Class B.",
+    "B반의 그들보다.",
+    "",
+    "비교 대상 · those = the students",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 바로 앞 Class B가 단수라서 그걸 따라가려는 생각",
+  "why": "비교하는 대상은 반이 아니라 학생들이에요. 같은 말 the students(학생들)를 대신하니 복수 those가 맞아요. in Class B는 어느 학생인지 알려 주는 말이에요.",
+  "easy": ""
+ },
+ {
+  "n": 10,
+  "chunks": [
+   [
+    "The fisherman was excited",
+    "어부는 신이 났다",
+    "S",
+    "S 단수 + V 과거 · 원형 be ~이다",
+    0
+   ],
+   [
+    "because the clear rivers",
+    "맑은 강들이",
+    "S",
+    "부사절 접속사 + S 복수 · 소유격이 가리키는 말",
+    1
+   ],
+   [
+    "showed their colorful fish.",
+    "형형색색의 물고기들을 보여 주었기 때문에.",
+    "V",
+    "V 과거 · 원형 show 보여 주다 · O their colorful fish (their = rivers)",
+    1
+   ]
+  ],
+  "wrong": "its를 고르기 쉬운 이유: 문장 맨 앞 주어 The fisherman이 단수라서 그걸 가리킨다고 생각해서",
+  "why": "물고기를 보여 준 건 어부가 아니라 강들이에요. 소유격은 showed(원형 show 보여 주다)의 주어 rivers(강들)를 가리키니 복수 their가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 11,
+  "chunks": [
+   [
+    "The doctor",
+    "의사는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "thought it necessary",
+    "필요하다고 생각했다",
+    "V",
+    "V 과거 · 원형 think 생각하다 · 가목적어 it + C 형용사",
+    1
+   ],
+   [
+    "to take a rest.",
+    "휴식을 취하는 것이.",
+    "O",
+    "진목적어 to부정사구 · 원형 take 취하다",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 뒤의 내용을 미리 가리킨다고 생각해서",
+  "why": "thought + it + 형용사 + to부정사 모양이에요. 진짜 목적어 to take a rest가 길어서 뒤로 가고, 그 자리를 it이 채워요. 이 it은 가목적어라서 that으로 바꿀 수 없어요.",
+  "easy": ""
+ },
+ {
+  "n": 12,
+  "chunks": [
+   [
+    "The sick children",
+    "아픈 아이들은",
+    "S",
+    "S 복수",
+    0
+   ],
+   [
+    "noticed",
+    "알아차렸다",
+    "V",
+    "V 과거 · 원형 notice 알아차리다",
+    0
+   ],
+   [
+    "that the sweet medicine",
+    "달콤한 약이",
+    "S",
+    "접속사 that + S 단수 · 소유격이 가리키는 말",
+    1
+   ],
+   [
+    "lost its taste quickly.",
+    "맛을 빨리 잃은 것을.",
+    "V",
+    "V 과거 · 원형 lose 잃다 · O its taste (its = medicine)",
+    1
+   ]
+  ],
+  "wrong": "their를 고르기 쉬운 이유: 문장 맨 앞 주어 The sick children이 복수라서 그걸 따라가려는 생각",
+  "why": "맛을 잃은 건 아이들이 아니라 약이에요. 소유격은 lost(원형 lose 잃다)의 주어 the sweet medicine(달콤한 약) 하나를 가리켜요. 단수니까 its가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 13,
+  "chunks": [
+   [
+    "The young girl",
+    "어린 소녀는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "found it fun",
+    "재미있다는 것을 알았다",
+    "V",
+    "V 과거 · 원형 find 알다 · 가목적어 it + C 형용사",
+    1
+   ],
+   [
+    "to draw a picture.",
+    "그림을 그리는 것이.",
+    "O",
+    "진목적어 to부정사구 · 원형 draw 그리다",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 뒤의 내용을 가리킨다고 생각해서",
+  "why": "it은 뒤의 to draw a picture를 대신 받는 가목적어예요. found + it + 형용사 + to부정사 모양이면 it을 써요. 목적어가 길어서 뒤로 보냈다고 생각하면 돼요.",
+  "easy": "뼈대는 '소녀가 알았다'예요. 무엇을 알았냐면 '재미있다'는 것이에요. 무엇이 재미있냐면 '그림을 그리는 것'이에요. 그래서 소녀는 그림 그리기가 재미있다고 느꼈다는 뜻이에요."
+ },
+ {
+  "n": 14,
+  "chunks": [
+   [
+    "The readers loved the new poem,",
+    "독자들은 새 시를 좋아했다,",
+    "S",
+    "S 복수 + V 과거 · 원형 love 좋아하다",
+    0
+   ],
+   [
+    "so the library",
+    "그래서 도서관은",
+    "S",
+    "접속사 so + S 단수",
+    0
+   ],
+   [
+    "bought it.",
+    "그것을 구매했다.",
+    "V",
+    "V 과거 · 원형 buy 사다 · O it = the new poem",
+    1
+   ]
+  ],
+  "wrong": "them을 고르기 쉬운 이유: 앞 절의 주어 The readers가 복수라서 그걸 따라가려는 생각",
+  "why": "도서관이 산 건 독자들이 아니라 시예요. bought(원형 buy 사다)의 목적어는 the new poem(새 시) 하나를 받으니 단수 it이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 15,
+  "chunks": [
+   [
+    "The rich man",
+    "부자는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "bought expensive cars",
+    "비싼 자동차들을 샀다",
+    "V",
+    "V 과거 · 원형 buy 사다",
+    0
+   ],
+   [
+    "and gave them",
+    "그리고 그것들을 주었다",
+    "V",
+    "V 과거 · 원형 give 주다 · O them = cars",
+    1
+   ],
+   [
+    "to his sons.",
+    "아들들에게.",
+    "",
+    "전치사구",
+    0
+   ]
+  ],
+  "wrong": "it을 고르기 쉬운 이유: 주어 The rich man이 단수라서 그걸 따라가려는 생각",
+  "why": "아들들에게 준 건 부자가 아니라 자동차들이에요. gave(원형 give 주다)의 목적어는 cars(자동차들)를 받으니 복수 them이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 16,
+  "chunks": [
+   [
+    "The girl",
+    "소녀는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "bought plastic bottles",
+    "플라스틱 병들을 샀다",
+    "V",
+    "V 과거 · 원형 buy 사다",
+    0
+   ],
+   [
+    "and recycled them.",
+    "그리고 그것들을 재활용했다.",
+    "V",
+    "V 과거 · 원형 recycle 재활용하다 · O them = bottles",
+    1
+   ]
+  ],
+  "wrong": "it을 고르기 쉬운 이유: 주어 The girl이 단수라서 그걸 따라가려는 생각",
+  "why": "재활용한 건 소녀가 아니라 병들이에요. recycled(원형 recycle 재활용하다)의 목적어는 bottles(병들)를 받으니 복수 them이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 17,
+  "chunks": [
+   [
+    "The average score of the math tests",
+    "수학 시험들의 평균 점수는",
+    "S",
+    "S 단수 · 진짜 주어 score",
+    0
+   ],
+   [
+    "is higher",
+    "더 높다",
+    "V",
+    "V 단수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than that of the English test.",
+    "영어 시험의 그것보다.",
+    "",
+    "비교 대상 · that = the score",
+    1
+   ]
+  ],
+  "wrong": "those를 고르기 쉬운 이유: 앞의 the math tests가 복수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 시험들이 아니라 평균 점수예요. The average score(평균 점수)는 하나이니 단수 that이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 18,
+  "chunks": [
+   [
+    "The scientist watched",
+    "과학자는 지켜보았다",
+    "S",
+    "S 단수 + V 과거 · 원형 watch 지켜보다",
+    0
+   ],
+   [
+    "as the new machines",
+    "새 기계들이",
+    "S",
+    "접속사 as + S 복수 · 소유격이 가리키는 말",
+    1
+   ],
+   [
+    "changed their shapes",
+    "모양을 바꾸는 것을",
+    "V",
+    "V 과거 · 원형 change 바꾸다 · O their shapes (their = machines)",
+    1
+   ],
+   [
+    "in the hot water.",
+    "뜨거운 물 속에서.",
+    "",
+    "전치사구 · 장소",
+    0
+   ]
+  ],
+  "wrong": "its를 고르기 쉬운 이유: 앞의 주어 The scientist가 단수라서 그걸 가리킨다고 생각해서",
+  "why": "모양을 바꾼 건 과학자가 아니라 기계들이에요. 소유격은 changed(원형 change 바꾸다)의 주어 machines(기계들)를 가리키니 복수 their가 맞아요.",
+  "easy": "뼈대는 '과학자가 지켜보았다'예요. 무엇을 지켜보았냐면 '새 기계들이 모양을 바꾸는 것'이에요. 어디서였냐면 '뜨거운 물 속'이에요. 모양을 바꾼 주인은 과학자가 아니라 기계들이에요."
+ },
+ {
+  "n": 19,
+  "chunks": [
+   [
+    "The hacker",
+    "해커가",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "stole the secret files,",
+    "비밀 파일들을 훔쳤다,",
+    "V",
+    "V 과거 · 원형 steal 훔치다",
+    0
+   ],
+   [
+    "so the police",
+    "그래서 경찰은",
+    "S",
+    "접속사 so + S",
+    0
+   ],
+   [
+    "are looking for them.",
+    "그것들을 찾고 있다.",
+    "V",
+    "V 현재진행 · 원형 look for 찾다 · O them = files",
+    1
+   ]
+  ],
+  "wrong": "it을 고르기 쉬운 이유: 경찰이 해커를 찾는다고 보고 단수 it을 떠올려서",
+  "why": "경찰이 찾는 건 사람이 아니라 훔쳐 간 파일들이에요. looking for(원형 look for 찾다)의 목적어는 files(파일들)를 받으니 복수 them이 맞아요. 사람은 it으로 받지도 않아요.",
+  "easy": ""
+ },
+ {
+  "n": 20,
+  "chunks": [
+   [
+    "The rules of soccer",
+    "축구의 규칙들은",
+    "S",
+    "S 복수 · 진짜 주어 rules",
+    0
+   ],
+   [
+    "are easier",
+    "더 쉽다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than those of baseball.",
+    "야구의 그것들보다.",
+    "",
+    "비교 대상 · those = the rules",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 바로 앞의 soccer가 단수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 운동이 아니라 규칙들이에요. 같은 말 the rules(규칙들)를 대신하니 복수 those가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 21,
+  "chunks": [
+   [
+    "The boy",
+    "소년은",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "likes the new basketballs,",
+    "새 농구공들을 좋아해서,",
+    "V",
+    "V 현재 · 원형 like 좋아하다 · O 복수 (them이 가리키는 말)",
+    1
+   ],
+   [
+    "so he bought them.",
+    "그래서 그는 그것들을 샀다.",
+    "V",
+    "접속사 so + S he + V 과거 · 원형 buy 사다 · O them = basketballs",
+    1
+   ]
+  ],
+  "wrong": "it을 고르기 쉬운 이유: 주어 he가 한 명이라서 단수 it을 떠올려서",
+  "why": "산 물건은 소년이 아니라 농구공들이에요. bought(원형 buy 사다)의 목적어는 basketballs(농구공들)를 받으니 복수 them이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 22,
+  "chunks": [
+   [
+    "The boys",
+    "소년들은",
+    "S",
+    "S 복수",
+    0
+   ],
+   [
+    "found an old map,",
+    "오래된 지도를 찾았다,",
+    "V",
+    "V 과거 · 원형 find 찾다",
+    0
+   ],
+   [
+    "but they",
+    "하지만 그들은",
+    "S",
+    "접속사 + S they",
+    0
+   ],
+   [
+    "soon lost it.",
+    "곧 그것을 잃어버렸다.",
+    "V",
+    "V 과거 · 원형 lose 잃다 · O it = map",
+    1
+   ]
+  ],
+  "wrong": "them을 고르기 쉬운 이유: 주어 The boys와 they가 복수라서 그걸 따라가려는 생각",
+  "why": "잃어버린 건 소년들이 아니라 지도예요. lost(원형 lose 잃다)의 목적어는 an old map(오래된 지도) 하나를 받으니 단수 it이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 23,
+  "chunks": [
+   [
+    "The laws of this country",
+    "이 나라의 법들은",
+    "S",
+    "S 복수 · 진짜 주어 laws",
+    0
+   ],
+   [
+    "are older",
+    "더 오래되었다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than those of my country.",
+    "우리나라의 그것들보다.",
+    "",
+    "비교 대상 · those = the laws",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 바로 뒤의 my country가 단수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 나라가 아니라 법들이에요. 같은 말 the laws(법들)를 대신하니 복수 those가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 24,
+  "chunks": [
+   [
+    "The calories of this apple",
+    "이 사과의 칼로리는",
+    "S",
+    "S 복수 · 진짜 주어 calories",
+    0
+   ],
+   [
+    "are lower",
+    "더 낮다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than those of the banana.",
+    "바나나의 그것들보다.",
+    "",
+    "비교 대상 · those = the calories",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 앞의 this apple이 하나라서 단수 that이라고 생각해서",
+  "why": "비교하는 건 사과가 아니라 칼로리예요. 주어 calories(칼로리)가 복수이니 같은 말을 대신하는 those가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 25,
+  "chunks": [
+   [
+    "The weather in these mountains",
+    "이 산들의 날씨는",
+    "S",
+    "S 단수 · 진짜 주어 weather",
+    0
+   ],
+   [
+    "is nicer",
+    "더 좋다",
+    "V",
+    "V 단수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than that in the city.",
+    "도시의 그것보다.",
+    "",
+    "비교 대상 · that = the weather · in이 뒤에서 꾸밈",
+    1
+   ]
+  ],
+  "wrong": "it을 고르기 쉬운 이유: 앞에 나온 The weather를 그대로 받으니 it이라고 생각해서",
+  "why": "it은 같은 날씨 그 자체를 가리켜요. 여기서는 산의 날씨와 도시의 날씨를 비교하니까 '같은 종류의 다른 것'을 뜻하는 that이 맞아요. 뒤에 in the city가 붙은 게 단서예요.",
+  "easy": ""
+ },
+ {
+  "n": 26,
+  "chunks": [
+   [
+    "The vitamins in this fruit",
+    "이 과일에 있는 비타민들은",
+    "S",
+    "S 복수 · 진짜 주어 vitamins",
+    0
+   ],
+   [
+    "are better",
+    "더 좋다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than those in the pill.",
+    "알약에 있는 그것들보다.",
+    "",
+    "비교 대상 · those = the vitamins",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: than 앞 가까운 명사 this fruit이 단수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 과일이 아니라 비타민들이에요. 같은 말 the vitamins(비타민들)를 대신하니 복수 those가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 27,
+  "chunks": [
+   [
+    "The design of these websites",
+    "이 웹사이트들의 디자인은",
+    "S",
+    "S 단수 · 진짜 주어 design",
+    0
+   ],
+   [
+    "is better",
+    "더 낫다",
+    "V",
+    "V 단수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than that of the old website.",
+    "오래된 웹사이트의 그것보다.",
+    "",
+    "비교 대상 · that = the design",
+    1
+   ]
+  ],
+  "wrong": "those를 고르기 쉬운 이유: 앞의 these websites가 복수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 웹사이트들이 아니라 디자인이에요. The design(디자인)은 하나이니 단수 that이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 28,
+  "chunks": [
+   [
+    "The citizens were proud",
+    "시민들은 자랑스러워했다",
+    "S",
+    "S 복수 + V 과거 · 원형 be ~이다",
+    0
+   ],
+   [
+    "because the ancient city",
+    "그 고대 도시가",
+    "S",
+    "부사절 접속사 + S 단수 · 소유격이 가리키는 말",
+    1
+   ],
+   [
+    "preserved its walls perfectly.",
+    "성벽을 완벽하게 보존했기 때문에.",
+    "V",
+    "V 과거 · 원형 preserve 보존하다 · O its walls (its = city)",
+    1
+   ]
+  ],
+  "wrong": "their를 고르기 쉬운 이유: 문장 맨 앞 주어 The citizens가 복수라서 그걸 가리킨다고 생각해서",
+  "why": "성벽을 보존한 건 시민들이 아니라 도시예요. 소유격은 preserved(원형 preserve 보존하다)의 주어 the ancient city(고대 도시) 하나를 가리키니 단수 its가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 29,
+  "chunks": [
+   [
+    "He noticed",
+    "그는 알아차렸다",
+    "S",
+    "S + V 과거 · 원형 notice 알아차리다",
+    0
+   ],
+   [
+    "that the new smartphone",
+    "새 스마트폰이",
+    "S",
+    "접속사 that + S 단수 · 소유격이 가리키는 말",
+    1
+   ],
+   [
+    "updated its software yesterday.",
+    "어제 소프트웨어를 업데이트한 것을.",
+    "V",
+    "V 과거 · 원형 update 업데이트하다 · O its software (its = smartphone)",
+    1
+   ]
+  ],
+  "wrong": "their를 고르기 쉬운 이유: software 안에 여러 프로그램이 있다고 보고 복수라고 생각해서",
+  "why": "소유격은 소유하는 쪽을 가리키는 말이에요. 업데이트한 주인은 the new smartphone(새 스마트폰) 하나라서 its가 맞아요. 소유물인 software가 많아 보여도 상관없어요.",
+  "easy": ""
+ },
+ {
+  "n": 30,
+  "chunks": [
+   [
+    "The custom of this town",
+    "이 마을의 풍습은",
+    "S",
+    "S 단수 · 진짜 주어 custom",
+    0
+   ],
+   [
+    "is different",
+    "다르다",
+    "V",
+    "V 단수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "from that of other towns.",
+    "다른 마을들의 그것과.",
+    "",
+    "비교 대상 · that = the custom",
+    1
+   ]
+  ],
+  "wrong": "those를 고르기 쉬운 이유: 뒤의 other towns가 복수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 마을들이 아니라 풍습이에요. 주어 The custom(풍습)이 단수이니 같은 말을 대신하는 that이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 31,
+  "chunks": [
+   [
+    "The size of these trees",
+    "이 나무들의 크기는",
+    "S",
+    "S 단수 · 진짜 주어 size",
+    0
+   ],
+   [
+    "is smaller",
+    "더 작다",
+    "V",
+    "V 단수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than that of the park&#x27;s trees.",
+    "공원 나무들의 그것보다.",
+    "",
+    "비교 대상 · that = the size",
+    1
+   ]
+  ],
+  "wrong": "those를 고르기 쉬운 이유: 양쪽 모두 trees라서 복수라고 생각해서",
+  "why": "비교하는 건 나무들이 아니라 크기예요. 주어 The size(크기)가 단수이니 같은 말을 대신하는 that이 맞아요. 뒤에 복수 명사가 와도 바뀌지 않아요.",
+  "easy": ""
+ },
+ {
+  "n": 32,
+  "chunks": [
+   [
+    "The victim cried",
+    "피해자는 울었다",
+    "S",
+    "S 단수 + V 과거 · 원형 cry 울다",
+    0
+   ],
+   [
+    "because the bad rumors spread",
+    "나쁜 소문들이 퍼지고",
+    "S",
+    "부사절 접속사 + S 복수 + V 과거 · 원형 spread 퍼지다",
+    1
+   ],
+   [
+    "and their origin",
+    "그리고 그것들의 출처를",
+    "S",
+    "접속사 and + S · their = rumors",
+    1
+   ],
+   [
+    "was unknown.",
+    "알 수 없었기 때문에.",
+    "V",
+    "V 단수 · 원형 be ~이다",
+    0
+   ]
+  ],
+  "wrong": "its를 고르기 쉬운 이유: 문장 맨 앞 주어 The victim이 단수라서 그걸 가리킨다고 생각해서",
+  "why": "출처가 알려지지 않은 건 피해자가 아니라 소문들이에요. 소유격은 rumors(소문들)를 가리키니 복수 their가 맞아요.",
+  "easy": "뼈대는 '피해자가 울었다'예요. 왜 울었냐면 '나쁜 소문들이 퍼졌기' 때문이에요. 그리고 그 소문들의 출처를 알 수 없었다는 것도 이유예요."
+ },
+ {
+  "n": 33,
+  "chunks": [
+   [
+    "The soccer coach",
+    "축구 코치는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "makes it",
+    "그것을(가목적어) 삼는다",
+    "V",
+    "V 현재 · 원형 make 만들다 · 가목적어 it",
+    1
+   ],
+   [
+    "a rule",
+    "규칙으로",
+    "C",
+    "C 목적격보어",
+    0
+   ],
+   [
+    "to run every morning.",
+    "매일 아침 달리는 것을.",
+    "O",
+    "진목적어 to부정사구 · 원형 run 달리다",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 뒤의 내용을 가리키는 말이니 that이라고 생각해서",
+  "why": "make + it + 보어 + to부정사 모양이에요. 진짜 목적어 to run every morning을 뒤로 보내고 목적어 자리를 it으로 채우니 가목적어 it이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 34,
+  "chunks": [
+   [
+    "The cells of a plant",
+    "식물의 세포들은",
+    "S",
+    "S 복수 · 진짜 주어 cells",
+    0
+   ],
+   [
+    "are different",
+    "다르다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "from those of an animal.",
+    "동물의 그것들과.",
+    "",
+    "비교 대상 · those = the cells",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 바로 뒤의 an animal이 단수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 동물이 아니라 세포들이에요. 같은 말 the cells(세포들)를 대신하니 복수 those가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 35,
+  "chunks": [
+   [
+    "The feelings of a child",
+    "아이의 감정들은",
+    "S",
+    "S 복수 · 진짜 주어 feelings",
+    0
+   ],
+   [
+    "are simpler",
+    "더 단순하다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than those of an adult.",
+    "어른의 그것들보다.",
+    "",
+    "비교 대상 · those = the feelings",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 바로 앞의 a child가 단수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 아이가 아니라 감정들이에요. 같은 말 the feelings(감정들)를 대신하니 복수 those가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 36,
+  "chunks": [
+   [
+    "The kind boy",
+    "친절한 소년은",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "considered it nice",
+    "훌륭하다고 여겼다",
+    "V",
+    "V 과거 · 원형 consider 여기다 · 가목적어 it + C 형용사",
+    1
+   ],
+   [
+    "to help his friends.",
+    "친구들을 돕는 것이.",
+    "O",
+    "진목적어 to부정사구 · 원형 help 돕다",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 뒤의 내용을 또렷이 가리킨다고 생각해서",
+  "why": "considered(원형 consider 여기다) + it + 형용사 + to부정사 모양이에요. 긴 진짜 목적어 to help his friends 대신 목적어 자리를 it이 채우는 가목적어예요.",
+  "easy": ""
+ },
+ {
+  "n": 37,
+  "chunks": [
+   [
+    "The strict teacher",
+    "엄격한 선생님은",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "thought it important",
+    "중요하다고 생각했다",
+    "V",
+    "V 과거 · 원형 think 생각하다 · 가목적어 it + C 형용사",
+    1
+   ],
+   [
+    "to read many books.",
+    "책을 많이 읽는 것이.",
+    "O",
+    "진목적어 to부정사구 · 원형 read 읽다",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 뒤의 내용을 가리키는 말이니 that이라고 생각해서",
+  "why": "thought + it + 형용사 + to부정사 모양이에요. 진짜 목적어 to read many books가 길어서 뒤로 가고, 그 자리를 it이 대신 채워요.",
+  "easy": ""
+ },
+ {
+  "n": 38,
+  "chunks": [
+   [
+    "The scientist",
+    "과학자는",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "found it difficult",
+    "어렵다는 것을 알았다",
+    "V",
+    "V 과거 · 원형 find 알다 · 가목적어 it + C 형용사",
+    1
+   ],
+   [
+    "to understand the chemical reaction.",
+    "그 화학 반응을 이해하는 것이.",
+    "O",
+    "진목적어 to부정사구 · 원형 understand 이해하다",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 뒤의 내용을 또렷이 가리킨다고 생각해서",
+  "why": "found + it + 형용사 + to부정사 모양이에요. 진짜 목적어 to understand ~가 길어서 뒤로 가고, 목적어 자리는 가목적어 it이 채워요.",
+  "easy": "뼈대는 '과학자가 알았다'예요. 무엇을 알았냐면 '어렵다'는 것이에요. 무엇이 어렵냐면 '그 화학 반응을 이해하는 것'이에요. 그래서 과학자는 화학 반응이 이해하기 어렵다고 느꼈다는 뜻이에요."
+ },
+ {
+  "n": 39,
+  "chunks": [
+   [
+    "The stories in the book",
+    "그 책의 이야기들은",
+    "S",
+    "S 복수 · 진짜 주어 stories",
+    0
+   ],
+   [
+    "are funnier",
+    "더 재미있다",
+    "V",
+    "V 복수 · 원형 be ~이다",
+    0
+   ],
+   [
+    "than those in the movie.",
+    "영화의 그것들보다.",
+    "",
+    "비교 대상 · those = the stories",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 바로 앞의 the book이 단수라서 그걸 따라가려는 생각",
+  "why": "비교하는 건 책이 아니라 이야기들이에요. 같은 말 the stories(이야기들)를 대신하니 복수 those가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 40,
+  "chunks": [
+   [
+    "The mayor",
+    "시장은",
+    "S",
+    "S 단수",
+    0
+   ],
+   [
+    "made it a goal",
+    "목표로 삼았다",
+    "V",
+    "V 과거 · 원형 make 만들다 · 가목적어 it",
+    1
+   ],
+   [
+    "to build a new park.",
+    "새 공원을 짓는 것을.",
+    "O",
+    "진목적어 to부정사구 · 원형 build 짓다",
+    1
+   ]
+  ],
+  "wrong": "that을 고르기 쉬운 이유: 뒤의 내용을 미리 가리킨다고 생각해서",
+  "why": "made + it + 명사 + to부정사 모양이에요. 진짜 목적어 to build a new park를 뒤로 보내고 그 자리를 it이 채워요. 이 it은 가목적어예요.",
+  "easy": ""
+ }
+]

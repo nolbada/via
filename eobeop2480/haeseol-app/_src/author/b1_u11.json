@@ -1,0 +1,1372 @@
+[
+ {
+  "n": 1,
+  "chunks": [
+   [
+    "The new city tax announced,",
+    "새로운 도시 세금이 발표되자",
+    "M",
+    "분사구문 · 주어가 따로 있는 독립분사구문 · 원형 announce 발표하다",
+    1
+   ],
+   [
+    "the citizens",
+    "시민들은",
+    "S",
+    "S 복수 · 주절의 주어",
+    0
+   ],
+   [
+    "became very angry.",
+    "매우 화가 났다.",
+    "V",
+    "V 과거 · 원형 become 되다",
+    0
+   ]
+  ],
+  "wrong": "announcing을 고르기 쉬운 이유: 세금이 소식을 알리는 쪽이라고 생각해서",
+  "why": "The new city tax(새로운 도시 세금)는 스스로 알리는 게 아니라 시에서 발표해 주는 대상이에요. 그래서 '발표된'이라는 뜻의 announced(원형 announce 발표하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 2,
+  "chunks": [
+   [
+    "Discovering the ancient document,",
+    "그 고대 문서를 발견하고서",
+    "M",
+    "현재분사구 · 분사구문 · 원형 discover 발견하다",
+    1
+   ],
+   [
+    "the historian",
+    "그 역사학자는",
+    "S",
+    "S 단수 · 발견한 사람",
+    1
+   ],
+   [
+    "solved",
+    "풀었다",
+    "V",
+    "V 과거 · 원형 solve 풀다",
+    0
+   ],
+   [
+    "a mystery.",
+    "수수께끼를.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Discovered를 고르기 쉬운 이유: 문서가 발견되는 대상이니 수동이라고 생각해서",
+  "why": "분사구문의 주어는 콤마 뒤 the historian(역사학자)이에요. 발견한 사람은 역사학자이고, 바로 뒤에 목적어 the ancient document(고대 문서)도 있으니 능동인 Discovering(원형 discover 발견하다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 3,
+  "chunks": [
+   [
+    "Sleeping in the warm classroom,",
+    "따뜻한 교실에서 잠을 자느라",
+    "M",
+    "현재분사구 · 분사구문 · 원형 sleep 자다",
+    1
+   ],
+   [
+    "the tired student",
+    "피곤한 학생은",
+    "S",
+    "S 단수 · 자는 사람",
+    1
+   ],
+   [
+    "missed",
+    "놓쳤다",
+    "V",
+    "V 과거 · 원형 miss 놓치다",
+    0
+   ],
+   [
+    "the lesson.",
+    "수업을.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Slept를 고르기 쉬운 이유: 잠든 건 수업을 놓치기 전의 지난 일이라서 과거 모양을 써야 한다고 생각해서",
+  "why": "sleep(자다)은 목적어가 없는 말이에요. 분사구문에서는 지난 일인지가 아니라, 주어(the tired student)가 직접 하는 일이면 -ing를 써요. 학생이 직접 자는 거니까 Sleeping이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 4,
+  "chunks": [
+   [
+    "Tested by the scientist,",
+    "그 과학자에 의해 테스트되었을 때",
+    "M",
+    "과거분사구 · 수동 분사구문 · 원형 test 테스트하다",
+    1
+   ],
+   [
+    "the new drug",
+    "그 신약은",
+    "S",
+    "S 단수 · 시험받는 대상",
+    1
+   ],
+   [
+    "showed",
+    "보여주었다",
+    "V",
+    "V 과거 · 원형 show 보여주다",
+    0
+   ],
+   [
+    "good results.",
+    "좋은 결과를.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Testing을 고르기 쉬운 이유: 약이 효과를 직접 시험한다고 생각해서",
+  "why": "약은 시험을 하는 쪽이 아니라 과학자에게 시험받는 쪽이에요. 게다가 by the scientist(그 과학자에 의해)라는 말이 있어서 수동이에요. 그래서 Tested(원형 test 테스트하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 5,
+  "chunks": [
+   [
+    "He",
+    "그는",
+    "S",
+    "S 단수 · 즐긴 사람",
+    0
+   ],
+   [
+    "enjoyed",
+    "즐겼다",
+    "V",
+    "V 과거 · 원형 enjoy 즐기다",
+    0
+   ],
+   [
+    "the exciting video game",
+    "신나는 비디오 게임을",
+    "O",
+    "O 목적어",
+    0
+   ],
+   [
+    "with his bedroom door locked.",
+    "침실 문을 잠근 채.",
+    "M",
+    "with + 명사 + 과거분사 · 수동 · 원형 lock 잠그다",
+    1
+   ]
+  ],
+  "wrong": "locking을 고르기 쉬운 이유: 문이 스스로 방을 잠근다고 생각해서",
+  "why": "with 뒤 his bedroom door(침실 문)는 잠그는 쪽이 아니라 그가 잠가 둔 대상이에요. 문이 '잠겨진' 상태니까 수동의 locked(원형 lock 잠그다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 6,
+  "chunks": [
+   [
+    "The boy",
+    "그 소년은",
+    "S",
+    "S 단수 · 경기를 뛴 사람",
+    0
+   ],
+   [
+    "played",
+    "뛰었다",
+    "V",
+    "V 과거 · 원형 play 경기하다",
+    0
+   ],
+   [
+    "the soccer game",
+    "축구 경기를",
+    "O",
+    "O 목적어",
+    0
+   ],
+   [
+    "with his knee injured.",
+    "무릎이 다친 채로.",
+    "M",
+    "with + 명사 + 과거분사 · 수동 · 원형 injure 다치게 하다",
+    1
+   ]
+  ],
+  "wrong": "injuring을 고르기 쉬운 이유: 무릎이 아픔을 만들어 내는 쪽이라고 생각해서",
+  "why": "his knee(그의 무릎)는 다치게 하는 쪽이 아니라 다침을 당한 쪽이에요. 무릎이 '다친' 상태니까 수동의 injured(원형 injure 다치게 하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 7,
+  "chunks": [
+   [
+    "The nice mayor visiting the small town,",
+    "친절한 시장이 작은 마을을 방문하자",
+    "M",
+    "현재분사구 · 독립분사구문 · 원형 visit 방문하다",
+    1
+   ],
+   [
+    "the citizens",
+    "시민들은",
+    "S",
+    "S 복수 · 환영한 사람들",
+    0
+   ],
+   [
+    "welcomed him.",
+    "그를 환영했다.",
+    "V",
+    "V 과거 · 원형 welcome 환영하다",
+    0
+   ]
+  ],
+  "wrong": "visited를 고르기 쉬운 이유: 방문은 환영보다 먼저 끝난 일이라 과거 모양이 맞다고 생각해서",
+  "why": "분사구문에서는 지난 일인지가 아니라 능동인지 수동인지를 봐요. 시장(The nice mayor)이 마을을 직접 방문하는 쪽이고 뒤에 목적어 the small town(작은 마을)도 있으니 능동인 visiting이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 8,
+  "chunks": [
+   [
+    "The traditional recipe forgotten over time,",
+    "전통 레시피가 시간이 흐르면서 잊혀서",
+    "M",
+    "과거분사구 · 독립분사구문 · 원형 forget 잊다",
+    1
+   ],
+   [
+    "the village chef",
+    "마을 요리사가",
+    "S",
+    "S 단수 · 재현한 사람",
+    0
+   ],
+   [
+    "recreated",
+    "재현해냈다",
+    "V",
+    "V 과거 · 원형 recreate 재현하다",
+    0
+   ],
+   [
+    "the holiday dish.",
+    "그 명절 음식을.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "forgetting을 고르기 쉬운 이유: 레시피가 점점 사라져 가는 중이라는 진행의 뜻으로 봐서",
+  "why": "레시피(The traditional recipe)는 스스로 잊는 게 아니라 사람들에게 잊힌 대상이에요. 그래서 '잊혀진'이라는 수동의 forgotten(원형 forget 잊다)이 맞아요.",
+  "easy": "전통 레시피가 오랜 시간이 지나면서 사람들에게 잊혔어요. 그래서 마을 요리사가 그 명절 음식을 다시 만들어 냈어요."
+ },
+ {
+  "n": 9,
+  "chunks": [
+   [
+    "Studying the bright moon,",
+    "밝은 달을 연구하면서",
+    "M",
+    "현재분사구 · 분사구문 · 원형 study 연구하다",
+    1
+   ],
+   [
+    "the scientist",
+    "과학자는",
+    "S",
+    "S 단수 · 연구하는 사람",
+    1
+   ],
+   [
+    "used",
+    "사용했다",
+    "V",
+    "V 과거 · 원형 use 사용하다",
+    0
+   ],
+   [
+    "a big telescope.",
+    "큰 망원경을.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Studied를 고르기 쉬운 이유: 달이 망원경으로 관찰되는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 주어는 콤마 뒤 the scientist(과학자)예요. 달을 연구하는 사람은 과학자이고 바로 뒤에 목적어 the bright moon(밝은 달)도 있으니 능동인 Studying(원형 study 연구하다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 10,
+  "chunks": [
+   [
+    "Corrected by the teacher,",
+    "선생님의 교정을 받고 나서",
+    "M",
+    "과거분사구 · 수동 분사구문 · 원형 correct 고치다",
+    1
+   ],
+   [
+    "the student&#x27;s essay",
+    "학생의 에세이는",
+    "S",
+    "S 단수 · 고쳐지는 대상",
+    1
+   ],
+   [
+    "improved",
+    "향상되었다",
+    "V",
+    "V 과거 · 원형 improve 향상되다",
+    0
+   ],
+   [
+    "greatly.",
+    "크게.",
+    "",
+    "부사",
+    0
+   ]
+  ],
+  "wrong": "Correcting을 고르기 쉬운 이유: 에세이가 스스로 문장을 고쳐 나간다고 생각해서",
+  "why": "에세이는 글을 고치는 쪽이 아니라 선생님에게 고쳐지는 대상이에요. by the teacher(선생님에 의해)도 있으니 수동의 Corrected(원형 correct 고치다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 11,
+  "chunks": [
+   [
+    "Having been rejected by the chef,",
+    "주방장에게 퇴짜를 맞은 후",
+    "M",
+    "완료 수동 분사구문 · 원형 reject 거절하다",
+    1
+   ],
+   [
+    "the spoiled food",
+    "그 상한 음식은",
+    "S",
+    "S 단수 · 거절당한 대상",
+    1
+   ],
+   [
+    "was thrown",
+    "버려졌다",
+    "V",
+    "V 단수 · 수동 · 원형 throw 던지다",
+    0
+   ],
+   [
+    "into the trash bin.",
+    "쓰레기통에.",
+    "",
+    "전치사구 · 장소",
+    0
+   ]
+  ],
+  "wrong": "Having rejected를 고르기 쉬운 이유: 거절은 버려지기 전에 끝난 일이라 완료형만 보고 골라서",
+  "why": "완료형은 맞지만 능동인지 수동인지도 봐야 해요. 상한 음식(the spoiled food)은 거절하는 쪽이 아니라 주방장에게 거절당한 쪽이에요. 그래서 Having been rejected(원형 reject 거절하다)가 맞아요.",
+  "easy": "상한 음식은 주방장에게 퇴짜를 맞았어요. 그다음에 그 음식은 쓰레기통에 버려졌어요."
+ },
+ {
+  "n": 12,
+  "chunks": [
+   [
+    "Catching the fast ball,",
+    "빠른 공을 잡은 후",
+    "M",
+    "현재분사구 · 분사구문 · 원형 catch 잡다",
+    1
+   ],
+   [
+    "the tall player",
+    "키 큰 선수는",
+    "S",
+    "S 단수 · 잡은 사람",
+    1
+   ],
+   [
+    "smiled",
+    "웃었다",
+    "V",
+    "V 과거 · 원형 smile 웃다",
+    0
+   ],
+   [
+    "brightly.",
+    "밝게.",
+    "",
+    "부사",
+    0
+   ]
+  ],
+  "wrong": "Caught를 고르기 쉬운 이유: 공이 잡히는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 주어는 콤마 뒤 the tall player(키 큰 선수)예요. 공을 잡는 사람은 선수이고 바로 뒤에 목적어 the fast ball(빠른 공)도 있으니 능동인 Catching(원형 catch 잡다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 13,
+  "chunks": [
+   [
+    "The poor man trembling in the cold,",
+    "가난한 남자가 추위 속에서 떨고 있어서",
+    "M",
+    "현재분사구 · 독립분사구문 · 원형 tremble 떨다",
+    1
+   ],
+   [
+    "the police officer",
+    "경찰관이",
+    "S",
+    "S 단수 · 준 사람",
+    0
+   ],
+   [
+    "gave",
+    "주었다",
+    "V",
+    "V 과거 · 원형 give 주다",
+    0
+   ],
+   [
+    "him a coat.",
+    "그에게 외투를.",
+    "O",
+    "간접목적어 + 직접목적어",
+    0
+   ]
+  ],
+  "wrong": "trembled를 고르기 쉬운 이유: 떤 건 외투를 주기 전의 지난 일이라 과거 모양을 써야 한다고 생각해서",
+  "why": "분사구문은 과거 모양(trembled)으로 쓰지 않고 -ing나 p.p.로 써요. tremble(떨다)은 목적어가 없고 남자가 직접 떠는 거라서 능동인 trembling이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 14,
+  "chunks": [
+   [
+    "The bad hacker attacking the network,",
+    "그 나쁜 해커가 네트워크를 공격했기 때문에",
+    "M",
+    "현재분사구 · 독립분사구문 · 원형 attack 공격하다",
+    1
+   ],
+   [
+    "the big website",
+    "그 큰 웹사이트가",
+    "S",
+    "S 단수 · 멈춘 대상",
+    0
+   ],
+   [
+    "stopped working.",
+    "작동을 멈췄다.",
+    "V",
+    "V 과거 · 원형 stop 멈추다",
+    0
+   ]
+  ],
+  "wrong": "attacked를 고르기 쉬운 이유: 공격은 웹사이트가 멈추기 전에 끝난 지난 일이라서",
+  "why": "attacked처럼 과거 모양은 분사구문에서 시간을 나타내지 않아요. 해커(The bad hacker)가 직접 공격하는 쪽이고 뒤에 목적어 the network(네트워크)가 있으니 능동인 attacking이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 15,
+  "chunks": [
+   [
+    "Having been practiced for weeks,",
+    "몇 주 동안 연습되었기 때문에",
+    "M",
+    "완료 수동 분사구문 · 원형 practice 연습하다",
+    1
+   ],
+   [
+    "the choir&#x27;s song",
+    "성가대의 노래는",
+    "S",
+    "S 단수 · 연습된 대상",
+    1
+   ],
+   [
+    "sounded beautiful",
+    "아름답게 울려 퍼졌다",
+    "V",
+    "V 과거 · 원형 sound ~하게 들리다",
+    0
+   ],
+   [
+    "at the service.",
+    "예배에서.",
+    "",
+    "전치사구 · 장소",
+    0
+   ]
+  ],
+  "wrong": "Having practiced를 고르기 쉬운 이유: 연습한 건 성가대이니 노래도 능동이라고 생각해서",
+  "why": "연습을 한 사람은 성가대이지만, 문장의 주어는 노래(the choir's song)예요. 노래는 연습을 하는 쪽이 아니라 연습되는 쪽이에요. 그래서 수동형 Having been practiced(원형 practice 연습하다)가 맞아요.",
+  "easy": "성가대의 노래가 몇 주 동안 연습되었어요. 그래서 예배에서 노래가 아름답게 울려 퍼졌어요."
+ },
+ {
+  "n": 16,
+  "chunks": [
+   [
+    "The little baby crying loudly,",
+    "어린 아기가 큰 소리로 울어서",
+    "M",
+    "현재분사구 · 독립분사구문 · 원형 cry 울다",
+    1
+   ],
+   [
+    "the tired mother",
+    "지친 어머니는",
+    "S",
+    "S 단수 · 느낀 사람",
+    0
+   ],
+   [
+    "felt very stressed.",
+    "매우 스트레스를 받았다.",
+    "V",
+    "V 과거 · 원형 feel 느끼다",
+    0
+   ]
+  ],
+  "wrong": "cried를 고르기 쉬운 이유: 운 건 어머니가 느끼기 전의 지난 일이라 과거 모양이 맞다고 생각해서",
+  "why": "분사구문에서 과거 모양 cried는 쓰지 않아요. cry(울다)는 목적어가 없고 아기가 직접 우는 거라서 능동인 crying이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 17,
+  "chunks": [
+   [
+    "The kind friend comforting the sad boy,",
+    "친절한 친구가 슬픈 소년을 위로해 주면서",
+    "M",
+    "현재분사구 · 독립분사구문 · 원형 comfort 위로하다",
+    1
+   ],
+   [
+    "they",
+    "그들은",
+    "S",
+    "S 복수 · 가까워진 사람들",
+    0
+   ],
+   [
+    "became very close.",
+    "매우 가까워졌다.",
+    "V",
+    "V 과거 · 원형 become 되다",
+    0
+   ]
+  ],
+  "wrong": "comforted를 고르기 쉬운 이유: 소년이 위로받는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 기준은 바로 앞 The kind friend(친절한 친구)예요. 위로하는 쪽은 친구이고 뒤에 목적어 the sad boy(슬픈 소년)가 있으니 능동인 comforting(원형 comfort 위로하다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 18,
+  "chunks": [
+   [
+    "The young boy",
+    "그 어린 소년은",
+    "S",
+    "S 단수 · 읽은 사람",
+    0
+   ],
+   [
+    "read",
+    "읽었다",
+    "V",
+    "V 과거 · 원형 read 읽다",
+    0
+   ],
+   [
+    "the comic book",
+    "만화책을",
+    "O",
+    "O 목적어",
+    0
+   ],
+   [
+    "with his brother snoring on the bed.",
+    "형이 침대에서 코를 고는 채로.",
+    "M",
+    "with + 명사 + 현재분사 · 능동 · 원형 snore 코를 골다",
+    1
+   ]
+  ],
+  "wrong": "snored를 고르기 쉬운 이유: 코를 곤 건 이미 지난 일이라서 과거 모양을 써야 한다고 생각해서",
+  "why": "with 뒤에는 과거 모양이 아니라 -ing나 p.p.가 와요. snore(코를 골다)는 목적어가 없고 his brother(그의 형)가 직접 코를 고는 거라서 능동인 snoring이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 19,
+  "chunks": [
+   [
+    "Interrupted by the heavy rain,",
+    "폭우로 중단되어",
+    "M",
+    "과거분사구 · 수동 분사구문 · 원형 interrupt 중단시키다",
+    1
+   ],
+   [
+    "the soccer game",
+    "축구 경기는",
+    "S",
+    "S 단수 · 중단된 대상",
+    1
+   ],
+   [
+    "ended early.",
+    "일찍 끝났다.",
+    "V",
+    "V 과거 · 원형 end 끝나다",
+    0
+   ]
+  ],
+  "wrong": "Interrupting을 고르기 쉬운 이유: 경기가 계속 중단되고 있는 중이라는 진행의 뜻으로 봐서",
+  "why": "경기(the soccer game)는 중단시키는 쪽이 아니라 중단당하는 쪽이에요. by the heavy rain(폭우에 의해)이 있어서 수동이에요. 그래서 Interrupted(원형 interrupt 중단시키다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 20,
+  "chunks": [
+   [
+    "Having passed the new law,",
+    "그 새로운 법안을 통과시킨 후에",
+    "M",
+    "완료 능동 분사구문 · 원형 pass 통과시키다",
+    1
+   ],
+   [
+    "the government",
+    "정부는",
+    "S",
+    "S 단수 · 통과시킨 주체",
+    1
+   ],
+   [
+    "helped",
+    "도왔다",
+    "V",
+    "V 과거 · 원형 help 돕다",
+    0
+   ],
+   [
+    "poor people.",
+    "가난한 사람들을.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Having been passed를 고르기 쉬운 이유: 법이 통과되는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 주어는 콤마 뒤 the government(정부)예요. 법을 통과시킨 쪽은 정부이고 뒤에 목적어 the new law(새 법안)가 있으니 능동형 Having passed(원형 pass 통과시키다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 21,
+  "chunks": [
+   [
+    "Waiting for the fresh food,",
+    "신선한 먹이를 기다리면서",
+    "M",
+    "현재분사구 · 분사구문 · 원형 wait 기다리다",
+    1
+   ],
+   [
+    "the sick monkey",
+    "아픈 원숭이는",
+    "S",
+    "S 단수 · 기다리는 주체",
+    1
+   ],
+   [
+    "looked very sad.",
+    "매우 슬퍼 보였다.",
+    "V",
+    "V 과거 · 원형 look ~해 보이다",
+    0
+   ]
+  ],
+  "wrong": "Waited를 고르기 쉬운 이유: 기다린 건 슬퍼 보이기 전의 지난 일이라 과거 모양이 맞다고 생각해서",
+  "why": "분사구문에서 Waited 같은 과거 모양은 쓰지 않아요. wait(기다리다)은 목적어가 없고 원숭이(the sick monkey)가 직접 기다리는 거라서 능동인 Waiting이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 22,
+  "chunks": [
+   [
+    "Having been polluted by trash,",
+    "쓰레기에 의해 오염된 후에",
+    "M",
+    "완료 수동 분사구문 · 원형 pollute 오염시키다",
+    1
+   ],
+   [
+    "the once clean river",
+    "한때 깨끗했던 강은",
+    "S",
+    "S 단수 · 오염된 대상",
+    1
+   ],
+   [
+    "became very dirty.",
+    "매우 더러워졌다.",
+    "V",
+    "V 과거 · 원형 become 되다",
+    0
+   ]
+  ],
+  "wrong": "Having polluted를 고르기 쉬운 이유: 강이 주변 땅과 바다를 오염시킨 쪽이라고 생각해서",
+  "why": "강(the once clean river)은 오염시키는 쪽이 아니라 쓰레기 때문에 오염된 쪽이에요. by trash(쓰레기에 의해)가 있어서 수동형 Having been polluted(원형 pollute 오염시키다)가 맞아요.",
+  "easy": "한때 깨끗했던 강이 쓰레기 때문에 오염되었어요. 그 뒤로 강은 아주 더러워졌어요."
+ },
+ {
+  "n": 23,
+  "chunks": [
+   [
+    "Having been observed by many scientists,",
+    "많은 과학자들에 의해 관측된 후",
+    "M",
+    "완료 수동 분사구문 · 원형 observe 관측하다",
+    1
+   ],
+   [
+    "the new star",
+    "그 새로운 별은",
+    "S",
+    "S 단수 · 관측된 대상",
+    1
+   ],
+   [
+    "became famous.",
+    "유명해졌다.",
+    "V",
+    "V 과거 · 원형 become 되다",
+    0
+   ]
+  ],
+  "wrong": "Having observed를 고르기 쉬운 이유: 관측은 유명해지기 전에 끝난 일이라 완료형만 보고 골라서",
+  "why": "완료형만 보면 안 되고 능동인지 수동인지도 봐야 해요. 별(the new star)은 보는 쪽이 아니라 과학자들에게 관측된 쪽이에요. 그래서 Having been observed(원형 observe 관측하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 24,
+  "chunks": [
+   [
+    "The sick patient snoring loudly,",
+    "아픈 환자가 큰 소리로 코를 골아서",
+    "M",
+    "현재분사구 · 독립분사구문 · 원형 snore 코를 골다",
+    1
+   ],
+   [
+    "the nurse",
+    "간호사는",
+    "S",
+    "S 단수 · 확인한 사람",
+    0
+   ],
+   [
+    "checked",
+    "확인했다",
+    "V",
+    "V 과거 · 원형 check 확인하다",
+    0
+   ],
+   [
+    "the hospital room.",
+    "병실을.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "snored를 고르기 쉬운 이유: 코를 곤 건 간호사가 확인하기 전의 지난 일이라서",
+  "why": "분사구문에서는 과거 모양 snored를 쓰지 않아요. snore(코를 골다)는 목적어가 없고 환자(The sick patient)가 직접 코를 고는 거라서 능동인 snoring이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 25,
+  "chunks": [
+   [
+    "The girl",
+    "그 소녀는",
+    "S",
+    "S 단수 · 이야기한 사람",
+    0
+   ],
+   [
+    "talked",
+    "이야기했다",
+    "V",
+    "V 과거 · 원형 talk 이야기하다",
+    0
+   ],
+   [
+    "to her friend",
+    "친구와",
+    "",
+    "전치사구",
+    0
+   ],
+   [
+    "with her sister waiting outside.",
+    "여동생이 밖에서 기다리는 채로.",
+    "M",
+    "with + 명사 + 현재분사 · 능동 · 원형 wait 기다리다",
+    1
+   ]
+  ],
+  "wrong": "waited를 고르기 쉬운 이유: 기다린 건 talked와 같은 지난 일이라 과거 모양을 맞춰야 한다고 생각해서",
+  "why": "with 뒤에서는 시제를 맞추지 않고 -ing나 p.p.를 써요. wait(기다리다)은 목적어가 없고 her sister(여동생)가 직접 기다리는 거라서 능동인 waiting이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 26,
+  "chunks": [
+   [
+    "The passenger sleeping in his seat,",
+    "그 승객이 좌석에서 잠을 자는 동안",
+    "M",
+    "현재분사구 · 독립분사구문 · 원형 sleep 자다",
+    1
+   ],
+   [
+    "the fast train",
+    "빠른 기차가",
+    "S",
+    "S 단수 · 도착한 대상",
+    0
+   ],
+   [
+    "arrived",
+    "도착했다",
+    "V",
+    "V 과거 · 원형 arrive 도착하다",
+    0
+   ],
+   [
+    "at the station.",
+    "역에.",
+    "",
+    "전치사구 · 장소",
+    0
+   ]
+  ],
+  "wrong": "slept를 고르기 쉬운 이유: 잠든 건 기차가 도착하기 전의 지난 일이라서",
+  "why": "분사구문에서는 과거 모양 slept를 쓰지 않아요. sleep(자다)은 목적어가 없고 승객(The passenger)이 직접 자는 거라서 능동인 sleeping이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 27,
+  "chunks": [
+   [
+    "The famous artist painting the picture,",
+    "그 유명한 화가가 그림을 그리는 동안",
+    "M",
+    "현재분사구 · 독립분사구문 · 원형 paint 그리다",
+    1
+   ],
+   [
+    "the children",
+    "아이들은",
+    "S",
+    "S 복수 · 지켜본 사람들",
+    0
+   ],
+   [
+    "watched",
+    "지켜보았다",
+    "V",
+    "V 과거 · 원형 watch 지켜보다",
+    0
+   ],
+   [
+    "him carefully.",
+    "그를 주의 깊게.",
+    "O",
+    "O 목적어 + 부사",
+    0
+   ]
+  ],
+  "wrong": "painted를 고르기 쉬운 이유: 그림이 그려지는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 기준은 바로 앞 The famous artist(유명한 화가)예요. 그리는 쪽은 화가이고 뒤에 목적어 the picture(그림)가 있으니 능동인 painting(원형 paint 그리다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 28,
+  "chunks": [
+   [
+    "Laughing loudly,",
+    "큰 소리로 웃으면서",
+    "M",
+    "현재분사구 · 분사구문 · 원형 laugh 웃다",
+    1
+   ],
+   [
+    "the happy girls",
+    "행복한 소녀들은",
+    "S",
+    "S 복수 · 웃는 주체",
+    1
+   ],
+   [
+    "enjoyed",
+    "즐겼다",
+    "V",
+    "V 과거 · 원형 enjoy 즐기다",
+    0
+   ],
+   [
+    "the fun beach trip.",
+    "즐거운 해변 여행을.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Laughed를 고르기 쉬운 이유: 웃은 건 이미 끝난 지난 일이라 과거 모양이 맞다고 생각해서",
+  "why": "분사구문에서 Laughed 같은 과거 모양은 쓰지 않아요. laugh(웃다)는 목적어가 없고 소녀들(the happy girls)이 직접 웃는 거라서 능동인 Laughing이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 29,
+  "chunks": [
+   [
+    "Having taken the sweet medicine,",
+    "그 달콤한 약을 먹고 나서",
+    "M",
+    "완료 능동 분사구문 · 원형 take 먹다",
+    1
+   ],
+   [
+    "the girl",
+    "그 소녀는",
+    "S",
+    "S 단수 · 약을 먹은 사람",
+    1
+   ],
+   [
+    "felt much better.",
+    "몸이 훨씬 더 나아졌다.",
+    "V",
+    "V 과거 · 원형 feel 느끼다",
+    0
+   ]
+  ],
+  "wrong": "Having been taken을 고르기 쉬운 이유: 약이 먹히는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 주어는 콤마 뒤 the girl(소녀)이에요. 약을 먹은 사람은 소녀이고 뒤에 목적어 the sweet medicine(달콤한 약)이 있으니 능동형 Having taken(원형 take 먹다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 30,
+  "chunks": [
+   [
+    "Planting young trees in the park,",
+    "공원에 어린 나무들을 심으면서",
+    "M",
+    "현재분사구 · 분사구문 · 원형 plant 심다",
+    1
+   ],
+   [
+    "the students",
+    "학생들은",
+    "S",
+    "S 복수 · 심는 사람들",
+    1
+   ],
+   [
+    "celebrated",
+    "기념했다",
+    "V",
+    "V 과거 · 원형 celebrate 기념하다",
+    0
+   ],
+   [
+    "Arbor Day.",
+    "식목일을.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Planted를 고르기 쉬운 이유: 나무가 공원에 심어지는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 주어는 콤마 뒤 the students(학생들)예요. 나무를 심는 사람은 학생들이고 바로 뒤에 목적어 young trees(어린 나무들)가 있으니 능동인 Planting(원형 plant 심다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 31,
+  "chunks": [
+   [
+    "The student",
+    "그 학생은",
+    "S",
+    "S 단수 · 시험 친 사람",
+    0
+   ],
+   [
+    "took",
+    "치렀다",
+    "V",
+    "V 과거 · 원형 take 치르다",
+    0
+   ],
+   [
+    "the hard test",
+    "그 어려운 시험을",
+    "O",
+    "O 목적어",
+    0
+   ],
+   [
+    "with his hands trembling.",
+    "두 손이 떨리는 채로.",
+    "M",
+    "with + 명사 + 현재분사 · 능동 · 원형 tremble 떨다",
+    1
+   ]
+  ],
+  "wrong": "trembled를 고르기 쉬운 이유: 떤 건 시험을 친 때와 같은 지난 일이라 과거 모양을 맞춰야 한다고 생각해서",
+  "why": "with 뒤에서는 시제를 맞추지 않고 -ing나 p.p.를 써요. tremble(떨다)은 목적어가 없고 his hands(그의 두 손)가 직접 떠는 거라서 능동인 trembling이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 32,
+  "chunks": [
+   [
+    "The man",
+    "그 남자는",
+    "S",
+    "S 단수 · 운전한 사람",
+    0
+   ],
+   [
+    "drove",
+    "운전했다",
+    "V",
+    "V 과거 · 원형 drive 운전하다",
+    0
+   ],
+   [
+    "the old car",
+    "낡은 차를",
+    "O",
+    "O 목적어",
+    0
+   ],
+   [
+    "with his dog barking in the back.",
+    "개가 뒷좌석에서 짖는 채로.",
+    "M",
+    "with + 명사 + 현재분사 · 능동 · 원형 bark 짖다",
+    1
+   ]
+  ],
+  "wrong": "barked를 고르기 쉬운 이유: 짖은 건 drove와 같은 지난 일이라 과거 모양을 맞춰야 한다고 생각해서",
+  "why": "with 뒤에서는 시제를 맞추지 않고 -ing나 p.p.를 써요. bark(짖다)는 목적어가 없고 his dog(그의 개)가 직접 짖는 거라서 능동인 barking이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 33,
+  "chunks": [
+   [
+    "Written in plain English,",
+    "쉬운 영어로 쓰였기 때문에",
+    "M",
+    "과거분사구 · 수동 분사구문 · 원형 write 쓰다",
+    1
+   ],
+   [
+    "the classic story",
+    "그 고전 이야기는",
+    "S",
+    "S 단수 · 쓰인 대상",
+    1
+   ],
+   [
+    "was enjoyed",
+    "사랑받았다",
+    "V",
+    "V 단수 · 수동 · 원형 enjoy 즐기다",
+    0
+   ],
+   [
+    "by many young readers.",
+    "많은 어린 독자들에게.",
+    "",
+    "by 행위자 · 읽은 사람들",
+    0
+   ]
+  ],
+  "wrong": "Writing을 고르기 쉬운 이유: 이야기가 독자에게 이야기를 써 내려가는 쪽이라고 생각해서",
+  "why": "이야기(the classic story)는 글을 쓰는 쪽이 아니라 쉬운 영어로 쓰인 쪽이에요. in plain English(쉬운 영어로)도 있어서 수동의 Written(원형 write 쓰다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 34,
+  "chunks": [
+   [
+    "The healthy fruit eaten,",
+    "그 건강한 과일이 먹히고 나서",
+    "M",
+    "과거분사구 · 독립분사구문 · 원형 eat 먹다",
+    1
+   ],
+   [
+    "the boy",
+    "그 소년은",
+    "S",
+    "S 단수 · 먹은 사람",
+    0
+   ],
+   [
+    "gained",
+    "얻었다",
+    "V",
+    "V 과거 · 원형 gain 얻다",
+    0
+   ],
+   [
+    "more energy.",
+    "더 많은 에너지를.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "eating을 고르기 쉬운 이유: 먹는 사람이 소년이니까 능동의 -ing를 써야 한다고 생각해서",
+  "why": "분사구문의 주어는 콤마 앞 The healthy fruit(건강한 과일)예요. 과일은 먹는 쪽이 아니라 소년에게 먹히는 쪽이에요. 그래서 수동의 eaten(원형 eat 먹다)이 맞아요.",
+  "easy": "건강한 과일이 소년에게 먹혔어요. 그 뒤에 소년은 더 많은 힘을 얻었어요."
+ },
+ {
+  "n": 35,
+  "chunks": [
+   [
+    "The bad secret revealed,",
+    "그 나쁜 비밀이 폭로되었을 때",
+    "M",
+    "과거분사구 · 독립분사구문 · 원형 reveal 폭로하다",
+    1
+   ],
+   [
+    "the man",
+    "그 남자는",
+    "S",
+    "S 단수 · 잃은 사람",
+    0
+   ],
+   [
+    "lost",
+    "잃었다",
+    "V",
+    "V 과거 · 원형 lose 잃다",
+    0
+   ],
+   [
+    "his best friends.",
+    "가장 친한 친구들을.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "revealing을 고르기 쉬운 이유: 비밀이 남자의 거짓말을 폭로하는 쪽이라고 생각해서",
+  "why": "비밀(The bad secret)은 스스로 폭로하는 게 아니라 다른 사람에게 드러난 대상이에요. 그래서 수동의 revealed(원형 reveal 폭로하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 36,
+  "chunks": [
+   [
+    "The actor",
+    "그 배우는",
+    "S",
+    "S 단수 · 걸어간 사람",
+    0
+   ],
+   [
+    "walked",
+    "걸어 올라갔다",
+    "V",
+    "V 과거 · 원형 walk 걷다",
+    0
+   ],
+   [
+    "onto the grand stage",
+    "웅장한 무대 위로",
+    "",
+    "전치사구 · 장소",
+    0
+   ],
+   [
+    "with his face painted.",
+    "얼굴이 칠해진 채로.",
+    "M",
+    "with + 명사 + 과거분사 · 수동 · 원형 paint 칠하다",
+    1
+   ]
+  ],
+  "wrong": "painting을 고르기 쉬운 이유: 얼굴이 지금 칠해지고 있는 중이라는 진행의 뜻으로 봐서",
+  "why": "his face(그의 얼굴)는 칠하는 쪽이 아니라 물감이 칠해진 쪽이에요. 얼굴이 '칠해진' 상태니까 수동의 painted(원형 paint 칠하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 37,
+  "chunks": [
+   [
+    "The girl",
+    "그 소녀는",
+    "S",
+    "S 단수 · 앉은 사람",
+    0
+   ],
+   [
+    "sat",
+    "앉아 있었다",
+    "V",
+    "V 과거 · 원형 sit 앉다",
+    0
+   ],
+   [
+    "at the classroom desk",
+    "교실 책상에",
+    "",
+    "전치사구 · 장소",
+    0
+   ],
+   [
+    "with her phone confiscated.",
+    "자신의 휴대전화를 압수당한 채로.",
+    "M",
+    "with + 명사 + 과거분사 · 수동 · 원형 confiscate 압수하다",
+    1
+   ]
+  ],
+  "wrong": "confiscating을 고르기 쉬운 이유: 휴대전화가 지금 압수되고 있는 중이라는 진행의 뜻으로 봐서",
+  "why": "her phone(그녀의 휴대전화)은 압수하는 쪽이 아니라 누군가에게 압수당한 쪽이에요. 그래서 수동의 confiscated(원형 confiscate 압수하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 38,
+  "chunks": [
+   [
+    "Having collected plastic bottles in the park,",
+    "공원에서 플라스틱 병을 수거한 후",
+    "M",
+    "완료 능동 분사구문 · 원형 collect 수거하다",
+    1
+   ],
+   [
+    "the student club",
+    "학생 동아리는",
+    "S",
+    "S 단수 · 모은 주체",
+    1
+   ],
+   [
+    "sent",
+    "보냈다",
+    "V",
+    "V 과거 · 원형 send 보내다",
+    0
+   ],
+   [
+    "them to a recycling center.",
+    "그것들을 재활용 센터로.",
+    "O",
+    "O 목적어 + 전치사구",
+    0
+   ]
+  ],
+  "wrong": "Having been collected를 고르기 쉬운 이유: 병이 수거되는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 주어는 콤마 뒤 the student club(학생 동아리)이에요. 병을 모은 쪽은 동아리이고 뒤에 목적어 plastic bottles(플라스틱 병)가 있으니 능동형 Having collected(원형 collect 수거하다)가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 39,
+  "chunks": [
+   [
+    "Sleeping in the forest,",
+    "숲 속에서 잠을 자면서",
+    "M",
+    "현재분사구 · 분사구문 · 원형 sleep 자다",
+    1
+   ],
+   [
+    "the wild bear",
+    "그 야생 곰은",
+    "S",
+    "S 단수 · 자는 주체",
+    1
+   ],
+   [
+    "saved",
+    "아꼈다",
+    "V",
+    "V 과거 · 원형 save 아끼다",
+    0
+   ],
+   [
+    "its energy.",
+    "자신의 에너지를.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Slept를 고르기 쉬운 이유: 잠든 건 이미 끝난 지난 일이라 과거 모양이 맞다고 생각해서",
+  "why": "분사구문에서 Slept 같은 과거 모양은 쓰지 않아요. sleep(자다)은 목적어가 없고 곰(the wild bear)이 직접 자는 거라서 능동인 Sleeping이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 40,
+  "chunks": [
+   [
+    "Having explored the old village,",
+    "오래된 마을을 탐험하고 나서",
+    "M",
+    "완료 능동 분사구문 · 원형 explore 탐험하다",
+    1
+   ],
+   [
+    "the tourist",
+    "그 관광객은",
+    "S",
+    "S 단수 · 탐험한 사람",
+    1
+   ],
+   [
+    "bought",
+    "샀다",
+    "V",
+    "V 과거 · 원형 buy 사다",
+    0
+   ],
+   [
+    "some souvenirs.",
+    "기념품을 몇 개.",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "Having been explored를 고르기 쉬운 이유: 마을이 탐험되는 대상이라서 수동이라고 생각해서",
+  "why": "분사구문의 주어는 콤마 뒤 the tourist(관광객)예요. 마을을 둘러본 사람은 관광객이고 뒤에 목적어 the old village(오래된 마을)가 있으니 능동형 Having explored(원형 explore 탐험하다)가 맞아요.",
+  "easy": ""
+ }
+]
