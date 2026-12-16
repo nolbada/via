@@ -1,0 +1,1442 @@
+[
+ {
+  "n": 1,
+  "chunks": [
+   [
+    "The thoughtful academic counselor",
+    "사려 깊은 학업 상담사는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "evaluating the graduating students&#x27; diverse aptitudes",
+    "졸업하는 학생들의 다양한 적성을 평가하는",
+    "M",
+    "현재분사구 수식어 (counselor 수식) · 원형 evaluate 평가하다",
+    1
+   ],
+   [
+    "suggested",
+    "제안했다",
+    "V",
+    "V 과거 · 원형 suggest 제안하다",
+    0
+   ],
+   [
+    "various promising career paths.",
+    "여러 유망한 진로를",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "evaluated를 고르기 쉬운 이유: 문장 동사가 과거(suggested)라서 분사도 과거형으로 맞춰야 한다고 생각해서",
+  "why": "분사는 동사의 시제를 따라가는 게 아니라, 꾸며 주는 명사와 능동인지 수동인지로 골라요. 상담사가 적성을 평가하는 쪽이고 뒤에 목적어(the graduating students' diverse aptitudes)도 있으니 능동인 evaluating(원형 evaluate 평가하다)이 맞아요. 진짜 동사는 suggested(원형 suggest 제안하다) 하나뿐이에요.",
+  "easy": "뼈대는 '상담사가 진로를 제안했다'예요. 이 상담사는 사려 깊은 학업 상담사예요. 그 상담사가 졸업하는 학생들의 다양한 적성을 평가하는 사람이라고 덧붙여 읽어요."
+ },
+ {
+  "n": 2,
+  "chunks": [
+   [
+    "The highly controversial trade agreement",
+    "매우 논란이 많은 무역 협정은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "ratified by the national assembly",
+    "국회에 의해 비준된",
+    "M",
+    "과거분사구 수식어 (agreement 수식) · 원형 ratify 비준하다",
+    1
+   ],
+   [
+    "sparked",
+    "촉발했다",
+    "V",
+    "V 과거 · 원형 spark 촉발하다",
+    0
+   ],
+   [
+    "immediate nationwide protests.",
+    "즉각적인 전국적인 시위를",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "ratifying을 고르기 쉬운 이유: 협정이 시위를 일으켰으니 협정이 능동적으로 행동했다고 생각해서",
+  "why": "협정이 시위를 일으킨 건 맞지만, 그건 진짜 동사 sparked(원형 spark 촉발하다)가 말해 줘요. 분사는 협정과 비준(ratify, 승인하다)의 관계만 봐요. 협정은 국회가 승인해 준 대상이고, 바로 뒤에 by(~에 의해)가 있으니 수동인 ratified가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 3,
+  "chunks": [
+   [
+    "The massive international marathon",
+    "대규모 국제 마라톤은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "hosted in our bustling capital city",
+    "우리의 붐비는 수도에서 개최된",
+    "M",
+    "과거분사구 수식어 (marathon 수식) · 원형 host 개최하다",
+    1
+   ],
+   [
+    "attracted",
+    "끌어들였다",
+    "V",
+    "V 과거 · 원형 attract 끌어들이다",
+    0
+   ],
+   [
+    "thousands of passionate runners.",
+    "수천 명의 열정적인 달리기 선수들을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "hosting을 고르기 쉬운 이유: 마라톤이 사람들을 모았으니 마라톤이 스스로 하는 일이라고 생각해서",
+  "why": "마라톤은 누군가가 개최(host, 열다)해 주는 행사지, 스스로 여는 게 아니에요. 그리고 host 뒤에 목적어가 없이 장소 표현(in our capital city)만 이어져요. 그래서 수동인 hosted가 맞아요. 사람을 끌어들인 건 진짜 동사 attracted(원형 attract 끌어들이다)가 맡아요.",
+  "easy": ""
+ },
+ {
+  "n": 4,
+  "chunks": [
+   [
+    "The malicious hacker",
+    "악의적인 해커가",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "manipulating the financial server data",
+    "금융 서버 데이터를 조작하는",
+    "M",
+    "현재분사구 수식어 (hacker 수식) · 원형 manipulate 조작하다",
+    1
+   ],
+   [
+    "was finally arrested",
+    "마침내 체포되었다",
+    "V",
+    "V 과거 · 수동 · 원형 arrest 체포하다",
+    0
+   ],
+   [
+    "by federal agents.",
+    "연방 요원들에 의해",
+    "",
+    "by 전치사구 · 행위자",
+    0
+   ]
+  ],
+  "wrong": "manipulated를 고르기 쉬운 이유: 뒤의 데이터(the financial server data)가 조작되는 대상이니 수동이라고 생각해서",
+  "why": "조작당하는 건 데이터지만, 분사가 꾸미는 말은 hacker(해커)예요. 해커는 데이터를 조작(manipulate, 조작하다)하는 쪽이고 뒤에 목적어 the financial server data가 바로 있으니 능동인 manipulating이 맞아요. 진짜 동사는 was arrested(원형 arrest 체포하다)예요.",
+  "easy": ""
+ },
+ {
+  "n": 5,
+  "chunks": [
+   [
+    "The important historical text",
+    "중요한 역사적 텍스트는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "translated by the famous reformer",
+    "유명한 개혁가에 의해 번역된",
+    "M",
+    "과거분사구 수식어 (text 수식) · 원형 translate 번역하다",
+    1
+   ],
+   [
+    "spread widely",
+    "널리 퍼졌다",
+    "V",
+    "V 과거 · 원형 spread 퍼지다",
+    0
+   ],
+   [
+    "across Europe.",
+    "유럽 전역으로",
+    "",
+    "전치사구 · 장소",
+    0
+   ]
+  ],
+  "wrong": "translating을 고르기 쉬운 이유: 텍스트가 퍼져 나갔으니 텍스트가 능동적으로 행동한다고 생각해서",
+  "why": "퍼져 나간 건 진짜 동사 spread(원형 spread 퍼지다)가 말해요. 분사는 text와 번역(translate, 번역하다)의 관계만 봐요. 글은 스스로 번역하지 못하고 개혁가가 번역해 준 대상이에요. by the famous reformer가 바로 뒤에 있으니 수동인 translated가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 6,
+  "chunks": [
+   [
+    "The fragile marine ecosystem",
+    "취약한 해양 생태계는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "devastated by continuous illegal fishing",
+    "지속적인 불법 어업에 의해 황폐화된",
+    "M",
+    "과거분사구 수식어 (ecosystem 수식) · 원형 devastate 황폐화시키다",
+    1
+   ],
+   [
+    "requires",
+    "필요로 한다",
+    "V",
+    "V 현재 단수 · 원형 require 필요로 하다",
+    0
+   ],
+   [
+    "immediate governmental recovery efforts.",
+    "즉각적인 정부의 복구 노력을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "devastating을 고르기 쉬운 이유: 지금도 어업 때문에 황폐해지는 중이니 진행의 -ing라고 생각해서",
+  "why": "-ing는 '진행 중'이라서 쓰는 게 아니라 '스스로 하는 일'일 때 써요. 생태계는 황폐하게 만드는 쪽이 아니라 어업에게 당한 쪽이에요. 뒤에 by continuous illegal fishing이 있으니 수동인 devastated(원형 devastate 황폐화시키다)가 맞아요.",
+  "easy": "뼈대는 '생태계는 복구 노력이 필요하다'예요. 이 생태계는 약한 해양 생태계예요. 그 생태계가 지속적인 불법 어업 때문에 망가진 상태라고 덧붙여 읽어요."
+ },
+ {
+  "n": 7,
+  "chunks": [
+   [
+    "Highly sensitive individuals",
+    "매우 예민한 개인들은",
+    "S",
+    "S 복수 · 진짜 주어",
+    0
+   ],
+   [
+    "avoiding large chaotic crowds",
+    "크고 혼란스러운 군중을 피하는",
+    "M",
+    "현재분사구 수식어 (individuals 수식) · 원형 avoid 피하다",
+    1
+   ],
+   [
+    "often strongly prefer",
+    "흔히 몹시 선호한다",
+    "V",
+    "V 현재 복수 · 원형 prefer 선호하다",
+    0
+   ],
+   [
+    "soothing quiet environments.",
+    "진정시키는 조용한 환경을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "avoided를 고르기 쉬운 이유: 뒤의 군중(large chaotic crowds)이 피함을 당하는 대상이니 수동이라고 생각해서",
+  "why": "피함을 당하는 건 군중이지만, 분사가 꾸미는 말은 individuals(개인들)예요. 군중을 피하는 사람은 예민한 개인들 자신이고, avoid(피하다) 뒤에 목적어 large chaotic crowds가 바로 붙어 있으니 능동인 avoiding이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 8,
+  "chunks": [
+   [
+    "The linguist",
+    "그 언어학자는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "comparing ancient regional dialects",
+    "고대 지역 방언들을 비교하는",
+    "M",
+    "현재분사구 수식어 (linguist 수식) · 원형 compare 비교하다",
+    1
+   ],
+   [
+    "discovered",
+    "발견했다",
+    "V",
+    "V 과거 · 원형 discover 발견하다",
+    0
+   ],
+   [
+    "a crucial missing historical link.",
+    "중요한 누락된 역사적 연결 고리를",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "compared를 고르기 쉬운 이유: 발견한 일이 과거(discovered)니까 비교도 과거형이어야 한다고 생각해서",
+  "why": "시제는 진짜 동사 discovered(원형 discover 발견하다)가 이미 나타내고 있어요. 분사는 시제가 아니라 능동·수동으로 골라요. 언어학자가 방언을 비교(compare, 비교하다)하는 쪽이고 뒤에 목적어(ancient regional dialects)도 있으니 comparing이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 9,
+  "chunks": [
+   [
+    "The thoroughly revised educational curriculum",
+    "철저히 개정된 교육 과정은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "implemented nationwide this semester",
+    "이번 학기에 전국적으로 시행된",
+    "M",
+    "과거분사구 수식어 (curriculum 수식) · 원형 implement 시행하다",
+    1
+   ],
+   [
+    "faced",
+    "부딪쳤다",
+    "V",
+    "V 과거 · 원형 face 직면하다",
+    0
+   ],
+   [
+    "some unexpected initial opposition.",
+    "예상치 못한 초기 반대에",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "implementing을 고르기 쉬운 이유: 이번 학기에 지금 진행 중이라는 느낌 때문에 -ing를 떠올려서",
+  "why": "'이번 학기'라는 말은 때를 알려 줄 뿐, 능동인지 수동인지는 알려 주지 않아요. 교육 과정은 누군가가 시행(implement, 시행하다)하는 대상이에요. implement 뒤에 목적어가 없이 nationwide this semester만 이어지니 수동인 implemented가 맞아요.",
+  "easy": "뼈대는 '교육 과정은 반대에 부딪혔다'예요. 이 교육 과정은 철저히 고쳐진 것이에요. 그 교육 과정이 이번 학기에 전국에서 시행된 것이라고 덧붙여 읽어요."
+ },
+ {
+  "n": 10,
+  "chunks": [
+   [
+    "The controversial contemporary author",
+    "논쟁적인 현대 작가는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "criticizing modern capitalist society",
+    "현대 자본주의 사회를 비판하는",
+    "M",
+    "현재분사구 수식어 (author 수식) · 원형 criticize 비판하다",
+    1
+   ],
+   [
+    "wrote",
+    "썼다",
+    "V",
+    "V 과거 · 원형 write 쓰다",
+    0
+   ],
+   [
+    "a deeply profound philosophical novel.",
+    "매우 심오한 철학 소설을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "criticized를 고르기 쉬운 이유: 쓴 일이 과거(wrote)라서 분사도 과거로 맞춰야 한다고 생각해서",
+  "why": "분사는 시제가 아니라 능동·수동으로 골라요. 작가가 사회를 비판(criticize, 비판하다)하는 쪽이고 뒤에 목적어 modern capitalist society가 있으니 능동인 criticizing이 맞아요. 과거는 진짜 동사 wrote(원형 write 쓰다)가 이미 말해 줘요.",
+  "easy": ""
+ },
+ {
+  "n": 11,
+  "chunks": [
+   [
+    "The unbearable chronic physical pain",
+    "참을 수 없는 만성적인 신체 통증은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "alleviated by the new therapy",
+    "새로운 치료법에 의해 완화된",
+    "M",
+    "과거분사구 수식어 (pain 수식) · 원형 alleviate 완화하다",
+    1
+   ],
+   [
+    "allowed",
+    "가능하게 해 주었다",
+    "V",
+    "V 과거 · 원형 allow 허락하다",
+    0
+   ],
+   [
+    "the patient to walk again.",
+    "환자가 다시 걸을 수 있도록",
+    "O",
+    "O + to부정사 보어 · 원형 walk 걷다",
+    0
+   ]
+  ],
+  "wrong": "alleviating을 고르기 쉬운 이유: 통증이 환자를 걷게 해 줬으니 통증이 능동적으로 행동한다고 생각해서",
+  "why": "환자를 걷게 한 건 진짜 동사 allowed(원형 allow 허락하다)가 말해요. 분사 자리에서는 통증과 완화(alleviate, 덜어 주다)의 관계를 봐요. 통증은 스스로 줄어드는 게 아니라 치료법이 줄여 준 대상이에요. by the new therapy가 있으니 alleviated가 맞아요.",
+  "easy": "뼈대는 '통증은 환자가 다시 걸을 수 있게 해 주었다'예요. 그 통증은 참을 수 없는 만성 통증이에요. 그리고 그 통증이 새로운 치료법으로 줄어든 것이라고 덧붙여 읽어요."
+ },
+ {
+  "n": 12,
+  "chunks": [
+   [
+    "The extremely volatile chemical compound",
+    "극도로 휘발성인 화학 화합물은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "synthesized in the special laboratory",
+    "특별한 실험실에서 합성된",
+    "M",
+    "과거분사구 수식어 (compound 수식) · 원형 synthesize 합성하다",
+    1
+   ],
+   [
+    "must be handled",
+    "다루어져야 한다",
+    "V",
+    "V 조동사 + 수동 · 원형 handle 다루다",
+    0
+   ],
+   [
+    "with extreme care.",
+    "극도의 주의를 기울여",
+    "",
+    "전치사구 · 방식",
+    0
+   ]
+  ],
+  "wrong": "synthesizing을 고르기 쉬운 이유: 실험실 안에서 합성이 계속 진행되는 중이라고 생각해서",
+  "why": "합성(synthesize, 합성하다)을 하는 쪽은 사람이고, 화합물은 합성되는 쪽이에요. 뒤에 목적어가 없이 in the special laboratory만 오니 수동이에요. 그래서 synthesized가 맞아요. 진행 중이라는 느낌만으로 -ing를 고르면 틀려요.",
+  "easy": "뼈대는 '화합물은 조심해서 다루어져야 한다'예요. 이 화합물은 매우 휘발성이 강해요. 그 화합물이 특별한 실험실에서 만들어진 것이라고 덧붙여 읽어요."
+ },
+ {
+  "n": 13,
+  "chunks": [
+   [
+    "The highly confidential information",
+    "매우 기밀인 정보는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "leaked by the courageous whistleblower",
+    "용기 있는 내부 고발자에 의해 유출된",
+    "M",
+    "과거분사구 수식어 (information 수식) · 원형 leak 유출하다",
+    1
+   ],
+   [
+    "caused",
+    "일으켰다",
+    "V",
+    "V 과거 · 원형 cause 일으키다",
+    0
+   ],
+   [
+    "a massive political scandal worldwide.",
+    "전 세계적으로 거대한 정치적 스캔들을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "leaking을 고르기 쉬운 이유: 정보가 스캔들을 일으켰으니 정보가 스스로 새어 나갔다고 생각해서",
+  "why": "스캔들을 일으킨 건 진짜 동사 caused(원형 cause 일으키다)가 말해요. 분사는 정보와 유출(leak, 유출하다)의 관계예요. 정보를 빼낸 사람은 내부 고발자이고 정보는 유출된 대상이에요. by the courageous whistleblower가 있으니 leaked가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 14,
+  "chunks": [
+   [
+    "The international delegates",
+    "국제 대표단은",
+    "S",
+    "S 복수 · 진짜 주어",
+    0
+   ],
+   [
+    "arriving at the summit tomorrow",
+    "내일 정상회담에 도착하는",
+    "M",
+    "현재분사구 수식어 (delegates 수식) · 원형 arrive 도착하다",
+    1
+   ],
+   [
+    "will discuss",
+    "논의할 것이다",
+    "V",
+    "V 미래 · 원형 discuss 논의하다",
+    0
+   ],
+   [
+    "carbon emissions.",
+    "탄소 배출을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "arrived를 고르기 쉬운 이유: 도착은 끝난 일이라서 -ed(과거분사)를 써야 한다고 생각해서",
+  "why": "arrive(도착하다)는 '도착당하다'라는 수동의 뜻으로 쓸 수 없는 동사예요. 대표단이 스스로 도착하는 쪽이니 능동인 arriving이 맞아요. 게다가 tomorrow(내일)가 있어서 이미 끝난 일도 아니에요.",
+  "easy": "뼈대는 '대표단은 탄소 배출을 논의할 것이다'예요. 이 대표단은 여러 나라에서 온 대표단이에요. 그 대표단이 내일 정상회담에 도착할 사람들이라고 덧붙여 읽어요."
+ },
+ {
+  "n": 15,
+  "chunks": [
+   [
+    "The advanced space telescope",
+    "첨단 우주 망원경은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "observing distant mysterious galaxies",
+    "멀고 신비로운 은하들을 관찰하는",
+    "M",
+    "현재분사구 수식어 (telescope 수식) · 원형 observe 관찰하다",
+    1
+   ],
+   [
+    "provided",
+    "제공했다",
+    "V",
+    "V 과거 · 원형 provide 제공하다",
+    0
+   ],
+   [
+    "stunningly detailed astronomical images.",
+    "놀랍도록 상세한 천문학적 이미지들을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "observed를 고르기 쉬운 이유: observed를 동사로 보고 provided와 나란한 동사 두 개로 읽어서",
+  "why": "observed가 동사라면 문장에 동사가 두 개가 되는데, 둘을 이어 주는 and 같은 말이 없어요. 그래서 observing은 telescope를 꾸미는 분사가 돼야 해요. 망원경이 은하들을 관찰(observe, 관찰하다)하는 쪽이라 능동 observing이 맞고, 진짜 동사는 provided(원형 provide 제공하다)예요.",
+  "easy": ""
+ },
+ {
+  "n": 16,
+  "chunks": [
+   [
+    "The beautiful classical symphony",
+    "아름다운 고전 교향곡은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "composed in the turbulent 18th century",
+    "격동의 18세기에 작곡된",
+    "M",
+    "과거분사구 수식어 (symphony 수식) · 원형 compose 작곡하다",
+    1
+   ],
+   [
+    "still resonates",
+    "여전히 울림을 준다",
+    "V",
+    "V 현재 단수 · 원형 resonate 울림을 주다",
+    0
+   ],
+   [
+    "with emotional audiences today.",
+    "오늘날 감성적인 청중들에게",
+    "",
+    "전치사구",
+    0
+   ]
+  ],
+  "wrong": "composing을 고르기 쉬운 이유: 교향곡이 청중에게 울림을 주니 교향곡이 스스로 하는 일이라고 생각해서",
+  "why": "교향곡이 곡을 쓰는 게 아니라 작곡가가 교향곡을 작곡(compose, 작곡하다)해요. compose 뒤에 목적어가 없이 in the turbulent 18th century만 이어지니 수동이에요. 그래서 composed가 맞아요. 울림을 주는 건 진짜 동사 resonates(원형 resonate 울림을 주다)의 일이에요.",
+  "easy": ""
+ },
+ {
+  "n": 17,
+  "chunks": [
+   [
+    "Environmental activists",
+    "환경 운동가들은",
+    "S",
+    "S 복수 · 진짜 주어",
+    0
+   ],
+   [
+    "advocating remarkably strict conservation policies",
+    "놀랍도록 엄격한 보존 정책을 옹호하는",
+    "M",
+    "현재분사구 수식어 (activists 수식) · 원형 advocate 옹호하다",
+    1
+   ],
+   [
+    "held",
+    "열었다",
+    "V",
+    "V 과거 · 원형 hold 열다",
+    0
+   ],
+   [
+    "a massive international conference.",
+    "대규모 국제 회의를",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "advocated를 고르기 쉬운 이유: 정책이 옹호받는 대상이니 수동이라고 생각해서",
+  "why": "정책이 옹호받는 건 맞지만, 분사가 꾸미는 말은 정책이 아니라 activists(운동가들)예요. 운동가들은 옹호하는(advocate, 옹호하다) 쪽이고 뒤에 목적어 policies가 이어지니 능동인 advocating이 맞아요. 꾸미는 대상이 누구인지 먼저 확인하세요.",
+  "easy": ""
+ },
+ {
+  "n": 18,
+  "chunks": [
+   [
+    "The dedicated medieval scholar",
+    "헌신적인 중세 학자는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "translating the ancient texts",
+    "고대 문헌들을 번역하는",
+    "M",
+    "현재분사구 수식어 (scholar 수식) · 원형 translate 번역하다",
+    1
+   ],
+   [
+    "introduced",
+    "도입했다",
+    "V",
+    "V 과거 · 원형 introduce 도입하다",
+    0
+   ],
+   [
+    "new philosophical ideas.",
+    "새로운 철학적 아이디어들을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "translated를 고르기 쉬운 이유: 동사가 과거(introduced)라서 분사도 과거로 맞추려는 생각",
+  "why": "introduced(원형 introduce 도입하다)가 문장의 진짜 동사예요. scholar를 꾸미는 분사는 시제가 아니라 능동·수동으로 골라요. 학자가 번역을 하는 쪽이고 바로 뒤에 목적어(the ancient texts)가 있으니 능동인 translating(원형 translate 번역하다)이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 19,
+  "chunks": [
+   [
+    "The prominent civil rights lawyer",
+    "저명한 민권 변호사가",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "defending the historically marginalized groups",
+    "역사적으로 소외된 집단들을 변호하는",
+    "M",
+    "현재분사구 수식어 (lawyer 수식) · 원형 defend 변호하다",
+    1
+   ],
+   [
+    "won",
+    "승소했다",
+    "V",
+    "V 과거 · 원형 win 이기다",
+    0
+   ],
+   [
+    "the remarkably difficult case.",
+    "눈에 띄게 어려운 사건에서",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "defended를 고르기 쉬운 이유: 소외된 집단이 변호를 받는 쪽이니 수동이라고 생각해서",
+  "why": "변호를 받는 쪽은 집단이지만, 분사가 꾸미는 말은 변호사(lawyer)예요. 변호사는 변호하는(defend, 변호하다) 쪽이에요. 뒤에 목적어 the groups가 바로 있으니 능동 defending이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 20,
+  "chunks": [
+   [
+    "The focused veteran head surgeon",
+    "집중한 베테랑 수석 외과의는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "performing the complex organ transplant",
+    "복잡한 장기 이식을 수행하는",
+    "M",
+    "현재분사구 수식어 (surgeon 수식) · 원형 perform 수행하다",
+    1
+   ],
+   [
+    "worked",
+    "일했다",
+    "V",
+    "V 과거 · 원형 work 일하다",
+    0
+   ],
+   [
+    "for ten hours straight.",
+    "10시간 연달아",
+    "",
+    "전치사구 · 기간",
+    0
+   ]
+  ],
+  "wrong": "performed를 고르기 쉬운 이유: performed를 문장의 동사로 보고 worked와 둘 다 동사로 읽어서",
+  "why": "performed를 동사로 보면 동사가 두 개가 돼요. 둘을 이어 줄 접속사가 없으니 안 돼요. 진짜 동사는 worked(원형 work 일하다)이고, performing은 외과의를 꾸미는 분사예요. 외과의가 이식을 수행(perform, 수행하다)하는 쪽이라 능동이에요.",
+  "easy": ""
+ },
+ {
+  "n": 21,
+  "chunks": [
+   [
+    "The innovative vaccine",
+    "혁신적인 백신은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "administered globally during the crisis",
+    "위기 동안 전 세계적으로 투여된",
+    "M",
+    "과거분사구 수식어 (vaccine 수식) · 원형 administer 투여하다",
+    1
+   ],
+   [
+    "significantly reduced",
+    "크게 줄였다",
+    "V",
+    "V 과거 · 원형 reduce 줄이다",
+    0
+   ],
+   [
+    "the fatal infection rate.",
+    "치명적인 감염률을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "administering을 고르기 쉬운 이유: 위기 동안 투여가 한창 진행 중이었다는 느낌 때문에",
+  "why": "기간을 나타내는 말(during the crisis)이 있다고 -ing를 쓰는 건 아니에요. 백신은 스스로 투여하지 못하고 사람들에게 투여되는 대상이에요. administer(투여하다) 뒤에 목적어가 없으니 수동 administered가 맞아요.",
+  "easy": "뼈대는 '백신은 감염률을 줄였다'예요. 이 백신은 혁신적인 백신이에요. 그 백신이 위기 동안 전 세계에서 투여된 것이라고 덧붙여 읽어요."
+ },
+ {
+  "n": 22,
+  "chunks": [
+   [
+    "International organizations",
+    "국제기구들은",
+    "S",
+    "S 복수 · 진짜 주어",
+    0
+   ],
+   [
+    "monitoring global industrial carbon emissions",
+    "전 세계 산업 탄소 배출량을 모니터링하는",
+    "M",
+    "현재분사구 수식어 (organizations 수식) · 원형 monitor 감시하다",
+    1
+   ],
+   [
+    "published",
+    "발표했다",
+    "V",
+    "V 과거 · 원형 publish 발표하다",
+    0
+   ],
+   [
+    "a severe warning report recently.",
+    "최근 심각한 경고 보고서를",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "monitored를 고르기 쉬운 이유: 탄소 배출이 감시당하는 대상이니 수동이라고 생각해서",
+  "why": "감시당하는 건 탄소 배출량이지만 분사가 꾸미는 말은 organizations(기구들)예요. 기구들은 감시(monitor, 감시하다)를 하는 쪽이고 바로 뒤에 목적어 emissions가 있으니 monitoring이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 23,
+  "chunks": [
+   [
+    "The professional athlete",
+    "그 프로 운동선수는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "surpassing the previous world record",
+    "이전의 세계 기록을 능가하는",
+    "M",
+    "현재분사구 수식어 (athlete 수식) · 원형 surpass 능가하다",
+    1
+   ],
+   [
+    "shed",
+    "흘렸다",
+    "V",
+    "V 과거 · 원형 shed 흘리다",
+    0
+   ],
+   [
+    "genuine tears of absolute joy.",
+    "절대적인 기쁨의 진실한 눈물을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "surpassed를 고르기 쉬운 이유: 눈물을 흘린 게 과거(shed)라서 분사도 과거여야 한다고 생각해서",
+  "why": "분사는 시제로 고르지 않고 능동·수동으로 골라요. 선수가 기록을 넘어서는(surpass, 능가하다) 쪽이고 뒤에 목적어 the previous world record가 있으니 surpassing이 맞아요. 과거는 진짜 동사 shed(원형 shed 흘리다)가 이미 말해 줘요.",
+  "easy": ""
+ },
+ {
+  "n": 24,
+  "chunks": [
+   [
+    "The perfect travel itinerary",
+    "완벽한 여행 일정은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "planned by the highly experienced guide",
+    "매우 경험이 풍부한 가이드에 의해 계획된",
+    "M",
+    "과거분사구 수식어 (itinerary 수식) · 원형 plan 계획하다",
+    1
+   ],
+   [
+    "satisfied",
+    "만족시켰다",
+    "V",
+    "V 과거 · 원형 satisfy 만족시키다",
+    0
+   ],
+   [
+    "everyone in the group.",
+    "그룹의 모든 사람을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "planning을 고르기 쉬운 이유: 일정이 모두를 만족시켰으니 일정이 능동적이라고 생각해서",
+  "why": "만족시킨 일은 진짜 동사 satisfied(원형 satisfy 만족시키다)가 말해요. 분사는 일정과 계획(plan, 계획하다)의 관계예요. 일정은 스스로 계획하지 못하고 가이드가 짜 준 대상이에요. by the guide가 있으니 planned가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 25,
+  "chunks": [
+   [
+    "The highly complex protein structure",
+    "매우 복잡한 단백질 구조는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "identified by the biologists",
+    "생물학자들에 의해 식별된",
+    "M",
+    "과거분사구 수식어 (structure 수식) · 원형 identify 식별하다",
+    1
+   ],
+   [
+    "solved",
+    "해결했다",
+    "V",
+    "V 과거 · 원형 solve 해결하다",
+    0
+   ],
+   [
+    "a long-standing scientific mystery.",
+    "오랜 과학적 미스터리를",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "identifying을 고르기 쉬운 이유: 구조가 미스터리를 풀었으니 구조가 능동적으로 행동했다고 생각해서",
+  "why": "미스터리를 푼 건 진짜 동사 solved(원형 solve 해결하다)예요. 분사는 구조와 식별(identify, 알아내다)의 관계만 보면 돼요. 구조는 생물학자들이 알아낸 대상이고 뒤에 by the biologists가 있으니 identified가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 26,
+  "chunks": [
+   [
+    "The experimental autonomous vehicle",
+    "실험용 자율 주행 차량은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "tested on the extremely busy highway",
+    "극도로 붐비는 고속도로에서 테스트된",
+    "M",
+    "과거분사구 수식어 (vehicle 수식) · 원형 test 시험하다",
+    1
+   ],
+   [
+    "navigated",
+    "헤쳐 나갔다",
+    "V",
+    "V 과거 · 원형 navigate 길을 찾아가다",
+    0
+   ],
+   [
+    "the traffic flawlessly.",
+    "교통 흐름을 완벽하게",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "testing을 고르기 쉬운 이유: 차량이 스스로 달리는 자율 주행차라서 스스로 시험한다고 생각해서",
+  "why": "자율 주행차도 시험은 사람이 하는 거예요. 차량은 시험받는 대상이고 test(시험하다) 뒤에 목적어가 없이 장소(on the highway)만 오니 수동이에요. 그래서 tested가 맞아요. 차가 스스로 달린 건 진짜 동사 navigated(원형 navigate 길을 찾아가다)가 말해요.",
+  "easy": "뼈대는 '차량은 교통 흐름을 헤쳐 나갔다'예요. 이 차량은 실험용 자율 주행 차량이에요. 그 차량이 붐비는 고속도로에서 시험받은 것이라고 덧붙여 읽어요."
+ },
+ {
+  "n": 27,
+  "chunks": [
+   [
+    "The brilliant physicist",
+    "그 뛰어난 물리학자는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "calculating the precise velocity of the subatomic particle",
+    "아원자 입자의 정확한 속도를 계산하는",
+    "M",
+    "현재분사구 수식어 (physicist 수식) · 원형 calculate 계산하다",
+    1
+   ],
+   [
+    "won",
+    "받았다",
+    "V",
+    "V 과거 · 원형 win 얻다",
+    0
+   ],
+   [
+    "a prestigious award.",
+    "권위 있는 상을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "calculated를 고르기 쉬운 이유: calculated를 동사로 보고 won과 함께 두 동사라고 읽어서",
+  "why": "calculated가 동사라면 문장에 동사가 두 개인데 접속사가 없어요. 진짜 동사는 won(원형 win 얻다)이고, calculating은 물리학자를 꾸미는 분사예요. 물리학자가 속도를 계산(calculate, 계산하다)하는 쪽이고 목적어 the precise velocity가 있으니 능동이에요.",
+  "easy": ""
+ },
+ {
+  "n": 28,
+  "chunks": [
+   [
+    "The complex interpersonal conflict",
+    "복잡한 대인 관계 갈등은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "resolved through sincere open communication",
+    "진실하고 열린 의사소통을 통해 해결된",
+    "M",
+    "과거분사구 수식어 (conflict 수식) · 원형 resolve 해결하다",
+    1
+   ],
+   [
+    "ultimately strengthened",
+    "궁극적으로 강화했다",
+    "V",
+    "V 과거 · 원형 strengthen 강화하다",
+    0
+   ],
+   [
+    "their fragile bond.",
+    "그들의 깨지기 쉬운 유대감을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "resolving을 고르기 쉬운 이유: 갈등이 유대를 강화한 원인이니 갈등이 능동이라고 생각해서",
+  "why": "유대를 강화한 건 진짜 동사 strengthened(원형 strengthen 강화하다)예요. 분사는 갈등과 해결(resolve, 해결하다)의 관계만 봐요. 갈등은 스스로 풀지 못하고 의사소통으로 풀린 대상이에요. through ~ communication이 뒤에 있으니 resolved가 맞아요.",
+  "easy": "뼈대는 '갈등은 유대감을 강화했다'예요. 이 갈등은 복잡한 대인 관계 갈등이에요. 그 갈등이 진실하고 열린 대화로 풀린 것이라고 덧붙여 읽어요."
+ },
+ {
+  "n": 29,
+  "chunks": [
+   [
+    "The social media platform",
+    "소셜 미디어 플랫폼은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "distributing unverified fake news",
+    "확인되지 않은 가짜 뉴스를 유포하는",
+    "M",
+    "현재분사구 수식어 (platform 수식) · 원형 distribute 유포하다",
+    1
+   ],
+   [
+    "faced",
+    "직면했다",
+    "V",
+    "V 과거 · 원형 face 직면하다",
+    0
+   ],
+   [
+    "severe public backlash instantly.",
+    "즉시 심각한 대중의 반발에",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "distributed를 고르기 쉬운 이유: 가짜 뉴스가 퍼뜨려지는 대상이니 수동이라고 생각해서",
+  "why": "퍼뜨려지는 건 뉴스지만 분사가 꾸미는 말은 platform(플랫폼)이에요. 플랫폼은 뉴스를 유포(distribute, 퍼뜨리다)하는 쪽이고 뒤에 목적어 fake news가 바로 있으니 능동 distributing이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 30,
+  "chunks": [
+   [
+    "The powerful central bank",
+    "강력한 중앙은행은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "regulating the volatile currency market",
+    "변동성이 큰 통화 시장을 규제하는",
+    "M",
+    "현재분사구 수식어 (bank 수식) · 원형 regulate 규제하다",
+    1
+   ],
+   [
+    "announced",
+    "발표했다",
+    "V",
+    "V 과거 · 원형 announce 발표하다",
+    0
+   ],
+   [
+    "a controversial new policy.",
+    "논란이 되는 새로운 정책을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "regulated를 고르기 쉬운 이유: 발표가 과거(announced)라서 분사도 과거여야 한다고 생각해서",
+  "why": "시제는 진짜 동사 announced(원형 announce 발표하다)가 이미 말해요. 분사는 능동·수동으로 골라요. 중앙은행이 시장을 규제(regulate, 규제하다)하는 쪽이고 목적어 the volatile currency market이 바로 뒤에 있으니 regulating이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 31,
+  "chunks": [
+   [
+    "The sustainable alternative energy source",
+    "지속 가능한 대체 에너지원은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "created by the university research team",
+    "대학 연구팀에 의해 창출된",
+    "M",
+    "과거분사구 수식어 (source 수식) · 원형 create 만들다",
+    1
+   ],
+   [
+    "is",
+    "이다",
+    "V",
+    "V 현재 단수 · 원형 be 이다",
+    0
+   ],
+   [
+    "highly efficient.",
+    "매우 효율적",
+    "C",
+    "C 보어(형용사)",
+    0
+   ]
+  ],
+  "wrong": "creating을 고르기 쉬운 이유: 에너지원이 효율적인 주체라서 능동이라고 생각해서",
+  "why": "효율적이라는 건 진짜 동사 is(원형 be 이다)와 보어 efficient가 말해요. 분사는 에너지원과 창출(create, 만들다)의 관계만 보면 돼요. 에너지원은 연구팀이 만든 대상이고 by the research team이 있으니 created가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 32,
+  "chunks": [
+   [
+    "The underlying psychological stress",
+    "근본적인 심리적 스트레스는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "repressed during early childhood",
+    "유년기 초기에 억압된",
+    "M",
+    "과거분사구 수식어 (stress 수식) · 원형 repress 억누르다",
+    1
+   ],
+   [
+    "often manifests",
+    "흔히 나타난다",
+    "V",
+    "V 현재 단수 · 원형 manifest 나타나다",
+    0
+   ],
+   [
+    "physically in later adulthood.",
+    "후기 성인기에 신체적으로",
+    "",
+    "부사 + 전치사구",
+    0
+   ]
+  ],
+  "wrong": "repressing을 고르기 쉬운 이유: 억누르는 작용이 어린 시절 내내 계속됐다고 생각해서",
+  "why": "기간을 나타내는 말(during early childhood)이 있다고 -ing를 쓰는 건 아니에요. 스트레스는 남을 억누르는 쪽이 아니라 억눌린 쪽이에요. repress(억누르다) 뒤에 목적어가 없으니 수동 repressed가 맞아요.",
+  "easy": "뼈대는 '스트레스는 흔히 신체적으로 나타난다'예요. 이 스트레스는 마음속 깊은 곳의 스트레스예요. 그 스트레스가 어린 시절에 억눌린 것이고, 나중에 어른이 되어 몸으로 나타난다고 덧붙여 읽어요."
+ },
+ {
+  "n": 33,
+  "chunks": [
+   [
+    "The extensive research paper",
+    "광범위한 연구 논문은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "completed by the graduate student",
+    "대학원생에 의해 완성된",
+    "M",
+    "과거분사구 수식어 (paper 수식) · 원형 complete 완성하다",
+    1
+   ],
+   [
+    "received",
+    "받았다",
+    "V",
+    "V 과거 · 원형 receive 받다",
+    0
+   ],
+   [
+    "high academic praise.",
+    "높은 학문적 찬사를",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "completing을 고르기 쉬운 이유: 논문이 찬사를 받아 낸 주체라서 능동이라고 생각해서",
+  "why": "찬사를 받은 일은 진짜 동사 received(원형 receive 받다)가 말해요. 분사는 논문과 완성(complete, 완성하다)의 관계만 봐요. 논문은 스스로 완성하지 못하고 대학원생이 완성한 대상이에요. by the graduate student가 있으니 completed가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 34,
+  "chunks": [
+   [
+    "The breathtakingly magnificent sculpture",
+    "숨 막히게 웅장한 조각상이",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "carved from solid white marble",
+    "단단한 흰 대리석으로 조각된",
+    "M",
+    "과거분사구 수식어 (sculpture 수식) · 원형 carve 조각하다",
+    1
+   ],
+   [
+    "firmly dominates",
+    "확고히 압도한다",
+    "V",
+    "V 현재 단수 · 원형 dominate 압도하다",
+    0
+   ],
+   [
+    "the vast museum hall.",
+    "거대한 박물관 홀을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "carving을 고르기 쉬운 이유: 조각상이 홀을 압도하니 조각상이 스스로 하는 일이라고 생각해서",
+  "why": "조각상은 누군가가 깎아 만든 결과물이에요. carve(조각하다) 뒤에 목적어가 없이 from solid white marble만 오니 수동이에요. 그래서 carved가 맞아요. 홀을 압도한다는 건 진짜 동사 dominates(원형 dominate 압도하다)가 말해요.",
+  "easy": ""
+ },
+ {
+  "n": 35,
+  "chunks": [
+   [
+    "The empathetic therapist",
+    "공감하는 치료사는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "counseling the severely traumatized patients",
+    "심각하게 트라우마를 겪은 환자들을 상담하는",
+    "M",
+    "현재분사구 수식어 (therapist 수식) · 원형 counsel 상담하다",
+    1
+   ],
+   [
+    "consistently emphasized",
+    "지속적으로 강조했다",
+    "V",
+    "V 과거 · 원형 emphasize 강조하다",
+    0
+   ],
+   [
+    "essential emotional resilience.",
+    "필수적인 감정적 회복력을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "counseled를 고르기 쉬운 이유: counseled를 문장 동사로 보고 emphasized와 둘 다 동사로 읽어서",
+  "why": "동사가 둘이면 접속사가 있어야 하는데 여기엔 없어요. 진짜 동사는 emphasized(원형 emphasize 강조하다)이고, counseling은 치료사를 꾸미는 분사예요. 치료사가 환자를 상담(counsel, 상담하다)하는 쪽이고 목적어가 있으니 능동이에요.",
+  "easy": ""
+ },
+ {
+  "n": 36,
+  "chunks": [
+   [
+    "The highly experienced mountaineer",
+    "매우 경험 많은 등산가는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "approaching the treacherous summit",
+    "위험한 정상에 접근하고 있는",
+    "M",
+    "현재분사구 수식어 (mountaineer 수식) · 원형 approach 다가가다",
+    1
+   ],
+   [
+    "is sending",
+    "보내고 있다",
+    "V",
+    "V 현재진행 · 원형 send 보내다",
+    0
+   ],
+   [
+    "live updates to her team.",
+    "자신의 팀에게 실시간 소식을",
+    "O",
+    "O + 전치사구",
+    0
+   ]
+  ],
+  "wrong": "approached를 고르기 쉬운 이유: 정상이 다가감을 받는 대상이니 수동이라고 생각해서",
+  "why": "다가감을 받는 건 정상이지만 분사가 꾸미는 말은 등산가(mountaineer)예요. 등산가는 정상에 다가가는 쪽이고 뒤에 목적어 the treacherous summit이 있으니 능동 approaching이 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 37,
+  "chunks": [
+   [
+    "The strict anti-monopoly regulations",
+    "엄격한 독점 금지 규정은",
+    "S",
+    "S 복수 · 진짜 주어",
+    0
+   ],
+   [
+    "introduced last year",
+    "작년에 도입된",
+    "M",
+    "과거분사구 수식어 (regulations 수식) · 원형 introduce 도입하다",
+    1
+   ],
+   [
+    "successfully curbed",
+    "성공적으로 억제했다",
+    "V",
+    "V 과거 · 원형 curb 억제하다",
+    0
+   ],
+   [
+    "widespread unfair market practices.",
+    "광범위한 불공정 시장 관행을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "introducing을 고르기 쉬운 이유: 작년부터 지금까지 시행이 이어지니 진행이라고 생각해서",
+  "why": "-ing는 '계속되는 중'이라서 쓰는 게 아니라 '스스로 하는 일'일 때 써요. 규정은 스스로 도입하지 못하고 도입된 대상이에요. introduce(도입하다) 뒤에 목적어가 없이 last year만 오니 수동 introduced가 맞아요.",
+  "easy": "뼈대는 '규정은 불공정 관행을 억제했다'예요. 이 규정은 엄격한 독점 금지 규정이에요. 그 규정이 작년에 도입된 것이고, 광범위한 불공정 관행을 억제했다고 덧붙여 읽어요."
+ },
+ {
+  "n": 38,
+  "chunks": [
+   [
+    "The ancient microorganisms",
+    "고대 미생물들은",
+    "S",
+    "S 복수 · 진짜 주어",
+    0
+   ],
+   [
+    "existing deep beneath the ocean floor",
+    "해저 깊은 곳에 존재하는",
+    "M",
+    "현재분사구 수식어 (microorganisms 수식) · 원형 exist 존재하다",
+    1
+   ],
+   [
+    "survive",
+    "생존한다",
+    "V",
+    "V 현재 복수 · 원형 survive 생존하다",
+    0
+   ],
+   [
+    "without sunlight.",
+    "햇빛 없이",
+    "",
+    "전치사구",
+    0
+   ]
+  ],
+  "wrong": "existed를 고르기 쉬운 이유: ancient(고대의)가 오래된 일이라 끝난 과거이니 -ed라고 생각해서",
+  "why": "exist(존재하다)는 '존재당하다'라는 수동으로는 쓰지 못하는 동사예요. 미생물들이 스스로 존재하는 쪽이라 능동 existing이 맞아요. 또 survive가 현재 시제라서 지금도 존재하는 얘기예요.",
+  "easy": "뼈대는 '미생물들은 햇빛 없이 생존한다'예요. 이 미생물들은 아주 오래된 미생물들이에요. 그 미생물들이 바다 밑바닥 아주 깊은 곳에 존재한다고 덧붙여 읽어요."
+ },
+ {
+  "n": 39,
+  "chunks": [
+   [
+    "The ancient manuscript",
+    "고대 필사본은",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "preserved in the remote monastery",
+    "외딴 수도원에 보존된",
+    "M",
+    "과거분사구 수식어 (manuscript 수식) · 원형 preserve 보존하다",
+    1
+   ],
+   [
+    "contains",
+    "포함하고 있다",
+    "V",
+    "V 현재 단수 · 원형 contain 포함하다",
+    0
+   ],
+   [
+    "valuable historical records.",
+    "귀중한 역사적 기록들을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "preserving을 고르기 쉬운 이유: 필사본이 기록을 담고 있으니 스스로 하는 일이라고 생각해서",
+  "why": "기록을 담고 있는 건 진짜 동사 contains(원형 contain 포함하다)가 말해요. 필사본은 스스로 보존(preserve, 보존하다)하지 못하고 수도원에 보존된 대상이에요. 뒤에 목적어 없이 in the remote monastery만 오니 preserved가 맞아요.",
+  "easy": ""
+ },
+ {
+  "n": 40,
+  "chunks": [
+   [
+    "The modern philosopher",
+    "그 현대 철학자는",
+    "S",
+    "S 단수 · 진짜 주어",
+    0
+   ],
+   [
+    "investigating the ultimate meaning of existence",
+    "존재의 궁극적인 의미를 조사하는",
+    "M",
+    "현재분사구 수식어 (philosopher 수식) · 원형 investigate 조사하다",
+    1
+   ],
+   [
+    "wrote",
+    "썼다",
+    "V",
+    "V 과거 · 원형 write 쓰다",
+    0
+   ],
+   [
+    "a groundbreaking book.",
+    "획기적인 책을",
+    "O",
+    "O 목적어",
+    0
+   ]
+  ],
+  "wrong": "investigated를 고르기 쉬운 이유: 뒤의 의미(the ultimate meaning)가 탐구되는 대상이니 수동이라고 생각해서",
+  "why": "탐구되는 건 의미지만, 분사가 꾸미는 말은 philosopher(철학자)예요. 철학자가 의미를 탐구(investigate, 조사하다)하는 쪽이고 뒤에 목적어 the ultimate meaning이 있으니 investigating이 맞아요. 진짜 동사는 wrote(원형 write 쓰다)예요.",
+  "easy": ""
+ }
+]
