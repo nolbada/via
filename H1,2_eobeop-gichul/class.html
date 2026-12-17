@@ -1,0 +1,13 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>어법 뽀개기 수업용</title>
+<style>html,body{height:100%;margin:0}body{display:flex;flex-direction:column;font-family:"Malgun Gothic",system-ui,sans-serif;background:#eef0f6}
+.bar{display:flex;gap:8px;align-items:center;padding:8px 12px;background:#1f2d5c}.bar b{color:#fff;font-size:15px;margin-right:8px}
+.bar button{font:700 15px "Malgun Gothic",system-ui;padding:8px 18px;border-radius:18px;border:1px solid #fff;background:transparent;color:#fff;cursor:pointer}
+.bar button.on{background:#fff;color:#1f2d5c}.bar a{margin-left:auto;color:#cfd6ee;font-size:13px}iframe{flex:1;border:0;width:100%}</style></head><body>
+<div class="bar"><b>어법 뽀개기 수업용</b><button data-g="1">고1 기출</button><button data-g="2">고2 기출</button><a href="t/index.html" target="_blank">학생 화면 열기/닫기</a></div>
+<iframe id="f" title="해설 슬라이드"></iframe>
+<script>
+var f=document.getElementById("f"),bs=[].slice.call(document.querySelectorAll("[data-g]"));
+function go(g,h){try{localStorage.setItem("egcls",g)}catch(e){}bs.forEach(function(b){b.classList.toggle("on",b.dataset.g===g)});f.src="g"+g+"-slide.html"+(h?"#"+h:"")}
+var g0="1";try{g0=localStorage.getItem("egcls")||"1"}catch(e){}if(location.hash==="#g2")g0="2";if(location.hash==="#g1")g0="1";
+bs.forEach(function(b){b.onclick=function(){go(b.dataset.g)}});go(g0);
+</script></body></html>
