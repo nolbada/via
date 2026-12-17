@@ -82,10 +82,19 @@ for ix,it in enumerate(items):
 # 문항 순서대로 4문항씩 묶음 (마지막 세트만 남는 문항 수)
 sets=[dict(y=items[i]['y'],idx=list(range(i,min(i+4,len(items))))) for i in range(0,len(items),4)]
 META=[dict(n=int(it['n']),lab=f"{it['y']}년 {it['m']}월 · {it['q']}번",y=it['y'],kind=it['kind'],ans=it['ans'],ch=it['ch']) for it in items]
-secs_html=''.join(f'<section class="it" id="p{it["n"]}">{it["body"]}<div class="bt"><a class="b1" href="#">세트로</a><a class="b2 pv" href="#">‹ 이전</a><a class="b3 nx" href="#">다음 ›</a></div></section>' for it in items)
+import sys as _s;_s.path.insert(0,'an');from frag import frag as _frag,CSS as _ACSS
+def _with_an(it):
+    b=it['body']
+    if G=='2':
+        f=_frag(int(it['n']))
+        if f:
+            b=b.replace('<a class="tg" data-t="full">','<a class="tg" data-t="an">문장 분석 보기</a><a class="tg" data-t="full">',1).replace('<div class="full" hidden>',f+'<div class="full" hidden>',1)
+            assert 'data-t="an"' in b and 'class="ans"' in b
+    return b
+secs_html=''.join(f'<section class="it" id="p{it["n"]}">{_with_an(it)}<div class="bt"><a class="b1" href="#">세트로</a><a class="b2 pv" href="#">‹ 이전</a><a class="b3 nx" href="#">다음 ›</a></div></section>' for it in items)
 css_all=open('nav/g1.html',encoding='utf8').read()
 css_all=re.search(r'<style>(.*?)</style>',css_all,re.S).group(1)
-EXTRA='''
+EXTRA=_ACSS+'''
 body,button,input,summary,.ex .k,.ex .l,.st,.st .t,.st .rule,.pt,.cd .ko,.cd .rs,.cd .nt,.cd .bg,.rvb a,.qi,.ptr,.full{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif}
 .ex .k{font-size:inherit;color:#444}
 .sets a.lk{opacity:.55;background:#eceff4;border-color:#d5dae3;color:#7a8499;cursor:default}.sets a.lk small{display:block;font-size:12px;font-weight:400}
@@ -147,7 +156,7 @@ function item(n){var i=idxOf(n),k=setOf(n);if(i<0||k<0)return home();if(!ST.g[k]
  var cs=s.querySelectorAll(".cdw");for(var q=0;q<cs.length;q++)cs[q].hidden=true;
  var ts=s.querySelectorAll(".op,.tp.ul");for(q=0;q<ts.length;q++)ts[q].classList.remove("ok","bad");
  s.querySelector(".ptr").hidden=true;s.querySelector(".full").hidden=true;
- var tg=s.querySelectorAll(".tg");tg[0].textContent="해석 보기";tg[1].textContent="전체 해설 보기";
+ var tg=s.querySelectorAll(".tg");for(q=0;q<tg.length;q++){var dt=tg[q].getAttribute("data-t");tg[q].textContent=dt==="tr"?"해석 보기":dt==="an"?"문장 분석 보기":"전체 해설 보기"}var an0=s.querySelectorAll(".a_wrap,.a_sd");for(q=0;q<an0.length;q++)an0[q].hidden=true;an0=s.querySelectorAll(".a_sb");for(q=0;q<an0.length;q++)an0[q].classList.remove("on");
  var old=s.querySelector(".mine");if(old)old.remove();var sp=document.createElement("span");sp.className="mine";sp.textContent="내 답 "+CN[ch-1];s.querySelector(".hd").appendChild(sp);
  // 내가 고른 것과 정답을 자동으로 열기
  if(m.kind==="ul"){var u=s.querySelectorAll(".tp.ul");[ch,m.ans].filter(function(x,j,a){return a.indexOf(x)===j}).forEach(function(c){u[c-1].click()})}
@@ -170,8 +179,9 @@ document.addEventListener("click",function(ev){var t=ev.target,x;
  if(x=t.closest("[data-go]")){var k2=+x.getAttribute("data-go");ST.g[k2]=1;save(k2);setv(k2);return}
  if(x=t.closest("[data-re]")){var k3=+x.getAttribute("data-re");S[k3].idx.forEach(function(i){delete ST.a[M[i].n]});delete ST.g[k3];save(k3);setv(k3);return}
  if(x=t.closest(".rr")){location.hash="#p"+x.getAttribute("data-p");return}
+ var sb=t.closest(".a_sb");if(sb){var sd=sb.nextElementSibling;sd.hidden=!sd.hidden;sb.classList.toggle("on",!sd.hidden);return}
  var c=t.closest(".op,.tp.ul,.tg");if(!c)return;var sec=c.closest("section.it");
- if(c.classList.contains("tg")){var d=c.getAttribute("data-t"),el=sec.querySelector(d==="tr"?".ptr":".full");el.hidden=!el.hidden;c.textContent=d==="tr"?(el.hidden?"해석 보기":"해석 닫기"):(el.hidden?"전체 해설 보기":"해설 닫기");return}
+ if(c.classList.contains("tg")){var d=c.getAttribute("data-t"),el=sec.querySelector(d==="tr"?".ptr":d==="an"?".a_wrap":".full");el.hidden=!el.hidden;c.textContent=d==="tr"?(el.hidden?"해석 보기":"해석 닫기"):d==="an"?(el.hidden?"문장 분석 보기":"문장 분석 닫기"):(el.hidden?"전체 해설 보기":"해설 닫기");return}
  if(c.classList.contains("op")){var g=c.getAttribute("data-g"),bs=sec.querySelectorAll('.op[data-g="'+g+'"]'),on=c.classList.contains("ok")||c.classList.contains("bad");
   for(var i=0;i<bs.length;i++){bs[i].classList.remove("ok","bad");var cd=sec.querySelector('.cdw[data-k="'+bs[i].getAttribute("data-k")+'"]');if(cd)cd.hidden=true}
   if(!on){c.classList.add(c.getAttribute("data-w")==="1"?"ok":"bad");var cc=sec.querySelector('.cdw[data-k="'+c.getAttribute("data-k")+'"]');if(cc)cc.hidden=false}}
