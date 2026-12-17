@@ -85,11 +85,11 @@ META=[dict(n=int(it['n']),lab=f"{it['y']}년 {it['m']}월 · {it['q']}번",y=it[
 import sys as _s;_s.path.insert(0,'an');from frag import frag as _frag,CSS as _ACSS
 def _with_an(it):
     b=it['body']
-    if G=='2':
-        f=_frag(int(it['n']))
+    if True:
+        f=_frag(int(it['n']),G)
         if f:
             b=b.replace('<a class="tg" data-t="full">','<a class="tg" data-t="an">문장 분석 보기</a><a class="tg" data-t="full">',1).replace('<div class="full" hidden>',f+'<div class="full" hidden>',1)
-            assert 'data-t="an"' in b and 'class="ans"' in b
+            assert 'data-t="an"' in b and 'class="a_wrap"' in b
     return b
 secs_html=''.join(f'<section class="it" id="p{it["n"]}">{_with_an(it)}<div class="bt"><a class="b1" href="#">세트로</a><a class="b2 pv" href="#">‹ 이전</a><a class="b3 nx" href="#">다음 ›</a></div></section>' for it in items)
 css_all=open('nav/g1.html',encoding='utf8').read()

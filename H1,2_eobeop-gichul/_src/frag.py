@@ -1,20 +1,33 @@
 import sys,html;sys.path.insert(0,"/home/claude/w/b/an")
-from data import ITEMS
+import glob,importlib.util
+_C={}
+def _items(G):
+    if G in _C:return _C[G]
+    d={}
+    files=sorted(glob.glob('/home/claude/w/b/an/parts/g%s_*.py'%G))
+    if G=='2':files=['/home/claude/w/b/an/data.py']+files
+    for f in files:
+        sp=importlib.util.spec_from_file_location('m',f);m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m)
+        for it in m.ITEMS:d[it['no']]=it
+    _C[G]=d;return d
 E=html.escape
 def mk(t):
     t=E(t,quote=False);return t.replace('&lt;t&gt;','<mark>').replace('&lt;/t&gt;','</mark>')
+import re as _re
+def _tag(t):
+    return _re.sub(r'\s*→\s*(.+)$',r' (바른 형태 \1)',t)
 def ck(c):
-    en,ko,role,tag=c;en=en.lstrip('/ ').strip();r=role if role in('S','V','M') else ''
+    en,ko,role,tag=c;tag=_tag(tag);en=en.lstrip('/ ').strip();r=role if role in('S','V','M') else ''
     return f'<span class="a_ck a_r{r}"><em>{E(tag)}</em><b>{mk(en)}</b><i>{E(ko)}</i></span>'
-def frag(no):
-    it=[x for x in ITEMS if x['no']==no]
+def frag(no,G):
+    it=_items(G).get(no)
     if not it: return ''
-    it=it[0];out=''
+    out=''
     for j,s in enumerate(it['sents']):
         chunks='<span class="a_sl">/</span>'.join(ck(c) for c in s['ch'])
         chips=''.join(f'<span class="a_cp a_{k}">{E(t)}</span>' for k,t in s['chips'])
         n=s['note'];b=s['box'];lines=''.join(f'<div>{mk(l)}</div>' for l in b[1].split('\n'))
-        out+=f'''<a class="a_sb" data-an="{j}">{E(s["lb"])} 문장 분석</a><div class="a_sd" hidden><div class="a_cks">{chunks}</div><div class="a_chips">{chips}</div><div class="a_tr"><span class="a_k">해석</span>{E(s["tr"])}</div><div class="a_nt"><b>함께 알아둘 것 — {E(n[0])}</b><br>{E(n[1])}</div><div class="a_bx"><div class="a_bh"><span>꼭 정리해야 할 사항</span><small>{E(b[0])}</small></div>{lines}</div></div>'''
+        out+=f'''<a class="a_sb" data-an="{j}">{E(s["lb"])} 문장 분석</a><div class="a_sd" hidden><div class="a_cks">{chunks}</div><div class="a_chips">{chips}</div><div class="a_tr"><span class="a_k">해석</span>{E(s["tr"])}</div><div class="a_nt"><b>함께 알아둘 것 — {E(n[0])}</b><br>{E(n[1])}</div><div class="a_bx"><div class="a_bh"><span>꼭 정리해야 할 사항</span><small>{E(b[0].replace(' → ',' = '))}</small></div>{lines}</div></div>'''
     return f'<div class="a_wrap" hidden>{out}</div>'
 CSS='''
 .a_wrap{margin:10px 0}.a_sb{display:block;text-align:center;margin:8px 0 0;padding:12px 6px;border-radius:12px;font-weight:800;font-size:15px;background:#eef2ff;color:#1f2d5c;cursor:pointer}.a_sb.on{background:#1f2d5c;color:#fff}
