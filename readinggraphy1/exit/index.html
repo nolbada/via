@@ -1,117 +1,17 @@
 <!doctype html>
-<html lang="ko" translate="no">
-<head>
-<meta charset="utf-8">
+<html lang="ko" translate="no"><head><meta charset="utf-8">
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f766e">
 <title>리딩그라피 1 Exit Test</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap">
-<style>
-:root{--sel:#1e3a8a;--bg:#f4f5f8;--surface:#fff;--ink:#1b2130;--muted:#5a6376;--line:#dadfe8;--accent:#2c4a9a;--accent-soft:#e6ebf8;--ok:#2f7d57;--font:"Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11151d;--surface:#1a202b;--ink:#e8ebf2;--muted:#9aa3b5;--line:#2b3344;--accent:#93acff;--accent-soft:#232c44;--ok:#6fcf9f;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#11151d;--surface:#1a202b;--ink:#e8ebf2;--muted:#9aa3b5;--line:#2b3344;--accent:#93acff;--accent-soft:#232c44;--ok:#6fcf9f;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;padding:20px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}
-.wrap{max-width:720px;margin:0 auto}
-h1{font-size:20px;margin:0 0 2px;font-weight:700}
-.sub{margin:0;color:var(--muted);font-size:13px}
-.units{display:flex;flex-wrap:nowrap;gap:6px;margin:16px -16px 10px;padding:2px 16px 8px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.units::-webkit-scrollbar{display:none}
-.ub{flex:none;white-space:nowrap;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer;min-width:44px}
-.ub[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);font-weight:700}
-.tabs{display:flex;flex-direction:column;gap:8px;margin:6px 0 14px}
-.tab{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:10px 12px;font:inherit;cursor:pointer}
-.tab b{display:block;font-size:15px}.tab span{display:block;font-size:12px;color:var(--muted)}
-.tab[aria-selected="true"]{border-color:var(--accent);background:var(--accent-soft)}
-button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:10px}
-.qh{display:flex;gap:8px;align-items:center;margin-bottom:6px;font-size:12px;color:var(--muted);font-weight:700}
-.qn{display:inline-grid;place-content:center;min-width:26px;height:26px;border-radius:13px;background:var(--accent-soft);color:var(--accent);font-size:13px}
-.qt{margin:0 0 10px;overflow-wrap:anywhere;white-space:pre-line}
-.qt b{background:var(--accent-soft);padding:0 4px;border-radius:3px}
-.opts{display:grid;gap:8px}
-.o{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:10px 12px;font:inherit;font-size:15px;cursor:pointer;min-height:44px}
-.o i{font-style:normal;font-weight:700;color:var(--muted);flex:none;min-width:18px}
-.o[aria-pressed="true"]{border:2px solid var(--sel);background:var(--sel);color:#fff;font-weight:700}.o[aria-pressed="true"] i{color:#fff}
-.tf{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.tf .o{justify-content:center;font-weight:700;font-size:17px}
-select{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:4px 6px;max-width:100%}
-.bank{margin:8px 0 0;color:var(--muted);font-size:13px}
-.sbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:16px 2px 0;flex-wrap:wrap}
-.cnt{color:var(--muted);font-size:14px}
-.sub-btn{border:0;background:var(--accent);color:#fff;border-radius:8px;padding:12px 22px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;min-height:44px}
-.sub-btn:disabled{opacity:.4;cursor:not-allowed}
-.score{background:var(--surface);border:2px solid var(--accent);border-radius:12px;padding:22px;margin:16px 0;text-align:center}
-.score b{display:block;font-size:40px;line-height:1.2}
-.score span{color:var(--muted);font-size:14px}.score .wr{display:block;margin-top:6px;font-weight:700;color:var(--ink)}
-.locked .o,.locked select{pointer-events:none}
-.mk{margin-left:auto;font-size:13px;font-weight:700;border-radius:6px;padding:1px 9px}
-.mk.o1{background:#e3f4ea;color:#1f6b46}.mk.x1{background:#fbe5e5;color:#a02c2c}
-@media (prefers-color-scheme:dark){.mk.o1{background:#1d3a2d;color:#7fe0ae}.mk.x1{background:#432225;color:#f2a3a3}}
-.q.wrong{border-color:#d98b8b}
-.rv{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px;font-size:15px}
-.rv .ra{font-weight:700;margin:0 0 8px}
-.rv .rl{font-size:12px;font-weight:700;color:var(--muted);margin:10px 0 4px}
-.rs{margin:0 0 8px;padding:8px 10px;background:var(--bg);border-radius:8px}
-.rs .en{display:block;font-weight:500}.rs .ko{display:block;color:var(--muted);margin-top:2px}
-.rs .sn{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);margin-right:6px}
-.rw{margin:0}
-
-.banner{border-radius:12px;padding:18px 16px;margin:0 0 14px;text-align:center;border:3px solid}
-.banner.pass{background:#e3f4ea;border-color:#2f7d57;color:#14482e}
-.banner.fail{background:#fbe5e5;border-color:#c04545;color:#7a1f1f}
-.banner .vd{display:block;font-size:34px;font-weight:800;line-height:1.2;letter-spacing:.02em}
-.banner .sc{display:block;font-size:20px;font-weight:700;margin-top:2px}
-.banner .wr{display:block;margin-top:6px;font-size:14px}
-@media (prefers-color-scheme:dark){.banner.pass{background:#17382a;color:#a6ebc7;border-color:#4fa87b}.banner.fail{background:#3b1d20;color:#f5b3b3;border-color:#d46b6b}}
-.o.good{border:2px solid #2f7d57;background:#e3f4ea}.o.bad{border:2px solid #c04545;background:#fbe5e5}
-.o .tg{margin-left:auto;flex:none;font-size:12px;font-weight:700;padding:0 7px;border-radius:5px;background:#fff;color:#333}
-@media (prefers-color-scheme:dark){.o.good{background:#17382a;border-color:#4fa87b}.o.bad{background:#3b1d20;border-color:#d46b6b}.o .tg{background:#11151d;color:#e8ebf2}}
-.rv{margin:16px -14px -14px;border-top:0;padding:0;border-radius:0 0 10px 10px;overflow:hidden}
-.zone{padding:12px 14px 14px;border-top:4px solid}
-.zone h4{margin:0 0 8px;font-size:14px;font-weight:800;letter-spacing:.02em}
-.z-tr{background:#e9f0fc;border-color:#4a72c9;color:#14213d}.z-tr h4{color:#2c4a9a}
-.z-an{background:#fff4d6;border-color:#d99a1c;color:#3a2a05}.z-an h4{color:#8a5a00}
-@media (prefers-color-scheme:dark){.z-tr{background:#1c2740;border-color:#6c8de0;color:#e8ebf2}.z-tr h4{color:#a9c0ff}.z-an{background:#3a3016;border-color:#c9922a;color:#f3e8cb}.z-an h4{color:#f0c36a}}
-.zone .rs{background:rgba(255,255,255,.65)}
-@media (prefers-color-scheme:dark){.zone .rs{background:rgba(0,0,0,.25)}}
-.zone .rs .ko,.zone .rl{color:inherit;opacity:.8}
-.zone .ln{margin:0 0 6px}.zone .ln b{font-size:12px;opacity:.75;margin-right:6px}
-.zone ol{margin:0 0 6px;padding-left:22px}.zone li{margin:0 0 3px}
-.rs-btn{display:block;width:100%;margin-top:12px;border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:12px;font:inherit;font-weight:700;min-height:44px;cursor:pointer}.rs-btn.arm{border-color:#c04545;color:#c04545}
-.banner .rule{display:block;margin-top:10px;padding-top:10px;border-top:1px solid currentColor;font-size:15px;font-weight:700}
-.tgl{display:block;width:100%;margin-top:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:11px;font:inherit;font-weight:700;min-height:44px;cursor:pointer}
-.o.good,.o.bad{color:var(--ink)}.o.good i,.o.bad i{color:var(--muted)}
-.o.good{font-weight:700}
-
-.top{margin:0 0 14px}.top .tk{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;color:#fff;background:var(--accent);border-radius:6px;padding:3px 10px}
-.top h1{margin:8px 0 2px}.top .sub{margin:0}
-.nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
-.nav a{flex:1 1 140px;display:block;text-align:center;text-decoration:none;font-weight:700;border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:12px;min-height:44px}
-.nav a.pri{background:var(--accent);border-color:var(--accent);color:#fff}
-.banner .nav a{background:rgba(255,255,255,.7);color:#14213d;border-color:currentColor}.banner .nav a.pri{background:var(--accent);color:#fff;border-color:var(--accent)}
-.grp{margin:22px 2px 8px;font-size:13px;font-weight:800;color:var(--muted);letter-spacing:.04em}
-.pk{display:flex;gap:10px;align-items:center;width:100%;text-align:left;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:10px 12px;margin-bottom:8px;min-height:44px}
-.pk b{display:block;font-size:15px}.pk span.t{display:block;font-size:12px;color:var(--muted)}
-.pk .st{margin-left:auto;flex:none;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;border:1px solid var(--ok);color:var(--ok)}
-.pk.lk{opacity:.55;border-style:dashed}.pk.lk .st{border-color:var(--muted);color:var(--muted)}
-.gate{background:var(--surface);border:2px dashed var(--muted);border-radius:12px;padding:22px;text-align:center}
-.gate b{display:block;font-size:17px;margin-bottom:4px}.gate p{margin:0;color:var(--muted)}
-.leave{display:block;text-align:center;margin:22px 0 0;color:var(--muted);font-size:13px}
-.rst{display:block;width:100%;margin-top:10px;border:2px solid var(--line);background:var(--surface);color:var(--muted);border-radius:8px;padding:12px;font:inherit;font-weight:700;min-height:44px;cursor:pointer}.rst.arm{border-color:#b42318;color:#b42318}.rst:disabled{opacity:.6;cursor:default}
-</style>
-</head>
-<body>
-<div class="wrap">
-<main id="view"></main>
-</div>
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;900&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+</head><body style="margin:0"><div id="gmsg" style="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7;font-family:system-ui,sans-serif">불러오는 중</div>
 <script type="module">
 (async function(){
-var BOOK="readinggraphy1",IDS=["rg1-01-1","rg1-01-2","rg1-01-3","rg1-02-1","rg1-02-2","rg1-02-3","rg1-03-1","rg1-03-2","rg1-03-3","rg1-04-1","rg1-04-2","rg1-04-3","rg1-05-1","rg1-05-2","rg1-05-3","rg1-06-1","rg1-06-2","rg1-06-3","rg1-07-1","rg1-07-2","rg1-07-3","rg1-08-1","rg1-08-2","rg1-08-3","rg1-09-1","rg1-09-2","rg1-09-3","rg1-10-1","rg1-10-2","rg1-10-3","rg1-11-1","rg1-11-2","rg1-11-3","rg1-12-1","rg1-12-2","rg1-12-3"];
-var view=document.getElementById("view");
-function msg(t){if(view){view.textContent="";var d=document.createElement("div");d.style.cssText="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7";d.textContent=t;view.appendChild(d)}}
-msg("불러오는 중");
+var KEY="app-rd-readinggraphy1-x",N=1;
+var g=document.getElementById("gmsg");
 try{
 var F=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js");
 var A=await import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js");
@@ -120,91 +20,10 @@ var APP;try{APP=F.getApp()}catch(e){APP=F.initializeApp({apiKey:"AIzaSyC88G-OjMJ
 var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}catch(e){}
 await au.authStateReady();
 if(!au.currentUser){await new Promise(function(ok){var d=document.getElementById("gmsg");d.innerHTML='<div style="max-width:320px;margin:0 auto;text-align:left"><div style="font-size:17px;font-weight:700;margin-bottom:14px;text-align:center">로그인</div><input id="gn" placeholder="이름" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><input id="gp" type="password" placeholder="비밀번호" autocomplete="off" style="width:100%;box-sizing:border-box;font-size:16px;padding:12px;margin-bottom:10px;border:1px solid #bbb;border-radius:8px"><button id="gb" style="width:100%;font-size:16px;padding:12px;border:0;border-radius:8px;background:#3b5bdb;color:#fff;font-weight:700">열기</button><div id="ge" style="color:#c92a2a;font-size:14px;margin-top:10px;text-align:center"></div></div>';var hx=function(s){var b=new TextEncoder().encode(s),o="";for(var i=0;i<b.length;i++)o+=("0"+b[i].toString(16)).slice(-2);return o};var go=function(){var n=document.getElementById("gn").value.trim(),p=document.getElementById("gp").value;if(!n||!p){document.getElementById("ge").textContent="이름과 비밀번호를 입력해 주세요";return}document.getElementById("gb").disabled=true;A.signInWithEmailAndPassword(au,"n"+hx(n)+"@vita.local",p+"#vt").then(function(){ok()}).catch(function(){document.getElementById("gb").disabled=false;document.getElementById("ge").textContent="이름이나 비번이 맞지 않아요"})};document.getElementById("gb").onclick=go;document.getElementById("gp").onkeydown=function(e){if(e.key==="Enter")go()}})}
-var db=S.getFirestore(APP);
-window.__P=await Promise.all(IDS.map(function(id){return S.getDoc(S.doc(db,"bk",BOOK+"__x__"+id)).then(function(s){if(!s.exists())throw 0;return JSON.parse(s.data().j)})}));
-var s=document.createElement("script");s.textContent=document.getElementById("appsrc").textContent;document.body.appendChild(s);
-}catch(e){msg("문제를 불러오지 못했습니다. 로그인 상태를 확인해 주세요.")}
+var db;try{db=S.initializeFirestore(APP,{experimentalAutoDetectLongPolling:true})}catch(e){db=S.getFirestore(APP)}
+var parts=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",KEY+"__"+i)).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
+var html=parts.join("");
+document.open();document.write(html);document.close();
+}catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}
 })();
-</script>
-<script type="text/plain" id="appsrc">
-var P=window.__P;
-var KEY="readinggraphy1", META={"secs":{"1":"UNIT 01","2":"UNIT 02","3":"UNIT 03","4":"UNIT 04","5":"UNIT 05","6":"UNIT 06","7":"UNIT 07","8":"UNIT 08","9":"UNIT 09","10":"UNIT 10","11":"UNIT 11","12":"UNIT 12"},"labs":{"rg1-01-1":"01번","rg1-01-2":"02번","rg1-01-3":"03번","rg1-02-1":"04번","rg1-02-2":"05번","rg1-02-3":"06번","rg1-03-1":"07번","rg1-03-2":"08번","rg1-03-3":"09번","rg1-04-1":"10번","rg1-04-2":"11번","rg1-04-3":"12번","rg1-05-1":"13번","rg1-05-2":"14번","rg1-05-3":"15번","rg1-06-1":"16번","rg1-06-2":"17번","rg1-06-3":"18번","rg1-07-1":"19번","rg1-07-2":"20번","rg1-07-3":"21번","rg1-08-1":"22번","rg1-08-2":"23번","rg1-08-3":"24번","rg1-09-1":"25번","rg1-09-2":"26번","rg1-09-3":"27번","rg1-10-1":"28번","rg1-10-2":"29번","rg1-10-3":"30번","rg1-11-1":"31번","rg1-11-2":"32번","rg1-11-3":"33번","rg1-12-1":"34번","rg1-12-2":"35번","rg1-12-3":"36번"}}, NS={"rg1-01-1":[10,0,4],"rg1-01-2":[9,0,5],"rg1-01-3":[9,0,4],"rg1-02-1":[10,0,4],"rg1-02-2":[9,0,4],"rg1-02-3":[9,0,5],"rg1-03-1":[9,0,5],"rg1-03-2":[10,0,4],"rg1-03-3":[10,0,5],"rg1-04-1":[8,0,4],"rg1-04-2":[9,0,4],"rg1-04-3":[8,0,5],"rg1-05-1":[8,0,4],"rg1-05-2":[8,0,5],"rg1-05-3":[8,0,5],"rg1-06-1":[8,0,4],"rg1-06-2":[9,0,4],"rg1-06-3":[8,0,5],"rg1-07-1":[10,0,4],"rg1-07-2":[10,0,5],"rg1-07-3":[10,0,5],"rg1-08-1":[9,0,5],"rg1-08-2":[10,0,4],"rg1-08-3":[9,0,4],"rg1-09-1":[9,0,4],"rg1-09-2":[8,0,4],"rg1-09-3":[8,0,4],"rg1-10-1":[8,0,4],"rg1-10-2":[8,0,4],"rg1-10-3":[8,0,4],"rg1-11-1":[8,0,5],"rg1-11-2":[9,0,4],"rg1-11-3":[10,0,5],"rg1-12-1":[8,0,4],"rg1-12-2":[8,0,4],"rg1-12-3":[9,0,4]}, BOOK="readinggraphy1";
-var rdone={};try{rdone=JSON.parse(localStorage.getItem(KEY+"done")||"{}")||{}}catch(e){rdone={}}
-var BYPASS=/[?&]open=1(&|$)/.test(location.search);
-function secName(k){return (META.secs&&META.secs[k])||String(k)}
-function readName(p){return (META.labs&&META.labs[p.id])||String(p.no)}
-function ready(id){return true;var n=NS[id];if(!n)return false;var i;
-  for(i=0;i<n[0];i++)if(!rdone["o-"+id+"-s"+i])return false;
-  for(i=0;i<n[1];i++)if(!rdone["o-"+id+"-g"+i])return false;
-  for(i=0;i<n[2];i++)if(!rdone["o-"+id+"-q"+i])return false;
-  return true}
-function lnk(txt,href,pri){var a=document.createElement("a");a.textContent=txt;a.href=href;if(pri)a.className="pri";return a}
-function navBar(){var d=document.createElement("div");d.className="nav";d.appendChild(lnk("홈으로","../",true));d.appendChild(lnk("Exit test 목록","./"));return d}
-function testHead(p){var d=document.createElement("div");d.className="top";
-  var k=document.createElement("span");k.className="tk";k.textContent="EXIT TEST";d.appendChild(k);
-  var h=document.createElement("h1");h.textContent=secName(p.u)+" · "+readName(p);d.appendChild(h);
-  var s=document.createElement("p");s.className="sub";s.textContent=p.ko;d.appendChild(s);return d}
-
-var cur=null,ans={},done={};
-var LAB={tf:"T / F",vocab:"어휘",ref:"지칭",sense:"문장 이해",match:"내용 일치",sum:"요약문 (A)(B)",fill:"요약문 완성"};
-function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function esc(s){return String(s).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
-function pr(){return P.filter(function(p){return p.id===cur})[0]}
-function answered(p,it){var a=(ans[p.id]||{})[it.n];if(it.t==="fill")return a&&a[0]&&a[1];return a!=null&&a!==""}
-function setAns(p,it,v){ans[p.id]=ans[p.id]||{};ans[p.id][it.n]=v}
-function view(){var p=pr(),v=document.getElementById("view");v.innerHTML="";var fin=!!done[p.id];v.appendChild(testHead(p));
- if(fin){var d0=done[p.id],pass=d0.s*10>=70,wr0=p.items.filter(function(it){return !d0.ok[it.n]}).map(function(it){return it.n});var bn=el("div","banner "+(pass?"pass":"fail"));bn.id="bn";bn.appendChild(el("span","vd",pass?"PASS":"FAIL"));bn.appendChild(el("span","sc",(d0.s*10)+"점 ("+d0.s+" / 10)"));bn.appendChild(el("span","wr",wr0.length?"틀린 문항: "+wr0.join(", ")+"번":"전 문항 정답"));bn.appendChild(el("span","rule",pass?"70점 이상 통과":"70점 미만: 클래스카드 추가학습을 하세요."));bn.appendChild(navBar());v.appendChild(bn)}
- var box=el("div",fin?"locked":"");
- p.items.forEach(function(it){
-  var q=el("section","q");var h=el("div","qh");h.appendChild(el("span","qn",it.n));h.appendChild(el("span",null,LAB[it.t]));var okm=fin?done[p.id].ok[it.n]:null;if(fin){h.appendChild(el("span","mk "+(okm?"o1":"x1"),okm?"O":"X"));if(!okm)q.className+=" wrong"}q.appendChild(h);
-  var qt=el("p","qt");
-  if(it.t==="fill"){var parts=it.q.split(/(\[A\]|\[B\])/);parts.forEach(function(s){if(s==="[A]"||s==="[B]"){var k=s==="[A]"?0:1;var sel=el("select");var o0=el("option",null,s);o0.value="";sel.appendChild(o0);it.bank.forEach(function(w){var o=el("option",null,w);o.value=w;sel.appendChild(o)});var cu=(ans[p.id]||{})[it.n];if(cu&&cu[k])sel.value=cu[k];sel.onchange=function(){var c=((ans[p.id]||{})[it.n]||["",""]).slice();c[k]=sel.value;setAns(p,it,c);foot()};qt.appendChild(sel)}else qt.appendChild(document.createTextNode(s))});q.appendChild(qt)}
-  else{if(it.t==="vocab"&&it.word){qt.innerHTML=esc(it.q).replace(esc(it.word),"<b>"+esc(it.word)+"</b>")}else qt.textContent=it.q;q.appendChild(qt)}
-  if(it.t==="tf"){var g=el("div","tf");["T","F"].forEach(function(x){var b=el("button","o",x);b.setAttribute("aria-pressed",String((ans[p.id]||{})[it.n]===x));b.onclick=function(){setAns(p,it,x);Array.prototype.forEach.call(g.children,function(c){c.setAttribute("aria-pressed",String(c===b))});foot()};g.appendChild(b)});q.appendChild(g)}
-  else if(it.opts){var g=el("div","opts");it.opts.forEach(function(t,i){var b=el("button","o");b.innerHTML="<i>"+(i+1)+"</i><span></span>";b.lastChild.textContent=t;b.setAttribute("aria-pressed",String((ans[p.id]||{})[it.n]===i+1));b.onclick=function(){setAns(p,it,i+1);Array.prototype.forEach.call(g.children,function(c){c.setAttribute("aria-pressed",String(c===b))});foot()};g.appendChild(b)});q.appendChild(g)}
-  else if(it.t==="fill"){q.appendChild(el("p","bank","보기: "+it.bank.join(" / ")))}
-  if(fin){var pk=(ans[p.id]||{})[it.n];if(it.t==="tf"){Array.prototype.forEach.call(q.querySelector(".tf").children,function(b){var v=b.textContent;if(v===it.r.c){b.className+=" good";b.appendChild(el("span","tg","정답"))}else if(v===pk&&!okm){b.className+=" bad";b.appendChild(el("span","tg","내 답"))}})}else if(it.opts){Array.prototype.forEach.call(q.querySelector(".opts").children,function(b,i){if(i+1===it.r.c){b.className+=" good";b.appendChild(el("span","tg","정답"))}else if(i+1===pk&&!okm){b.className+=" bad";b.appendChild(el("span","tg","내 답"))}})}}
-  if(fin&&it.r){var rv=el("div","rv");
-   var z1=el("div","zone z-tr");z1.appendChild(el("h4",null,"한글 해석"));
-   function ln(l,t){var p2=el("p","ln");p2.appendChild(el("b",null,l));p2.appendChild(document.createTextNode(t));z1.appendChild(p2)}
-   if(it.ko)ln("문제",it.ko);if(it.sko)ln("문장",it.sko);
-   if(it.oko){var ol=el("ol");it.oko.forEach(function(x){ol.appendChild(el("li",null,x))});var lb=el("p","ln");lb.appendChild(el("b",null,"선택지"));z1.appendChild(lb);z1.appendChild(ol)}
-   if(it.bko){var bl=el("p","ln");bl.appendChild(el("b",null,"보기 단어"));bl.appendChild(document.createTextNode(it.bank.map(function(w){return w+" "+(it.bko[w]||"")}).join(" / ")));z1.appendChild(bl)}
-   if(z1.children.length>1)rv.appendChild(z1);
-   var z2=el("div","zone z-an");z2.appendChild(el("h4",null,"정답 · 해설"));z2.appendChild(el("p","ra","정답: "+it.r.a));z2.appendChild(el("div","rl","교재 근거 ("+it.r.ev+")"));it.r.s.forEach(function(x){var d=el("div","rs");var e=el("span","en");e.appendChild(el("span","sn",x[0]+"번"));e.appendChild(document.createTextNode(x[1]));d.appendChild(e);d.appendChild(el("span","ko",x[2]));z2.appendChild(d)});z2.appendChild(el("div","rl","정리"));z2.appendChild(el("p","rw",it.r.w));rv.appendChild(z2);if(okm){rv.style.display="none";var tg=el("button","tgl","해설 보기");tg.onclick=function(){var s=rv.style.display==="none";rv.style.display=s?"block":"none";tg.textContent=s?"해설 닫기":"해설 보기"};q.appendChild(tg)}q.appendChild(rv)}
-  box.appendChild(q)});
- v.appendChild(box);
- var sb=el("div","sbar");sb.id="sbar";v.appendChild(sb);foot();
- if(fin)showScore(p)}
-function foot(){var p=pr(),sb=document.getElementById("sbar");if(!sb||done[p.id])return;sb.innerHTML="";var n=p.items.filter(function(it){return answered(p,it)}).length;sb.appendChild(el("span","cnt","답한 문항 "+n+" / 10"));var b=el("button","sub-btn","제출");b.disabled=n<10;b.onclick=function(){submit(p)};sb.appendChild(b)}
-async function hash(s){var d=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s));return Array.prototype.map.call(new Uint8Array(d),function(b){return b.toString(16).padStart(2,"0")}).join("").slice(0,10)}
-async function submit(p){var s=0,ok={};for(var i=0;i<p.items.length;i++){var it=p.items[i],a=(ans[p.id]||{})[it.n];var str=it.t==="fill"?a.map(function(x){return x.toLowerCase()}).join(","):String(a);if(await hash(p.id+"|"+it.n+"|"+str)===it.h){s++;ok[it.n]=true}else ok[it.n]=false}done[p.id]={s:s,ok:ok};view();window.scrollTo(0,0)}
-function showScore(p){var sb=document.getElementById("sbar");sb.innerHTML="";var d=done[p.id];var c=el("div","score");c.appendChild(el("span",null,readName(p)+" 점수"));c.appendChild(el("b",null,(d.s*10)+"점"));c.appendChild(el("span",null,d.s+" / 10 문항"));sb.style.display="block";sb.appendChild(c);sb.appendChild(navBar());sb.appendChild(resetBtn())}
-var RESET_KEYS=["1316reading1","1316reading2","1316reading3","bricks1","bricks2","bricks3","bricks4","hackers1","hackers2","hackers3","hackers4","hackersmaster1","hackersmaster2","hackersmaster3","hackersmaster4","hackersstarter1","hackersstarter2","readinggraphy1","readinggraphy2","readinggraphy3","readinggraphy4","readinggraphy5","readinggraphy6","tutorchallenger1","tutorchallenger2","tutorchallenger3","tutorjunior1","tutorjunior2","tutorjunior3","tutorjunior4","tutorstarter1","tutorstarter2","tutorstarter3"],RESET_LEGACY=["b1done","rg5u6"];
-function doReset(){RESET_KEYS.forEach(function(k){["done","bk","unit"].forEach(function(s){try{localStorage.removeItem(k+s)}catch(e){}})});RESET_LEGACY.forEach(function(k){try{localStorage.removeItem(k)}catch(e){}})}
-function resetBtn(){var L="다음 학생을 위한 초기화",b=el("button","rst",L),t=null;b.onclick=function(){if(!b.getAttribute("data-arm")){b.setAttribute("data-arm","1");b.textContent="한 번 더 누르면 모든 책 기록이 지워져요";b.className="rst arm";t=setTimeout(function(){b.removeAttribute("data-arm");b.textContent=L;b.className="rst"},4000);return}clearTimeout(t);doReset();b.textContent="초기화됨";b.className="rst";b.disabled=true;setTimeout(function(){location.href="../../links/books/"},900)};return b}
-boot();
-
-function picker(){var v=document.getElementById("view");v.innerHTML="";
-  var t=document.createElement("div");t.className="top";
-  t.innerHTML='<span class="tk">EXIT TEST</span><h1></h1><p class="sub">Reading별 10문항</p>';t.querySelector("h1").textContent=document.title.replace(/ Exit Test$/,"");v.appendChild(t);
-  var last=null;
-  P.forEach(function(p){
-    if(p.u!==last){last=p.u;var g=document.createElement("div");g.className="grp";g.textContent=secName(p.u);v.appendChild(g)}
-    var ok=ready(p.id);
-    var r=document.createElement(ok?"a":"div");r.className="pk"+(ok?"":" lk");if(ok)r.href="?r="+encodeURIComponent(p.id);
-    var l=document.createElement("div");var b=document.createElement("b");b.textContent=readName(p);var s=document.createElement("span");s.className="t";s.textContent=p.ko;l.appendChild(b);l.appendChild(s);r.appendChild(l);
-    if(!ok){var st=document.createElement("span");st.className="st";st.textContent="잠김";r.appendChild(st)}v.appendChild(r)});
-  var n=document.createElement("div");n.className="nav";n.appendChild(lnk("홈으로","../",true));v.appendChild(n);v.appendChild(resetBtn())}
-function gate(p){var v=document.getElementById("view");v.innerHTML="";v.appendChild(testHead(p));
-  var g=document.createElement("div");g.className="gate";g.innerHTML="<b>아직 응시할 수 없어요</b><p>지문 읽기와 문제 선지를 모두 마친 뒤에 열려요.</p>";v.appendChild(g);
-  var n=document.createElement("div");n.className="nav";n.appendChild(lnk("이 Reading으로 돌아가기","../?r="+encodeURIComponent(p.id),true));n.appendChild(lnk("Exit test 목록","./"));v.appendChild(n)}
-function boot(){var m=/[?&]r=([^&]+)/.exec(location.search);
-  if(m){var id=decodeURIComponent(m[1]);var p=P.filter(function(x){return x.id===id})[0];
-    if(p){cur=id;if(!ready(id)){gate(p);return}view();return}}
-  picker()}
-
-</script>
-<script src="https://nolbada.github.io/board/link.js" data-app="rd"></script>
-</body>
-</html>
+</script></body></html>
