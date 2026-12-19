@@ -83,13 +83,13 @@ var KEY="gk-"+GRADE+"|"+NAME;
 var st={last:"",wr:[],run:null};
 try{var o=JSON.parse(lget(KEY)||"null");if(o&&typeof o==="object"){st.last=o.last||"";st.wr=o.wr||[];st.run=o.run||null;st.lr=o.lr||null}}catch(e){}
 function save(){lset(KEY,JSON.stringify(st))}
-var SRV="https://script.google.com/macros/s/AKfycbyGjwU2UXP8hoRLn0VThkus7bj_ZnGc12ByvFXuFDVtPSz-GmyumnDd2CkLSBWJw81I/exec";
+var SRV="";
 var APPID=GRADE==="m1"?"gk1":"gk2",LABEL="대화문 기출 중"+(GRADE==="m1"?"1":"2");
 function who(){var n=lget("bd-name"),t=+lget("bd-t")||0;return n&&Date.now()-t<=600000?n:""}
 function pad2(n){return("0"+n).slice(-2)}
 function isoD(){var d=new Date();return d.getFullYear()+"-"+pad2(d.getMonth()+1)+"-"+pad2(d.getDate())}
 function hmT(){var d=new Date();return pad2(d.getHours())+":"+pad2(d.getMinutes())}
-function srvGet(n){return fetch(SRV+"?a=get&date=2000-01-01&name="+encodeURIComponent(n)).then(function(r){return r.json()})}
+function srvGet(n){return Promise.resolve({ok:0})}
 var chain=Promise.resolve();
 function send(rec){
   var n=who();if(!n)return;
