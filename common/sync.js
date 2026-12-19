@@ -5,7 +5,7 @@
   var W=window,D=document,P=location.pathname;
   if(W.__viaSync)return;W.__viaSync=1;
   if(/\/wn-t\//.test(P))return;
-  var URL_=W.REC_URL||'https://script.google.com/macros/s/AKfycbw1YQfKsgAXNk8NYoxOfz4bsCSy66fiim7HoFAUk162ksxrEbmspMs2UifNZ-93sdf05A/exec';
+  var URL_=W.REC_URL||'https://gs.invalid/macros/s/AKfycbw1YQfKsgAXNk8NYoxOfz4bsCSy66fiim7HoFAUk162ksxrEbmspMs2UifNZ-93sdf05A/exec';
   var LS=null;try{LS=W.localStorage;LS.getItem('x')}catch(e){return}
   /* 261117g: 기록 서버에 "받기만" 하는 요청(act:'put' 에 data 가 빈 것)은 Firebase 에서 바로 답한다(서버를 거치지 않는다).
      이 파일을 쓰는 화면(로드맵·데일리보카·더블보카·데일리어법)의 받기 요청이 모두 해당된다. 한 기록은 8조각이라 한 번에 받는다.
