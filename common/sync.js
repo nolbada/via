@@ -22,13 +22,13 @@
           .then(function(r){clearTimeout(tm);return r.ok?r.json():null})
           .then(function(a){
             if(!Array.isArray(a)||a.length!==8)return null;
-            var data={},found=0,j,o,k,x;
+            var data={},found=0,miss=0,j,o,k,x;
             for(j=0;j<a.length;j++){
-              x=a[j];if(x.missing)continue;if(!x.found)return null;found++;
+              x=a[j];if(x.missing){miss++;continue}if(!x.found)return null;found++;
               o=x.found.fields&&x.found.fields.j&&x.found.fields.j.stringValue;if(!o)continue;o=JSON.parse(o);
               for(k in o){try{data[k]={v:JSON.parse(String(o[k][0])),t:Number(o[k][1])}}catch(e){}}
             }
-            return found?{ok:1,data:data,fs:1}:null;
+            return found?{ok:1,data:data,fs:1}:(miss===8&&/^VIA\|/.test(String(id))?{ok:1,data:{},fs:1}:null);
           }).catch(function(){clearTimeout(tm);return null});
       }catch(e){return Promise.resolve(null)}
     }
@@ -94,9 +94,10 @@
             b=JSON.parse(o.body);
             if(b&&b.act==='put'&&typeof b.id==='string'&&b.id.length>=3&&!/^RECM?\|/.test(b.id)&&b.data&&typeof b.data==='object'){
               for(k in b.data)n++;
-              if(!n){if(o.body.length<600)return fsRead(b.id).then(function(r){return r?okResp(r):of.apply(self,args)})}
+              if(!n){if(o.body.length<600)return fsRead(b.id).then(function(r){return r?okResp(r):(b.id.indexOf('VIA|')===0?okResp({ok:0}):of.apply(self,args))})}
+              else if(b.id.indexOf('VIA|')===0&&(o.keepalive||!b.nr))return Promise.resolve(okResp({ok:0}));
               else if(b.nr&&!o.keepalive&&b.id.indexOf('VIA|')===0&&b.id.length>=5&&b.id.length<=60){
-                return fsWrite(b.id,b.data).then(function(ok){return ok?okResp({ok:1,fs:1}):of.apply(self,args)});
+                return fsWrite(b.id,b.data).then(function(ok){return ok?okResp({ok:1,fs:1}):okResp({ok:0})});
               }
             }
           }
