@@ -174,7 +174,7 @@ function noteLines(arr){
   });
   return h;
 }
-function backBtn(){return '<a class="bk" href="/board/?back=1" target="_top">‹ 목록으로</a>'}
+function backBtn(){return '<a class="bk" href="#" onclick="if(history.length>1){history.back()}else{location.href=\'/vita/\'}return false">‹ 목록으로</a>'}
 var CNT=[7,10,15,20];
 function chooseView(){
   var h='<div class="ins">다음은 <b>No. '+(idx+1)+'</b>부터</div><div class="chs">';
