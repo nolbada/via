@@ -174,7 +174,7 @@ function noteLines(arr){
   });
   return h;
 }
-function backBtn(){return '<a class="bk" href="/board/?back=1" target="_top">‹ 목록으로</a>'}
+function backBtn(){return '<a class="bk" href="#" onclick="if(history.length>1){history.back()}else{location.href=\'/vita/\'}return false">‹ 목록으로</a>'}
 function solvedN(){return startIndex()}
 function revBtn(){return solvedN()>0?'<button class="rs2" id="rvb">푼 문제 정답·해설 보기</button>':''}
 function revBind(){var b=document.getElementById("rvb");if(b)b.onclick=function(){answerBook(false)}}
