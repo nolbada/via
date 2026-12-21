@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko" translate="no"><head><meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Exit test</title></head>
+<body style="margin:0;font-family:system-ui,'Malgun Gothic',sans-serif;background:#f4f5f8;color:#1b2133">
+<div id="m" style="padding:40px 20px;text-align:center;font-size:16px;line-height:1.7">Exit test로 이동 중</div>
+<script>
+(function(){
+var BK=/^(tutorstarter|hackersstarter|tutorjunior|hackers|1316reading|bricks|readinggraphy|tutorchallenger|hackersmaster)\d+$/;
+var go=function(u){location.replace(u)};
+try{
+var r=new URLSearchParams(location.search).get('r')||'';
+if(!/^[A-Za-z0-9_.\-]+$/.test(r))r='';
+var a='';
+if(document.referrer){
+var u=new URL(document.referrer);
+if(u.origin===location.origin&&u.pathname.indexOf('/via/shared/')===0){a=u.searchParams.get('a')||'';}
+}
+a=a.replace(/\/exit\/?$/,'').replace(/\/$/,'');
+if(BK.test(a)){go('/via/shared/?a='+a+'/exit/'+(r?'&r='+encodeURIComponent(r):''));return}
+}catch(e){}
+var m=document.getElementById('m');
+m.innerHTML='Exit test 주소를 찾지 못했습니다.<br><br><a href="/via/links/books/" style="color:#1e3a8a;font-weight:700">교재 목록으로</a>';
+})();
+</script></body></html>
