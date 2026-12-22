@@ -131,7 +131,7 @@ function list(){view='list';RS=null;mode='n';L=P[pi];
   return '<button class="li" data-go="'+i+'"><span class="nn">'+it.no+'</span><span class="tx"><b>단원 '+it.unit+' · '+e(it.unitTitle.split(/ [―—] /)[0])+'</b><span>'+e(it.pre+'____'+it.post)+'</span></span><span class="st '+c+'">'+st+'</span></button>'}).join('');
  h+='<div class="btnrow"><button class="lst gopages">쪽 목록</button><button class="next" id="sm">'+(pi+1+OFF)+'쪽 결과</button></div>';
  app.innerHTML=h;wire();$('sm').onclick=function(){cur=L.length;render()};window.scrollTo(0,0)}
-function cn(it){var c=CNM[it.unit];return c?'<span class="cn">개념·암기 '+c+'쪽</span>':''}
+function cn(it){var c=CNM[it.unit];return c?'<span class="cn">개념·암기 '+c+' · '+(c+4)+'쪽</span>':''}
 function render(){view='item';
  if(cur>=L.length)return summary();
  var d=L[cur];
