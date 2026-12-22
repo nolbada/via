@@ -28,6 +28,17 @@ h1{font-size:22px;line-height:1.3;margin:0}.sub{margin:4px 0 0;color:var(--mute)
 details{border-top:1px solid #eee;padding:6px 0}summary{font-size:14px;font-weight:600;color:var(--navy);cursor:pointer}
 .row{padding:7px 0;border-bottom:1px dashed #ddd}.row .e{font:14px/1.5 Georgia,serif}.row .k{font-size:14px;line-height:1.6;color:var(--navy);margin-top:2px}
 .mn{font-size:14px;line-height:1.7;margin-top:8px}
+.card.nw h4{font-size:15px;margin:14px 0 4px;padding-top:12px;border-top:1px solid var(--line)}
+.full{font:16px/1.8 Georgia,"Times New Roman",serif;margin:0 0 12px}
+.nw u{text-decoration-color:var(--blue);text-decoration-thickness:2px;text-underline-offset:4px}
+.me{font-size:14px;line-height:1.65;margin:0}.me b{color:var(--red)}
+.flow{position:relative;padding-left:34px}.flow svg{position:absolute;left:0;top:0;width:34px;height:100%;overflow:visible;pointer-events:none}
+.r{padding:8px 0;min-width:0}.r .fe{font:16px/1.6 Georgia,"Times New Roman",serif}.r .fk{font-size:15px}
+.r.m{margin:4px 0;padding:8px 12px;border-radius:10px;border:1px solid var(--c)}
+.r.a{background:#f7f0f9}.r.b{background:#edf5f5}.a{--c:#8a2fa8}.b{--c:#00747a}
+.n{border:2px solid var(--c);border-radius:6px;padding:0 4px;font-weight:700;color:var(--c)}
+.tag{font-size:13px;font-weight:700;color:var(--c)}.j{font-size:15px}.j b{color:var(--c)}
+.w{font-size:14px;line-height:1.6;color:var(--mute);margin-top:4px}.sum{margin:0;font-size:15px}
 </style></head><body><main id="m"><div class="empty">불러오는 중</div></main>
 <script>
 (function(){
@@ -63,9 +74,39 @@ function tokens(en0,en2){
 }
 function chunk(e){var box=h('div','e');box.lang='en';box.setAttribute('translate','no');var d=0;
   e.split(/\s+/).forEach(function(w){if(!w)return;d+=(w.match(/\(/g)||[]).length;var s=h('span',d>0?'mod':'sk',w.replace(/[()]/g,''));box.appendChild(s);box.appendChild(document.createTextNode(' '));d-=(w.match(/\)/g)||[]).length});return box}
+/* 새 방식(2026-12-22): 문장에 rel(수식 관계 줄)이 있으면 수식 관계 직독직해, 없으면 예전 카드 */
+function mk(tag,cls,t,isEn){
+  var e=h(tag,cls);if(isEn){e.lang='en';e.setAttribute('translate','no')}
+  String(t||'').split(/(\*[^*|]+\|[ab]\*|_[^_]+_|<b>[^<]*<\/b>)/).forEach(function(p){var x;
+    if(x=p.match(/^\*(.+)\|([ab])\*$/))e.appendChild(h('span','n '+x[2],x[1]));
+    else if(x=p.match(/^_(.+)_$/))e.appendChild(h('u',null,x[1]));
+    else if(x=p.match(/^<b>(.*)<\/b>$/))e.appendChild(h('b',null,x[1]));
+    else if(p)e.appendChild(document.createTextNode(p))});
+  return e;
+}
+function flow(rel){
+  var f=h('div','flow'),svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('aria-hidden','true');f.appendChild(svg);
+  rel.forEach(function(r){var m=r.to!=null,d=h('div','r'+(m?' m '+r.c:''));
+    d.appendChild(mk('div','fe',r.e,true));d.appendChild(h('div','fk',r.k));
+    if(m)d.appendChild(h('div',null,null,[h('span','tag',r.t+' · '+r.q),mk('div','j','→ '+r.j)]));
+    if(r.w)d.appendChild(h('div','w',r.w));f.appendChild(d)});
+  f._rel=rel;return f;
+}
+function arrows(){[].forEach.call(document.querySelectorAll('.flow'),function(f){
+  var rel=f._rel,R=f.querySelectorAll('.r'),T=f.getBoundingClientRect().top,svg=f.querySelector('svg');svg.textContent='';
+  function P(d,c,dash){var p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke',c);p.setAttribute('stroke-width','2');if(dash)p.setAttribute('stroke-dasharray','4 4');svg.appendChild(p)}
+  rel.forEach(function(r,i){if(r.to==null)return;var t=R[r.to].querySelector('.n.'+r.c);if(!t)return;
+    var n=t.getBoundingClientRect(),y1=n.top+n.height/2-T,y2=R[i].getBoundingClientRect().top-T+22,end=i,c=r.c==='a'?'#8a2fa8':'#00747a';
+    rel.forEach(function(z,k){if(z.to===r.to&&z.c===r.c&&k>end)end=k});
+    var deep=rel.some(function(z,k){return z.to!=null&&z.c!==r.c&&z.to>=r.to&&k<=end}),x=deep?6:18;
+    P('M34 '+y2+'H'+(x+6)+'Q'+x+' '+y2+' '+x+' '+(y2-6)+'V'+(y1+6)+'Q'+x+' '+y1+' '+(x+6)+' '+y1+'H28',c,r.add);
+    P('M23 '+(y1-5)+'L30 '+y1+'L23 '+(y1+5),c)});
+})}
+window.addEventListener('resize',arrows);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(arrows);
 function item(s){
   var c=h('section','card');c.id='s'+s.no;c.appendChild(h('h3',null,s.no));
-  c.appendChild(tokens(s.en,s.en2));
+  if(s.rel){c.className='card nw';c.appendChild(mk('p','full',s.en.replace(/<v>/g,'_').replace(/<\/v>/g,'_'),true))}
+  else c.appendChild(tokens(s.en,s.en2));
   var hw=h('div','hw');
   (s.ch||[]).forEach(function(x){var sp=h('span','c');
     if(x[1]==='o')sp.textContent=x[0];
@@ -73,6 +114,11 @@ function item(s){
     else{sp.appendChild(h('i',null,'판독불가'));if(x[2])sp.appendChild(h('b',null,x[2]))}
     hw.appendChild(sp)});
   c.appendChild(hw);
+  if(s.rel){
+    if(s.me)c.appendChild(h('p','me',null,[h('b',null,'고칠 점 '),document.createTextNode(s.me)]));
+    c.appendChild(h('h4',null,'누가 누구를 꾸미나'));c.appendChild(flow(s.rel));
+    if(s.sum){c.appendChild(h('h4',null,'이어서 읽으면'));c.appendChild(h('p','sum',s.sum))}
+    return c}
   var det=h('details');det.appendChild(h('summary',null,'직독직해 · 문장의 의미'));
   var ce=s.en2.split(/\s*\/{1,2}\s*/).filter(Boolean),ck=s.ko2.split(/\s*\/{1,2}\s*/).filter(Boolean);
   ce.forEach(function(e,i){det.appendChild(h('div','row',null,[chunk(e),h('div','k',ck[i]||'')]))});
@@ -89,10 +135,10 @@ function showE(id){
     h('div','tiles',null,[h('div','tile',null,[h('b',null,String(ss.length)),document.createTextNode('문장')]),h('div','tile',null,[h('b',null,String(nx)),document.createTextNode('빨간 첨삭')]),h('div','tile',null,[h('b',null,String(nu)),document.createTextNode('판독불가')])])]));
   var lg=h('div','lg');lg.appendChild(document.createTextNode('손글씨 줄: '));lg.appendChild(h('span',null,'맞은 덩어리'));lg.appendChild(document.createTextNode(' · '));
   lg.appendChild(h('span',null,'빨간 줄과 정답 = 고칠 덩어리'));lg.appendChild(document.createTextNode(' · '));lg.appendChild(h('span',null,'파란 판독불가 = 글씨를 읽지 못한 덩어리'));
-  lg.appendChild(document.createElement('br'));lg.appendChild(document.createTextNode('영어 문장: 노란 형광펜 = 뼈대(정해T에서 괄호 밖), 파란 밑줄 = 동사, 회색 = 꾸미는 말'));
+  lg.appendChild(document.createElement('br'));lg.appendChild(document.createTextNode(ss.some(function(s){return s.rel})?'파란 밑줄 = 동사, 화살표 = 꾸미는 말에서 꾸밈받는 말로, 점선 = 꾸미지 않고 설명을 덧붙이거나 내용을 채우는 말':'영어 문장: 노란 형광펜 = 뼈대(정해T에서 괄호 밖), 파란 밑줄 = 동사, 회색 = 꾸미는 말'));
   M.appendChild(lg);
   ss.forEach(function(s){M.appendChild(item(s))});
-  M.appendChild(back('back bottom'));window.scrollTo(0,0);
+  M.appendChild(back('back bottom'));arrows();window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',function(){if(Object.keys(ENT).length)route()});
 load();
