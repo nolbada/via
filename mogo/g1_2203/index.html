@@ -24,7 +24,8 @@ var db;try{db=S.initializeFirestore(APP,{experimentalAutoDetectLongPolling:true}
 var yk="y"+KEY.split("_")[1],yo=[];try{var ys=await S.getDoc(S.doc(db,"bk","mwy-open-s"));yo=JSON.parse(ys.data().j)[au.currentUser.uid]||[]}catch(e){}
 if(yo.indexOf(yk)<0){var tc=false;if(!/@vita\.local$/i.test(au.currentUser.email||"")){try{tc=(await S.getDoc(S.doc(db,"hw_c","master"))).exists()}catch(e){}}
 if(!tc){g.innerHTML='<div style="max-width:360px;margin:0 auto"><div style="font-size:20px;font-weight:700;margin-bottom:8px">다음 모의고사</div><div style="color:#64748b">준비 완료 · 당일에 열립니다</div><a href="https://nolbada.github.io/vita/vac.html" style="display:block;margin-top:18px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;color:#1f2a44;text-decoration:none;font-weight:700">오늘의 학습</a></div>';return}}
-var parts=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",KEY+"__"+i)).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
+var G=await import("/vita/bkc.js?v=1").then(function(m){return m.getter(S,db,au)}).catch(function(){return function(d){return S.getDoc(S.doc(db,"bk",d))}});
+var parts=await Promise.all(Array.from({length:N},function(_,i){return G(KEY+"__"+i).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
 var html=parts.join("");
 document.open();document.write(html);document.close();
 }catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}

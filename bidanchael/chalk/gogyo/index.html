@@ -16,7 +16,8 @@ var au=A.getAuth(APP);try{await A.setPersistence(au,A.browserLocalPersistence)}c
 await au.authStateReady();
 if(!au.currentUser){msg("로그인이 필요합니다. 보드에서 로그인한 뒤 다시 열어 주세요.");return}
 var db;try{db=S.initializeFirestore(APP,{experimentalAutoDetectLongPolling:true})}catch(e){db=S.getFirestore(APP)}
-var a=await Promise.all(Array.from({length:N},function(_,i){return S.getDoc(S.doc(db,"bk",BOOK+"__p_"+i))}));
+var G=await import("/vita/bkc.js?v=1").then(function(m){return m.getter(S,db,au)}).catch(function(){return function(d){return S.getDoc(S.doc(db,"bk",d))}});
+var a=await Promise.all(Array.from({length:N},function(_,i){return G(BOOK+"__p_"+i)}));
 var html=a.map(function(s){if(!s.exists())throw 0;return s.data().j}).join("");
 document.open();document.write(html);document.close();
 }catch(e){msg("자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요.")}
