@@ -26,7 +26,7 @@ var G=await import("/vita/bkc.js?v=1").then(function(m){return m.getter(S,db,au)
 var parts=await Promise.all(Array.from({length:N},function(_,i){return G(KEY+"__"+i).then(function(s){if(!s.exists())throw 0;return s.data().j})}));
 var html=parts.join("");
 /* 별표·읽은 문장 계정 저장과 "오늘의 학습" 띠 (선생님 미리보기 ?t=1 제외). 내용보다 먼저 준비해 두고, 실패해도 내용은 열린다 */
-var J=null;if(!/[?&]t=1(&|$)/.test(location.search)){try{J=await import("/vita/njstore.js?v=2");var st=await J.store(F,A,S,k);if(st)window.VITA_STORE=st}catch(e){}}
+var J=null;if(!/[?&]t=1(&|$)/.test(location.search)){try{J=await import("/vita/njstore.js?v=3");var st=await J.store(F,A,S,k);if(st)window.VITA_STORE=st}catch(e){}}
 document.open();document.write(html);document.close();
 if(J)try{J.bar()}catch(e){}
 }catch(e){g.textContent="자료를 불러오지 못했습니다. 로그인 상태를 확인해 주세요."}
