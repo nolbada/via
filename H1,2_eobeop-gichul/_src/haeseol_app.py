@@ -14,11 +14,19 @@ import sys as _sy;_sy.path.insert(0,'an')
 from frag import ablock as _ablock
 from fixes import FIX as _FIX
 _GG=_sy.argv[4] if len(_sy.argv)>4 else '1'
+import wm as _wm
+_WMD=_wm.load(_GG)
 def _AB(n,G,lb,wrong,isul):
-    if isul:
-        r,w=_FIX[(G,n)]
-        return _ablock(n,G,lb,wrong,r,w)
-    return _ablock(n,G,lb)
+    return _wm.block(_WMD[n][lb])
+def _wmpanel(n,f):
+    # 문장 분석 패널의 조각 줄을 어법제대로식 표시로 바꿈(라벨 순서대로)
+    from frag import _items
+    for j,se in enumerate(_items(_GG)[n]['sents']):
+        ls=re.findall(r'[①-⑤]|\([ABC]\)',se['lb']) or [se['lb']]
+        h=''.join(_wm.row(_WMD[n][l]) for l in ls if l in _WMD[n])
+        a=f.index(f'data-an="{j}"');x=f.index('<div class="a_cks">',a);y=f.index('<div class="a_tr">',x)
+        f=f[:x]+f'<div class="wa">{h}</div>'+f[y:]
+    return f
 def interactive(n,body,it,e):
     m=re.match(r'^(<div class="hd">.*?</span></div>)<div class="pass">(.*?)</div>(<div class="ptr">.*?</div>)(.*)$',body,re.S)
     if not m: raise SystemExit('구조 불일치 '+n)
@@ -96,6 +104,7 @@ def _with_an(it):
     b=it['body']
     if True:
         f=_frag(int(it['n']),G)
+        if f: f=_wmpanel(int(it['n']),f)
         if f:
             b=b.replace('<a class="tg" data-t="full">','<a class="tg" data-t="an">문장 분석 보기</a><a class="tg" data-t="full">',1).replace('<div class="full" hidden>',f+'<div class="full" hidden>',1)
             assert 'data-t="an"' in b and 'class="a_wrap"' in b
@@ -103,7 +112,7 @@ def _with_an(it):
 secs_html=''.join(f'<section class="it" id="p{it["n"]}">{_with_an(it)}<div class="bt"><a class="b1" href="#">세트로</a><a class="b2 pv" href="#">‹ 이전</a><a class="b3 nx" href="#">다음 ›</a></div></section>' for it in items)
 css_all=open('nav/css_source.html',encoding='utf8').read()
 css_all=re.search(r'<style>(.*?)</style>',css_all,re.S).group(1)
-EXTRA=_ACSS+'''
+EXTRA=_ACSS+_wm.CSS+'''
 body,button,input,summary,.ex .k,.ex .l,.st,.st .t,.st .rule,.pt,.cd .ko,.cd .rs,.cd .nt,.cd .bg,.rvb a,.qi,.ptr,.full{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif}
 .ex .k{font-size:inherit;color:#444}
 .sets a.lk{opacity:.55;background:#eceff4;border-color:#d5dae3;color:#7a8499;cursor:default}.sets a.lk small{display:block;font-size:12px;font-weight:400}
