@@ -101,7 +101,7 @@ def _with_an(it):
             assert 'data-t="an"' in b and 'class="a_wrap"' in b
     return b
 secs_html=''.join(f'<section class="it" id="p{it["n"]}">{_with_an(it)}<div class="bt"><a class="b1" href="#">세트로</a><a class="b2 pv" href="#">‹ 이전</a><a class="b3 nx" href="#">다음 ›</a></div></section>' for it in items)
-css_all=open('nav/g1.html',encoding='utf8').read()
+css_all=open('nav/css_source.html',encoding='utf8').read()
 css_all=re.search(r'<style>(.*?)</style>',css_all,re.S).group(1)
 EXTRA=_ACSS+'''
 body,button,input,summary,.ex .k,.ex .l,.st,.st .t,.st .rule,.pt,.cd .ko,.cd .rs,.cd .nt,.cd .bg,.rvb a,.qi,.ptr,.full{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans CJK KR",sans-serif}

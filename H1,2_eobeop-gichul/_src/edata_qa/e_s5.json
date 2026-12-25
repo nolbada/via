@@ -497,9 +497,9 @@
     "주어가 \"~하는 것\"이라는 뜻일 때, be동사(is/was) 뒤의 보어에는 {{동명사(-ing)}}나 {{to부정사}}처럼 명사 역할을 하는 말이 와요. be동사 뒤에 과거형 동사를 또 쓸 수는 없어요.",
     "My hobby is [played / playing] chess.",
     "is 뒤 보어 자리라서 \"체스 두는 것\"이라는 뜻의 {{playing}}이 맞아요. played는 동사라서 is 뒤에 올 수 없어요. (to play도 맞아요.)",
-    "My hobby [played / is playing] chess.",
-    "여기는 동사 자리라서 동사가 있어야 해요. 그래서 {{is playing}}이 맞아요.",
-    "A. 내 취미는 체스를 두는 것이다.  B. 내 취미는 체스를 두는 중이다."
+    "I [played / playing] chess yesterday.",
+    "여기는 주어 I 뒤의 동사 자리예요. 그래서 과거 동사 {{played}}(원형 play 두다)가 맞아요.",
+    "A. 내 취미는 체스를 두는 것이다.  B. 나는 어제 체스를 두었다."
    ],
    [
     "nor 뒤는 \"조동사 + 주어\"로 도치",
@@ -513,11 +513,11 @@
    [
     "접속사 + 분사: 생략된 주어와의 관계로 고른다",
     "\"When asked ~\"는 When he was asked ~에서 {{주어와 be동사가 생략}}된 거예요. 주어가 질문을 \"받는\" 쪽이면 p.p.예요.",
-    "When [asking / asked] his name, he smiled.",
-    "he가 이름을 \"질문받은\" 쪽이니까 {{asked}}가 맞아요.",
-    "When [asking / asked] for help, you should be polite.",
-    "you가 도움을 \"요청하는\" 쪽이니까 {{asking}}이 맞아요.",
-    "A. 이름을 질문받았을 때, 그는 미소 지었다.  B. 도움을 요청할 때는 공손해야 한다."
+    "When [heating / heated], ice melts.",
+    "ice(얼음)가 \"가열되는\" 쪽이니까 {{heated}}(원형 heat 가열하다)가 맞아요.",
+    "When [crossing / crossed] the street, you should be careful.",
+    "you가 길을 \"건너는\" 쪽이니까 {{crossing}}(원형 cross 건너다)이 맞아요.",
+    "A. 가열되면, 얼음은 녹는다.  B. 길을 건널 때는 조심해야 한다."
    ]
   ],
   "opts": [
@@ -531,7 +531,7 @@
    [
     "②",
     "did",
-    "~했다(대동사)",
+    "조동사 (도치)",
     "{{nor did he seem to improve}}(그는 나아지는 것 같지도 않았다): 부정어 nor 뒤에 조동사 did(원형 do 하다)와 주어 he가 도치되어 맞아요.",
     false
    ],
@@ -608,9 +608,9 @@
     "and는 같은 종류를 이어줘요. voted와 and 뒤의 동사는 둘 다 {{과거형}}으로 맞춰야 해요.",
     "He opened the box and [took / taking] the gift.",
     "opened와 맞춰서 {{took}}(원형 take 꺼내다)가 맞아요.",
-    "He solved it by thinking and [tried / trying] again.",
-    "전치사 by 뒤에 thinking과 맞춰서 {{trying}}이 맞아요.",
-    "A. 그는 상자를 열고 선물을 꺼냈다.  B. 그는 생각하고 다시 시도함으로써 그것을 해결했다."
+    "Thank you for coming and [helped / helping] us.",
+    "전치사 for 뒤의 coming과 맞춰서 {{helping}}(원형 help 돕다)이 맞아요.",
+    "A. 그는 상자를 열고 선물을 꺼냈다.  B. 와서 우리를 도와주어서 고맙다."
    ],
    [
     "콤마 뒤 which는 앞 내용을 이어 받는다",
@@ -747,11 +747,11 @@
    [
     "what 뒤에는 주어나 목적어가 빠진다",
     "{{what}}은 \"~하는 것\"이고, 뒤 절에서 {{주어나 목적어가 빠져}} 있어요. 완전한 절이 뒤에 오면 that을 써요.",
-    "I know [what / that] is important.",
-    "is 앞에 주어가 빠졌으니까 {{what}}이 맞아요.",
+    "[What / That] is important is health.",
+    "is important 앞에 주어가 빠졌으니까 \"중요한 것\"이라는 뜻의 {{What}}이 맞아요. 접속사 That 뒤에는 완전한 절이 와야 해요.",
     "I know [what / that] he is honest.",
     "he is honest는 완전한 절이라서 {{that}}이 맞아요.",
-    "A. 나는 중요한 것이 무엇인지 안다.  B. 나는 그가 정직하다는 것을 안다."
+    "A. 중요한 것은 건강이다.  B. 나는 그가 정직하다는 것을 안다."
    ],
    [
     "to부정사의 \"~하기 위해\"",
@@ -998,9 +998,9 @@
     "be동사 뒤 보어 자리에서 비교할 때는 as와 as 사이에 {{형용사}}를 써요. 동작(동사)을 꾸밀 때만 부사를 써요.",
     "Tom is as [smart / smartly] as his brother.",
     "is 뒤 보어이니까 형용사 {{smart}}가 맞아요.",
-    "Tom works as [smart / smartly] as his brother.",
-    "동사 works(원형 work 일하다)를 꾸미니 부사 {{smartly}}가 맞아요.",
-    "A. Tom은 형만큼 똑똑하다.  B. Tom은 형만큼 영리하게 일한다."
+    "Tom drives as [careful / carefully] as his brother.",
+    "동사 drives(원형 drive 운전하다)를 꾸미니 부사 {{carefully}}가 맞아요.",
+    "A. Tom은 형만큼 똑똑하다.  B. Tom은 형만큼 조심스럽게 운전한다."
    ],
    [
     "단수 명사를 받으면 its, 복수면 their",
@@ -1252,13 +1252,13 @@
     "A. 나는 시간이 훨씬 적다.  B. 나는 책이 많다."
    ],
    [
-    "whatever: ~하는 것은 무엇이든",
-    "{{Whatever you do}}처럼 whatever는 \"무엇을 ~하더라도\"라는 양보를 나타내요. 뒤에 형용사가 오면 however를 써요.",
-    "[Whatever / However] you choose, I will help.",
-    "\"무엇을 고르더라도\"니까 {{Whatever}}가 맞아요.",
+    "whatever: 무엇을 ~하더라도",
+    "{{Whatever you do}}처럼 whatever는 \"무엇을 ~하더라도\"라는 양보를 나타내요. 뒤에 형용사나 부사가 바로 오면 however를 써요.",
+    "[Whatever / However] you need, I will help.",
+    "need(원형 need 필요로 하다)의 목적어가 빠져 있고 \"무엇을 필요로 하더라도\"라는 뜻이니까 {{Whatever}}가 맞아요.",
     "[Whatever / However] hard you try, it is difficult.",
-    "뒤에 형용사 hard가 이어지니 {{However}}가 맞아요.",
-    "A. 네가 무엇을 고르더라도 나는 도울 것이다.  B. 아무리 열심히 해도 그것은 어렵다."
+    "뒤에 부사 hard(열심히)가 이어지니 {{However}}가 맞아요.",
+    "A. 네가 무엇을 필요로 하더라도 나는 도울 것이다.  B. 아무리 열심히 해도 그것은 어렵다."
    ]
   ],
   "opts": [
@@ -1325,10 +1325,10 @@
     "pts": [
      "{{have volunteered ... or brought}}(자원봉사를 했거나 가져다주었다): have에 이어지는 두 p.p.가 or로 이어져요. (원형 volunteer 자원하다)"
     ],
-    "q": "You can see this by watching those who have ①volunteered at homeless shelters or ②bring meals on wheels to seniors.",
+    "q": "You can see this by watching those who have ①volunteered at homeless shelters or ②to bring meals on wheels to seniors.",
     "ans": "②",
     "kind": "fix",
-    "exp": "② bring을 brought로 고쳐요. have에 이어지는 p.p.는 volunteered(원형 volunteer 자원하다)와 같은 형태여야 해요."
+    "exp": "② to bring을 brought로 고쳐요. have에 이어지는 p.p.는 volunteered(원형 volunteer 자원하다)와 같은 형태여야 해요."
    }
   ]
  },
@@ -1393,7 +1393,7 @@
      [
       "was",
       "~였다",
-      "was는 단수 동사라 복수 photos와 맞지 않고, 수동 의미도 빠져 있어요.",
+      "was는 단수 동사라 복수 photos와 맞지 않아요.",
       false
      ]
     ]
@@ -1705,7 +1705,7 @@
     "en": "They once roamed Mauritius, a tropical island situated in the Indian Ocean.",
     "ko": "그것들은 한때 인도양에 위치한 열대 섬 모리셔스를 돌아다녔다.",
     "pts": [
-     "{{a tropical island situated in ...}}(~에 위치한 열대 섬): island를 꾸미는 p.p.예요. (원형 roam 돌아다니다)"
+     "{{a tropical island situated in ...}}(~에 위치한 열대 섬): island를 꾸미는 p.p.예요. (원형 situate 위치시키다)"
     ],
     "q": "They once ①roamed Mauritius, a tropical island ②situating in ③the Indian Ocean.",
     "ans": "②",
@@ -1740,7 +1740,7 @@
    ],
    [
     "복수 명사는 them으로",
-    "대명사는 앞 명사의 수에 맞춰요. speed bumps(복수)를 받는 건 {{them}}이에요.",
+    "대명사는 앞 명사의 수에 맞춰요. the devices(그 장치들, 복수)를 받는 건 {{them}}이에요.",
     "I found the stairs and ran up [it / them].",
     "stairs는 복수라서 {{them}}이 맞아요.",
     "I found the road and walked on [it / them].",
@@ -1769,7 +1769,7 @@
     "②",
     "them",
     "그것들",
-    "{{as they speed over them}}(그것들 위를 빠르게 지나갈 때): speed bumps(복수)를 받는 대명사 them이에요.",
+    "{{as they speed over them}}(그것들 위를 빠르게 지나갈 때): 앞의 the devices(그 장치들, 복수)를 받는 대명사 them이에요. they는 긴급 차량들이에요.",
     false
    ],
    [
@@ -1861,9 +1861,9 @@
     "형용사를 꾸미는 말은 {{부사}}예요. extremely(매우)는 important를 꾸미는 부사예요.",
     "It is [extreme / extremely] cold.",
     "cold(형용사)를 꾸미니 부사 {{extremely}}가 맞아요.",
-    "It is an [extreme / extremely] cold day.",
-    "명사 day를 꾸미는 건 형용사 {{extreme}}이 맞아요.",
-    "A. 날씨가 매우 춥다.  B. 매우 추운 날이다."
+    "It is an [extreme / extremely] case.",
+    "명사 case(경우)를 꾸미는 건 형용사 {{extreme}}(극단적인)이 맞아요.",
+    "A. 날씨가 매우 춥다.  B. 그것은 극단적인 경우이다."
    ]
   ],
   "opts": [
@@ -1907,8 +1907,8 @@
    [
     "A rather than B: B보다는 A",
     "{{rather than}}은 \"~보다는, ~하는 대신\"이라는 뜻이에요.",
-    "I would rather walk than drive.",
-    "나는 운전하느니 차라리 걷겠다."
+    "I chose to walk rather than drive.",
+    "나는 운전하기보다는 걷기로 했다."
    ],
    [
     "translate into ~",
@@ -1945,7 +1945,7 @@
   ]
  },
  "2012_10월_고2_인천교육청_22": {
-  "point": "분사구문(동시 상황), 관계대명사 who 뒤 동사의 수 일치, 동사 자리 확인",
+  "point": "분사구문(동시 상황), Those who ~ 주어와 본동사의 수 일치, 동사 자리 확인",
   "strat": [
    [
     "동사가 이미 있으면 덧붙는 동작은 분사구문",
@@ -1958,7 +1958,7 @@
    ],
    [
     "Those who + 복수 동사",
-    "{{Those who ~}}는 \"~하는 사람들\"로 복수예요. 그래서 who 뒤의 동사도 복수형이에요.",
+    "{{Those who ~}}는 \"~하는 사람들\"로 복수예요. 그래서 who 뒤의 동사(have)도, 문장의 본동사(describe)도 복수형이에요.",
     "Those who [know / knows] him like him.",
     "Those는 복수라서 {{know}}가 맞아요.",
     "He who [know / knows] himself is wise.",
@@ -2076,11 +2076,11 @@
    [
     "주어와 같은 사람이면 재귀대명사",
     "목적어가 주어와 같은 사람이면 {{-self}}를 써요. 다른 사람이면 목적격을 써요.",
-    "She heard [herself / her] sing.",
-    "주어 She와 같은 사람이라 {{herself}}가 맞아요.",
-    "She heard [herself / her] mom shout.",
-    "mom은 다른 사람이라 {{her}}가 맞아요.",
-    "A. 그녀는 자신이 노래하는 소리를 들었다.  B. 그녀는 자기 엄마가 소리치는 것을 들었다."
+    "I heard [myself / me] sing.",
+    "주어 I와 노래한 사람이 같은 사람이라 {{myself}}가 맞아요.",
+    "My brother fell, and I helped [himself / him].",
+    "도움받은 brother(남동생)는 주어 I와 다른 사람이라 {{him}}이 맞아요.",
+    "A. 나는 내가 노래하는 소리를 들었다.  B. 내 남동생이 넘어져서 나는 그를 도왔다."
    ]
   ],
   "opts": [
@@ -2218,7 +2218,7 @@
     "④",
     "whom",
     "~하는 사람을",
-    "{{authority over their students whom they earned}}({{그들이 얻은 학생들에 대한 권위}}): 선행사가 사물 authority이므로 ④ {{whom}}을 {{which}}로 고쳐야 해요. (원형 earn 얻다)",
+    "{{authority over their students whom they earned}}({{그들이 얻은 학생들에 대한 권위}}): 선행사가 사물 authority이므로 ④ {{whom}}을 {{which(또는 that)}}로 고쳐야 해요. (원형 earn 얻다)",
     true
    ],
    [

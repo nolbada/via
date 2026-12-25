@@ -76,7 +76,7 @@
    ],
    [
     "due to 뒤에는 명사 상당어구",
-    "due to는 전치사라서 뒤에 {{명사나 동명사}}가 오고, 그 앞의 명사는 의미상 주어예요.",
+    "due to는 전치사라서 뒤에 {{명사나 동명사}}가 오고, 동명사 바로 앞의 명사는 의미상 주어예요.",
     "This is due to potassium being a blocker.",
     "이것은 칼륨이 방해물이기 때문이다."
    ]
@@ -101,10 +101,10 @@
      "{{so are the plants}}({{식물들도 그렇다}}): \"~도 그렇다\"는 so + be동사 + 주어 순서예요.",
      "{{the plants grown on it}}({{그 위에서 자란 식물들}}): 식물은 \"재배되는\" 쪽이라 과거분사 grown(원형 grow 자라다, 기르다)이 꾸며 줘요."
     ],
-    "q": "Our soil is less healthy and so (A)[are / do] the plants (B)[growing / grown] on it.",
+    "q": "Our soil is less healthy and so (A)[are / do] the plants (B)[grow / grown] on it.",
     "ans": "are, grown",
     "kind": "choose",
-    "exp": "(A) 앞 문장의 동사가 be동사 is라서 so are(~도 그렇다)가 맞고, (B) 식물이 길러지는 쪽이라 과거분사 grown(원형 grow 자라다, 기르다)이 맞아요."
+    "exp": "(A) 앞 문장의 동사가 be동사 is라서 so are(~도 그렇다)가 맞고, (B) 동사 are가 이미 있으니 동사 grow는 또 올 수 없고, plants를 뒤에서 꾸미는 과거분사 grown(원형 grow 자라다, 기르다)이 맞아요."
    }
   ]
  },
@@ -122,7 +122,7 @@
    ],
    [
     "대동사 do 찾기",
-    "앞에 나온 일반동사를 다시 쓰기 싫을 때 do, does, did로 대신해요. 시제도 앞 동사에 맞춰요. 비교 than 뒤에서 자주 나와요.",
+    "앞에 나온 일반동사를 다시 쓰기 싫을 때 do, does, did로 대신해요. 시제는 대동사가 있는 절의 때(a century ago 한 세기 전 같은 말)에 맞춰요. 비교 than 뒤에서 자주 나와요.",
     "We use more paper than we [did / do] a century ago.",
     "우리는 한 세기 전보다 종이를 더 많이 쓴다. 한 세기 전(과거)이라서 {{did}}가 use(원형 use 사용하다)를 대신해요.",
     "He is taller than I [am / do].",
@@ -267,7 +267,7 @@
     "③",
     "has",
     "~해 왔다 (has been outsourced = 맡겨져 왔다)",
-    "many of the tasks of survival ... {{has}}({{가지고 있다}}) been outsourced(맡겨져 왔다)에서 진짜 주어는 many of the {{tasks}}({{생존을 위한 많은 일들}}, 복수)예요. 그래서 {{have}} been outsourced(원형 outsource 외부에 맡기다)로 고쳐야 해요.",
+    "many of the tasks of survival ... {{has}} been outsourced(맡겨져 왔다)에서 진짜 주어는 many of the {{tasks}}({{생존을 위한 많은 일들}}, 복수)예요. 그래서 {{have}} been outsourced(원형 outsource 외부에 맡기다)로 고쳐야 해요.",
     true
    ],
    [
@@ -352,9 +352,9 @@
     "비교할 때 같은 명사를 반복하지 않고 복수 명사는 {{those}}로 받아요. those of the past = the computers of the past.",
     "Computers of today differ from [those / that] of the past.",
     "오늘날의 컴퓨터들은 과거의 컴퓨터들과 다르다. 복수 computers(컴퓨터들)를 대신하니 {{those}}예요.",
-    "The computer of today differs from [those / that] of the past.",
-    "단수 computer(컴퓨터 한 대)를 대신하니 {{that}}이에요.",
-    "A. 오늘날의 컴퓨터들은 과거의 컴퓨터들과 다르다.  B. 오늘날의 컴퓨터 한 대는 과거의 컴퓨터 한 대와 다르다."
+    "The price of this computer is higher than [those / that] of the old one.",
+    "이 컴퓨터의 가격은 옛것의 가격보다 더 높다. 단수 price(가격)를 대신하니 {{that}}이에요.",
+    "A. 오늘날의 컴퓨터들은 과거의 컴퓨터들과 다르다.  B. 이 컴퓨터의 가격은 옛것의 가격보다 더 높다."
    ]
   ],
   "opts": [
@@ -383,7 +383,7 @@
     "④",
     "are",
     "~이다 (잘못됨)",
-    "than your closest friends and family members {{are}}({{~이다}}): 앞 문장의 동사가 know(원형 know 알다)라는 일반동사라서, than 뒤에서는 {{do}}({{하다}})로 받아야 해요.",
+    "than your closest friends and family members {{are}}({{~이다}}): than 앞의 동사가 know(원형 know 알다)라는 일반동사라서, than 뒤에서는 {{do}}({{하다}})로 받아야 해요.",
     true
    ],
    [
@@ -427,7 +427,7 @@
      "{{those of the past}}({{과거의 그것들}}): 복수 computers(컴퓨터들)를 대신해요.",
      "{{is that ~}}({{~라는 것이다}}): be동사 뒤 that절은 보어 역할이에요."
     ],
-    "q": "The difference between computers of the future and (A)[those / that] of the past is (B)[that / what] future computers will learn.",
+    "q": "The difference between computers of the future and (A)[those / that] of the past is (B)[that / what] future computers will be able to learn and self-improve.",
     "ans": "those, that",
     "kind": "choose",
     "exp": "(A) 복수 computers(컴퓨터들)를 대신하니 those, (B) 뒤가 완전한 문장이라 that이에요."
@@ -606,8 +606,8 @@
    [
     "⑤",
     "to help",
-    "돕기 위해",
-    "more likely to volunteer {{to help}}({{돕기 위해}}): volunteer to V(자진해서 ~하다)의 to부정사예요.",
+    "돕겠다고",
+    "more likely to volunteer {{to help}}({{돕겠다고}}): volunteer to V(자진해서 ~하다)의 to부정사예요.",
     false
    ]
   ],
@@ -640,10 +640,10 @@
    },
    {
     "en": "They do not yet have the cognitive sophistication to reason analytically.",
-    "ko": "그들은 아직 분석적으로 추론할 인지적 세련됨이 없다.",
+    "ko": "그들은 아직 분석적으로 추론할 인지적 정교함이 없다.",
     "pts": [
      "{{reason analytically}}({{분석적으로 추론하다}}): 동사를 꾸미는 부사예요.",
-     "{{sophistication to reason}}({{추론할 세련됨}}): to부정사가 명사를 꾸며요."
+     "{{sophistication to reason}}({{추론할 정교함}}): to부정사가 명사를 꾸며요."
     ],
     "q": "They cannot reason (A)[analytical / analytically].",
     "ans": "analytically",
@@ -653,25 +653,25 @@
   ]
  },
  "2023_9월_고1_인천교육청_29": {
-  "point": "재귀대명사 vs 대명사 · 수동형 being given · 관계사 how",
+  "point": "재귀대명사 vs 대명사 · 수동형 being given · 의문사 how",
   "strat": [
    [
-    "재귀대명사는 주어와 같은 사람일 때만 쓴다",
-    "-self(selves)는 {{문장의 주어와 목적어가 같은 사람}}일 때 써요. 다른 사람이면 일반 대명사(them, him)를 써요.",
-    "He hurt [himself / him].",
-    "그는 {{himself}}를 다쳤다. 다친 사람과 주어가 같아요.",
+    "재귀대명사는 그 동작을 하는 사람과 같을 때만 쓴다",
+    "-self(selves)는 {{그 동작을 하는 사람과 받는 사람이 같을 때}} 써요. 문장 전체의 주어가 아니라 바로 그 동사(telling)의 주어를 봐요. 다른 사람이면 일반 대명사(them, him)를 써요.",
+    "I hurt [myself / me].",
+    "나는 {{나 자신}}을 다치게 했다. 다치게 한 사람과 다친 사람이 모두 나라서 {{myself}}예요. (원형 hurt 다치게 하다)",
     "I told [themselves / them] the truth.",
     "주어 I와 목적어가 다른 사람이라 {{them}}이에요.",
-    "A. 그는 자기 자신을 다쳤다.  B. 나는 그들에게 진실을 말했다."
+    "A. 나는 나 자신을 다치게 했다.  B. 나는 그들에게 진실을 말했다."
    ],
    [
     "뒤에서 꾸미는 -ing(telling)의 대상을 찾는다",
     "fans and community members telling ____ how to run ~에서 팬들이 말해 주는 상대는 executives(임원)들이에요. 팬들 자신이 아니라 다른 사람이라 재귀대명사가 아니라 {{them}}이 맞아요.",
-    "The fans tell the players what to do, and the players listen to [them / themselves].",
-    "팬들은 선수들에게 무엇을 할지 말하고, 선수들은 팬들의 말을 듣는다. 팬들을 가리키고 선수들과는 다른 사람들이라 {{them}}이에요.",
-    "The fans enjoyed [them / themselves] at the game.",
-    "팬들은 경기에서 즐거운 시간을 보냈다. 주어(팬들)와 같은 사람이라 {{themselves}}예요.",
-    "A. 팬들은 선수들에게 무엇을 할지 말하고, 선수들은 팬들의 말을 듣는다.  B. 팬들은 경기에서 즐거운 시간을 보냈다."
+    "I heard fans telling [me / myself] what to do.",
+    "나는 팬들이 나에게 무엇을 할지 말하는 것을 들었다. 말하는 사람은 팬들이고 듣는 상대는 나라서 {{me}}예요. (원형 tell 말하다)",
+    "We enjoyed [us / ourselves] at the game.",
+    "우리는 경기에서 즐거운 시간을 보냈다. 주어(우리)와 같은 사람이라 {{ourselves}}예요.",
+    "A. 나는 팬들이 나에게 무엇을 할지 말하는 것을 들었다.  B. 우리는 경기에서 즐거운 시간을 보냈다."
    ],
    [
     "부사 vs 형용사",
@@ -761,7 +761,7 @@
   ]
  },
  "2023_11월_고1_경기도교육청_29": {
-  "point": "분사 lacking (분사구문/후치 수식) · 접속사 that · 대명사 them · 전치사 + 관계대명사 whom",
+  "point": "분사 lacking (명사를 뒤에서 꾸밈) · 접속사 that · 대명사 them · 전치사 + 관계대명사 whom",
   "strat": [
    [
     "문장에 진짜 동사가 이미 있으면 뒤 동사는 -ing로",
@@ -774,7 +774,7 @@
    ],
    [
     "전치사 + 관계대명사의 격",
-    "전치사 뒤에는 목적격이 와요. 사람이면 {{whom}}, 사물이면 which예요. those for whom은 \"~을 위한 사람들\"이에요.",
+    "전치사 뒤에는 목적격이 와요. 사람이면 {{whom}}, 사물이면 which예요. those for whom + 문장은 \"그들을 위해 ~가 이루어지는 사람들\"이에요.",
     "He is the man for [whom / who] I work.",
     "그는 내가 그 밑에서 일하는 사람이다. 전치사 for 뒤라서 {{whom}}이에요.",
     "He is the man [who / whom] works here.",
@@ -788,7 +788,7 @@
     "이 규칙은 두려움을 줄이는 만큼 {{them}}(두려움들)을 만든다. 복수를 받아요.",
     "This rule reduces fear as much as it creates [them / it].",
     "단수 fear를 받으니 {{it}}이에요.",
-    "A. 이 규칙들은 두려움을 만든다.  B. 이 규칙은 두려움을 만든다."
+    "A. 이 규칙들은 두려움을 줄이는 만큼 만들어 낸다.  B. 이 규칙은 두려움을 줄이는 만큼 만들어 낸다."
    ]
   ],
   "opts": [
@@ -831,7 +831,7 @@
   "more": [
    [
     "questionable",
-    "questionable(의심스러운)은 \"문제가 있는\"이라는 뜻의 형용사예요.",
+    "questionable(의문스러운)은 \"정말 그런지 확실하지 않은\"이라는 뜻의 형용사예요.",
     "It is questionable whether this works.",
     "이것이 효과가 있는지는 의심스럽다."
    ],
@@ -885,9 +885,9 @@
     "work that provides ~: that은 앞의 명사 work(일)를 꾸며요. 뒤에 주어가 없으므로 주격 관계대명사예요.",
     "I like work [that / what] gives joy.",
     "나는 기쁨을 주는 일을 좋아한다. 선행사가 있으니 {{that}}이에요.",
-    "I know [that / what] gives joy.",
-    "선행사가 없으니 {{what}}이에요.",
-    "A. 나는 기쁨을 주는 일을 좋아한다.  B. 나는 기쁨을 주는 것을 안다."
+    "[That / What] gives joy is work.",
+    "\"기쁨을 주는 것\"이라는 주어 자리이고 앞에 선행사가 없으니 {{What}}이에요.",
+    "A. 나는 기쁨을 주는 일을 좋아한다.  B. 기쁨을 주는 것은 일이다."
    ],
    [
     "명사 뒤 -ing는 능동",
@@ -896,7 +896,7 @@
     "그것이 효과가 있음을 보여 주는 연구들은 유용하다. 연구가 보여 주니 {{showing}}(원형 show 보여 주다)이에요.",
     "Data [showing / shown] to us are old.",
     "데이터가 우리에게 \"보여진\" 것이라 {{shown}}(원형 show 보여 주다)이에요.",
-    "A. 그것이 효과가 있음을 보여 주는 연구들  B. 우리에게 보여진 데이터들은 오래되었다."
+    "A. 그것이 효과가 있음을 보여 주는 연구들은 유용하다.  B. 우리에게 보여진 데이터들은 오래되었다."
    ]
   ],
   "opts": [
@@ -911,7 +911,7 @@
     "②",
     "to count",
     "여기다 (잘못됨)",
-    "Those who ... find their days ... and {{to count}}({{꼽는다}}): and 앞의 find(원형 find 찾다)와 같은 형태여야 하므로 {{count}}(원형 count 여기다)로 고쳐야 해요.",
+    "Those who ... find their days ... and {{to count}}({{꼽는다}}): and 앞의 find(원형 find ~라고 느끼다)와 같은 형태여야 하므로 {{count}}(원형 count 여기다)로 고쳐야 해요.",
     true
    ],
    [
@@ -955,12 +955,12 @@
     "en": "Those who have found deeper meaning find their days more energizing and count their employment as one of their greatest sources of joy.",
     "ko": "더 깊은 의미를 찾은 사람들은 자신의 하루를 더 활기차게 여기고 자신의 직업을 가장 큰 기쁨의 원천 중 하나로 여긴다.",
     "pts": [
-     "{{find ... and count}}({{찾고 ~로 여기다}}): 같은 시제의 동사가 병렬이에요."
+     "{{find ... and count}}({{~라고 느끼고 ~로 여기다}}): 같은 시제의 동사가 병렬이에요."
     ],
     "q": "Those who have found deeper meaning ①find their days more energizing and ②to count their employment as a source of joy.",
     "ans": "②",
     "kind": "fix",
-    "exp": "② to count를 count로 고쳐야 해요. find(원형 find 찾다)와 병렬이라 count(원형 count 여기다)예요."
+    "exp": "② to count를 count로 고쳐야 해요. find(원형 find ~라고 느끼다)와 병렬이라 count(원형 count 여기다)예요."
    },
    {
     "en": "Sonya Lyubomirsky has conducted numerous workplace studies showing that fulfilled people earn higher incomes.",
@@ -976,14 +976,14 @@
   ]
  },
  "2024_6월_고1_부산교육청_29": {
-  "point": "관계부사 where vs what · 현재완료 수 일치 · 부사 · 분사구문",
+  "point": "It was ~ that 강조구문 · 현재완료 수 일치 · 부사 · 분사구문",
   "strat": [
    [
-    "what과 where(관계부사)를 구분한다",
-    "what은 {{선행사를 포함}}해서 \"~하는 것\"이라는 뜻이고 뒤에 불완전한 문장이 와요. where는 장소 뒤에서 {{완전한 문장}}을 이끌어요. in farming villages 뒤에 완전한 문장이 오니 where예요.",
-    "It was in this village [where / what] it started.",
-    "이 마을에서 그것이 시작되었다. 장소 뒤 완전한 문장이라 {{where}}예요.",
-    "I know [where / what] you are looking for.",
+    "It was와 that 사이에 강조할 말을 넣는다 (강조구문)",
+    "{{It was ~ that}}은 \"~한 것은 바로 ~였다\"라는 강조구문이에요. it was와 that을 빼도 문장이 완성돼요. epidemic diseases first took root in farming villages(전염병이 농경 마을에서 처음 뿌리를 내렸다)가 완성되니 {{that}}이에요. what은 \"~하는 것\"이라는 뜻이고 뒤에 불완전한 문장이 와요.",
+    "It was in this village [that / what] it started.",
+    "그것이 시작된 곳은 바로 이 마을이었다. it was를 빼도 it started in this village가 완성되는 강조구문이라 {{that}}이에요.",
+    "I know [that / what] you are looking for.",
     "나는 네가 찾고 있는 것을 안다. look for(원형 look for 찾다)의 목적어가 없으니 {{what}}이에요.",
     "A. 그것이 시작된 곳은 이 마을이었다.  B. 나는 네가 찾고 있는 것을 안다."
    ],
@@ -998,7 +998,7 @@
    ],
    [
     "동사를 꾸미는 부사",
-    "led를 꾸미는 undoubtedly(의심할 여지없이)는 부사예요. 동사 사이에 끼어 쓰여요.",
+    "led를 꾸미는 undoubtedly(의심할 여지없이)는 부사예요. 주어와 동사 사이에 끼어 쓰였어요.",
     "It [undoubtedly / undoubted] led to growth.",
     "그것은 {{undoubtedly}} 성장으로 이어졌다.",
     "It was an [undoubtedly / undoubted] success.",
@@ -1025,14 +1025,14 @@
     "③",
     "what",
     "~하는 것 (잘못됨)",
-    "in farming villages {{what}}({{~하는 것}}) epidemic diseases first took root(전염병이 처음 뿌리를 내린 농경 마을): 앞이 장소(villages)이고 뒤가 완전한 문장이라 관계부사 {{where}}({{~하는 곳}})로 고쳐야 해요.",
+    "in farming villages {{what}}({{~하는 것}}) epidemic diseases first took root(전염병이 처음 뿌리를 내린 농경 마을): it was와 함께 in farming villages(농경 마을에서)를 강조하는 It was ~ that 강조구문이라 {{that}}으로 고쳐야 해요.",
     true
    ],
    [
     "④",
     "undoubtedly",
     "의심할 여지없이",
-    "{{undoubtedly}}({{의심할 여지없이}}) led to(~로 이어졌다): 동사 led(원형 lead 이끌다)를 꾸미는 부사예요.",
+    "{{undoubtedly}}({{의심할 여지없이}}) led to(~로 이어졌다): 동사 led(원형 lead 이어지다)를 꾸미는 부사예요.",
     false
    ],
    [
@@ -1045,9 +1045,9 @@
   ],
   "more": [
    [
-    "강조 구문 it was ~ that/where",
-    "it was in farming villages where ~는 장소를 강조하는 구문이에요.",
-    "It was in Seoul where we met.",
+    "강조구문 it was ~ that",
+    "it was in farming villages that ~은 \"~한 곳은 바로 농경 마을이었다\"라고 장소를 강조하는 구문이에요.",
+    "It was in Seoul that we met.",
     "우리가 만난 곳은 서울이었다."
    ],
    [
@@ -1059,15 +1059,15 @@
   ],
   "pred": [
    {
-    "en": "It was in farming villages where epidemic diseases first took root.",
+    "en": "It was in farming villages that epidemic diseases first took root.",
     "ko": "전염병이 처음 뿌리를 내린 곳은 농경 마을이었다.",
     "pts": [
-     "{{in farming villages where}}({{전염병이 뿌리내린 농경 마을}}): 장소 + 관계부사 where예요."
+     "{{It was in farming villages that}}({{~한 곳은 바로 농경 마을이었다}}): 장소를 강조하는 It was ~ that 강조구문이에요."
     ],
     "q": "It was in farming villages ①what epidemic diseases first ②took root.",
     "ans": "①",
     "kind": "fix",
-    "exp": "① what을 where로 고쳐야 해요."
+    "exp": "① what을 that으로 고쳐야 해요. in farming villages(농경 마을에서)를 강조하는 It was ~ that 강조구문이에요."
    },
    {
     "en": "Examination of human remains has suggested that our ancestors enjoyed abundant food.",
@@ -1083,7 +1083,7 @@
   ]
  },
  "2024_9월_고1_인천교육청_29": {
-  "point": "관계부사 in which(전치사 + 관계대명사) · 과거분사 involved · whether · 대명사 them",
+  "point": "in which(전치사 + 관계대명사) / 관계부사 where · 과거분사 involved · whether · 대명사 them",
   "strat": [
    [
     "관계사 뒤 문장이 완전한가, 불완전한가 확인한다",
@@ -1132,7 +1132,7 @@
     "③",
     "whether",
     "~인지 아닌지",
-    "The choice of {{whether}}({{~인지 아닌지}}) the structure is ~(구조가 ~인지 아닌지의 선택): 전치사 of 뒤 명사절을 이끄는 whether예요.",
+    "The choice of {{whether}}({{~인지 아닌지}}) the structure is ~(구조가 기계적인지 유기적인지의 선택): 전치사 of 뒤 명사절을 이끄는 whether예요.",
     false
    ],
    [
@@ -1146,7 +1146,7 @@
     "⑤",
     "which",
     "~하는 (잘못됨)",
-    "Organic structures are more horizontal in nature(유기적 구조는 본래 더 수평적이다), {{which}}({{~하는}}) decision making is less centralized(의사결정이 덜 중앙 집중화된다)에서 which 뒤가 완전한 문장이라 {{in which}}({{그 안에서}})로 고쳐야 해요.",
+    "Organic structures are more horizontal in nature(유기적 구조는 본래 더 수평적이다), {{which}}({{~하는}}) decision making is less centralized(의사결정이 덜 중앙 집중화된다)에서 which 뒤가 완전한 문장이라 {{in which}}({{그 안에서}}) 또는 관계부사 {{where}}로 고쳐야 해요.",
     true
    ]
   ],
@@ -1174,7 +1174,7 @@
     "q": "Organic structures are more horizontal, ①which decision making is ②less centralized.",
     "ans": "①",
     "kind": "fix",
-    "exp": "① which를 in which로 고쳐야 해요."
+    "exp": "① which를 in which(또는 where)로 고쳐야 해요. 뒤가 완전한 문장이에요."
    },
    {
     "en": "A mechanistic structure has many levels of management involved in decision making.",
@@ -1231,8 +1231,8 @@
    [
     "②",
     "engaging",
-    "관여하는",
-    "without further {{engaging}}({{더 끌어들이지}}) Shakespeare's prose(셰익스피어의 산문을): 전치사 without 뒤 동명사 engaging(원형 engage 관여하다)이에요.",
+    "끌어들이는 것",
+    "without further {{engaging}}({{더 끌어들이지}}) Shakespeare's prose(셰익스피어의 산문을): 전치사 without 뒤 동명사 engaging(원형 engage 끌어들이다)이에요.",
     false
    ],
    [
@@ -1253,7 +1253,7 @@
     "⑤",
     "requires",
     "필요로 하다",
-    "the meaning ... is not ... obvious and {{requires}}({{요구한다}}) some thought(약간의 생각을 요구한다): 주어 the meaning(의미)과 병렬되는 단수 동사 requires(원형 require 필요로 하다)예요.",
+    "the meaning ... is not ... obvious and {{requires}}({{요구한다}}) some thought(약간의 생각을 요구한다): 주어 the meaning(의미)이 단수이고, 앞의 is와 병렬되는 단수 동사 requires(원형 require 필요로 하다)예요.",
     false
    ]
   ],
@@ -1313,8 +1313,8 @@
     "based on은 \"~에 근거하여\"라는 뜻의 과거분사 표현으로, 그 뒤에 명사(evaluations)가 와요.",
     "It is [based / basing] on evaluations.",
     "그것은 평가에 근거를 두고 있다. is based on(~에 근거를 두고 있다)의 과거분사 {{based}}(원형 base 근거를 두다)예요.",
-    "They [base / based] decisions on facts.",
-    "동사로 쓰는 경우 {{base}}(원형 base 근거를 두다)예요.",
+    "They [base / basing] decisions on facts.",
+    "주어 They 뒤 동사 자리라 {{base}}(원형 base 근거를 두다)예요. basing은 혼자 동사가 될 수 없어요.",
     "A. 그것은 평가에 근거를 둔다.  B. 그들은 사실에 근거하여 결정한다."
    ],
    [
@@ -1346,14 +1346,14 @@
     "③",
     "based",
     "~에 근거하여",
-    "adjust ... their preparations {{based}} on those evaluations(그 평가에 근거한 준비 상태를 조정하다): 과거분사 based on(~에 근거한, 원형 base 근거를 두다)이 preparations를 꾸며 줘요.",
+    "adjust ... their preparations {{based}} on those evaluations(그 평가에 근거하여 준비 상태를 조정하다): based on(~에 근거하여, 원형 base 근거를 두다)이 adjust(조정하다)를 꾸며요. 뒤의 or in pursuit of ~(~을 추구하여)와 나란히 이어져요.",
     false
    ],
    [
     "④",
     "what",
     "~하는 것 (잘못됨)",
-    "internal influences {{what}}({{~하는 것}}) can affect performance(수행에 영향을 미칠 수 있는 내적 영향들)에서 선행사 influences(영향들)가 있으므로 {{that}}({{~하는}})으로 고쳐야 해요.",
+    "internal influences {{what}}({{~하는 것}}) can affect performance(수행에 영향을 미칠 수 있는 내적 영향들)에서 선행사 influences(영향들)가 있으므로 {{that}}({{~하는}}) 또는 {{which}}로 고쳐야 해요.",
     true
    ],
    [
@@ -1388,7 +1388,7 @@
     "q": "This adaptation can involve internal influences ①what can ②affect performance.",
     "ans": "①",
     "kind": "fix",
-    "exp": "① what을 that으로 고쳐야 해요."
+    "exp": "① what을 that(또는 which)으로 고쳐야 해요. 앞에 선행사 influences(영향들)가 있어요."
    },
    {
     "en": "Routines enable athletes to adjust their preparations.",
@@ -1417,7 +1417,7 @@
    ],
    [
     "what은 선행사 없는 명사절",
-    "insight into what it means ~: 전치사 into 뒤에 what절이 와요. what은 {{\"~하는 것\"}}이라는 뜻이고 뒤에 불완전한 문장이 와요.",
+    "insight into what it means ~: 전치사 into 뒤에 what절이 와요. what은 {{\"~하는 것\"}} 또는 \"무엇이(을) ~인지\"라는 뜻이고 뒤에 불완전한 문장이 와요.",
     "He showed me [what / that] she bought.",
     "그는 내게 그녀가 산 것을 보여 줬다. buy(원형 buy 사다)의 목적어가 없는 불완전한 문장이라 {{what}}이에요.",
     "He says [what / that] he is an expert.",
@@ -1430,7 +1430,7 @@
     "It means [that / what] knowledge is organized.",
     "그것은 지식이 조직되어 있다는 것을 의미한다. 완전한 문장 앞의 접속사 {{that}}이에요.",
     "He knows [what / that] it means.",
-    "mean의 뜻을 묻는 불완전한 문장이라 {{what}}이에요.",
+    "means(원형 mean 의미하다)의 목적어가 빠진 불완전한 문장이라 {{what}}이에요.",
     "A. 그것은 지식이 조직되어 있다는 뜻이다.  B. 그는 그것이 의미하는 것을 안다."
    ]
   ],
@@ -1439,7 +1439,7 @@
     "①",
     "what",
     "~하는 것",
-    "insight into {{what}}({{무엇}}) it means to have deep understanding(깊은 이해를 갖는다는 것이 무엇을 의미하는지에 대한 통찰): 전치사 into 뒤 what절이에요.",
+    "insight into {{what}}({{무엇}}) it means to have deep understanding(깊은 이해를 갖는다는 것이 무엇을 의미하는지에 대한 통찰): means(원형 mean 의미하다)의 목적어가 빠져 있어서 그 자리를 채우는 what이에요. what절 전체는 전치사 into의 목적어예요.",
     false
    ],
    [
@@ -1467,7 +1467,7 @@
     "⑤",
     "facilitates",
     "촉진한다",
-    "allows ... and {{facilitates}}({{촉진한다}}) application(적용을 촉진한다): 주어 This kind of ... understanding(이런 이해)과 병렬되는 단수 동사 facilitates(원형 facilitate 촉진하다)예요.",
+    "allows ... and {{facilitates}}({{촉진한다}}) application(적용을 촉진한다): 주어 This kind of ... understanding(이런 이해)이 단수이고, 앞의 allows와 병렬되는 단수 동사 facilitates(원형 facilitate 촉진하다)예요.",
     false
    ]
   ],
@@ -1506,12 +1506,12 @@
     "q": "Studies provide insight into (A)[what / that] it means to have deep understanding.",
     "ans": "what",
     "kind": "choose",
-    "exp": "전치사 into 뒤에 \"무엇을 의미하는지\"라는 명사절이 와서 what이에요."
+    "exp": "means(원형 mean 의미하다)의 목적어가 빠진 불완전한 문장이라 \"무엇을 의미하는지\"의 what이에요. 전치사 into 바로 뒤에는 접속사 that절도 쓰지 않아요."
    }
   ]
  },
  "2025_9월_고1_인천교육청_29": {
-  "point": "분사구문 앞의 접속사 생략(수동) · 재귀대명사 · 관계대명사 which · to부정사 후치 수식",
+  "point": "접속사 뒤 주어 + be동사 생략(수동) · 재귀대명사 · 관계대명사 which · to부정사 후치 수식",
   "strat": [
    [
     "접속사 뒤에서 생략된 주어와 be동사를 복원한다",
@@ -1535,10 +1535,10 @@
     "관계대명사 which의 비제한적 용법",
     "gazelles, which for thousands of years were ...: 앞의 명사를 설명하는 which예요. 쉼표 뒤에서 자주 써요.",
     "That is true of gazelles, [which / who] are fast.",
-    "가젤은 빠르다. 동물이라 {{which}}예요.",
+    "그것은 가젤에게도 사실인데, 가젤은 빠르다. 동물이라 {{which}}예요.",
     "He is my teacher, [which / who] is kind.",
     "사람이라 {{who}}예요.",
-    "A. 가젤은 빠르다.  B. 그는 내 선생님이고 친절하다."
+    "A. 그것은 가젤에게도 사실인데, 가젤은 빠르다.  B. 그는 내 선생님이고 친절하다."
    ]
   ],
   "opts": [
@@ -1712,15 +1712,15 @@
     "exp": "① what을 that으로 고쳐야 해요."
    },
    {
-    "en": "Traditional foods should be chosen over highly processed ones that do not fit the plate.",
-    "ko": "전통 음식은 접시에 맞지 않는 고도로 가공된 것들보다 선택되어야 한다.",
+    "en": "Traditional foods that don’t fit the plate should be chosen over highly processed ones that do.",
+    "ko": "접시에 맞지 않는 전통 음식이 접시에 맞는 고도로 가공된 것들보다 선택되어야 한다.",
     "pts": [
-     "{{ones that do}}({{그러한 것들}}): 대동사 do예요."
+     "{{ones that do}}({{접시에 맞는 것들}}): do는 앞의 fit(맞다)을 대신하는 대동사예요."
     ],
-    "q": "Foods are chosen over processed ones that (A)[do / are] not fit the plate.",
+    "q": "Foods that don’t fit the plate are chosen over processed ones that (A)[do / are].",
     "ans": "do",
     "kind": "choose",
-    "exp": "fit(원형 fit 맞다)이라는 일반동사를 대신하니 do예요."
+    "exp": "앞의 일반동사 fit(원형 fit 맞다)을 대신하니 do예요."
    }
   ]
  },
@@ -1732,9 +1732,9 @@
     "and로 이어진 명령문은 {{같은 형태(동사원형)}}으로 써요. Stop thinking ... and find처럼 앞이 명령문이면 뒤도 동사원형이에요.",
     "Stop worrying and [find / finding] a solution!",
     "걱정을 그만두고 해결책을 찾아라! 앞이 명령문이라 동사원형 {{find}}(원형 find 찾다)예요.",
-    "I enjoy worrying and [finding / find] solutions.",
-    "enjoy의 목적어 병렬이라 {{finding}}이에요.",
-    "A. 걱정을 그만두고 해결책을 찾아라!  B. 나는 걱정하고 해결책을 찾는 것을 즐긴다."
+    "My hobbies are reading and [cooking / cook].",
+    "are 뒤에서 reading(책 읽기)과 나란히 이어지는 보어라서 {{cooking}}(원형 cook 요리하다)이에요.",
+    "A. 걱정을 그만두고 해결책을 찾아라!  B. 내 취미는 책 읽기와 요리하기이다."
    ],
    [
     "관계절 안 동사는 목적어 없이",
@@ -1913,7 +1913,7 @@
     "②",
     "having",
     "마시는",
-    "people {{having}}({{마시는}}) coffee(커피를 마시는 사람들): 지각동사 see(원형 see 보다) + 목적어 + -ing예요.",
+    "people {{having}}({{마시는}}) coffee(사람들이 커피를 마시는 것): 지각동사 see(원형 see 보다) + 목적어 + -ing예요.",
     false
    ],
    [
@@ -1927,7 +1927,7 @@
     "④",
     "whenever",
     "~할 때마다",
-    "{{whenever}}({{~할 때마다}}) you want(원할 때마다): 시간을 나타내는 접속사예요.",
+    "{{whenever}}({{~할 때마다}}) you want(원할 때마다): '언제 ~하든'이라는 부사절을 이끄는 복합관계부사예요.",
     false
    ],
    [
@@ -2213,10 +2213,10 @@
      "{{The newest ... are}}: 주어 The newest(최신형들)가 복수라서 are예요.",
      "{{cost}}: 복수 주어에 맞는 현재형 동사(원형 cost 비용이 들다)예요."
     ],
-    "q": "The newest ①is five to eighteen inches long and ②cost just hundreds of dollars.",
+    "q": "The newest robots ①is five to eighteen inches long and ②cost just hundreds of dollars.",
     "ans": "①",
     "kind": "fix",
-    "exp": "① is를 are로 고쳐야 해요. 주어 The newest(최신형들)가 복수이고, 뒤의 cost(원형 cost 비용이 들다)도 복수형이에요."
+    "exp": "① is를 are로 고쳐야 해요. 주어 The newest robots(최신형 로봇들)가 복수이고, 뒤의 cost(원형 cost 비용이 들다)도 복수형이에요."
    },
    {
     "en": "Robots are pretty close to making a splash.",

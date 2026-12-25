@@ -379,11 +379,11 @@
    [
     "that 뒤는 완전한 문장, what 뒤는 빠진 문장",
     "{{that}}은 뒤에 빠진 것 없는 완전한 문장이 오고, {{what}}은 \"~하는 것\"이라는 뜻으로 주어나 목적어가 빠진 문장이 와요.",
-    "I understand [what / that] was said.",
-    "나는 말해진 {{것}}을 이해한다. was said의 주어가 비어 있어서 {{what}}이 맞다. (원형 say 말하다)",
+    "I was surprised by [what / that] was said.",
+    "나는 말해진 {{것}}에 놀랐다. 전치사 by 뒤이고 was said의 주어가 비어 있어서 {{what}}이 맞다. (원형 say 말하다)",
     "I understand [what / that] he was kind.",
     "he was kind는 완전한 문장이므로 {{that}}을 쓴다.",
-    "A. 나는 말해진 것을 이해한다.  B. 나는 그가 친절했다는 것을 이해한다."
+    "A. 나는 말해진 것에 놀랐다.  B. 나는 그가 친절했다는 것을 이해한다."
    ],
    [
     "such는 명사 앞, so는 형용사 앞",
@@ -407,7 +407,7 @@
     "②",
     "appealing",
     "호소하는",
-    "{{bright colours appealing to the eye}}(눈에 매력적인 밝은 색): 현재분사가 colours를 꾸며요. (원형 appeal 마음을 끌다)",
+    "{{with ~ bright colours appealing to the eye}}(밝은 색채가 눈길을 끌면서): with + 명사 + 분사예요. 색채가 눈길을 끄는 쪽이라 현재분사예요. (원형 appeal 마음을 끌다)",
     false
    ],
    [
@@ -612,20 +612,20 @@
    [
     "-self는 주어와 같은 대상일 때만",
     "{{재귀대명사(-self)}}는 문장의 주어와 같은 대상을 다시 가리킬 때만 써요. 주어와 다른 대상이면 일반 대명사(them, it)를 써요.",
-    "He taught [him / himself] to swim.",
-    "그는 {{스스로}} 수영을 배웠다. 가르친 사람과 배운 사람이 같아서 {{himself}}이다. (원형 teach 가르치다)",
+    "I taught [me / myself] to swim.",
+    "나는 {{스스로}} 수영을 배웠다. 가르친 사람과 배운 사람이 같아서 {{myself}}이다. (원형 teach 가르치다)",
     "I bought flowers and put [them / themselves] in a vase.",
     "꽃은 내가 아닌 다른 대상이라서 {{them}}을 쓴다. (원형 put 놓다)",
-    "A. 그는 스스로 수영을 배웠다.  B. 나는 꽃을 사서 꽃병에 꽂았다."
+    "A. 나는 스스로 수영을 배웠다.  B. 나는 꽃을 사서 꽃병에 꽂았다."
    ],
    [
-    "콤마 + which는 앞 문장 전체를 받는다",
-    "콤마 뒤 {{which}}는 앞 내용 전체를 받아 \"그리고 그것은 ~하다\"로 이어 줘요.",
+    "콤마 + which는 앞 문장 전체를 받을 수 있다",
+    "콤마 뒤 {{which}}는 앞의 명사뿐 아니라 앞 내용 전체도 받을 수 있어요. \"그리고 그것은 ~하다\"로 이어 줘요.",
     "He passed the test, [which / what] made his parents happy.",
     "그는 시험에 합격했는데, {{그것은}} 부모님을 기쁘게 했다. 앞 문장 전체를 받는 {{which}}이다.",
-    "I know [what / which] made her happy.",
-    "선행사 없이 \"~한 것\"이면 {{what}}을 쓴다.",
-    "A. 그는 시험에 합격했는데, 그것이 부모님을 기쁘게 했다.  B. 나는 무엇이 그녀를 기쁘게 했는지 안다."
+    "I like [what / which] he made.",
+    "선행사 없이 \"~한 것\"이면 {{what}}을 쓴다. (원형 make 만들다)",
+    "A. 그는 시험에 합격했는데, 그것이 부모님을 기쁘게 했다.  B. 나는 그가 만든 것을 좋아한다."
    ]
   ],
   "opts": [
@@ -647,7 +647,7 @@
     "③",
     "themselves",
     "그것들 자신",
-    "{{collect themselves}}(그것들을 수거하다): 수거하는 대상은 microplastics(미세 플라스틱)이고, 그물(nets)과는 다른 대상이에요. 주어와 같은 대상이 아니라서 재귀대명사를 쓸 수 없어요. {{themselves}}를 {{them}}으로 고쳐요.",
+    "{{collect themselves}}(그것들을 수거하다): 수거하는 쪽은 그물을 쓰는 사람이고, 수거되는 대상은 microplastics(미세 플라스틱)예요. 둘이 서로 달라서 재귀대명사를 쓸 수 없어요. {{themselves}}를 {{them}}으로 고쳐요.",
     true
    ],
    [
@@ -678,7 +678,7 @@
     "en": "These microplastics are very difficult to measure once they are small enough to pass through the nets typically used to collect them.",
     "ko": "이 미세 플라스틱은 일단 그것들을 수집하는 데 보통 쓰이는 그물을 통과할 만큼 작아지면 측정하기가 매우 어렵다.",
     "pts": [
-     "{{used to collect them}}: 그물이 쓰이는 목적이에요. 그물과 다른 대상 microplastics이므로 them이에요.",
+     "{{used to collect them}}: 그물이 쓰이는 목적이에요. 모으는 사람과 모으는 대상(microplastics)이 다르므로 them이에요.",
      "{{small enough to V}}: 충분히 작아서 ~할 수 있다는 뜻이에요."
     ],
     "q": "These microplastics are ①very difficult ②to measure once they are small ③enough to pass through the nets ④typically used to collect ⑤themselves.",
@@ -727,7 +727,7 @@
     "①",
     "which",
     "그것은",
-    "{{cutting the hedges, which I hated}}(울타리를 다듬는 것, 그것을 나는 싫어했다): hated의 목적어가 빠져 있어서 which가 맞아요. (원형 hate 싫어하다)",
+    "{{chores ~, which I hated}}(허드렛일, 나는 그것을 싫어했다): which는 앞의 chores(허드렛일)를 받아요. hated의 목적어가 빠져 있어서 which가 맞아요. (원형 hate 싫어하다)",
     false
    ],
    [
@@ -754,7 +754,7 @@
    [
     "⑤",
     "that",
-    "~할 만큼",
+    "그래서 ~하다",
     "{{so long that}}(너무 오래 걸려서 ~했다): so ~ that 구문이에요.",
     false
    ]
@@ -899,8 +899,8 @@
     "A. 여기가 내가 자란 도시이다.  B. 여기가 내가 사랑하는 도시이다."
    ],
    [
-    "관계절 앞 선행사의 수에 동사를 맞춘다",
-    "관계대명사 뒤 동사는 {{선행사의 수}}에 맞춰요. Clothes(복수)가 선행사이니 복수 동사예요.",
+    "관계절은 건너뛰고 진짜 주어에 동사를 맞춘다",
+    "주어와 본동사 사이에 관계절이 끼어 있어도, 본동사는 {{진짜 주어의 수}}에 맞춰요. 주어가 Clothes(옷들, 복수)이면 복수 동사예요.",
     "Clothes that keep you warm [is / are] useful.",
     "너를 따뜻하게 해 주는 옷은 유용하다. 주어 Clothes가 복수라서 {{are}}이다.",
     "A coat that keeps you warm [is / are] useful.",
@@ -1112,10 +1112,10 @@
     "pts": [
      "{{chemicals ~ that bring}}: 선행사가 복수라서 복수 동사예요. (원형 bring 가져오다)"
     ],
-    "q": "... a release of chemicals in the body that [brings / bring] a feeling of emotional wellbeing.",
-    "ans": "bring",
+    "q": "... a release of chemicals in the body [that / what] bring a feeling of emotional wellbeing.",
+    "ans": "that",
     "kind": "choose",
-    "exp": "선행사 chemicals가 복수라서 {{bring}}이 맞아요."
+    "exp": "앞에 선행사 chemicals(화학 물질들)가 있고 bring(원형 bring 가져오다)의 주어가 비어 있어서 관계대명사 {{that}}이 맞아요. what은 앞에 선행사가 없을 때 써요."
    }
   ]
  },
@@ -1229,9 +1229,9 @@
     "situation(상황), place(장소) 같은 말 뒤에 완전한 문장이 오면 {{where}}를 써요. 빠진 문장이면 which를 써요.",
     "This is the room [where / which] I study every day.",
     "여기가 내가 매일 공부하는 방이다. I study every day는 완전한 문장이라서 {{where}}이다. (원형 study 공부하다)",
-    "This is the room [where / which] I cleaned yesterday.",
-    "cleaned(원형 clean 청소하다)의 목적어가 비어 있으므로 {{which}}를 쓴다.",
-    "A. 여기가 내가 매일 공부하는 방이다.  B. 여기가 내가 어제 청소한 방이다."
+    "This is the room [where / which] I like best.",
+    "like(원형 like 좋아하다)의 목적어가 비어 있으므로 {{which}}를 쓴다.",
+    "A. 여기가 내가 매일 공부하는 방이다.  B. 여기가 내가 가장 좋아하는 방이다."
    ]
   ],
   "opts": [
@@ -1496,11 +1496,11 @@
    [
     "주어가 동작을 받으면 수동태",
     "주어가 동작을 \"하는\" 쪽이면 능동, \"받는\" 쪽이면 {{be + p.p.}}의 수동태예요. they(학생들)가 와인을 \"받는\" 쪽이면 were given이에요.",
-    "The students [gave / were given] a gift.",
-    "학생들은 선물을 {{받았다}}. 학생이 받는 쪽이라 수동태 {{were given}}이다. (원형 give 주다)",
+    "The students [gave / were given] a gift by their teacher.",
+    "학생들은 선생님에게서 선물을 {{받았다}}. 학생이 받는 쪽이라 수동태 {{were given}}이다. (원형 give 주다)",
     "The teacher [gave / was given] the students a gift.",
     "선생님이 주는 쪽이므로 능동 {{gave}}를 쓴다.",
-    "A. 학생들은 선물을 받았다.  B. 선생님은 학생들에게 선물을 주었다."
+    "A. 학생들은 선생님에게서 선물을 받았다.  B. 선생님은 학생들에게 선물을 주었다."
    ],
    [
     "도치된 문장은 뒤에 있는 진짜 주어에 맞춘다",
@@ -1583,7 +1583,7 @@
   ]
  },
  "2020_11월_고1_경기도교육청_29": {
-  "point": "보어 자리에는 형용사 - 감각동사(seem) 뒤 형용사",
+  "point": "보어 자리에는 형용사 - seem(~처럼 보이다) 뒤 형용사",
   "strat": [
    [
     "seem, look, smell 뒤에는 형용사",
@@ -1595,7 +1595,7 @@
     "A. 수프는 냄새가 좋다.  B. 그녀는 요리를 잘한다."
    ],
    [
-    "전치사 + 관계대명사: 완전한 문장 뒤",
+    "전치사 + 관계대명사: 뒤에 완전한 문장",
     "관계대명사 뒤 문장이 완전하고 전치사가 필요하면 {{in which, on which}} 같은 형태를 써요.",
     "This is the house [in which / which] he lives.",
     "여기가 그가 사는 집이다. lives in the house라서 {{in which}}이다. (원형 live 살다)",
@@ -1755,7 +1755,7 @@
    },
    {
     "en": "Allow children time to explore ways of handling and playing the instruments for themselves before showing them.",
-    "ko": "아이들에게 악기를 보여 주기 전에 스스로 악기를 다루고 연주하는 방법을 탐구할 시간을 허락하라.",
+    "ko": "아이들에게 방법을 알려 주기 전에, 스스로 악기를 다루고 연주하는 방법을 탐구할 시간을 주어라.",
     "pts": [
      "{{before showing}}: 전치사 before 뒤 동명사예요. (원형 show 보여 주다)"
     ],
@@ -1850,12 +1850,12 @@
     "en": "Take the opportunity to look in the mirror and manufacture a smile using the lower half of your face only.",
     "ko": "거울을 볼 기회를 갖고 얼굴의 아래쪽 절반만 사용해서 미소를 만들어 보라.",
     "pts": [
-     "{{the opportunity to look ... and (to) manufacture}}: 두 to부정사가 and로 병렬이에요. (원형 look 보다, manufacture 만들다)"
+     "{{Take ... and manufacture}}: 명령문의 두 동사원형이 and로 병렬이에요. (원형 look 보다, manufacture 만들다)"
     ],
     "q": "Take the opportunity ①to look in the mirror and ②manufacturing a smile ③using the lower half ④of your face ⑤only.",
     "ans": "②",
     "kind": "fix",
-    "exp": "② manufacturing을 {{manufacture}}로 고쳐요. to look과 병렬이라 같은 모양이어야 해요."
+    "exp": "② manufacturing을 {{manufacture}}로 고쳐요. 명령문의 동사 Take와 and로 이어지는 병렬이라 동사원형이어야 해요."
    }
   ]
  },
@@ -1874,11 +1874,11 @@
    [
     "and로 이은 -ing와 동사 시제는 짝을 맞춘다",
     "and로 두 동작을 이으면 {{같은 모양}}으로 맞춰요. 앞이 -ing이면 뒤도 -ing, 앞이 과거면 뒤도 과거예요.",
-    "He spent the weekend reading books and [watching / watched] movies.",
-    "그는 책을 읽고 영화를 {{보면서}} 주말을 보냈다. 앞이 reading이라서 {{watching}}이다. (원형 watch 보다)",
+    "My hobbies are reading books and [watching / watched] movies.",
+    "내 취미는 책을 읽는 것과 영화를 {{보는 것}}이다. 앞이 reading이라서 {{watching}}이다. (원형 watch 보다)",
     "He read books and [watched / watching] movies yesterday.",
     "앞이 과거 read(원형 read 읽다)이므로 {{watched}}를 쓴다.",
-    "A. 그는 책을 읽고 영화를 보며 주말을 보냈다.  B. 그는 어제 책을 읽고 영화를 보았다."
+    "A. 내 취미는 책을 읽는 것과 영화를 보는 것이다.  B. 그는 어제 책을 읽고 영화를 보았다."
    ]
   ],
   "opts": [
@@ -1893,7 +1893,7 @@
     "②",
     "which",
     "~하는",
-    "{{There can never be a situation which a firm finds ...}}(회사가 ~을 알게 되는 상황은 결코 있을 수 없다): a firm finds ...는 완전한 문장이고 장소·상황 안에서의 일이에요. {{which}}를 {{in which}}로 고쳐요.",
+    "{{There can never be a situation which a firm finds ...}}(회사가 ~을 알게 되는 상황은 결코 있을 수 없다): a firm finds ...는 완전한 문장이고 장소·상황 안에서의 일이에요. {{which}}를 {{in which}}(또는 where)로 고쳐요.",
     true
    ],
    [
