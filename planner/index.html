@@ -153,7 +153,9 @@ if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
 <section class="card">
   <details class="fold" id="gnovel"><summary>영어 소설</summary>
   <label for="nTitle">책 제목 (처음 한 번)</label><input id="nTitle" maxlength="120">
+  <label for="nTotal">전체 쪽수 (처음 한 번)</label><input id="nTotal" type="number" min="1" inputmode="numeric">
   <label for="nPage" id="nLabel">오늘 읽은 마지막 쪽</label><input id="nPage" type="number" min="1" inputmode="numeric">
+  <div class="small" id="nProg" style="margin-top:8px"></div>
   <div class="sub">날짜별 기록</div>
   <div class="small" id="nLog" style="white-space:pre-line"></div>
 </details>
@@ -347,7 +349,7 @@ function render(){
     if(it.k==='rosary'){const n=diff(sel,parse(settings.start||iso(START)));if(n>=0)tag='('+(n%54+1)+')'}
     if(it.q)tag=it.q+'회 중 '+count(view,it.k);
     if(it.k==='mock'){const l=Object.entries(mock).filter(([,v])=>v&&v.d===iso(sel));if(l.length)tag=examName(l[l.length-1][0])+(l.length>1?' 외 '+(l.length-1):'')}
-    if(it.k==='novel'&&c.page)tag=c.page+'쪽';
+    if(it.k==='novel'&&c.page)tag=c.page+(total()?'/'+total():'')+'쪽';
     const on=!!c[it.k], off=!editable(sel)||(it.wk&&!weekend&&!on);
     h+=`<button class="item ${on?'on':''}" data-k="${it.k}" data-d="${iso(sel)}" aria-pressed="${on}" ${off?'disabled':''}><span class="box"></span><span><span class="txt">${i+1}. ${it.n}</span></span>${tag?`<span class="tag">${esc(tag)}</span>`:'<span></span>'}</button>`;
   });
@@ -413,10 +415,17 @@ function logs(){
   nv.disabled=!(ready&&ref);
   const np=$('nPage');if(document.activeElement!==np)np.value=checks(monday(sel),sel).page||'';
   np.disabled=!ok;$('nLabel').textContent=md(sel)+' 읽은 마지막 쪽';
+  const nt=$('nTotal');if(document.activeElement!==nt)nt.value=total()||'';
+  nt.disabled=!(ready&&ref);
   const rows=[];
   Object.values(weeks).forEach(w=>Object.entries(w).forEach(([d,v])=>{if(v.page)rows.push([d,v])}));
-  $('nLog').textContent=rows.sort().reverse().map(([d,v])=>md(parse(d))+' · '+(v.book?v.book+' · ':'')+v.page+'쪽').join('\n')||'아직 없음';
+  rows.sort().reverse();
+  const last=rows.find(([d])=>d<=iso(sel)),t=total();
+  $('nProg').textContent=last&&t?last[1].page+' / '+t+'쪽 · '+Math.min(100,Math.round(last[1].page/t*100))+'% · '+Math.max(0,t-last[1].page)+'쪽 남음':'';
+  $('nLog').textContent=rows.map(([d,v])=>md(parse(d))+' · '+(v.book?v.book+' · ':'')+v.page+'쪽').join('\n')||'아직 없음';
 }
+// 지금 읽는 책은 239쪽, 다른 책이면 화면에서 바꿈
+function total(){return 'total' in settings?settings.total:239}
 function dayPatch(obj){const w=iso(monday(sel)),day=iso(sel);merge(weeks[w]=weeks[w]||{},{[day]:{...obj}});save('w-'+w,{days:{[day]:obj}})}
 function record(r){
   if(!editable(sel))return;
@@ -435,6 +444,7 @@ $('cMemo').oninput=e=>{const day=e.target.dataset.d,text=e.target.value;clearTim
   memoTimer=setTimeout(flushMemo,800)};
 document.addEventListener('visibilitychange',()=>{if(document.hidden)flushMemo()});
 $('nTitle').onchange=e=>setting({book:e.target.value.trim()});
+$('nTotal').onchange=e=>{const n=parseInt(e.target.value,10);setting({total:n>0?n:null})};
 $('nPage').onchange=e=>{const n=parseInt(e.target.value,10);if(!editable(sel))return;dayPatch(n>0?{page:n,book:settings.book||'',novel:true}:{page:null});render()};
 initPick();
 
