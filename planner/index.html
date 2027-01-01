@@ -166,16 +166,6 @@ if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
 </details>
 </section>
 
-<section class="card">
-  <details class="fold" id="gmemo"><summary>학생 상담 메모</summary>
-  <label for="cMemo" id="cLabel">오늘 메모</label><textarea id="cMemo" rows="4" maxlength="2000"></textarea>
-  <div class="sub">날짜별 메모</div>
-  <div class="small" id="cLog" style="white-space:pre-wrap"></div>
-  </details>
-</section>
-
-
-
 <section id="weekCard" class="card">
   <h2>한눈에 보는 한 주</h2>
   <div class="scroll"><table id="grid"></table></div>
@@ -277,8 +267,8 @@ const ITEMS=[
  {g:'개인',k:'tea',n:'커피 대신 차 마시기',s:'커피→차'},
  {g:'개인',k:'mock',n:'모의고사 디코딩',s:'디코딩',q:2},
  {g:'개인',k:'novel',n:'영어 소설 1페이지',s:'영어 소설'},
- {g:'학원',k:'app',n:'학생 어플·학습관리',s:'학습관리'},
- {g:'학원',k:'consult',n:'학생 상담관리',s:'상담관리'}
+ {g:'학원',k:'app',n:'어플.학습관리',s:'학습관리'},
+ {g:'학원',k:'consult',n:'학생.상담',s:'상담관리'}
 ];
 /* bg card ink mute line accent soft second display radius box deco */
 const T=[
@@ -409,12 +399,6 @@ function logs(){
   const ok=editable(sel);
   prepList();
 
-  const cm=$('cMemo');if(document.activeElement!==cm||cm.dataset.d!==iso(sel)){cm.value=checks(monday(sel),sel).memo||'';cm.dataset.d=iso(sel)}
-  cm.disabled=!ok;$('cLabel').textContent=md(sel)+' 메모';
-  const memos=[];
-  Object.values(weeks).forEach(w=>Object.entries(w).forEach(([d,v])=>{if(v.memo)memos.push([d,v.memo])}));
-  $('cLog').textContent=memos.sort().reverse().map(([d,t])=>md(parse(d))+' · '+t).join('\n')||'아직 없음';
-
   const nv=$('nTitle');if(document.activeElement!==nv)nv.value=settings.book||'';
   nv.disabled=!(ready&&ref);
   const np=$('nPage');if(document.activeElement!==np)np.value=checks(monday(sel),sel).page||'';
@@ -431,12 +415,6 @@ function logs(){
 // 지금 읽는 책은 239쪽, 다른 책이면 화면에서 바꿈
 function total(){return 'total' in settings?settings.total:239}
 function dayPatch(obj){const w=iso(monday(sel)),day=iso(sel);merge(weeks[w]=weeks[w]||{},{[day]:{...obj}});save('w-'+w,{days:{[day]:obj}})}
-let memoTimer, memoSave;
-function flushMemo(){clearTimeout(memoTimer);const f=memoSave;memoSave=null;if(f)f()}
-$('cMemo').oninput=e=>{const day=e.target.dataset.d,text=e.target.value;clearTimeout(memoTimer);
-  memoSave=()=>{const w=iso(monday(parse(day))),obj=text.trim()?{memo:text,consult:true}:{memo:null};merge(weeks[w]=weeks[w]||{},{[day]:{...obj}});save('w-'+w,{days:{[day]:obj}});render()};
-  memoTimer=setTimeout(flushMemo,800)};
-document.addEventListener('visibilitychange',()=>{if(document.hidden)flushMemo()});
 $('nTitle').onchange=e=>setting({book:e.target.value.trim()});
 $('nTotal').onchange=e=>{const n=parseInt(e.target.value,10);setting({total:n>0?n:null})};
 $('nPage').onchange=e=>{const n=parseInt(e.target.value,10);if(!editable(sel))return;dayPatch(n>0?{page:n,book:settings.book||'',novel:true}:{page:null});render()};
