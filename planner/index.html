@@ -455,8 +455,8 @@ function save(id,patch){queue[id]=merge(queue[id]||{},patch);flush(id)}
 async function flush(id){
   if(busy[id]||!queue[id])return;
   busy[id]=true;const p=queue[id];delete queue[id];
-  $('msg').textContent='저장 중';
-  try{const d=ref.doc(id);if(exists[id])await d.update(p);else{await d.set(p);exists[id]=true}$('msg').textContent='저장됨 · 이 핸드폰'}
+  $('msg').textContent='';
+  try{const d=ref.doc(id);if(exists[id])await d.update(p);else{await d.set(p);exists[id]=true}$('msg').textContent=''}
   catch(e){queue[id]=merge(p,queue[id]||{});$('msg').textContent='저장 실패 · 다시 눌러 주세요';busy[id]=false;return}
   busy[id]=false;flush(id);
 }
@@ -499,7 +499,7 @@ render();
       else if(d.id==='mock')mock=merge(v.rec||{},(queue.mock||{}).rec||{});
       else if(d.id.startsWith('w-'))weeks[d.id.slice(2)]=merge(v.days||{},(queue[d.id]||{}).days||{});
     });
-    if(!ready){ready=true;clearTimeout(slow);fail('이 핸드폰에 저장')}
+    if(!ready){ready=true;clearTimeout(slow);fail('')}
     render();
   },()=>fail('기록을 불러올 수 없음'));
 })();
